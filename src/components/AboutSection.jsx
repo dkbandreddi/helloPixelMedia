@@ -1,27 +1,130 @@
-import SectionHeader from './SectionHeader.jsx';
+import { useLayoutEffect, useMemo, useRef, useState } from 'react';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import AboutParticleScene from './AboutParticleScene.jsx';
+import { aboutParticleConfig as cfg, phases, STICKY_QUERY } from '../scene/aboutParticleConfig.js';
 
-const principles = ['Strategy', 'Creativity', 'Production', 'Growth'];
+gsap.registerPlugin(ScrollTrigger);
+
+const lines = ['Creative minds.', 'Strategic thinking.', 'Meaningful growth.'];
+const span = ([a, b]) => ({ duration: b - a });
+const arrow = <path d="M7 17 17 7M8 7h9v9" />;
 
 export default function AboutSection() {
+  const root = useRef(null);
+  const panel = useRef(null);
+  // written by the scroll timeline / pointer handlers, read by the particle renderer every frame
+  const state = useMemo(() => ({ arrive: 0, assemble: 0, exit: 0 }), []);
+  const pointer = useMemo(() => ({ x: 0.5, y: 0.5, on: false }), []);
+  const [reduced, setReduced] = useState(() => window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+
+  useLayoutEffect(() => {
+    const el = panel.current;
+    el.style.setProperty('--spot-i', cfg.spotlight);
+    el.style.setProperty('--panel-a', cfg.panelOpacity);
+    const mm = gsap.matchMedia();
+    mm.add(
+      {
+        reduce: '(prefers-reduced-motion: reduce)', motion: '(prefers-reduced-motion: no-preference)',
+        sticky: STICKY_QUERY, hover: '(hover: hover) and (pointer: fine)',
+      },
+      (ctx) => {
+        const { reduce, sticky, hover } = ctx.conditions;
+        setReduced(!!reduce);
+        const q = gsap.utils.selector(root.current);
+        if (reduce) {
+          // everything visible immediately; sculpture fully assembled and still; no hover effects
+          Object.assign(state, { arrive: 1, assemble: 1, exit: 0 });
+          gsap.set(el, { '--reveal': 1 });
+          return;
+        }
+        Object.assign(state, { arrive: 0, assemble: 0, exit: 0 });
+        const i = () => cfg.entrance;
+        const tl = gsap.timeline({
+          defaults: { ease: 'none' },
+          scrollTrigger: {
+            trigger: root.current,
+            start: sticky ? 'top 90%' : 'top 85%',
+            end: sticky ? 'bottom bottom' : 'bottom 55%',
+            scrub: 0.6,
+            invalidateOnRefresh: true,
+          },
+        });
+        // 1. the panel itself: expanding mask, 0.96 -> 1 scale, a little lift, border and surface fading in
+        tl.fromTo(el,
+          { clipPath: () => `inset(${12 * i()}% ${8 * i()}% ${12 * i()}% ${8 * i()}% round 28px)`, scale: () => 1 - 0.04 * i(), y: () => 56 * i(), '--reveal': 0 },
+          { clipPath: 'inset(0% 0% 0% 0% round 28px)', scale: 1, y: 0, '--reveal': 1, ease: 'power2.out', ...span(phases.entrance) }, phases.entrance[0]);
+        // 2. particles
+        tl.fromTo(state, { arrive: 0 }, { arrive: 1, ...span(phases.arrive) }, phases.arrive[0]);
+        tl.fromTo(state, { assemble: 0 }, { assemble: 1, ...span(phases.assemble) }, phases.assemble[0]);
+        tl.fromTo(state, { exit: 0 }, { exit: 1, ...span(phases.exit) }, phases.exit[0]);
+        // 3. text: label and headline lines rise through their masks, staggered; then paragraph; then CTA
+        const masks = q('.mask-line');
+        ['label', 'line1', 'line2', 'line3'].forEach((k, n) => {
+          tl.fromTo(masks[n], { yPercent: 115 }, { yPercent: 0, ease: 'power3.out', ...span(phases[k]) }, phases[k][0]);
+        });
+        tl.fromTo(q('.about-lede'), { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, ease: 'power2.out', ...span(phases.lede) }, phases.lede[0]);
+        // the CTA stays focusable while hidden (opacity only); .about-actions:focus-within forces it visible in CSS
+        tl.fromTo(q('.about-actions'), { opacity: 0, y: 16 }, { opacity: 1, y: 0, ease: 'power2.out', ...span(phases.cta) }, phases.cta[0]);
+        tl.fromTo(q('.about-cta'), { '--ul': 0 }, { '--ul': 1, ease: 'power2.out', ...span(phases.cta) }, phases.cta[0] + 0.03);
+        tl.fromTo(q('.about-cta-arrow'), { x: -8, y: 8, autoAlpha: 0 }, { x: 0, y: 0, autoAlpha: 1, ease: 'power2.out', ...span(phases.cta) }, phases.cta[0] + 0.05);
+
+        if (!hover) return;
+        // 4. cursor: smooth spotlight + border light (CSS variables) and the particle pointer
+        const mx = gsap.quickTo(el, '--mx', { duration: 0.6, ease: 'power3.out' });
+        const my = gsap.quickTo(el, '--my', { duration: 0.6, ease: 'power3.out' });
+        const spot = gsap.quickTo(el, '--spot', { duration: 0.5, ease: 'power2.out' });
+        const sculpt = el.querySelector('.about-sculpture');
+        const move = (e) => {
+          if (e.pointerType !== 'mouse') return;
+          const r = el.getBoundingClientRect(), s = sculpt.getBoundingClientRect();
+          mx(e.clientX - r.left); my(e.clientY - r.top); spot(1);
+          pointer.x = (e.clientX - s.left) / s.width; pointer.y = (e.clientY - s.top) / s.height; pointer.on = true;
+        };
+        const leave = () => { spot(0); pointer.on = false; };
+        el.addEventListener('pointermove', move);
+        el.addEventListener('pointerleave', leave);
+        return () => { el.removeEventListener('pointermove', move); el.removeEventListener('pointerleave', leave); pointer.on = false; };
+      },
+    );
+    // direct link to #about: the page is client-rendered, so the browser's own jump can miss; do it once here
+    if (window.location.hash === '#about' && window.scrollY === 0) {
+      requestAnimationFrame(() => root.current?.scrollIntoView({ behavior: 'instant' }));
+    }
+    return () => mm.revert();
+  }, [state, pointer]);
+
   return (
-    <section className="sec about" id="about" aria-labelledby="about-title">
-      <div className="wrap">
-        <SectionHeader id="about-title" label="About us" title="Creative minds. Strategic thinking. Meaningful growth." />
-        <div className="about-grid">
-          <div className="about-copy">
-            <p>Hello Pixel Media is a creative digital marketing agency providing end-to-end solutions for businesses of all sizes.</p>
-            <p>We combine customized strategies, creative storytelling, innovative marketing tools and digital production to help brands establish and grow their digital presence.</p>
-            <p>From emerging startups to established enterprises, our approach is built around understanding each business and creating solutions that align with its goals.</p>
-            <p className="where">Mumbai <span aria-hidden="true">&middot;</span> Bengaluru</p>
-          </div>
-          <div className="about-mv">
-            <div><h3>Mission</h3><p>Empower businesses through innovative digital marketing solutions that strengthen brand presence, drive growth and deliver measurable results through creativity, strategy and technology.</p></div>
-            <div><h3>Vision</h3><p>Become a leading global digital agency recognized for transforming brands through impactful storytelling, strategic marketing and innovative digital experiences.</p></div>
+    <section className="about" id="about" aria-labelledby="about-title" ref={root}>
+      <div className="about-stage">
+        <div className="about-panel" ref={panel}>
+          <div className="about-surface" aria-hidden="true" />
+          <div className="about-spot" aria-hidden="true" />
+          <AboutParticleScene state={state} pointer={pointer} reduced={reduced} />
+          <div className="about-inner">
+            <div className="about-copy">
+              <p className="eyebrow about-label"><span className="mask"><span className="mask-line">About us</span></span></p>
+              <h2 id="about-title" className="about-title">
+                {lines.map((l, n) => (
+                  <span className="mask" key={l}><span className={`mask-line${n === 2 ? ' accent' : ''}`}>{l}</span></span>
+                ))}
+              </h2>
+              <p className="about-lede">
+                We combine strategy, creativity and technology to transform ideas into digital experiences that help brands connect, stand out and grow.
+              </p>
+              <div className="about-actions">
+                <a className="about-cta" href="/about">
+                  <span className="about-cta-text">Know Us</span>
+                  <span className="about-cta-arrow" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" className="arr a1">{arrow}</svg>
+                    <svg viewBox="0 0 24 24" className="arr a2">{arrow}</svg>
+                  </span>
+                </a>
+                <p className="where">Mumbai <span aria-hidden="true">&middot;</span> Bengaluru</p>
+              </div>
+            </div>
           </div>
         </div>
-        <ol className="principles" aria-label="Our four principles">
-          {principles.map((p, i) => <li key={p}><span>0{i + 1}</span>{p}</li>)}
-        </ol>
       </div>
     </section>
   );

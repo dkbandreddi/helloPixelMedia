@@ -1,0 +1,77 @@
+/* About: a glass stage. Stacked flow by default; the sticky side-by-side stage only where there is room (STICKY_QUERY in aboutParticleConfig.js).
+   Hallmark · dismissed 67/54 (About) · the "About us" eyebrow and the Mumbai · Bengaluru line are requested content in the approved label style */
+.about{position:relative;padding:calc(var(--section-y)*.6) 0 calc(var(--section-y)*.8);scroll-margin-top:0}
+.about-stage{position:relative;width:min(1320px,100% - 2*var(--pad-x));margin-inline:auto}
+
+/* The panel: translucent midnight surface that dims the shards behind it; they stay visible around it */
+.about-panel{
+  --reveal:1;--spot:0;--mx:50;--my:50;--spot-i:.6;--panel-a:.62;
+  position:relative;isolation:isolate;overflow:hidden;border-radius:28px;
+  padding:clamp(28px,4.5vw,72px);
+  border:1px solid color-mix(in srgb,var(--lavender) calc(var(--reveal)*20%),transparent);
+  box-shadow:0 30px 80px color-mix(in srgb,var(--midnight) calc(var(--reveal)*55%),transparent);
+}
+.about-surface{
+  position:absolute;inset:0;z-index:-3;opacity:var(--reveal);
+  background:
+    radial-gradient(60% 80% at 76% 50%,color-mix(in srgb,var(--purple-royal) 30%,transparent),transparent 70%),
+    linear-gradient(150deg,color-mix(in srgb,var(--purple-dark) calc(var(--panel-a)*100%),transparent),color-mix(in srgb,var(--midnight) calc(var(--panel-a)*100%),transparent));
+  backdrop-filter:blur(5px);
+}
+/* cursor light: sits above the surface and below the content */
+.about-spot{position:absolute;inset:0;z-index:-2;pointer-events:none;
+  background:radial-gradient(420px circle at calc(var(--mx)*1px) calc(var(--my)*1px),color-mix(in srgb,var(--violet) calc(var(--spot)*var(--spot-i)*26%),transparent),transparent 70%)}
+.about-panel::after{content:"";position:absolute;inset:0;z-index:3;border-radius:inherit;padding:1px;pointer-events:none;
+  background:radial-gradient(300px circle at calc(var(--mx)*1px) calc(var(--my)*1px),color-mix(in srgb,var(--lavender) calc(var(--spot)*var(--spot-i)*80%),transparent),transparent 70%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;
+  mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+
+.about-sculpture{position:relative;height:clamp(220px,62vw,400px);margin-top:32px;pointer-events:none}
+.about-canvas{display:block;width:100%;height:100%}
+.about-logo-fallback{position:absolute;inset:0;margin:auto;width:min(86%,520px);height:auto}
+.about-inner{position:relative;z-index:2;display:flex;flex-direction:column;width:100%}
+
+.about-title{margin:0;font-size:clamp(34px,9.4vw,56px);line-height:1.04;letter-spacing:-.035em;font-weight:600}
+.about-label{margin-bottom:20px}
+.mask{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.14em}
+.mask-line{display:block;will-change:transform}
+.mask-line.accent{color:var(--lavender)}
+.about-lede{margin:28px 0 0;max-width:44ch;font-size:clamp(17px,1.3vw,19px);line-height:1.6;color:color-mix(in srgb,var(--lavender) 88%,var(--offwhite))}
+.about-actions{display:flex;flex-wrap:wrap;align-items:center;gap:20px 36px;margin-top:36px}
+.about-actions .where{margin:0;color:var(--gold);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:14px}
+
+/* Know Us: underline draws in on reveal and sweeps on hover; the arrow leaves top-right as a second one enters */
+.about-cta{--ul:1;display:inline-flex;align-items:center;gap:10px;min-height:48px;color:var(--ink);text-decoration:none;font-size:19px;font-weight:500;letter-spacing:-.01em}
+.about-cta-text{position:relative;padding-bottom:4px}
+.about-cta-text::before,.about-cta-text::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;transform-origin:left}
+.about-cta-text::before{background:color-mix(in srgb,var(--ink) 40%,transparent);transform:scaleX(var(--ul))}
+.about-cta-text::after{background:var(--lavender);transform:scaleX(0);transition:transform .5s var(--ease)}
+.about-cta-arrow{position:relative;display:block;width:20px;height:20px;overflow:hidden}
+.arr{position:absolute;inset:0;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;transition:transform .45s var(--ease)}
+.arr.a2{transform:translate(-110%,110%)}
+.about-cta:hover .about-cta-text::after,.about-cta:focus-visible .about-cta-text::after{transform:scaleX(1)}
+.about-cta:hover,.about-cta:focus-visible{color:var(--lavender)}
+.about-cta:hover .a1,.about-cta:focus-visible .a1{transform:translate(110%,-110%)}
+.about-cta:hover .a2,.about-cta:focus-visible .a2{transform:translate(0,0)}
+.about-cta:active .about-cta-arrow{transform:scale(.9)}
+/* keep the actions reachable by keyboard even before the scroll reveal has run */
+.about-actions:focus-within{opacity:1!important;transform:none!important}
+
+/* Placeholder for the future /about page */
+.about-soon{position:relative;z-index:1;min-height:100vh;display:grid;place-content:center;gap:20px;padding:var(--pad-x);text-align:left}
+.about-soon h1{margin:0;text-wrap:balance;font-size:clamp(34px,6vw,72px);letter-spacing:-.035em;font-weight:600}
+.about-soon p{margin:0;max-width:46ch;color:var(--muted)}
+
+@media (min-width:900px) and (min-height:640px){
+  .about{height:290vh;padding:0}
+  .about-stage{position:sticky;top:0;height:100vh;padding-top:84px;padding-bottom:28px;display:flex;align-items:center}
+  .about-panel{width:100%;height:min(100%,720px);display:flex;align-items:center}
+  .about-sculpture{position:absolute;inset:0;height:auto;margin:0}
+  .about-copy{max-width:min(50%,640px)}
+  .about-title{font-size:clamp(38px,4.3vw,70px)}
+}
+@media (prefers-reduced-motion:reduce) and (min-width:900px) and (min-height:640px){
+  .about{height:auto;padding:calc(var(--section-y)*.6) 0}
+  .about-stage{position:relative;height:auto;padding:0}
+  .about-panel{height:min(78vh,720px)}
+}

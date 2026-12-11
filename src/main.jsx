@@ -6,6 +6,7 @@ import './styles/aero.css';
 import './styles/nav.css';
 import './styles/hero.css';
 import './styles/sections.css';
+import './styles/about.css';
 import './styles/tune.css';
 import App from './App.jsx';
 

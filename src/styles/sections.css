@@ -11,18 +11,6 @@ html{scroll-behavior:smooth}
 .sec h3{margin:0}
 .chip{display:inline-block;align-self:flex-start;padding:4px 12px;border:1px dashed var(--lavender);border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--lavender)}
 
-/* About */
-.about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:clamp(32px,6vw,96px)}
-.about-copy p{margin:0 0 20px;font-size:19px;max-width:52ch}
-.about-copy .where{color:var(--gold);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:14px}
-.about-mv{display:grid;gap:32px;align-content:start}
-.about-mv>div{padding-top:20px;border-top:1px solid var(--line)}
-.about-mv h3{font-size:14px;letter-spacing:.2em;text-transform:uppercase;color:var(--lavender);margin-bottom:8px}
-.about-mv p{margin:0;font-size:18px;color:var(--muted)}
-.principles{list-style:none;margin:clamp(48px,7vw,96px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
-.principles li{padding:20px 0 0;font-size:clamp(22px,3.2vw,48px);font-weight:600;letter-spacing:-.03em}
-.principles span{display:block;font-size:13px;letter-spacing:.2em;color:var(--gold);margin-bottom:8px}
-
 /* Services */
 .svc-cat{display:grid;grid-template-columns:minmax(200px,1fr) 2.2fr;gap:clamp(20px,4vw,64px);padding:28px 0;border-top:1px solid var(--line)}
 .svc-cat-title{font-size:clamp(20px,2vw,28px);font-weight:600;letter-spacing:-.02em}
@@ -90,8 +78,6 @@ html{scroll-behavior:smooth}
 .footer a:hover{color:var(--ink)}
 
 @media (max-width:899px){
-  .about-grid,.process-grid,.reviews-grid,.blog-grid,.svc-cat,.footer-grid{grid-template-columns:minmax(0,1fr)}
+  .process-grid,.reviews-grid,.blog-grid,.svc-cat,.footer-grid{grid-template-columns:minmax(0,1fr)}
   .process-intro{position:static}
-  .principles{grid-template-columns:repeat(2,1fr)}
-  .principles li{padding-bottom:16px}
 }

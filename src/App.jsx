@@ -13,12 +13,17 @@ import ClosingCta from './components/ClosingCta.jsx';
 import Footer from './components/Footer.jsx';
 import TunePanel from './components/TunePanel.jsx';
 import HeroScene from './components/HeroScene.jsx';
+import AboutPlaceholder from './components/AboutPlaceholder.jsx';
 
 export default function App() {
   const refs = {
     heroRef: useRef(null), hostRef: useRef(null), copyRef: useRef(null),
     navRef: useRef(null), panelRef: useRef(null), tuneRef: useRef(null),
   };
+  // smallest possible stand-in for the /about route until a real router is approved
+  if (window.location.pathname.replace(/\/$/, '') === '/about') {
+    return <AppLayout background={<AeroBackground />}><AboutPlaceholder /></AppLayout>;
+  }
   return (
     <AppLayout background={<AeroBackground />}>
       <Nav navRef={refs.navRef} />
