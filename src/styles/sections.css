@@ -1,7 +1,7 @@
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .page{position:relative;z-index:1}
-.sec{padding:var(--section-y) 0;scroll-margin-top:72px}
+.sec{padding:var(--section-y) 0;scroll-margin-top:96px}
 .hero{scroll-margin-top:0}
 .wrap{width:min(1240px,100% - 2*var(--pad-x));margin-inline:auto}
 .sec-head{max-width:920px;margin-bottom:clamp(36px,5vw,72px)}
@@ -11,18 +11,6 @@ html{scroll-behavior:smooth}
 .sec h3{margin:0}
 .chip{display:inline-block;align-self:flex-start;padding:4px 12px;border:1px dashed var(--lavender);border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--lavender)}
 
-/* Services */
-.svc-cat{display:grid;grid-template-columns:minmax(200px,1fr) 2.2fr;gap:clamp(20px,4vw,64px);padding:28px 0;border-top:1px solid var(--line)}
-.svc-cat-title{font-size:clamp(20px,2vw,28px);font-weight:600;letter-spacing:-.02em}
-.svc-cat-title span{display:block;font-size:13px;letter-spacing:.2em;color:var(--gold);margin-bottom:8px}
-.svc summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;padding:16px 0;font-size:clamp(20px,2.4vw,34px);font-weight:500;letter-spacing:-.02em;transition:color .3s var(--ease)}
-.svc summary::-webkit-details-marker{display:none}
-.svc summary::after{content:"+";font-size:28px;color:var(--lavender);transition:transform .3s var(--ease);flex:none}
-.svc[open] summary{color:var(--lavender)}
-.svc[open] summary::after{transform:rotate(45deg)}
-.svc summary:hover{color:var(--lavender)}
-.svc p{margin:0 0 16px;max-width:60ch;color:var(--muted);font-size:17px}
-.svc+.svc{border-top:1px solid var(--line)}
 
 /* Process */
 .process-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
@@ -78,6 +66,6 @@ html{scroll-behavior:smooth}
 .footer a:hover{color:var(--ink)}
 
 @media (max-width:899px){
-  .process-grid,.reviews-grid,.blog-grid,.svc-cat,.footer-grid{grid-template-columns:minmax(0,1fr)}
+  .process-grid,.reviews-grid,.blog-grid,.footer-grid{grid-template-columns:minmax(0,1fr)}
   .process-intro{position:static}
 }

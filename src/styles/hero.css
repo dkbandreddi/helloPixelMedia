@@ -28,3 +28,8 @@ body[data-layout=center] .ctas,body[data-layout=center] .hero-brand{justify-cont
   .ctas,.hero-brand{justify-content:center}
 }
 @media (max-width:640px){.hero{min-height:max(1010px,100svh)}}
+
+/* no WebGL (or textures failed): a quiet CSS planet so the hero still has its focal point */
+body.nogl .hero::after{content:"";position:absolute;right:max(4vw,16px);top:50%;width:min(38vw,440px);aspect-ratio:1;translate:0 -50%;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#5b4a9a 0,#2a1d55 45%,#120a2a 100%);box-shadow:0 0 90px color-mix(in srgb,var(--violet) 38%,transparent),inset -18px -12px 40px rgba(8,4,22,.6);pointer-events:none}
+@media (max-width:899px){body.nogl .hero::after{right:50%;translate:50% 0;top:auto;bottom:6%;width:min(70vw,300px)}}

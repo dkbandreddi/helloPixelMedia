@@ -1,0 +1,141 @@
+/* Services: asymmetrical editorial layout inside one Liquid Glass panel. */
+.services{overflow-x:clip}
+/* the glass panel (tokens in glass.css) wraps the whole composition; it never clips, so lifted cards and stack shadows stay visible.
+   Same outer width as the About stage so the two panels line up. */
+.services .wrap{width:min(1320px,100% - 2*var(--pad-x))}
+.svc-panel{padding:var(--lg-svc-pad)}
+.svc-panel.is-pre::before{opacity:0}
+.svc-grid{position:relative;z-index:1}
+.svc-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,72px);align-items:center}
+.services h2{font-size:clamp(34px,4.4vw,68px)}
+.svc-word{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.14em;margin-bottom:-.14em}
+.svc-word>span{display:inline-block}
+
+.svc-active{margin-top:clamp(24px,3vw,40px);padding-top:24px;border-top:1px solid var(--line);max-width:52ch}
+.svc-info-stack{display:grid}
+.svc-info{grid-area:1/1;visibility:hidden}
+.svc-info.is-on{visibility:visible;animation:svc-in .5s var(--ease)}
+.svc-info-meta{margin:0 0 8px;font-size:13px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.svc-info h3{font-size:clamp(22px,2.2vw,30px);font-weight:600;letter-spacing:-.02em;line-height:1.15}
+.svc-info p:last-child{margin:10px 0 0;color:var(--muted);font-size:17px}
+.svc-link{display:inline-flex;align-items:center;gap:8px;margin-top:2px;min-height:44px;font-size:15px;font-weight:500;color:var(--lavender);text-decoration:none}
+.svc-link svg,.svc-card-go svg,.svc-pop-card .svc-card-go svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .35s var(--ease)}
+.svc-link:hover svg{transform:translate(3px,-3px)}
+
+.svc-controls{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:28px}
+.svc-controls>button{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;transition:border-color .3s var(--ease),background .3s var(--ease)}
+.svc-controls>button:hover{border-color:var(--lavender);background:color-mix(in srgb,var(--lavender) 12%,transparent)}
+.svc-controls svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc-count{margin:0 4px 0 8px;font-size:15px;color:var(--muted);font-variant-numeric:tabular-nums}
+.svc-count b{color:var(--ink);font-weight:600}
+.svc-dots{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.svc-dots button{position:relative;width:24px;height:44px;border:0;background:none;cursor:pointer}
+.svc-dots button::after{content:"";position:absolute;left:3px;right:3px;top:calc(50% - 1.5px);height:3px;border-radius:2px;background:var(--line);transition:background .3s var(--ease)}
+.svc-dots button:hover::after{background:var(--lavender)}
+.svc-dots button[aria-current]::after{background:var(--violet)}
+
+/* the stage: fixed aspect ratio (set inline) so mounting the stack causes no layout shift */
+.svc-stage{position:relative;width:100%;min-width:0;margin-inline:auto}
+.svc-stack{--swap-tile:linear-gradient(180deg,var(--purple-dark),var(--midnight));--swap-ink:var(--ink);--swap-badge:var(--card);--swap-shade:var(--midnight);
+  --swap-tile-edge:color-mix(in srgb,var(--lavender) calc(var(--svc-border,.22)*100%),transparent);
+  --swap-tile-highlight:color-mix(in srgb,var(--lavender) 22%,transparent);--swap-media-edge:transparent;
+  --swap-shadow:0 36px 70px -26px color-mix(in srgb,var(--midnight) 95%,transparent),0 0 0 1px color-mix(in srgb,var(--midnight) 60%,transparent)}
+/* Hover lift: GSAP moves .card-swap-card (a child), never the slot that Card Swap transforms. The slot therefore must not clip
+   or carry the shadow, or the lifted card would be cut off and its shadow left behind. */
+.svc-stack .card-swap-slot{overflow:visible;box-shadow:none;cursor:pointer!important}
+/* Pointer hit-testing uses the slot's REST footprint, not the lifted card: a lifted card that moved off the pointer would otherwise
+   hand the pointer to the card in front of it and flicker (and clicks would open the wrong service). */
+.svc-stack .card-swap-card{pointer-events:none;box-shadow:var(--swap-shadow);transition:box-shadow .3s var(--ease);will-change:transform}
+.svc-stack .card-swap-slot:hover{--swap-shadow:0 44px 80px -24px color-mix(in srgb,var(--midnight) 100%,transparent),0 0 36px -10px color-mix(in srgb,var(--violet) 45%,transparent)}
+.svc-stack .card-swap-slot:hover .card-swap-card-rim{box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--lavender) 55%,transparent),inset 0 1px 0 var(--swap-tile-highlight)}
+.card-swap-card-rim{transition:box-shadow .4s var(--ease)}
+
+.svc-card,.svc-pop-card{display:flex;flex-direction:column;width:100%;height:100%;font-size:14px;background:linear-gradient(180deg,var(--purple-dark),var(--midnight));overflow:hidden}
+/* edge-to-edge image on top; fixed share of the card so swapping images never shifts the text */
+.svc-media{position:relative;flex:0 0 56%;overflow:hidden;background:var(--purple-royal)}
+.svc-media::after{content:"";position:absolute;inset:auto 0 0;height:28%;background:linear-gradient(to top,color-mix(in srgb,var(--midnight) 55%,transparent),transparent);pointer-events:none;z-index:2}
+.svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(var(--z,1));transition:transform .8s var(--ease)}
+.svc-stack .card-swap-slot:hover .svc-media img{transform:scale(calc(var(--z,1)*var(--svc-zoom,1.05)))}
+.svc-card-body{flex:1;display:flex;flex-direction:column;min-height:0;padding:1.125em 1.375em 1em;border-top:1px solid color-mix(in srgb,var(--lavender) 22%,transparent)}
+.svc-card-top{display:flex;justify-content:space-between;gap:.75em;font-size:.8em;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--lavender);font-variant-numeric:tabular-nums}
+.svc-card-body h3{margin:.4em 0 0;font-size:1.4em;font-weight:600;letter-spacing:-.02em;line-height:1.15;color:var(--ink)}
+.svc-card-body p{margin:.4em 0 0;font-size:.94em;line-height:1.4;color:var(--muted)}
+.svc-card-go{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:.75em;border-top:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);font-size:.94em;color:var(--ink);text-decoration:none}
+.svc-card-go svg{width:1em;height:1em;color:var(--lavender)}
+.svc-stack .card-swap-slot:hover .svc-card-go svg{transform:translate(2px,-2px)}
+
+/* Expanded preview: a modal dialog (below the nav, z 20), positioned and sized by GSAP from the selected stack card's rect */
+/* the selected stack card is hidden (opacity keeps it in the stack's layout) while the preview sits on top of it */
+.svc-ghost{opacity:0!important}
+.svc-card{cursor:pointer}
+.svc-card:focus-visible{outline:2px solid var(--lavender);outline-offset:-4px;border-radius:inherit}
+.svc-modal{position:fixed;inset:0;z-index:15;visibility:hidden}
+.svc-backdrop{position:absolute;inset:0;opacity:0;background:var(--midnight);touch-action:none}
+.svc-pop{position:fixed;font-size:16px;outline:0;transform-origin:50% 50%}
+.svc-pop-card{position:absolute;inset:0;outline:0;font-size:calc(var(--f,16)*1px);transform-origin:50% 50%;contain:layout style;box-shadow:0 18px 36px -18px rgba(8,4,22,.7)}
+.svc-pop-shadow{position:absolute;inset:0;border-radius:calc(22*var(--s)*1px);opacity:0;pointer-events:none;box-shadow:0 60px 120px -24px rgba(8,4,22,.95),0 0 70px -18px rgba(139,92,246,.8)}
+.svc-pop-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:3;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--lavender) 30%,transparent),inset 0 1px 0 color-mix(in srgb,var(--lavender) 28%,transparent)}
+.svc-pop-card .svc-media{flex:0 0 calc(var(--m)*1%)}
+.svc-pop-card .svc-media img{transition:none}
+.svc-pop-card .svc-card-body{flex:1 1 0}
+.svc-pop-card .svc-card-go{cursor:pointer;transition:color .3s var(--ease)}
+.svc-pop-card .svc-card-go:hover{color:var(--lavender)}
+.svc-pop-card .svc-card-go:hover svg{transform:translate(2px,-2px)}
+.svc-pop-card :focus-visible{outline:2px solid var(--lavender);outline-offset:3px}
+.svc-pop-shade{position:absolute;inset:0;z-index:5;background:var(--midnight);opacity:0;pointer-events:none}
+.svc-pop-card .svc-card-body{position:relative;z-index:3}
+/* centre Pixel Card: sits between the image and the text, never takes the pointer (its host is the card itself) */
+.svc-gal .svc-center-px,.svc-pop-card .svc-center-px{position:absolute;inset:0;z-index:2;width:100%;height:100%;display:block;background:none;box-shadow:none;border-radius:inherit;pointer-events:none}
+.svc-pop-card .svc-center-px::after{display:none}
+.svc-pop-layer{position:absolute;inset:0;display:flex;flex-direction:column}
+.svc-pop-layer .svc-media{flex:0 0 calc(var(--m)*1%)}
+.svc-pop-layer .svc-card-body{flex:1 1 0;overflow:auto;overscroll-behavior:contain}
+/* counter and close share one entrance: --ui goes 0 to 1 with the expansion */
+.svc-pop-ui{opacity:var(--ui,0)}
+.svc-pop-count{position:absolute;pointer-events:none;z-index:6;left:0;right:0;top:calc(100% + 14px);text-align:center;font-size:15px;font-variant-numeric:tabular-nums;letter-spacing:.08em;color:var(--muted)}
+.svc-pop-count b{color:var(--ink);font-weight:600}
+.svc-pop-close{position:absolute;z-index:6;top:.75em;right:.75em;display:grid;place-items:center;width:2.4em;height:2.4em;border-radius:50%;border:1px solid var(--line);background:color-mix(in srgb,var(--midnight) 78%,transparent);color:var(--ink);cursor:pointer}
+.svc-pop-close svg{width:1.1em;height:1.1em;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+/* Laser Flow canvas: sits around the card top, beam enters from above, flows along the top edge. Never intercepts the pointer. */
+.svc-pop-laser{position:absolute;z-index:7;opacity:0;pointer-events:none;mix-blend-mode:screen}
+
+@keyframes svc-in{from{opacity:0;transform:translateY(8px)}}
+@media (prefers-reduced-motion:reduce){.svc-info{animation:none}.svc-card img,.svc-link svg,.svc-card-go svg,.svc-pop-card .svc-card-go svg{transition:none}}
+@media (max-width:899px){
+  .svc-grid{grid-template-columns:minmax(0,1fr)}
+}
+
+
+/* Expanded gallery: previous/next services as Pixel Cards beside the centre card (below it on narrow screens). Pinned at the final geometry. */
+.svc-gal{position:absolute;z-index:6;pointer-events:none;font-size:calc(var(--sf,14)*1px)}
+.svc-side{position:absolute;pointer-events:auto}
+.svc-gal .svc-side-pc{--pixel-card-surface:linear-gradient(160deg,color-mix(in srgb,var(--purple-dark) 92%,#000),var(--midnight));--pixel-card-edge:color-mix(in srgb,var(--lavender) 22%,transparent);--pixel-card-edge-active:color-mix(in srgb,var(--lavender) 70%,transparent);--pixel-card-highlight:color-mix(in srgb,var(--lavender) 14%,transparent);--pixel-card-shadow:0 18px 36px -20px rgba(8,4,22,.8);
+  width:100%!important;height:100%!important;cursor:pointer;display:grid;place-items:center;transition:transform .2s var(--ease)}
+.svc-gal .svc-side-pc[data-active],.svc-gal .svc-side-pc:focus-visible,.svc-side-lite:hover,.svc-side-lite:focus-visible{transform:scale(var(--hs,1.03))}
+.svc-gal .svc-side-pc:focus-visible{outline:2px solid var(--lavender);outline-offset:3px}
+.svc-side-lite{position:relative;overflow:hidden;border-radius:18px;box-shadow:var(--pixel-card-shadow),inset 0 0 0 1px var(--pixel-card-edge);background:var(--pixel-card-surface);background-image:radial-gradient(color-mix(in srgb,var(--lavender) 26%,transparent) 1px,transparent 1.5px);background-size:9px 9px}
+.svc-side-body{display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:.35em;width:100%;height:100%;padding:1.1em 1.2em;text-align:left;pointer-events:none;animation:svc-side-in .26s var(--ease) both}
+.svc-side-l .svc-side-body{align-items:flex-start}.svc-side-r .svc-side-body{align-items:flex-end;text-align:right}
+.svc-side-dir{display:inline-flex;align-items:center;gap:.5em;font-size:.72em;letter-spacing:.14em;text-transform:uppercase;color:var(--lavender)}
+.svc-side-dir svg{width:1.3em;height:1.3em;fill:none;stroke:currentColor;stroke-width:2}
+.svc-side-l .svc-side-dir svg{transform:rotate(-135deg)}.svc-side-r .svc-side-dir svg{transform:rotate(45deg)}
+.svc-side-cat{font-size:.72em;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.svc-side-title{font-size:1.2em;line-height:1.15;font-weight:600;color:var(--ink);text-wrap:balance}
+.svc-side-num{margin-top:auto;font-size:.8em;font-variant-numeric:tabular-nums;color:var(--muted)}
+.svc-side-l .svc-side-body{animation-name:svc-side-in-l}
+@keyframes svc-side-in{from{opacity:0;transform:translateX(14px)}}
+@keyframes svc-side-in-l{from{opacity:0;transform:translateX(-14px)}}
+.svc-modal[data-layout=below] .svc-side-body{flex-direction:row;align-items:center;gap:.6em;padding:0 .9em}
+.svc-modal[data-layout=below] .svc-side-r .svc-side-body{flex-direction:row-reverse}
+.svc-modal[data-layout=below] .svc-side-cat,.svc-modal[data-layout=below] .svc-side-num,.svc-modal[data-layout=below] .svc-side-dir span{display:none}
+.svc-modal[data-layout=below] .svc-side-title{font-size:.95em;margin:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.svc-modal[data-layout=below] .svc-side-dir{font-size:0}.svc-modal[data-layout=below] .svc-side-dir svg{width:1.4em;height:1.4em}
+.svc-modal[data-layout=below] .svc-pop-count{top:calc(100% + 12px);line-height:60px}
+@media (prefers-reduced-motion:reduce){.svc-side-body{animation:none}.svc-side-pc{transition:none}}
+
+/* Four-sided laser frame: two SVG paths run from the top centre round to the bottom centre. No filters, no extra WebGL context. */
+.svc-perim{position:absolute;left:0;top:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:4}
+.svc-perim path{fill:none;stroke-linecap:round;vector-effect:non-scaling-stroke}
+.svc-perim-glow{stroke:var(--pc,var(--violet));stroke-width:calc(var(--pw,1.8)*4.2px);opacity:calc(.3*var(--pg,1))}
+.svc-perim-core{stroke:color-mix(in srgb,var(--pc,var(--violet)) 14%,#fff);stroke-width:calc(var(--pw,1.8)*1px)}
+.svc-perim-pulse{stroke:#fff;stroke-width:calc(var(--pw,1.8)*1.4px);opacity:0}

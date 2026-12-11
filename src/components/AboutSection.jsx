@@ -97,8 +97,8 @@ export default function AboutSection() {
   return (
     <section className="about" id="about" aria-labelledby="about-title" ref={root}>
       <div className="about-stage">
-        <div className="about-panel" ref={panel}>
-          <div className="about-surface" aria-hidden="true" />
+        <div className="about-panel lg-rim lg--about" ref={panel}>
+          <div className="about-surface lg-fill" aria-hidden="true" />
           <div className="about-spot" aria-hidden="true" />
           <AboutParticleScene state={state} pointer={pointer} reduced={reduced} />
           <div className="about-inner">

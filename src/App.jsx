@@ -1,4 +1,4 @@
-import { useRef } from 'react';
+import { lazy, Suspense, useRef } from 'react';
 import AppLayout from './layout/AppLayout.jsx';
 import AeroBackground from './components/AeroBackground.jsx';
 import Nav from './components/Nav.jsx';
@@ -11,9 +11,11 @@ import ReviewsSection from './components/ReviewsSection.jsx';
 import BlogSection from './components/BlogSection.jsx';
 import ClosingCta from './components/ClosingCta.jsx';
 import Footer from './components/Footer.jsx';
-import TunePanel from './components/TunePanel.jsx';
 import HeroScene from './components/HeroScene.jsx';
+import TunePanel from './components/TunePanel.jsx';
 import AboutPlaceholder from './components/AboutPlaceholder.jsx';
+
+const GlassTune = import.meta.env.DEV ? lazy(() => import('./components/GlassTune.jsx')) : null;
 
 export default function App() {
   const refs = {
@@ -38,7 +40,8 @@ export default function App() {
         <ClosingCta />
       </main>
       <Footer />
-      <TunePanel panelRef={refs.panelRef} tuneRef={refs.tuneRef} />
+      {GlassTune && <Suspense fallback={null}><GlassTune /></Suspense>}
+      {import.meta.env.DEV && <TunePanel panelRef={refs.panelRef} tuneRef={refs.tuneRef} />}
       <HeroScene {...refs} />
     </AppLayout>
   );

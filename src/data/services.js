@@ -1,18 +1,13 @@
-export const serviceCategories = [
-  { id: 'digital', number: '01', title: 'Digital Marketing', services: [
-    { title: 'Search Engine Optimization (SEO)', text: 'Improve search visibility, attract relevant organic traffic and strengthen your online presence through targeted search optimization strategies.' },
-    { title: 'Google Ads', text: 'Reach relevant audiences through targeted advertising campaigns designed to generate leads, increase conversions and provide actionable performance insights.' },
-    { title: 'Web Development & Design', text: 'Create visually compelling, responsive and user-friendly websites that reflect your brand identity and deliver exceptional digital experiences.' },
-  ] },
-  { id: 'social', number: '02', title: 'Social Media Marketing', services: [
-    { title: 'Social Media Marketing', text: 'Build meaningful connections across Instagram, Facebook, LinkedIn and X through strategic content, audience engagement and creative campaigns.' },
-    { title: 'Social Media Ads', text: 'Reach the right audiences through creative, cost-efficient and results-oriented paid social media campaigns.' },
-  ] },
-  { id: 'design', number: '03', title: 'Graphic Designing', services: [
-    { title: 'Graphic Designing', text: 'Bring brands to life through customized social media creatives, advertising designs, logos, brochures and other visual communication materials.' },
-  ] },
-  { id: 'production', number: '04', title: 'Production House', services: [
-    { title: 'Highlight & Product Shoot', text: 'Create high-quality photography and visual content that highlights product details, strengthens brand appeal and encourages customer engagement.' },
-    { title: 'TV Commercials / Digital Ads', text: 'Produce creative, story-driven commercials and digital advertisements designed to capture attention, build trust and enhance brand visibility.' },
-  ] },
-];
+// Nine individual services in card order. `image` files live in public/images/services/ (see docs for sources).
+// google-business-profile and tv-commercials still use temporary placeholders until dedicated images arrive.
+export const services = [
+  { id: 'seo', category: 'Digital Marketing', title: 'Search Engine Optimization', blurb: 'Rank higher and earn relevant organic traffic.', text: 'Improve search visibility, attract relevant organic traffic and strengthen your online presence through targeted search optimization strategies.' },
+  { id: 'google-ads', category: 'Digital Marketing', title: 'Google Ads', blurb: 'Targeted campaigns designed to generate leads.', text: 'Reach relevant audiences through targeted advertising campaigns designed to generate leads, increase conversions and provide actionable performance insights.' },
+  { id: 'web-development', category: 'Digital Marketing', title: 'Web Development & Design', blurb: 'Responsive websites that reflect your brand.', text: 'Create visually compelling, responsive and user-friendly websites that reflect your brand identity and deliver exceptional digital experiences.' },
+  { id: 'app-development', category: 'Digital Marketing', title: 'Mobile App Development', blurb: 'Apps built around how your customers use them.', text: 'Design and build mobile applications that give your customers a smooth, reliable and branded experience on the devices they use every day.' },
+  { id: 'meta-ads', category: 'Social Media Marketing', title: 'Meta Advertising', blurb: 'Paid social that is creative and cost-efficient.', text: 'Reach the right audiences across Facebook and Instagram through creative, cost-efficient and results-oriented paid social media campaigns.' },
+  { id: 'graphic-design', category: 'Graphic Designing', title: 'Graphic Designing', blurb: 'Creatives, logos, brochures and more.', text: 'Bring brands to life through customized social media creatives, advertising designs, logos, brochures and other visual communication materials.' },
+  { id: 'google-business-profile', category: 'Digital Marketing', title: 'Google Business Profile Management', blurb: 'Be found and trusted in local search.', text: 'Set up, optimize and maintain your Google Business Profile so customers can find accurate information about your business in local search and on maps.' },
+  { id: 'videography', category: 'Production House', title: 'Cinematic Video Production', blurb: 'Bring your brand to life through compelling visual storytelling.', text: 'Bring your brand to life through compelling visual storytelling, from concept and filming to polished, cinematic final edits.' },
+  { id: 'tv-commercials', category: 'Production House', title: 'TV Commercials / Digital Ads', blurb: 'Story-driven commercials and digital ads.', text: 'Produce creative, story-driven commercials and digital advertisements designed to capture attention, build trust and enhance brand visibility.' },
+].map(s => ({ ...s, image: `/images/services/${s.id}.webp` }));
