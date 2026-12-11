@@ -8,10 +8,10 @@ body[data-layout=center] .hero{background:radial-gradient(70% 70% at 50% 54%,col
 .btn:active{transform:translateY(1px)}
 .btn.pri{background:var(--ink);color:var(--bg)}
 .btn.ghost{border-color:var(--line);background:var(--card)}
-.copy{position:relative;z-index:2;max-width:620px;margin-left:max(var(--pad-x),calc((100% - 1240px)/2));padding-top:clamp(120px,19vh,200px);padding-bottom:64px}
+.copy{position:relative;z-index:2;max-width:660px;margin-left:max(var(--pad-x),calc((100% - 1240px)/2));padding-top:clamp(120px,19vh,200px);padding-bottom:64px}
 .hero-brand{margin:0 0 16px;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--lavender);display:flex;flex-wrap:wrap;gap:8px 16px}
 .hero-brand span{color:var(--muted);font-weight:500}
-.copy h1{font-size:var(--display);line-height:.98;letter-spacing:-.04em;font-weight:600;margin:0 0 24px;text-wrap:balance}
+.copy h1{font-size:var(--h-hero);margin-bottom:28px;text-wrap:balance}
 .lede{font-size:18px;color:var(--muted);max-width:46ch;margin:0 0 16px}
 .statement{margin:0 0 32px;font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}

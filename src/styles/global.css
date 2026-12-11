@@ -2,6 +2,8 @@
 @font-face{font-family:"Instrument Sans";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/instrument-sans-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Instrument Sans";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/instrument-sans-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Instrument Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/instrument-sans-latin-700-normal.woff2) format("woff2")}
+/* Brand display font (headings only): Cinzel variable weight (400-900), latin subset, SIL OFL 1.1, self-hosted from Fontsource */
+@font-face{font-family:"Cinzel";font-style:normal;font-weight:400 900;font-display:swap;src:url(/fonts/cinzel-latin-wght-normal.woff2) format("woff2")}
 
 /* VOICE: premium creative studio, calm and cinematic, never busy
    IDEA: a product-commercial still: the laptop is the hero product, platforms orbit it

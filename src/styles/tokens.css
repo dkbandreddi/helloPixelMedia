@@ -4,6 +4,8 @@
 /* Hallmark · waive 71 · each section head follows its small label, 16px over and 72px under · the label belongs to the head, it is not a separate preceding block */
 /* Hallmark · waive 81 · .post-cover is a labelled blog placeholder · no articles or images exist yet, and the cover is replaced when the first post is published */
 /* Hallmark · waive 26b · no form controls or disabled buttons exist on this homepage · the :disabled state arrives with a real form */
+/* Hallmark · dismissed 20 · MaskedHeading.css is a vendored React Bits component partial, imported by the component; the stamp lives at the top of this file */
+/* Hallmark · answered 67 · Cinzel headings read as capitals and small capitals because that is how the face is drawn, matching the HELLO / MEDIA lettering of the logo; headings are not tracked labels */
 /* Hallmark · dismissed 54 · the SectionHeader component renders an h2 inside its header, which the static scan cannot see */
 /* Hallmark · dismissed F19 · weight 700 is only the hello pixel wordmark in the nav */
 /* Hallmark · dismissed 28a · the lazy images are client logos far below the fold, not the largest contentful paint */
@@ -25,7 +27,13 @@
   --tune-bg:#1a1030; --tune-title:#24163f; --tune-widget:#2d1e52; --tune-hover:#3b2868; --tune-focus:#4a3380; --tune-number:#cdb9ff; --tune-text:#efe8ff;
   --ease:cubic-bezier(.22,1,.36,1);
   --pad-x:max(5vw,20px); --section-y:clamp(80px,12vw,160px);
-  --display:clamp(40px,6.2vw,96px);
+  /* Brand typography: Cinzel (display, headings only) + Instrument Sans (everything functional). Sizes are tuned for Cinzel's wide capitals. */
+  --font-display:"Cinzel","Trajan Pro",Georgia,"Times New Roman",serif; --font-body:"Instrument Sans",system-ui,sans-serif;
+  --h-hero:clamp(34px,4.5vw,68px); --h-section:clamp(30px,4vw,58px); --h-card:clamp(16px,1.5vw,22px); --h-gallery:clamp(24px,2.9vw,40px);
+  --h-weight:600; --h-lh:1.1; --h-ls:.012em; --h-case:none; --h-ink:var(--offwhite);
+  /* heading texture palette, sampled from the logo (#A180B9 to #DDB4D4) and brightened for the dark background; ramp dark to light */
+  --tx-1:#8F6CB2; --tx-2:#AD8CC2; --tx-3:#C4B5FD; --tx-4:#E2C9E8; --tx-5:#F5F2FA;
+  --mh-scale:.5; --mh-cycle:16s; --mh-intensity:1; /* texture tile scale, one drift loop, texture opacity */
 }
 /* light mode is only reachable from the dev tuning panel */
 body[data-mode=light]{--bg:#e6dcfb;--band:#f6f2ff;--ink:#1b1130;--muted:#55477a;--accent:#5b2fe0;--line:rgba(27,17,48,.12);--card:rgba(255,255,255,.7)}

@@ -207,7 +207,7 @@ function measure() {
   // actual text extents (Range gives the wrapped lines, not the full-width block boxes)
   textRects = []; let textRight = 0, textBottom = 0;
   for (const el of copyEl.querySelectorAll('.hero-brand,h1,.lede,.statement,.ctas')) {
-    const rg = document.createRange(); rg.selectNodeContents(el);
+    const rg = document.createRange(); rg.selectNodeContents(el.querySelector('.masked-heading__measure') ?? el);
     const r = el.matches('.ctas') ? el.getBoundingClientRect() : rg.getBoundingClientRect();
     if (!r.width) continue;
     textRects.push({ l: r.left - hr.left - 20, r: r.right - hr.left + 20, t: r.top - hr.top - 14, b: r.bottom - hr.top + 14 });

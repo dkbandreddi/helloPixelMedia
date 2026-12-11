@@ -1,0 +1,39 @@
+/* Masked Heading, adapted from React Bits (MaskedHeading-JS-CSS). All colours, sizes and texture settings are tokens in tokens.css. */
+.masked-heading{position:relative;font-family:var(--font-display);font-weight:var(--h-weight);line-height:var(--h-lh);letter-spacing:var(--h-ls);text-transform:var(--h-case);
+  color:var(--h-ink);-webkit-font-smoothing:antialiased;
+  /* room for serifs and the scaling glyphs; cancelled by the negative margins so layout is unchanged */
+  padding:.12em .08em .16em;margin-inline:-.08em;margin-block:-.12em -.16em}
+.masked-heading__measure{display:block;color:transparent}
+.masked-heading__line{display:block}
+.masked-heading__word{display:inline-block;white-space:pre}
+.masked-heading__baseline{display:inline-block;width:0;height:0}
+.masked-heading__defs{position:absolute;width:0;height:0;overflow:hidden}
+.masked-heading__reveal{position:absolute;inset:0;display:block;pointer-events:none}
+.masked-heading__clip{position:absolute;inset:0;display:block;overflow:hidden}
+.masked-heading__clip--main{background:var(--h-ink)}
+.masked-heading__clip--accent{background:var(--tx-2)}
+/* the texture is one small tile repeated; the layer is a tile larger than the heading and slides exactly one tile, so the loop is seamless */
+.masked-heading__media{--mh-tile:calc(520px*var(--mh-scale,.5));position:absolute;left:0;top:0;width:calc(100% + var(--mh-tile));height:calc(100% + var(--mh-tile));
+  background:var(--mh-texture,url(/brand/hpm-lowpoly.svg)) 0 0/var(--mh-tile) var(--mh-tile) repeat;opacity:var(--mh-intensity,1);
+  animation:mh-drift var(--mh-cycle,16s) linear infinite;animation-play-state:paused}
+.masked-heading.is-live .masked-heading__media{animation-play-state:running;will-change:transform}
+@keyframes mh-drift{to{transform:translate3d(calc(var(--mh-tile)*-1),calc(var(--mh-tile)*-1),0)}}
+
+/* not measured yet: the text itself is hidden (no flash of the fallback font); if the masks never come up it appears after 2.5s */
+.masked-heading:not([data-ready]) .masked-heading__reveal{display:none}
+.masked-heading:not([data-ready]) .masked-heading__measure{animation:mh-failsafe 0s 2.5s forwards}
+.masked-heading:not([data-ready]) .masked-heading__word.is-accent{color:var(--tx-3)}
+@keyframes mh-failsafe{to{color:var(--h-ink)}}
+.masked-heading[data-ready] .masked-heading__measure{animation:none;color:transparent}
+
+/* texture modes (dev panel sets data-mh-mode on <html>; production uses the default) */
+html[data-mh-mode=mesh] .masked-heading__media{background:radial-gradient(60% 80% at 15% 20%,var(--tx-4),transparent 70%),radial-gradient(55% 70% at 85% 30%,var(--tx-3),transparent 70%),radial-gradient(70% 80% at 50% 100%,var(--tx-1),transparent 75%),var(--tx-2);animation:none}
+html[data-mh-mode=lavender] .masked-heading__media{display:none}
+html[data-mh-mode=lavender] .masked-heading__clip--accent{background:var(--tx-3)}
+html[data-mh-mode=white] .masked-heading__media{display:none}
+html[data-mh-mode=white] .masked-heading__clip--accent{background:var(--tx-5)}
+html[data-mh-drift=off] .masked-heading__media,.masked-heading.is-still .masked-heading__media{animation:none}
+
+@media (prefers-reduced-motion:reduce){.masked-heading__media{animation:none}}
+/* forced colours / high contrast: plain system text, no masks */
+@media (forced-colors:active){.masked-heading__measure{color:CanvasText!important;animation:none!important}.masked-heading__reveal{display:none!important}}

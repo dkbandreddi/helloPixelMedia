@@ -108,6 +108,8 @@ const CardSwap = forwardRef(
       height = 340,
       cardDistance = 60,
       verticalDistance = 70,
+      exitY = 0, // px the outgoing card travels down before it is sent behind the stack (0 = legacy: a full card height + 12)
+      exitX = 0, // px it drifts sideways while leaving
       depth = 90,
       skewAmount = 6,
       visibleCards = 4,
@@ -170,6 +172,8 @@ const CardSwap = forwardRef(
       height: cardHeight,
       dx: cardDistance,
       dy: verticalDistance,
+      exitY: Math.max(0, exitY),
+      exitX,
       dz: Math.max(0, depth),
       skew: skewAmount,
       visible,
@@ -256,17 +260,20 @@ const CardSwap = forwardRef(
         return { x: q * s.dx * spread, y: -q * s.dy * spread, z: -q * s.dz, r: 0, p: q };
       };
 
+      // the default downward exit uses the compact travel; a dragged-and-thrown card keeps the full clearance of its own direction
+      const compact = (s, card) => s.exitY > 0 && card.dir === DOWN;
       const clearance = (s, dir) => Math.abs(dir.x) * s.width + Math.abs(dir.y) * s.height + 12;
 
       const targetOf = (card, s, time) => {
         if (card.phase === 'exit') {
           const base = slot(0, s);
+          if (compact(s, card)) return { x: base.x + s.exitX * 1.4, y: base.y + s.exitY * 1.4, z: base.z, r: card.tilt, p: 0 };
           const reach = clearance(s, card.dir) * 1.3;
           return { x: base.x + card.dir.x * reach, y: base.y + card.dir.y * reach, z: base.z, r: card.tilt, p: 0 };
         }
         if (card.phase === 'enter') {
           const base = slot(0, s);
-          return { x: base.x, y: base.y + clearance(s, DOWN) * 1.3, z: base.z, r: 0, p: card.p };
+          return { x: base.x + s.exitX * 1.4, y: base.y + (s.exitY ? s.exitY * 1.4 : clearance(s, DOWN) * 1.3), z: base.z, r: 0, p: card.p };
         }
         const position = (time < card.hold ? card.from : card.pos) + card.nudge;
         return slot(Math.max(0, position), s);
@@ -367,14 +374,14 @@ const CardSwap = forwardRef(
           if (card.phase === 'exit') {
             const base = slot(0, s);
             const travelled = (card.x - base.x) * card.dir.x + (card.y - base.y) * card.dir.y;
-            if (travelled >= clearance(s, card.dir)) {
+            if (travelled >= (compact(s, card) ? s.exitY : clearance(s, card.dir))) {
               card.phase = 'rest';
               card.top = 0;
               card.hold = 0;
             }
           } else if (card.phase === 'enter') {
             const base = slot(0, s);
-            if (card.y - base.y >= clearance(s, DOWN)) {
+            if (card.y - base.y >= (s.exitY || clearance(s, DOWN))) {
               card.phase = 'rest';
               card.under = false;
               card.hold = 0;

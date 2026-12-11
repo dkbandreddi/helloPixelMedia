@@ -16,6 +16,7 @@ import TunePanel from './components/TunePanel.jsx';
 import AboutPlaceholder from './components/AboutPlaceholder.jsx';
 
 const GlassTune = import.meta.env.DEV ? lazy(() => import('./components/GlassTune.jsx')) : null;
+const TypographyTune = import.meta.env.DEV ? lazy(() => import('./components/TypographyTune.jsx')) : null;
 
 export default function App() {
   const refs = {
@@ -41,6 +42,7 @@ export default function App() {
       </main>
       <Footer />
       {GlassTune && <Suspense fallback={null}><GlassTune /></Suspense>}
+      {TypographyTune && <Suspense fallback={null}><TypographyTune /></Suspense>}
       {import.meta.env.DEV && <TunePanel panelRef={refs.panelRef} tuneRef={refs.tuneRef} />}
       <HeroScene {...refs} />
     </AppLayout>

@@ -21,6 +21,9 @@ export default function ServicesTune({ cfg, setCfg, api, preview }) {
     add('height', 200, 600, 5, 'card height');
     add('cardDistance', 0, 140, 2, 'offset X');
     add('verticalDistance', 0, 140, 2, 'offset Y');
+    add('exitY', 0, 420, 2, 'exit distance Y px (0 = full card height)');
+    add('exitX', -200, 200, 2, 'exit distance X px');
+    add('stackY', -80, 80, 1, 'stack vertical position px');
     add('depth', 0, 220, 5, 'stack depth');
     add('skew', -12, 12, 0.5, 'skew deg');
     add('visibleCards', 2, 9, 1, 'visible cards (upper bound)');

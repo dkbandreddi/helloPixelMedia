@@ -2,17 +2,19 @@ import { useLayoutEffect, useMemo, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import AboutParticleScene from './AboutParticleScene.jsx';
+import MaskedHeading from './reactbits/MaskedHeading.jsx';
 import { aboutParticleConfig as cfg, phases, STICKY_QUERY } from '../scene/aboutParticleConfig.js';
 
 gsap.registerPlugin(ScrollTrigger);
 
-const lines = ['Creative minds.', 'Strategic thinking.', 'Meaningful growth.'];
+const headline = 'Creative minds.\nStrategic thinking.\nMeaningful growth.';
 const span = ([a, b]) => ({ duration: b - a });
 const arrow = <path d="M7 17 17 7M8 7h9v9" />;
 
 export default function AboutSection() {
   const root = useRef(null);
   const panel = useRef(null);
+  const heading = useRef(null);
   // written by the scroll timeline / pointer handlers, read by the particle renderer every frame
   const state = useMemo(() => ({ arrive: 0, assemble: 0, exit: 0 }), []);
   const pointer = useMemo(() => ({ x: 0.5, y: 0.5, on: false }), []);
@@ -58,11 +60,10 @@ export default function AboutSection() {
         tl.fromTo(state, { arrive: 0 }, { arrive: 1, ...span(phases.arrive) }, phases.arrive[0]);
         tl.fromTo(state, { assemble: 0 }, { assemble: 1, ...span(phases.assemble) }, phases.assemble[0]);
         tl.fromTo(state, { exit: 0 }, { exit: 1, ...span(phases.exit) }, phases.exit[0]);
-        // 3. text: label and headline lines rise through their masks, staggered; then paragraph; then CTA
-        const masks = q('.mask-line');
-        ['label', 'line1', 'line2', 'line3'].forEach((k, n) => {
-          tl.fromTo(masks[n], { yPercent: 115 }, { yPercent: 0, ease: 'power3.out', ...span(phases[k]) }, phases[k][0]);
-        });
+        // 3. text: the label rises through its mask; the headline is a Masked Heading that plays once (never replays on scroll back),
+        //    started by this timeline instead of its own observer so there is a single entrance; then paragraph; then CTA
+        tl.fromTo(q('.mask-line')[0], { yPercent: 115 }, { yPercent: 0, ease: 'power3.out', ...span(phases.label) }, phases.label[0]);
+        tl.call(() => heading.current?.play(), null, phases.line1[0]);
         tl.fromTo(q('.about-lede'), { autoAlpha: 0, y: 20 }, { autoAlpha: 1, y: 0, ease: 'power2.out', ...span(phases.lede) }, phases.lede[0]);
         // the CTA stays focusable while hidden (opacity only); .about-actions:focus-within forces it visible in CSS
         tl.fromTo(q('.about-actions'), { opacity: 0, y: 16 }, { opacity: 1, y: 0, ease: 'power2.out', ...span(phases.cta) }, phases.cta[0]);
@@ -104,11 +105,7 @@ export default function AboutSection() {
           <div className="about-inner">
             <div className="about-copy">
               <p className="eyebrow about-label"><span className="mask"><span className="mask-line">About us</span></span></p>
-              <h2 id="about-title" className="about-title">
-                {lines.map((l, n) => (
-                  <span className="mask" key={l}><span className={`mask-line${n === 2 ? ' accent' : ''}`}>{l}</span></span>
-                ))}
-              </h2>
+              <MaskedHeading ref={heading} tag="h2" id="about-title" className="about-title" text={headline} accent="Meaningful growth." trigger="manual" />
               <p className="about-lede">
                 We combine strategy, creativity and technology to transform ideas into digital experiences that help brands connect, stand out and grow.
               </p>

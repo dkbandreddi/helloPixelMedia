@@ -2,6 +2,7 @@ import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useSta
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import CardSwap, { Card } from './reactbits/CardSwap.jsx';
+import MaskedHeading from './reactbits/MaskedHeading.jsx';
 import ServiceCardFace, { Arrow, pad } from './ServiceCardFace.jsx';
 import useGlassSpot from './useGlassSpot.js';
 import ServicePreview, { prefetchEffects } from './ServicePreview.jsx';
@@ -14,7 +15,7 @@ gsap.registerPlugin(ScrollTrigger);
 const ServicesTune = import.meta.env.DEV ? lazy(() => import('./ServicesTune.jsx')) : null;
 
 const total = pad(services.length - 1);
-const headline = 'Everything your brand needs to grow.'.split(' ');
+const headline = 'Everything\nyour brand\nneeds to grow.';
 const mq = q => window.matchMedia(q).matches;
 
 function useMedia(q) {
@@ -50,10 +51,12 @@ export default function ServicesSection() {
   const timers = useRef({ resume: 0 });
   const down = useRef(null);
   const inStage = useRef(false);
+  const restoring = useRef(false); // true while the gallery hands focus back to the front card: that focus must not hold autoplay paused
   const frontRef = useRef(0);   // live front-card index (updated synchronously by Card Swap's onChange)
   const lift = useRef({ idx: null, els: null, slot: null, x: 0, y: 0 });
   const ptr = useRef({ x: 0, y: 0, ok: false }); // last real-mouse position (viewport coords); never set by touch/pen
   const syncRaf = useRef(0);
+  const heading = useRef(null);
   const [shown, setShown] = useState(reduced);
 
   // entrance: masked headline, supporting info, stack slides in from the right; runs once, never touches scrolling
@@ -61,7 +64,6 @@ export default function ServicesSection() {
     if (reduced) { setShown(true); return undefined; }
     const q = gsap.utils.selector(root.current);
     const ctx = gsap.context(() => {
-      gsap.set(q('.svc-word > span'), { yPercent: 115 });
       gsap.set(q('[data-reveal]'), { opacity: 0, y: 18 });
       gsap.set(q('.svc-panel'), { opacity: 0, y: 22 });
       gsap.set(q('.svc-copy'), { opacity: 0, y: 14 });
@@ -75,7 +77,7 @@ export default function ServicesSection() {
             .to(q('.svc-panel'), { opacity: 1, y: 0, duration: 0.9, clearProps: 'transform,opacity' }, 0)
             .call(() => q('.svc-panel')[0].classList.remove('is-pre'), null, 0.15)
             .to(q('.svc-copy'), { opacity: 1, y: 0, duration: 0.8, clearProps: 'transform,opacity' }, 0.15)
-            .to(q('.svc-word > span'), { yPercent: 0, duration: 1, stagger: 0.07, ease: 'power4.out' }, 0.2)
+            .call(() => heading.current?.play(), null, 0.2)
             .to(q('[data-reveal]'), { opacity: 1, y: 0, duration: 0.8, stagger: 0.1 }, 0.4)
             .to(q('.svc-stage'), { opacity: 1, y: 0, duration: 0.9, clearProps: 'transform,opacity' }, 0.35);
         },
@@ -211,9 +213,7 @@ export default function ServicesSection() {
       <div className="svc-grid">
         <div className="svc-copy">
           <p className="eyebrow" data-reveal>Our services</p>
-          <h2 id="services-title">
-            {headline.map((w, i) => <span key={i}><span className="svc-word"><span>{w}</span></span>{' '}</span>)}
-          </h2>
+          <MaskedHeading ref={heading} tag="h2" id="services-title" text={headline} accent="needs to grow." trigger="manual" />
           <p className="sec-lede" data-reveal>
             From search to screen, we combine creativity, technology and data-driven strategies to bring every aspect of your digital presence under one roof.
           </p>
@@ -261,8 +261,8 @@ export default function ServicesSection() {
           </div>
         </div>
 
-        <div className="svc-stage" style={{ aspectRatio: ratio, maxWidth: c.width + n * c.cardDistance + 64 }}
-          onFocus={e => setFocusIn(e.target.matches(':focus-visible'))} onBlur={() => setFocusIn(false)}
+        <div className="svc-stage" style={{ aspectRatio: ratio, maxWidth: c.width + n * c.cardDistance + 64, translate: c.stackY ? `0 ${c.stackY}px` : undefined }}
+          onFocus={e => setFocusIn(!restoring.current && e.target.matches(':focus-visible'))} onBlur={() => setFocusIn(false)}
           onPointerEnter={e => {
             prefetchEffects();
             if (e.pointerType !== 'mouse') return;
@@ -286,7 +286,7 @@ export default function ServicesSection() {
           }}>
           {shown && (
             <CardSwap ref={stack} className="svc-stack" label="Services card stack" theme={{}}
-              width={c.width} height={c.height} cardDistance={c.cardDistance} verticalDistance={c.verticalDistance}
+              width={c.width} height={c.height} cardDistance={c.cardDistance} verticalDistance={c.verticalDistance} exitY={c.exitY} exitX={c.exitX}
               depth={c.depth} skewAmount={c.skew} visibleCards={vis} cardRadius={c.radius}
               delay={c.delay} speed={1 / c.duration} bounce={c.bounce} parallax={0.3} hoverSpread={0.08}
               autoplay={c.autoplay && playing && !focusIn && !hold} intro={!reduced} onChange={onChange}>
@@ -311,8 +311,12 @@ export default function ServicesSection() {
       </div>
       <ServicePreview ref={preview} services={services} total={total} cfg={cfg} frames={cfg.images} card={c}
         reduced={reduced} small={small} getFront={() => frontRef.current} onSelect={select}
-        onVisibility={v => { setPreviewOpen(v); if (v) { engage(); setLift(null); } }}
-        onClosed={() => { if (!inStage.current) resumeSoon(); }} />
+        onVisibility={v => { setPreviewOpen(v); if (v) { engage(); setLift(null); } else restoring.current = true; }}
+        onClosed={() => {
+          restoring.current = false; setFocusIn(false);
+          // the cursor may now sit over a card (or not) without having moved: re-check once, then resume if it is outside the stack
+          setTimeout(() => { syncRef.current?.(); if (!inStage.current) resumeSoon(); }, 60);
+        }} />
       {ServicesTune && <Suspense fallback={null}><ServicesTune cfg={cfg} setCfg={setCfg} api={stack} preview={preview} /></Suspense>}
     </section>
   );
