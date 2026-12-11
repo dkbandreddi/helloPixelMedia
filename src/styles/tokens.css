@@ -1,0 +1,31 @@
+/* Hallmark · shape: single-page agency homepage, Midnight Studio · genre: atmospheric · theme: brand · redesign: polish · hero: copy left, live 3D laptop scene right over Aero Shards · nav: fixed bar, wordmark, links, one action · footer: three columns · imagery: the product, a live Three.js scene · signature: the orbiting laptop scene
+ * axes: kept · contrast: pass · fold: pass · copy: verbatim · surface: absolute · v2.0.0 */
+/* Hallmark · waive 7b · .logo-tile holds 22 client JPEGs that sit on pure white · the logos are the clients' own files and cannot be recoloured, so the tile stays white */
+/* Hallmark · waive 71 · each section head follows its small label, 16px over and 72px under · the label belongs to the head, it is not a separate preceding block */
+/* Hallmark · waive 81 · .post-cover is a labelled blog placeholder · no articles or images exist yet, and the cover is replaced when the first post is published */
+/* Hallmark · waive 26b · no form controls or disabled buttons exist on this homepage · the :disabled state arrives with a real form */
+/* Hallmark · dismissed 54 · the SectionHeader component renders an h2 inside its header, which the static scan cannot see */
+/* Hallmark · dismissed F19 · weight 700 is only the hello pixel wordmark in the nav */
+/* Hallmark · dismissed 28a · the lazy images are client logos far below the fold, not the largest contentful paint */
+/* Hallmark · dismissed F15 · five different column gaps come from five different section layouts that are redesigned one by one later */
+/* Hallmark · dismissed 74 · #8B5CF6 is the electric violet token the client brief proposed */
+/* Hallmark · dismissed 49 · the .btn rule in hero.css sets white-space nowrap, which the per-file static scan cannot see */
+/* Hallmark · dismissed 40 · the pale clients band label now uses --paper-accent, 5.6:1 on --paper-1 */
+/* Design tokens. Every colour in the project is declared here; other files only reference var(--name).
+   Palette values are proposed from the company profile, not mandatory brand colours. */
+:root{
+  --midnight:#150D29; --purple-dark:#24143F; --purple-royal:#592DA0; --violet:#8B5CF6; --lavender:#C4B5FD; --offwhite:#F5F2FA; --gold:#F4B740;
+  --deep:#1c1030; --glow:#8250f0; --glow-deep:#5028aa;
+  /* default theme is dark; the scene also sets --bg at runtime from its config */
+  --bg:#130a24; --band:#0d0719; --ink:#f3eeff; --muted:#b7a8dc; --accent:#a88cff;
+  --line:color-mix(in srgb,var(--ink) 14%,transparent); --card:color-mix(in srgb,var(--offwhite) 4%,transparent);
+  /* pale lavender clients band (logos are JPEGs on pure white, so their tiles must be white) */
+  --paper-1:#e9e2fa; --paper-2:#f1ecfb; --paper-ink:#1b1130; --paper-muted:#55477a; --paper-accent:#5a2fd6; --logo-tile:#ffffff;
+  /* dev-only tuning panel (lil-gui) */
+  --tune-bg:#1a1030; --tune-title:#24163f; --tune-widget:#2d1e52; --tune-hover:#3b2868; --tune-focus:#4a3380; --tune-number:#cdb9ff; --tune-text:#efe8ff;
+  --ease:cubic-bezier(.22,1,.36,1);
+  --pad-x:max(5vw,20px); --section-y:clamp(80px,12vw,160px);
+  --display:clamp(40px,6.2vw,96px);
+}
+/* light mode is only reachable from the dev tuning panel */
+body[data-mode=light]{--bg:#e6dcfb;--band:#f6f2ff;--ink:#1b1130;--muted:#55477a;--accent:#5b2fe0;--line:rgba(27,17,48,.12);--card:rgba(255,255,255,.7)}

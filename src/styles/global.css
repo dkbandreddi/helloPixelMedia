@@ -1,0 +1,16 @@
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:400;font-display:swap;src:url(/fonts/instrument-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:500;font-display:swap;src:url(/fonts/instrument-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:600;font-display:swap;src:url(/fonts/instrument-sans-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Instrument Sans";font-style:normal;font-weight:700;font-display:swap;src:url(/fonts/instrument-sans-latin-700-normal.woff2) format("woff2")}
+
+/* VOICE: premium creative studio, calm and cinematic, never busy
+   IDEA: a product-commercial still: the laptop is the hero product, platforms orbit it
+   PICTURE: live 3D laptop with brand tiles on three tilted orbits, light trails, screen pixels
+   COLOUR and TYPE: lavender studio light by day, deep violet by night; Instrument Sans throughout
+   LAYOUT: copy left and stage right on desktop, stacked on phones, editorial band below */
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--midnight);color:var(--ink);font:16px/1.55 "Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip;transition:background-color .6s,color .6s}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

@@ -1,0 +1,30 @@
+.hero{position:relative;z-index:1;min-height:max(660px,100svh);overflow:hidden;isolation:isolate;
+  background:radial-gradient(70% 70% at 68% 54%,color-mix(in srgb,var(--glow) 38%,transparent),color-mix(in srgb,var(--glow-deep) 10%,transparent) 50%,transparent 80%),radial-gradient(ellipse at center,transparent 45%,color-mix(in srgb,black 35%,transparent))}
+body[data-layout=center] .hero{background:radial-gradient(70% 70% at 50% 54%,color-mix(in srgb,var(--glow) 38%,transparent),color-mix(in srgb,var(--glow-deep) 10%,transparent) 50%,transparent 80%),radial-gradient(ellipse at center,transparent 45%,color-mix(in srgb,black 35%,transparent))}
+#gl{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:0;transition:opacity 1s ease;z-index:0}
+#gl.on{opacity:1}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 24px;white-space:nowrap;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1px solid transparent;transition:transform .25s,background-color .25s}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(1px)}
+.btn.pri{background:var(--ink);color:var(--bg)}
+.btn.ghost{border-color:var(--line);background:var(--card)}
+.copy{position:relative;z-index:2;max-width:620px;margin-left:max(var(--pad-x),calc((100% - 1240px)/2));padding-top:clamp(120px,19vh,200px);padding-bottom:64px}
+.hero-brand{margin:0 0 16px;font-size:13px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--lavender);display:flex;flex-wrap:wrap;gap:8px 16px}
+.hero-brand span{color:var(--muted);font-weight:500}
+.copy h1{font-size:var(--display);line-height:.98;letter-spacing:-.04em;font-weight:600;margin:0 0 24px;text-wrap:balance}
+.lede{font-size:18px;color:var(--muted);max-width:46ch;margin:0 0 16px}
+.statement{margin:0 0 32px;font-size:14px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.ctas{display:flex;flex-wrap:wrap;gap:12px}
+/* keeps the headline readable over the shards */
+.hero::before{content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(90deg,color-mix(in srgb,var(--midnight) 60%,transparent),transparent 55%);pointer-events:none}
+body[data-layout=center] .copy{margin:0 auto;text-align:center;max-width:740px;padding:clamp(112px,16vh,160px) 16px 0}
+body[data-layout=center] .lede{margin-inline:auto}
+body[data-layout=center] .ctas,body[data-layout=center] .hero-brand{justify-content:center}
+@media (max-width:899px){
+  .hero{min-height:max(780px,100svh)}
+  .hero::before{background:linear-gradient(180deg,color-mix(in srgb,var(--midnight) 55%,transparent),transparent 60%)}
+  .copy,body[data-layout=side] .copy{margin:0 auto;text-align:center;max-width:620px;padding:112px 20px 0}
+  .lede{margin-inline:auto;font-size:17px}
+  .ctas,.hero-brand{justify-content:center}
+}
+@media (max-width:640px){.hero{min-height:max(1010px,100svh)}}

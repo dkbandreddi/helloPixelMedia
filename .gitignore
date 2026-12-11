@@ -1,0 +1,7 @@
+node_modules/
+dist/
+shots/
+.hallmark/
+.DS_Store
+.claude/settings.local.json
+*.log
