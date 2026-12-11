@@ -51,7 +51,9 @@ export default function ServicesSection() {
   const down = useRef(null);
   const inStage = useRef(false);
   const frontRef = useRef(0);   // live front-card index (updated synchronously by Card Swap's onChange)
-  const lift = useRef({ idx: null, els: null, x: 0, y: 0 });
+  const lift = useRef({ idx: null, els: null, slot: null, x: 0, y: 0 });
+  const ptr = useRef({ x: 0, y: 0, ok: false }); // last real-mouse position (viewport coords); never set by touch/pen
+  const syncRaf = useRef(0);
   const [shown, setShown] = useState(reduced);
 
   // entrance: masked headline, supporting info, stack slides in from the right; runs once, never touches scrolling
@@ -114,8 +116,10 @@ export default function ServicesSection() {
     const L = lift.current;
     if (L.idx === idx) return;
     L.els?.forEach(e => liftTo(e, false));
+    L.slot?.classList.remove('is-lift');
     L.idx = idx;
     const slot = idx == null ? null : slotOf(idx);
+    L.slot = slot; slot?.classList.add('is-lift'); // drives the rim highlight + glow in CSS (the transform lift is GSAP, below)
     L.els = slot ? [slot.querySelector('.card-swap-card'), slot.querySelector('.card-swap-shade')] : null;
     if (cur.current.hv.enabled && !cur.current.reduced) L.els?.forEach(e => liftTo(e, true));
   };
@@ -126,7 +130,55 @@ export default function ServicesSection() {
     const slot = e.target.closest?.('[data-swap-index]');
     setLift(slot ? Number(slot.dataset.swapIndex) : null);
   };
-  useEffect(() => { setLift(null); }, [active]); // a swap changes what sits under the pointer
+
+  // Stationary-cursor hover. Pointer events only fire when the pointer moves, so a card that scrolls under a still cursor never
+  // got its hover. We remember the last mouse position and, while the stage is on screen, hit-test that point once per
+  // animation frame in which the page scrolled (elementFromPoint respects the transformed cards and the slots' rest footprint,
+  // so a lifted card cannot flicker away from its own hit area). No timer or loop runs when nothing scrolls.
+  const syncPointer = () => {
+    syncRaf.current = 0;
+    const P = ptr.current;
+    if (!P.ok || preview.current?.isOpen()) return;
+    const el = document.elementFromPoint(P.x, P.y);
+    const inside = Boolean(el?.closest('.svc-stage'));
+    if (inside !== inStage.current) {
+      inStage.current = inside;
+      if (inside) { prefetchEffects(); engage(); } else { setLift(null); resumeSoon(); }
+    }
+    const slot = inside ? el.closest('[data-swap-index]') : null;
+    setLift(slot ? Number(slot.dataset.swapIndex) : null);
+  };
+  const syncRef = useRef(syncPointer); syncRef.current = syncPointer;
+  useEffect(() => {
+    if (!mq('(hover: hover) and (pointer: fine)')) return undefined; // touch-only devices: nothing to track
+    const P = ptr.current, stage = root.current.querySelector('.svc-stage');
+    const sched = () => { if (!syncRaf.current) syncRaf.current = requestAnimationFrame(() => syncRef.current()); };
+    const onMove = e => { if (e.pointerType === 'mouse') { P.x = e.clientX; P.y = e.clientY; P.ok = true; } else P.ok = false; };
+    const onGone = () => { P.ok = false; };
+    let listening = false;
+    const io = new IntersectionObserver(([e]) => {
+      sched(); // also settles state when the stage scrolls fully away from a cursor that was over it
+      if (e.isIntersecting === listening) return;
+      listening = e.isIntersecting;
+      if (listening) addEventListener('scroll', sched, { passive: true }); else removeEventListener('scroll', sched);
+    });
+    io.observe(stage);
+    addEventListener('pointermove', onMove, { passive: true });
+    addEventListener('blur', onGone);
+    document.documentElement.addEventListener('pointerleave', onGone);
+    return () => {
+      io.disconnect(); cancelAnimationFrame(syncRaf.current); syncRaf.current = 0;
+      removeEventListener('scroll', sched); removeEventListener('pointermove', onMove); removeEventListener('blur', onGone);
+      document.documentElement.removeEventListener('pointerleave', onGone);
+    };
+  }, []);
+  // a swap changes what sits under a still pointer: clear, then re-test once the cards have settled
+  useEffect(() => {
+    setLift(null);
+    if (!inStage.current) return undefined;
+    const t = setTimeout(() => syncRef.current(), 520);
+    return () => clearTimeout(t);
+  }, [active]);
   useEffect(() => () => Object.values(timers.current).forEach(clearTimeout), []);
 
   // Staged prewarm. Near the viewport: fetch the effect chunks and mount the (hidden, idle) Laser instance in an idle slot.
@@ -152,7 +204,7 @@ export default function ServicesSection() {
 
   return (
     <section className="sec services" id="services" aria-labelledby="services-title" ref={root}
-      style={{ '--svc-zoom': cfg.zoom, '--svc-border': cfg.border }}>
+      style={{ '--svc-zoom': cfg.zoom, '--svc-bc': cfg.borderColor, '--svc-bw': `${cfg.borderWidth}px`, '--svc-bo': cfg.border, '--svc-bf': cfg.borderFront, '--svc-bh': cfg.borderHover, '--svc-bg': cfg.borderGlow }}>
       <div className="wrap">
       <div className="svc-panel lg lg--svc" ref={panel}>
       <div className="lg-spot" ref={spot} aria-hidden="true" />

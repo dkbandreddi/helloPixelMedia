@@ -1,8 +1,11 @@
 // Services Card Swap defaults. Times in ms / s; sizes in px (the stack scales down to fit its column).
 export const servicesConfig = {
-  autoplay: true, delay: 5000, duration: 1, bounce: 0.35,
+  // delay = time between automatic swaps (ms); duration = swap transition (s; the spring settles in about duration + 40ms). Keep delay well above duration.
+  autoplay: true, delay: 1000, duration: 0.4, bounce: 0.35,
   width: 315, height: 405, cardDistance: 46, verticalDistance: 44, depth: 36, skew: 6, visibleCards: 6, radius: 22,
-  zoom: 1.05, border: 0.22,
+  zoom: 1.05,
+  // Lavender card rim (CSS only): opacity at rest / on the front card / hovered, hover glow strength, width in px.
+  border: 0.3, borderFront: 0.5, borderHover: 0.85, borderGlow: 0.35, borderWidth: 1, borderColor: '#C4B5FD',
   // phone layout: smaller cards and a tighter fan, so text stays readable after the fit-to-width scale
   small: { width: 260, height: 347, cardDistance: 26, verticalDistance: 34, depth: 40 },
   // Visible stack depth caps by viewport (the visibleCards setting is the upper bound): >=1200px, >=900px, >=700px, phones.

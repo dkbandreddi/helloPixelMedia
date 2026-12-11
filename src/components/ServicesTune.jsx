@@ -14,8 +14,8 @@ export default function ServicesTune({ cfg, setCfg, api, preview }) {
     Object.assign(gui.domElement.style, { position: 'fixed', left: '16px', top: '90px', bottom: 'auto', right: 'auto', zIndex: 30 });
     const add = (k, min, max, step, name) => gui.add(o, k, min, max, step).name(name || k).onChange(push);
     gui.add(o, 'autoplay').onChange(push);
-    add('delay', 1500, 12000, 100, 'swap interval ms');
-    add('duration', 0.4, 2.5, 0.05, 'transition s');
+    add('delay', 400, 12000, 50, 'swap interval ms');
+    add('duration', 0.15, 2.5, 0.01, 'transition s');
     add('bounce', 0, 1, 0.05, 'easing bounce');
     add('width', 160, 720, 5, 'card width');
     add('height', 200, 600, 5, 'card height');
@@ -26,7 +26,13 @@ export default function ServicesTune({ cfg, setCfg, api, preview }) {
     add('visibleCards', 2, 9, 1, 'visible cards (upper bound)');
     add('radius', 0, 40, 1, 'corner radius');
     add('zoom', 1, 1.3, 0.01, 'image hover zoom');
-    add('border', 0, 0.8, 0.01, 'border intensity');
+    const bd = gui.addFolder('Card border (lavender)');
+    bd.addColor(o, 'borderColor').name('color').onChange(push);
+    bd.add(o, 'borderWidth', 0, 3, 0.25).name('thickness px').onChange(push);
+    bd.add(o, 'border', 0, 1, 0.01).name('opacity (rest)').onChange(push);
+    bd.add(o, 'borderFront', 0, 1, 0.01).name('opacity (front card)').onChange(push);
+    bd.add(o, 'borderHover', 0, 1, 0.01).name('opacity (hovered)').onChange(push);
+    bd.add(o, 'borderGlow', 0, 1.5, 0.01).name('hover glow').onChange(push);
     gui.add(o, 'prev').name('swap: previous'); gui.add(o, 'next').name('swap: next'); gui.add(o, 'reset');
     // Card expansion / Laser Flow / Pixel Card gallery: every slider maps to a real prop of the component or the choreography
     const fx = gui.addFolder('Effects');

@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { site } from '../data/site.js';
+import { LogoMedia, LogoMotionToggle } from './HeaderLogo.jsx';
 
 export default function Nav({ navRef }) {
   const [scrolled, setScrolled] = useState(false);
@@ -44,7 +45,10 @@ export default function Nav({ navRef }) {
 
   return (
     <nav className={`nav lg lg--nav${scrolled ? ' is-scrolled' : ''}${open ? ' is-open' : ''}`} id="nav" aria-label="Main" ref={navRef}>
-      <a className="logo" href="#hero" onClick={() => { setOpen(false); setActive('#hero'); }}><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>hello pixel</a>
+      <div className="logo-wrap">
+        <a className="logo" href="#hero" aria-label="Hello Pixel Media, home" onClick={() => { setOpen(false); setActive('#hero'); }}><LogoMedia /></a>
+        <LogoMotionToggle />
+      </div>
       <ul className="links" id="nav-links" ref={list} style={pill ? { '--ix': `${pill.x}px`, '--iw': `${pill.w}px` } : undefined}>
         <li className={`nav-pill${pill ? ' is-on' : ''}`} aria-hidden="true" />
         {site.nav.map(l => (

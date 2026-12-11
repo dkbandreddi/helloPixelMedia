@@ -4,6 +4,13 @@
   display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 10px 10px 22px}
 .nav.is-scrolled,.nav.is-open{--lg-alpha:calc(var(--lg-nav-alpha) + .12)}
 .logo{display:flex;gap:10px;align-items:center;font-weight:700;font-size:19px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.logo-wrap{position:relative;flex:none;min-width:var(--logo-slot,118px);display:flex;align-items:center}
+/* animated logo: it overflows the 42px row with negative margins, so the header keeps its height; scale/offset use transform only */
+.logo-vid{display:block;width:var(--hl-w,104px);height:auto;aspect-ratio:480/254;margin-block:-7px;transform:translate(var(--hl-x,0px),var(--hl-y,0px)) scale(var(--hl-s,1));transform-origin:left center;pointer-events:none;object-fit:contain}
+.logo-motion{position:absolute;left:calc(var(--hl-w,104px) + 6px);top:50%;translate:0 -50%;display:grid;place-items:center;width:28px;height:28px;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;opacity:0;pointer-events:none;transition:opacity .25s var(--ease)}
+.logo-wrap:hover .logo-motion,.logo-motion:focus-visible{opacity:1;pointer-events:auto}
+.logo-motion:focus-visible{outline:2px solid var(--lavender);outline-offset:2px}
+.logo-motion svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .logo i{display:grid;grid-template-columns:repeat(2,8px);gap:2px;flex:none}
 .logo b{width:8px;height:8px;background:var(--accent);border-radius:2px}
 .logo b:last-child{opacity:.35}
