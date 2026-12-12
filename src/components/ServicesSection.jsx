@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import CardSwap, { Card } from './reactbits/CardSwap.jsx';
@@ -11,8 +11,6 @@ import { servicesConfig } from '../scene/servicesConfig.js';
 
 gsap.registerPlugin(ScrollTrigger);
 
-// dev-only tuning panel: the dynamic import is removed from production builds
-const ServicesTune = import.meta.env.DEV ? lazy(() => import('./ServicesTune.jsx')) : null;
 
 const total = pad(services.length - 1);
 const headline = 'Everything\nyour brand\nneeds to grow.';
@@ -37,8 +35,7 @@ export default function ServicesSection() {
   const wideXL = useMedia('(min-width: 1200px)');
   const wideLG = useMedia('(min-width: 900px)');
   const wideMD = useMedia('(min-width: 701px)');
-  const [cfg, setCfg] = useState(servicesConfig);
-  useEffect(() => { if (import.meta.env.DEV) window.__svcSetCfg = setCfg; }, []); // dev-only hook for profiling scripts
+  const cfg = servicesConfig;
   const [active, setActive] = useState(0);
   const [playing, setPlaying] = useState(!reduced);
   const [focusIn, setFocusIn] = useState(false);
@@ -317,7 +314,6 @@ export default function ServicesSection() {
           // the cursor may now sit over a card (or not) without having moved: re-check once, then resume if it is outside the stack
           setTimeout(() => { syncRef.current?.(); if (!inStage.current) resumeSoon(); }, 60);
         }} />
-      {ServicesTune && <Suspense fallback={null}><ServicesTune cfg={cfg} setCfg={setCfg} api={stack} preview={preview} /></Suspense>}
     </section>
   );
 }

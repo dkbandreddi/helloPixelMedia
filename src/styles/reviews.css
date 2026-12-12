@@ -1,0 +1,61 @@
+/* Reviews: a Liquid Glass panel (tokens in glass.css), a centred head, one React Bits Logo Loop row of review cards and a link to Google.
+   The expanded gallery reuses the Services gallery classes (svc-modal, svc-pop, svc-side ...) from services.css. Values come from reviewsConfig.js. */
+.reviews{overflow-x:clip}
+.reviews .wrap{width:min(1320px,100% - 2*var(--pad-x))}
+.reviews h2{font-size:clamp(28px,3.5vw,54px);text-wrap:balance}
+.reviews-panel{--rv-pad:64px;--rv-head:40px;position:relative;overflow:clip;padding:var(--rv-pad)}
+.reviews-motion{position:absolute;z-index:5;top:clamp(14px,2vw,24px);right:clamp(14px,2vw,24px);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--ink);cursor:pointer}
+.reviews-motion svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.reviews-head{position:relative;z-index:2;max-width:760px;margin:0 auto;text-align:center}
+.reviews-head .eyebrow{margin-bottom:20px}
+.reviews-lede{margin:24px auto 0;max-width:56ch;font-size:clamp(16px,1.3vw,18.5px);line-height:1.6;color:color-mix(in srgb,var(--lavender) 88%,var(--offwhite))}
+.reviews-stage{position:relative;z-index:1;margin-top:var(--rv-head)}
+.reviews-empty{margin:var(--rv-head) auto 0;text-align:center;color:var(--muted)}
+.reviews-note{margin:8px 0 0;text-align:center;font-size:14px;color:var(--muted);min-height:1.4em}
+.reviews-cta{display:flex;justify-content:center;margin-top:20px}
+.reviews-all{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 24px;border-radius:999px;font-size:15px;font-weight:500;color:var(--ink);text-decoration:none}
+.reviews-all svg,.rv-more svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--ease)}
+.reviews-all:hover svg{transform:translate(2px,-2px)}
+
+/* loop card. .rv-hit never moves (it is the stable hover area, so a lifted card cannot flicker away from its own cursor);
+   .rv-card is what lifts, scales and glows. Only the hovered card ever transitions: transform, border and shadow. */
+.rv-hit{display:block;box-sizing:border-box;width:var(--rv-w);height:var(--rv-h);cursor:pointer;outline:0}
+.rv-card{display:flex;flex-direction:column;gap:12px;box-sizing:border-box;width:100%;height:100%;padding:20px;border-radius:var(--rv-r);text-align:left;
+  background:color-mix(in srgb,var(--midnight) calc(var(--rv-bg)*100%),transparent);border:1px solid var(--rv-bc);box-shadow:var(--rv-shadow);
+  transition:transform var(--rv-out) var(--ease),border-color var(--rv-out) var(--ease),box-shadow var(--rv-out) var(--ease)}
+.reviews .logoloop__item:hover .rv-card,.rv-hit:focus-visible .rv-card{transform:translateY(calc(var(--rv-lift)*-1)) scale(var(--rv-scale));border-color:var(--rv-bc-hot);box-shadow:var(--rv-shadow-hot);transition-duration:var(--rv-in)}
+.rv-hit:focus-visible .rv-card{outline:2px solid var(--lavender);outline-offset:3px}
+.rv-who{display:flex;align-items:center;gap:12px;min-width:0}
+.rv-avatar{display:grid;place-items:center;flex:0 0 40px;width:40px;height:40px;border-radius:50%;object-fit:cover;font-size:15px;font-weight:600;color:var(--ink);background:color-mix(in srgb,var(--violet) 38%,var(--midnight));border:1px solid color-mix(in srgb,var(--lavender) 35%,transparent)}
+.rv-name{display:grid;min-width:0}
+.rv-name b{font-weight:600;font-size:16px;color:var(--ink);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rv-name span{font-size:13px;color:var(--muted)}
+.rv-stars{display:inline-flex;gap:2px}
+.rv-stars svg{width:16px;height:16px;fill:none;stroke:color-mix(in srgb,var(--gold) 70%,transparent);stroke-width:1.5}
+.rv-stars svg.on{fill:var(--gold);stroke:var(--gold)}
+.rv-text{flex:1;min-height:0;margin:0;font-size:15px;line-height:1.55;color:color-mix(in srgb,var(--ink) 88%,transparent);display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.rv-more{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--lavender);text-decoration:none}
+
+/* expanded card */
+.rv-full{display:block;padding:0;background:linear-gradient(180deg,var(--purple-dark),var(--midnight))}
+.rv-full-body{position:absolute;inset:0;display:flex;flex-direction:column;gap:16px;padding:clamp(20px,2.6vw,32px);opacity:var(--body,1);animation:svc-in .3s var(--ease) both}
+.rv-full-body header{display:flex;flex-direction:column;gap:12px;padding-right:44px}
+.rv-full-text{flex:1;min-height:0;overflow:auto;overscroll-behavior:contain;padding-right:8px;outline:0}
+.rv-full-text:focus-visible{outline:2px solid var(--lavender);outline-offset:4px;border-radius:6px}
+.rv-full-text p{margin:0;font-size:clamp(15px,1.25vw,17px);line-height:1.65;color:var(--ink);white-space:pre-line}
+.rv-full-body footer{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);font-size:14px;color:var(--muted)}
+.rv-chip{margin:0;font-size:13px;color:var(--gold)}
+.rv-side-text{font-size:.82em;line-height:1.45;color:var(--muted);display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.rv-gal{pointer-events:none}.rv-gal .svc-side{pointer-events:auto}
+.rv-modal[data-layout=below] .rv-side-text,.rv-modal[data-layout=below] .rv-stars{display:none}
+.rv-modal .svc-pop-ui{opacity:var(--ui,0)}
+.rv-modal .svc-pop-close{top:.9em;right:.9em}
+
+/* reduced motion: every review at once in a plain grid, no loop */
+.reviews-grid{position:relative;z-index:1;display:grid;list-style:none;margin:var(--rv-head) 0 0;padding:0;grid-template-columns:repeat(auto-fill,minmax(min(var(--rv-w),100%),1fr));gap:20px;justify-items:center}
+.reviews-grid .rv-hit{width:100%}
+@media (prefers-reduced-motion:reduce){.rv-card,.reviews-all svg{transition:none}}
+@media (max-width:700px){.reviews-panel{--rv-pad:20px;--rv-head:28px}}
+
+/* side cards sit over the dimmed loop; keep them dense enough that the cards behind never show through the text */
+.rv-modal .svc-side-pc{background:color-mix(in srgb,var(--midnight) 96%,var(--purple-dark))}

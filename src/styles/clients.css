@@ -1,0 +1,28 @@
+/* Clients: one Liquid Glass panel (tokens in glass.css), a centred head and two React Bits Logo Loop rows.
+   Logos are the original client artwork on a neutral pearl tile. Tile values come from clientsConfig.js. */
+.clients{overflow-x:clip}
+.clients .wrap{width:min(1320px,100% - 2*var(--pad-x))}
+.clients h2{font-size:clamp(28px,3.5vw,54px);text-wrap:balance}
+.clients-panel{--cl-pad:64px;--cl-head:48px;--cl-row-gap:20px;position:relative;overflow:clip;padding:var(--cl-pad)}
+.clients-motion{position:absolute;z-index:5;top:clamp(14px,2vw,24px);right:clamp(14px,2vw,24px);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--ink);cursor:pointer}
+.clients-motion svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.clients-head{position:relative;z-index:2;max-width:760px;margin:0 auto;text-align:center}
+.clients-head .eyebrow{margin-bottom:20px}
+.clients-lede{margin:24px auto 0;max-width:56ch;font-size:clamp(16px,1.3vw,18.5px);line-height:1.6;color:color-mix(in srgb,var(--lavender) 88%,var(--offwhite))}
+.clients-stage{position:relative;z-index:1;display:grid;gap:var(--cl-row-gap);margin-top:var(--cl-head)}
+
+/* tile: the logo's own artwork on a clean pearl surface; only the hovered tile ever transitions (transform, border, shadow) */
+.clients .logo-tile{position:relative;display:block;box-sizing:border-box;width:var(--tile-w);height:var(--tile-h);padding:var(--tile-pad);background:var(--tile-bg);
+  border:var(--tile-border-w) solid var(--tile-border);border-radius:var(--tile-radius);box-shadow:var(--tile-shadow);
+  transition:transform var(--tile-ms) var(--ease),border-color var(--tile-ms) var(--ease),box-shadow var(--tile-ms) var(--ease)}
+.clients .logoloop__item .logo-tile img,.clients .clients-grid .logo-tile img{position:absolute;inset:var(--tile-pad);width:calc(100% - 2*var(--tile-pad));height:calc(100% - 2*var(--tile-pad));max-width:none;object-fit:contain}
+.clients .logoloop__item:hover .logo-tile,.clients .logoloop__item:focus-within .logo-tile{transform:scale(var(--tile-scale));border-color:var(--tile-border-hot);box-shadow:var(--tile-shadow-hot)}
+@media (prefers-reduced-motion:reduce){.clients .logo-tile{transition:none}}
+
+/* static grid: reduced motion */
+.clients-grid{position:relative;z-index:1;display:grid;list-style:none;margin:var(--cl-head) 0 0;padding:0;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px;justify-items:center}
+.clients-grid .logo-tile{width:100%}
+
+@media (max-width:700px){
+  .clients-panel{--cl-pad:20px;--cl-head:32px}
+}

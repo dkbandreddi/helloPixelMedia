@@ -7,22 +7,18 @@ export default function AboutParticleScene({ state, pointer, reduced }) {
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
-    let scene = null, off = () => {}, cancelled = false;
+    let scene = null, cancelled = false;
     const el = host.current;
     const start = async () => {
       const { createAboutParticleScene } = await import('../scene/createAboutParticleScene.js');
       if (cancelled) return;
       scene = createAboutParticleScene({ container: el, state, pointer, staticMode: reduced, onFail: () => setFailed(true) });
-      if (import.meta.env.DEV) {
-        const { mountAboutGui } = await import('../scene/aboutParticleGui.js');
-        if (!cancelled) off = mountAboutGui(scene);
-      }
     };
     const io = new IntersectionObserver(([en]) => {
       if (en.isIntersecting) { io.disconnect(); start(); }
     }, { rootMargin: '800px' });
     io.observe(el);
-    return () => { cancelled = true; io.disconnect(); off(); scene && scene.dispose(); };
+    return () => { cancelled = true; io.disconnect(); scene && scene.dispose(); };
   }, [state, pointer, reduced]);
 
   return (

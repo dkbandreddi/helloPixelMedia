@@ -1,13 +1,13 @@
 import * as THREE from 'three';
 import gsap from 'gsap';
 import PATHS from './icon-paths.json';
-import { EARTH_DEFAULTS, LOGO_PLANES, cloneConfig } from './heroEarthConfig.js';
+import { LOGO_PLANES, cloneConfig } from './heroEarthConfig.js';
 import { earthVertex, earthFragment, atmoVertex, atmoFragment } from './earthShaders.js';
 
 /* Hero V2, "The Digital World": a textured Earth with platform logos orbiting on three inclined planes.
    One WebGL context, one render loop (paused offscreen / in hidden tabs), no post-processing, no environment map.
    The laptop version is kept in git: tag `hero-laptop-v1`. */
-export function createHeroScene({ hero, canvasHost, copyEl, navEl, panel, tuneBtn }) {
+export function createHeroScene({ hero, canvasHost, copyEl, navEl }) {
 const LOW = matchMedia('(max-width: 820px), (pointer: coarse)').matches;
 const FINE = matchMedia('(hover: hover) and (pointer: fine)').matches;
 const REDUCED = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -21,7 +21,7 @@ const damp = (a, b, k, dt) => a + (b - a) * (1 - Math.exp(-k * dt));
 const canvas = document.createElement('canvas');
 canvas.id = 'gl'; canvas.setAttribute('aria-hidden', 'true'); canvasHost.appendChild(canvas);
 const ac = new AbortController(), signal = ac.signal;
-let raf = 0, disposed = false, heroIO = null, heroRO = null, guiOff = () => {}, disposeScene = () => {}, tl = null;
+let raf = 0, disposed = false, heroIO = null, heroRO = null, disposeScene = () => {}, tl = null;
 
 let renderer = null;
 try {
@@ -29,7 +29,6 @@ try {
   if (!renderer.getContext()) throw new Error('no gl');
 } catch (e) { renderer = null; document.body.classList.add('nogl'); }
 
-let api = { config: CFG };
 if (renderer) {
 renderer.setClearColor(0x000000, 0);
 renderer.outputColorSpace = THREE.SRGBColorSpace;
@@ -337,17 +336,8 @@ heroIO = new IntersectionObserver(es => { heroVis = es[0].isIntersecting; invali
 document.addEventListener('visibilitychange', invalidate, { signal });
 heroRO = new ResizeObserver(measure); heroRO.observe(hero);
 
-document.body.dataset.mode = 'dark';
 document.documentElement.style.setProperty('--bg', '#1c1528');
 qualityChanged(); applyAll(); measure();
-
-api = {
-  config: CFG, defaults: EARTH_DEFAULTS, apply: applyAll, measure, invalidate, qualityChanged, replay: playEntrance,
-  ready: () => ready, stats: () => ({ calls: renderer.info.render.calls, tris: renderer.info.render.triangles, tex: renderer.info.memory.textures, geo: renderer.info.memory.geometries }),
-};
-if (import.meta.env.DEV && panel && tuneBtn) {
-  import('./heroEarthGui.js').then(m => { if (!disposed) guiOff = m.mountHeroGui({ api, panel, tuneBtn, signal }); });
-}
 
 disposeScene = () => {
   tl && tl.kill();
@@ -362,18 +352,16 @@ disposeScene = () => {
 }
 
 return {
-  api,
   dispose() {
     if (disposed) return;
     disposed = true;
     cancelAnimationFrame(raf);
     ac.abort();
     heroIO && heroIO.disconnect(); heroRO && heroRO.disconnect();
-    guiOff();
     disposeScene();
     canvas.remove();
     const b = document.body;
-    b.classList.remove('nogl'); b.dataset.mode = 'light'; b.dataset.layout = 'side';
+    b.classList.remove('nogl'); b.dataset.layout = 'side';
     document.documentElement.style.removeProperty('--bg');
   },
 };

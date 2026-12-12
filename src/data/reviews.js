@@ -1,8 +1,20 @@
-// DEVELOPMENT PLACEHOLDER: no genuine Google reviews are available yet. Do not publish these as real.
-// Replace with verified reviews (name, rating, text, date, link) once the Google Business Profile is known.
-export const googleProfile = { url: null, rating: null, count: null, reviewUrl: null };
+// Google reviews for Hello Pixel Media, copied verbatim (including the reviewers' own spelling) from the Business Profile screenshots in "Google reviews/".
+// Only positive reviews with text are listed. `truncated: true` means Google itself showed only the start of the review ("… More"); the rest was not
+// captured, so the card shows the excerpt followed by an ellipsis and links to Google for the full text. Dates are as Google showed them on 2026-12-12.
+// Two further 5-star reviews (Rahul Patel, A Singh) have a rating but no written text, so there is nothing to display for them.
+export const googleProfile = {
+  url: 'https://www.google.com/search?q=hello+pixel+media#lrd=0x3be7b179a77e54bb:0x8a9951e142543b4c,1,,,,',
+  rating: 4.7, // as shown on the Google profile on 2026-12-12
+  count: 12,
+};
 export const reviews = [
-  { placeholder: true, name: 'Reviewer name', rating: null, text: 'A genuine Google review will appear here once the Hello Pixel Media Business Profile is connected.', date: null, url: null },
-  { placeholder: true, name: 'Reviewer name', rating: null, text: 'Reviews are shown only with their reviewer, date and a link to the original.', date: null, url: null },
-  { placeholder: true, name: 'Reviewer name', rating: null, text: 'Placeholder card, kept so the layout can be reviewed.', date: null, url: null },
+  { id: 'kad', name: 'kad', rating: 5, date: '5 months ago', text: 'Working with Hello Pixel Media has been a really good experience. The team is easy to communicate with, understands exactly what you need, and always delivers quality work on time. They helped us with social media, creative designs, and', truncated: true },
+  { id: 'harsh-shirke', name: 'harsh shirke', rating: 5, date: '5 months ago', text: 'Highly recommend Hello Pixel Media for digital marketing in Mumbai. Their team is creative, professional, and delivered excellent results with social media marketing, SEO, and branding. We noticed better online visibility and quality leads. If you’re looking for a trusted marketing agency in Mira Road, they’re a great choice.' },
+  { id: 'disha-jadhav', name: 'Disha Jadhav', rating: 5, date: '5 months ago', text: 'From content creation to branding and SEO, Hello Pixel Media handled everything with professionalism. Their team truly understands what businesses need to grow online. One of the best social media marketing agencies in Mira Road, Mumbai. Great service and even better results!' },
+  { id: 'ayodeji-odesola', name: 'Ayodeji Odesola', rating: 5, date: '5 months ago', text: 'Working with Hello Pixel Media has been a great experience. Their team has been handling our social media marketing at PayAfta and graphic designing with complete professionalism and creativity.', truncated: true },
+  { id: 'kiran-kadam', name: 'Kiran Kadam', rating: 5, date: '5 months ago', text: 'Had a really good experience with Hello Pixel Media. A big thanks to Riya and Khushal, they were always approachable, patient, and genuinely cared about getting the best results. Their ideas were creative, and they explained everything', truncated: true },
+  { id: 'honey-kumar', name: 'honey kumar', rating: 5, date: '5 months ago', text: 'If you’re looking for the best digital marketing agency in Mumbai, I highly recommend Hello Pixel Media. Based in Mira Road, Mumbai, they have incredibly friendly founders who genuinely understand your business goals. Their trendy content', truncated: true },
+  { id: 'pb', name: 'P B', rating: 5, date: '4 months ago', text: 'They delivered professional, creative, and timely work throughout the project. The team understood our requirements clearly, communicated well, and produced high-quality content that matched our brand goals. Their online media support', truncated: true },
+  { id: 'funmilayo-aderiye', name: 'Funmilayo Aderiye', rating: 5, date: '5 months ago', text: 'I had a great experience working with this agency. They were professional, responsive, and delivered excellent service throughout the process. Communication was smooth, and they paid attention to every detail. I would definitely recommend them to anyone looking for reliable and quality service.' },
+  { id: 'tasneem-pittalwala', name: 'Tasneem Pittalwala', rating: 5, date: '5 months ago', text: 'Working with Ria and her team was a very good experience. The planning and execution is very well done. I appreciate the effort that they put in to make sure each reel or pamplet is done properly. With a very patient ear she listens and tries to execute it at her best. I wish them all the best for future endeavors.' },
 ];

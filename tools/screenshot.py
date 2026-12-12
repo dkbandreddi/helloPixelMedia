@@ -21,10 +21,6 @@ async def main():
             errors = []
             page.on("pageerror", lambda e: errors.append(str(e)))
             await page.goto(URL)
-            if mode == "dark":
-                await page.click("#tune")
-                await page.select_option("#panel select >> nth=0", label="Dark cinematic")
-                await page.click("#tune")
             await page.wait_for_timeout(9000)  # software WebGL is slow; let the entrance finish
             await page.screenshot(path=f"shots/{name}.png")
             print(name, "errors:", errors or "none")

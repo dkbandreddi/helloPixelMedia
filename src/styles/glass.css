@@ -17,12 +17,14 @@
   --lg-nav-alpha:.64;  --lg-nav-blur:14px;   --lg-nav-radius:999px;
   --lg-about-alpha:.4; --lg-about-blur:8px;  --lg-about-radius:28px; --lg-about-pad:clamp(28px,4.5vw,72px);
   /* Services: NO backdrop blur by default. Profiled in software GL, a blurred panel behind the animating gallery cut the opening from 60 to ~30fps;
-     the tint + rim carry the glass look. Any blur value (dev panel) is written to --lg-svc-bf. */
+     the tint + rim carry the glass look. */
+  --lg-proc-alpha:.44; --lg-proc-blur:8px; --lg-proc-radius:32px; --lg-proc-pad:clamp(20px,4vw,64px);
   --lg-svc-alpha:.46;  --lg-svc-bf:none;     --lg-svc-radius:32px;   --lg-svc-pad:clamp(16px,4vw,64px);
 }
 .lg--nav{--lg-alpha:var(--lg-nav-alpha);--lg-blur:var(--lg-nav-blur);--lg-radius:var(--lg-nav-radius)}
 .lg--about{--lg-alpha:var(--lg-about-alpha);--lg-blur:var(--lg-about-blur);--lg-radius:var(--lg-about-radius)}
-.lg--svc{--lg-alpha:var(--lg-svc-alpha);--lg-radius:var(--lg-svc-radius);--lg-bf:var(--lg-svc-bf)}
+.lg--proc,.lg--clients{--lg-alpha:var(--lg-proc-alpha);--lg-blur:var(--lg-proc-blur);--lg-radius:var(--lg-proc-radius)}
+.lg--svc,.lg--reviews{--lg-alpha:var(--lg-svc-alpha);--lg-radius:var(--lg-svc-radius);--lg-bf:var(--lg-svc-bf)}
 
 .lg,.lg-fill{
   background:
@@ -63,13 +65,13 @@
 .lg-control:active,.svc-controls>button:active,.nav-toggle:active{transform:scale(.95)}
 
 @media (max-width:700px){
-  :root{--lg-nav-blur:12px;--lg-about-blur:5px}
+  :root{--lg-nav-blur:12px;--lg-about-blur:5px;--lg-proc-blur:5px}
 }
 /* no backdrop-filter, or the visitor asked for less transparency: a more opaque tint, no blur */
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
-  :root{--lg-nav-alpha:.88;--lg-about-alpha:.78;--lg-svc-alpha:.8}
+  :root{--lg-nav-alpha:.88;--lg-about-alpha:.78;--lg-svc-alpha:.8;--lg-proc-alpha:.8}
 }
 @media (prefers-reduced-transparency:reduce){
-  :root{--lg-nav-alpha:.92;--lg-about-alpha:.85;--lg-svc-alpha:.85;--lg-nav-blur:0px;--lg-about-blur:0px;--lg-svc-bf:none}
+  :root{--lg-nav-alpha:.92;--lg-about-alpha:.85;--lg-svc-alpha:.85;--lg-proc-alpha:.85;--lg-proc-blur:0px;--lg-nav-blur:0px;--lg-about-blur:0px;--lg-svc-bf:none}
 }
 @media (prefers-reduced-motion:reduce){.lg-spot,.lg::before,.lg-rim::before,.lg-control,.svc-controls>button,.nav-toggle{transition:none}}

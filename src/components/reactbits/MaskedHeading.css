@@ -26,13 +26,7 @@
 @keyframes mh-failsafe{to{color:var(--h-ink)}}
 .masked-heading[data-ready] .masked-heading__measure{animation:none;color:transparent}
 
-/* texture modes (dev panel sets data-mh-mode on <html>; production uses the default) */
-html[data-mh-mode=mesh] .masked-heading__media{background:radial-gradient(60% 80% at 15% 20%,var(--tx-4),transparent 70%),radial-gradient(55% 70% at 85% 30%,var(--tx-3),transparent 70%),radial-gradient(70% 80% at 50% 100%,var(--tx-1),transparent 75%),var(--tx-2);animation:none}
-html[data-mh-mode=lavender] .masked-heading__media{display:none}
-html[data-mh-mode=lavender] .masked-heading__clip--accent{background:var(--tx-3)}
-html[data-mh-mode=white] .masked-heading__media{display:none}
-html[data-mh-mode=white] .masked-heading__clip--accent{background:var(--tx-5)}
-html[data-mh-drift=off] .masked-heading__media,.masked-heading.is-still .masked-heading__media{animation:none}
+.masked-heading.is-still .masked-heading__media{animation:none}
 
 @media (prefers-reduced-motion:reduce){.masked-heading__media{animation:none}}
 /* forced colours / high contrast: plain system text, no masks */

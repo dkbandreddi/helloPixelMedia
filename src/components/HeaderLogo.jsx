@@ -35,12 +35,7 @@ export const LogoMedia = memo(function LogoMedia() {
     if (document.readyState === 'complete') arm(); else addEventListener('load', arm, { once: true });
     const vis = () => { if (document.hidden) v.pause(); else if (v.src) v.play().catch(() => {}); };
     document.addEventListener('visibilitychange', vis);
-    let dev = () => {};
-    if (import.meta.env.DEV) { // tuning panel hooks (playback rate, freeze); stripped from production
-      const on = e => { const d = e.detail; if ('rate' in d) v.playbackRate = d.rate; if ('play' in d) (d.play ? v.play() : v.pause()); };
-      addEventListener('hpm:logo', on); dev = () => removeEventListener('hpm:logo', on);
-    }
-    return () => { gone = true; removeEventListener('load', arm); window.cancelIdleCallback ? cancelIdleCallback(idle) : clearTimeout(idle); document.removeEventListener('visibilitychange', vis); dev(); };
+    return () => { gone = true; removeEventListener('load', arm); window.cancelIdleCallback ? cancelIdleCallback(idle) : clearTimeout(idle); document.removeEventListener('visibilitychange', vis); };
   }, [animated]);
 
   if (!animated) return <StaticLogo />;

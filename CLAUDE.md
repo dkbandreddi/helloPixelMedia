@@ -5,11 +5,11 @@ Hero animation site, now React + Vite (JavaScript). Read `README.md` first: it m
 - Commands: `npm install`, `npm run dev` (http://localhost:5173, localhost only, live reload), `npm run build` (output in `dist/`), `npm run preview` (http://localhost:4173).
 - The Three.js scene lives in `src/scene/createHeroScene.js` and is mounted by `src/components/HeroScene.jsx`. `createHeroScene()` returns `{ dispose }`; any new listener, observer, loop or GPU resource must be released there.
 - `dist/` is a normal Vite build and needs a server (it no longer opens from `file://`).
-- Keep `three` and `lil-gui` pinned to exact versions (three 0.170.0): a different three can change tone mapping and the look.
+- Keep `three` pinned to exact versions (three 0.170.0): a different three can change tone mapping and the look.
 - Visual check: with the dev server running, `python3 tools/screenshot.py` (needs Playwright), then look at `shots/*.png`.
 - Approved direction so far: dark cinematic default, platform colours on the tiles, procedural laptop (swappable for a GLB through `buildProceduralLaptop()`), no GSAP, coins off by default, the pixel "P" screen signature.
 - Brief rules to keep: don't invent statistics or results; keep headline, navigation and CTAs as HTML, never in the canvas; respect prefers-reduced-motion; don't add animation libraries without a clear reason.
-- Installed on purpose: `vgpu` 0.3.1 (needed by React Bits Aero Shards) and two React Bits sources copied into `src/components/reactbits/` (AeroShards, LogoLoop). `puppeteer-core` (dev only, for Hallmark's rendered checks; it downloads no browser and uses the installed Chrome). Still not installed: Tailwind, GSAP, motion, shadcn runtime deps, a router. The site is ONE scrolling page (no routes).
+- Installed on purpose: `vgpu` 0.3.1 (needed by React Bits Aero Shards) and two React Bits sources copied into `src/components/reactbits/` (AeroShards, LogoLoop, plus MaskedHeading). `puppeteer-core` (dev only, for Hallmark's rendered checks; it downloads no browser and uses the installed Chrome). Still not installed: Tailwind, GSAP, motion, shadcn runtime deps, a router. The site is ONE scrolling page (no routes).
 
 ## React Bits integration
 
@@ -53,4 +53,4 @@ Use these resources deliberately, not just because they exist. After each stage,
 - Gate 67 (uppercase, letter-spaced labels): the eyebrow labels, hero tagline, step numbers, chips and post meta are part of the approved design system. Hallmark counts these as FAIL; they are intentional.
 - Gate 58 (word counts) and the 20-word hero paragraph: the hero and About copy is client-supplied (`copy: verbatim`).
 - Gate 19 buzzword "Empower": from the client's mission statement.
-- `#8B5CF6`: the client brief's proposed token. Logo tiles are pure white because the client logos are JPEGs on white.
+- `#8B5CF6`: the client brief's proposed token. Client logos are the original JPEG/PNG artwork (white backgrounds included) on neutral pearl tiles.

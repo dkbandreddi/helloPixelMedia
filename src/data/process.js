@@ -1,8 +1,9 @@
+// Client-supplied copy, in chronological order. `side` is the desktop column; the DOM order is always 01 to 06.
 export const processSteps = [
-  { title: 'Discovery', text: "Understand the client's business, goals, target audience and market to establish the right foundation." },
-  { title: 'Strategy', text: "Develop a customized digital marketing strategy aligned with the client's objectives." },
-  { title: 'Execution', text: 'Bring the strategy to life through creative content, campaigns, advertising and production.' },
-  { title: 'Optimization', text: 'Monitor performance and continuously refine campaigns to improve results.' },
-  { title: 'Growth & Scale', text: "Identify new opportunities and strategically expand the client's digital presence." },
-  { title: 'Reporting', text: 'Deliver transparent reports, actionable insights, analytics and plans for continuous improvement.' },
+  { title: 'Discovery', side: 'l', text: 'We understand your brand, audience, challenges and ambitions.' },
+  { title: 'Strategy', side: 'r', text: 'We create a focused digital roadmap aligned with your business goals.' },
+  { title: 'Execution', side: 'l', text: 'We bring ideas to life through creativity, technology and purposeful campaigns.' },
+  { title: 'Optimization', side: 'r', text: 'We continuously refine our approach using data and performance insights.' },
+  { title: 'Growth & Scale', side: 'l', text: 'We amplify what works to expand your reach and accelerate growth.' },
+  { title: 'Reporting', side: 'r', text: 'We measure results, share insights and identify new opportunities.' },
 ];

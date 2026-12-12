@@ -1,4 +1,4 @@
-import { lazy, Suspense, useRef } from 'react';
+import { useRef } from 'react';
 import AppLayout from './layout/AppLayout.jsx';
 import AeroBackground from './components/AeroBackground.jsx';
 import Nav from './components/Nav.jsx';
@@ -12,16 +12,13 @@ import BlogSection from './components/BlogSection.jsx';
 import ClosingCta from './components/ClosingCta.jsx';
 import Footer from './components/Footer.jsx';
 import HeroScene from './components/HeroScene.jsx';
-import TunePanel from './components/TunePanel.jsx';
 import AboutPlaceholder from './components/AboutPlaceholder.jsx';
 
-const GlassTune = import.meta.env.DEV ? lazy(() => import('./components/GlassTune.jsx')) : null;
-const TypographyTune = import.meta.env.DEV ? lazy(() => import('./components/TypographyTune.jsx')) : null;
 
 export default function App() {
   const refs = {
     heroRef: useRef(null), hostRef: useRef(null), copyRef: useRef(null),
-    navRef: useRef(null), panelRef: useRef(null), tuneRef: useRef(null),
+    navRef: useRef(null),
   };
   // smallest possible stand-in for the /about route until a real router is approved
   if (window.location.pathname.replace(/\/$/, '') === '/about') {
@@ -41,9 +38,6 @@ export default function App() {
         <ClosingCta />
       </main>
       <Footer />
-      {GlassTune && <Suspense fallback={null}><GlassTune /></Suspense>}
-      {TypographyTune && <Suspense fallback={null}><TypographyTune /></Suspense>}
-      {import.meta.env.DEV && <TunePanel panelRef={refs.panelRef} tuneRef={refs.tuneRef} />}
       <HeroScene {...refs} />
     </AppLayout>
   );

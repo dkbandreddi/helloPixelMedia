@@ -23,8 +23,6 @@
   --line:color-mix(in srgb,var(--ink) 14%,transparent); --card:color-mix(in srgb,var(--offwhite) 4%,transparent);
   /* pale lavender clients band (logos are JPEGs on pure white, so their tiles must be white) */
   --paper-1:#e9e2fa; --paper-2:#f1ecfb; --paper-ink:#1b1130; --paper-muted:#55477a; --paper-accent:#5a2fd6; --logo-tile:#ffffff;
-  /* dev-only tuning panel (lil-gui) */
-  --tune-bg:#1a1030; --tune-title:#24163f; --tune-widget:#2d1e52; --tune-hover:#3b2868; --tune-focus:#4a3380; --tune-number:#cdb9ff; --tune-text:#efe8ff;
   --ease:cubic-bezier(.22,1,.36,1);
   --pad-x:max(5vw,20px); --section-y:clamp(80px,12vw,160px);
   /* Brand typography: Cinzel (display, headings only) + Instrument Sans (everything functional). Sizes are tuned for Cinzel's wide capitals. */
@@ -35,5 +33,3 @@
   --tx-1:#8F6CB2; --tx-2:#AD8CC2; --tx-3:#C4B5FD; --tx-4:#E2C9E8; --tx-5:#F5F2FA;
   --mh-scale:.5; --mh-cycle:16s; --mh-intensity:1; /* texture tile scale, one drift loop, texture opacity */
 }
-/* light mode is only reachable from the dev tuning panel */
-body[data-mode=light]{--bg:#e6dcfb;--band:#f6f2ff;--ink:#1b1130;--muted:#55477a;--accent:#5b2fe0;--line:rgba(27,17,48,.12);--card:rgba(255,255,255,.7)}

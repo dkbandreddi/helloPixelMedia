@@ -1,9 +1,9 @@
-// Single home for the About particle sculpture's tuning. The dev panel edits `aboutParticleConfig` live.
+// Single home for the About particle sculpture's tuning.
 
 // Side-by-side (sticky) layout only when there is room for it; otherwise the section is a normal stacked flow.
 export const STICKY_QUERY = '(min-width: 900px) and (min-height: 640px)';
 
-// Normalized scroll phases (0..1 over the About section). The GSAP timeline and the dev preview both read these.
+// Normalized scroll phases (0..1 over the About section). The GSAP timeline reads these.
 export const phases = {
   entrance: [0, 0.12], // the panel itself (clip, scale, lift, border and surface)
   arrive: [0.05, 0.16],

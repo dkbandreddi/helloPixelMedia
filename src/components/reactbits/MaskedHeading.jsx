@@ -119,15 +119,9 @@ const MaskedHeading = forwardRef(function MaskedHeading({ text, tag: Tag = 'h2',
     }, { threshold: [0, 0.1, 0.25, 0.4, 0.5, 0.75, 1] });
     io.observe(root);
 
-    let dev = () => {};
-    if (import.meta.env.DEV) { // tuning panel hooks, stripped from production
-      const re = () => sync(), rp = () => api.current.replay();
-      addEventListener('hpm:typo', re); addEventListener('hpm:heading-replay', rp);
-      dev = () => { removeEventListener('hpm:typo', re); removeEventListener('hpm:heading-replay', rp); };
-    }
     return () => {
       alive = false; readyRef.current = false; playedRef.current = false; delete root.dataset.ready;
-      clearTimeout(fontTimer); clearTimeout(loadTimer); ro.disconnect(); io.disconnect(); tweenRef.current?.kill(); dev();
+      clearTimeout(fontTimer); clearTimeout(loadTimer); ro.disconnect(); io.disconnect(); tweenRef.current?.kill();
     };
   }, [glyphs, trigger, delay]);
 

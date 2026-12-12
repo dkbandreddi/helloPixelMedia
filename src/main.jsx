@@ -9,7 +9,9 @@ import './styles/hero.css';
 import './styles/sections.css';
 import './styles/about.css';
 import './styles/services.css';
-import './styles/tune.css';
+import './styles/process.css';
+import './styles/clients.css';
+import './styles/reviews.css';
 import App from './App.jsx';
 
 createRoot(document.getElementById('root')).render(<StrictMode><App /></StrictMode>);

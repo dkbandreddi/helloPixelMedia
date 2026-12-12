@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import vertexShader from './shaders/aboutParticleVertex.glsl?raw';
 import fragmentShader from './shaders/aboutParticleFragment.glsl?raw';
-import { aboutParticleConfig as cfg, layouts, pickCount, STICKY_QUERY, phases } from './aboutParticleConfig.js';
+import { aboutParticleConfig as cfg, layouts, pickCount, STICKY_QUERY } from './aboutParticleConfig.js';
 
 const FOV = 35;
 // The three words come from the official logo file, split into separate transparent PNGs (assetScale = bitmap px per PIXEL-bitmap px).
@@ -98,7 +98,7 @@ function buildAttributes(logo, count) {
 
 /**
  * Independent particle scene for the About section. `state` ({assemble, exit, arrive}) is written by the
- * scroll timeline; this module only reads it. Returns { dispose, rebuild, config, preview }.
+ * scroll timeline; this module only reads it. Returns { dispose }.
  */
 export function createAboutParticleScene({ container, state, pointer = null, staticMode = false, onFail = () => {} }) {
   let renderer;
@@ -106,7 +106,7 @@ export function createAboutParticleScene({ container, state, pointer = null, sta
     renderer = new THREE.WebGLRenderer({ alpha: true, antialias: false, powerPreference: 'low-power' });
   } catch (err) {
     onFail(err);
-    return { dispose() {}, rebuild() {}, config: cfg, preview: {} };
+    return { dispose() {} };
   }
   renderer.setClearColor(0x000000, 0);
   const canvas = renderer.domElement;
@@ -131,7 +131,6 @@ export function createAboutParticleScene({ container, state, pointer = null, sta
   });
   let geometry = null, points = null, disposed = false, visible = false, raf = 0, last = 0, logo = null, imgs = null;
   const sm = { x: 0.5, y: 0.5, on: 0 }; // smoothed cursor, 0..1 inside the canvas
-  const preview = { on: false, p: 0 }; // dev panel can drive the progress by hand
   const live = { assemble: 0, exit: 0, arrive: 0 };
 
   const onLost = (e) => { e.preventDefault(); onFail(new Error('webglcontextlost')); };
@@ -207,8 +206,7 @@ export function createAboutParticleScene({ container, state, pointer = null, sta
   }
 
   function frame(dt) {
-    let s = state;
-    if (preview.on) s = previewState(preview.p);
+    const s = state;
     live.assemble = Math.min(1, s.assemble * cfg.speed); live.exit = s.exit; live.arrive = s.arrive;
     uniforms.uTime.value += dt;
     uniforms.uAssemble.value = live.assemble;
@@ -252,7 +250,6 @@ export function createAboutParticleScene({ container, state, pointer = null, sta
   rebuild().then(() => { if (staticMode) renderOnce(); }).catch((err) => { if (!disposed) onFail(err); });
 
   return {
-    config: cfg, preview, rebuild, applyUniforms, resize,
     dispose() {
       disposed = true;
       cancelAnimationFrame(raf); raf = 0;
@@ -266,10 +263,4 @@ export function createAboutParticleScene({ container, state, pointer = null, sta
       canvas.remove();
     },
   };
-}
-
-// Same mapping the scroll timeline uses, so the dev slider matches real scrolling.
-function seg(p, [a, b]) { return Math.min(1, Math.max(0, (p - a) / (b - a))); }
-export function previewState(p) {
-  return { arrive: seg(p, phases.arrive), assemble: seg(p, phases.assemble), exit: seg(p, phases.exit) };
 }

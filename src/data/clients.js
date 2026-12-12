@@ -1,5 +1,7 @@
 // 24 logos extracted from page 9 of the company profile (temporary, low resolution). See public/clients/SOURCES.md.
-export const clients = [
+// Original extractions, unmodified. An entry with `exclude: '<reason>'` stays in this file but is not rendered (nothing is excluded today:
+// all 24 files exist, decode and are real logo artwork).
+const all = [
   { name: "Midtown", src: '/clients/midtown.jpg', width: 126, height: 126 },
   { name: "RUA Salon", src: '/clients/rua-salon.jpg', width: 226, height: 135 },
   { name: "OSJ Aesthetic Solution", src: '/clients/osj-aesthetic-solution.jpg', width: 209, height: 126 },
@@ -25,3 +27,5 @@ export const clients = [
   { name: "Shagun", src: '/clients/shagun.jpg', width: 313, height: 148 },
   { name: "Niharika Glam Studio", src: '/clients/niharika-glam-studio.png', width: 430, height: 330 },
 ];
+export const clients = all.filter(c => !c.exclude);
+export const excludedClients = all.filter(c => c.exclude);
