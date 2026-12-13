@@ -13,6 +13,12 @@
 /* Hallmark · dismissed 74 · #8B5CF6 is the electric violet token the client brief proposed */
 /* Hallmark · dismissed 49 · the .btn rule in hero.css sets white-space nowrap, which the per-file static scan cannot see */
 /* Hallmark · dismissed 40 · the pale clients band label now uses --paper-accent, 5.6:1 on --paper-1 */
+/* Hallmark · dismissed 48 · contact.css draws a physical phone (titanium, glass, brand-app tiles) and glass cards with rgb() literals, the same way glass.css does; they are material, not theme colours */
+/* Hallmark · dismissed 2a · the Instagram tile and avatar ring use Instagram's own recognisable gradient, which the brief asks to keep on the icon only */
+/* Hallmark · dismissed 62 · .ct-arrive (the rim flash where a pulse lands) is decorative, aria-hidden and only meaningful while a pulse plays */
+/* Hallmark · dismissed 24b · the Contact Hub scales its gaps with clamp() so the phone and cards keep proportion between 1000 and 2560 px */
+/* Hallmark · dismissed 29 · the lavender glows on the phone, cards and platform are the approved Contact Hub light (reference image), static and never animated */
+/* Hallmark · dismissed 33 · ContactIcons.jsx sets aria-hidden through a shared props object the static scan cannot see */
 /* Design tokens. Every colour in the project is declared here; other files only reference var(--name).
    Palette values are proposed from the company profile, not mandatory brand colours. */
 :root{

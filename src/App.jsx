@@ -10,7 +10,7 @@ import ProcessSection from './components/ProcessSection.jsx';
 import ClientsSection from './components/ClientsSection.jsx';
 import ReviewsSection from './components/ReviewsSection.jsx';
 import BlogSection from './components/BlogSection.jsx';
-import ClosingCta from './components/ClosingCta.jsx';
+import ContactHub from './components/ContactHub.jsx';
 import Footer from './components/Footer.jsx';
 import HeroScene from './components/HeroScene.jsx';
 import AboutPlaceholder from './components/AboutPlaceholder.jsx';
@@ -49,7 +49,7 @@ export default function App() {
         <ClientsSection />
         <ReviewsSection />
         <BlogSection />
-        <ClosingCta />
+        <ContactHub />
       </main>
       <Footer />
       <HeroScene {...refs} />

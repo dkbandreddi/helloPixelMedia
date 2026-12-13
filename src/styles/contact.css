@@ -1,0 +1,223 @@
+/* Contact Hub: a Liquid Glass panel with a hero smartphone, four contact cards and four energy paths. Behaviour: src/lib/contactFx.js.
+   Defaults below are the FINISHED state (phone awake, cards in place), so with no script or with reduced motion the section is complete. */
+.lg--contact{--lg-alpha:.4;--lg-bf:none;--lg-radius:32px}
+.contact{overflow-x:clip}
+.contact .wrap{width:min(1320px,100% - 2*var(--pad-x))}
+.ct-panel{position:relative;overflow:clip;padding:clamp(28px,5vw,72px) clamp(16px,3vw,56px) clamp(8px,1.6vw,20px)}
+.ct-head{max-width:760px;margin:0 auto;text-align:center}
+.ct-head .eyebrow{margin-bottom:20px}
+.ct-head h2{font-size:clamp(28px,3.6vw,54px)}
+.ct-head .sec-lede{margin:24px auto 0;max-width:60ch;font-size:clamp(16px,1.3vw,18.5px);line-height:1.6;text-wrap:balance;color:color-mix(in srgb,var(--lavender) 88%,var(--offwhite))}
+
+/* ---- stage: cards | phone | cards -------------------------------------------------------------------------------------------------------------- */
+.ct-stage{--ph:clamp(340px,31vw,470px);position:relative;display:grid;grid-template-columns:minmax(0,1fr) calc(var(--ph)*.485) minmax(0,1fr);column-gap:clamp(56px,7vw,110px);align-items:center;margin-top:clamp(36px,4.5vw,64px);padding-bottom:clamp(34px,4.2vw,60px)}
+/* local backdrop: a soft midnight pool behind the composition so the shards stop fighting the phone and cards; it fades to nothing before its own edge, so no box is ever visible */
+.ct-stage::before{content:"";position:absolute;inset:-14% -8% -6%;z-index:0;pointer-events:none;background:radial-gradient(closest-side,rgb(10 5 24/.74),rgb(10 5 24/.5) 48%,rgb(10 5 24/0) 100%)}
+.ct-col{display:grid;gap:clamp(18px,2.4vw,34px);margin:0;padding:0;list-style:none;position:relative;z-index:2}
+.ct-col--l{justify-items:end}.ct-col--r{justify-items:start}
+.ct-slot{width:min(100%,350px);position:relative}
+.ct-links{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:1}
+.ct-links path{fill:none;stroke-linecap:round;vector-effect:none}
+.ct-fib-glow{stroke:rgb(167 139 250/.16);stroke-width:6}
+.ct-fib{stroke:rgb(196 181 253/.55);stroke-width:1.4}
+.ct-hot{opacity:0}
+.ct-hot-glow{stroke:rgb(139 92 246/.34);stroke-width:9}
+.ct-hot-core{stroke:rgb(233 226 255/.95);stroke-width:2}
+.ct-pulse{opacity:0}
+/* pathLength is 1000: a pulse is a core (70) with a halo and a three-step trail (160, 280, 420) behind it; the gap is longer than the fibre so each layer is a single dash */
+.ct-pulse path{stroke-dashoffset:140}
+.pl-halo{stroke:rgb(139 92 246/.5);stroke-width:12;stroke-linecap:round;stroke-dasharray:70 3000}
+.pl-t3{stroke:rgb(167 139 250/.2);stroke-width:5;stroke-dasharray:420 3000}
+.pl-t2{stroke:rgb(196 181 253/.32);stroke-width:4;stroke-dasharray:280 3000}
+.pl-t1{stroke:rgb(221 214 254/.5);stroke-width:3;stroke-dasharray:160 3000}
+.pl-core{stroke:rgb(250 248 255);stroke-width:2.6;stroke-linecap:round;stroke-dasharray:70 3000}
+.ct-origin{opacity:0;transform-box:fill-box;transform-origin:center}
+
+/* ---- cards ------------------------------------------------------------------------------------------------------------------------------------- */
+.ct-in{position:relative}
+.ct-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;width:100%;box-sizing:border-box;padding:20px 22px;border-radius:26px;font:inherit;text-align:left;text-decoration:none;color:var(--ink);cursor:pointer;
+  /* darker, mostly opaque glass (no backdrop blur): a lit upper-left bevel, a deep violet body, a faint lavender pool at the lower right */
+  background:radial-gradient(120% 90% at 0% 0%,rgb(167 139 250/.26),transparent 52%),radial-gradient(90% 80% at 100% 100%,rgb(89 45 160/.3),transparent 70%),linear-gradient(150deg,rgb(52 30 98/.9),rgb(30 17 62/.93) 55%,rgb(17 9 38/.95));
+  border:1px solid rgb(196 181 253/.3);
+  box-shadow:inset 0 1px 0 rgb(255 255 255/.34),inset 1px 0 0 rgb(255 255 255/.1),inset 0 -1px 0 rgb(5 2 14/.55),inset 0 0 0 1px rgb(120 90 210/.14),inset 0 -14px 24px -16px rgb(139 92 246/.35),0 26px 44px -26px rgb(4 2 12/.95),0 8px 16px -10px rgb(4 2 12/.7);
+  transition:border-color .3s var(--ease),box-shadow .3s var(--ease)}
+.ct-card:focus-visible{transition:none}
+.ct-card.is-hot{border-color:rgb(226 218 255/.9);box-shadow:inset 0 1px 0 rgb(255 255 255/.5),inset 1px 0 0 rgb(255 255 255/.16),inset 0 -1px 0 rgb(5 2 14/.55),inset 0 0 0 1px rgb(196 181 253/.3),inset 0 -14px 26px -14px rgb(167 139 250/.55),0 0 0 1px rgb(167 139 250/.28),0 0 34px -8px rgb(139 92 246/.65),0 26px 44px -26px rgb(4 2 12/.95)}
+.ct-card:focus-visible{outline:2px solid var(--lavender);outline-offset:4px;border-color:rgb(221 214 254/.95)}
+/* pixel hover (Contact Us only): bright around the edges and corners, calm behind the icon and text so the copy stays readable */
+.ct-card>.px-cv{opacity:.62;-webkit-mask-image:radial-gradient(ellipse 58% 62% at 50% 50%,rgb(0 0 0/.16) 0,rgb(0 0 0/.22) 58%,#000 100%);mask-image:radial-gradient(ellipse 58% 62% at 50% 50%,rgb(0 0 0/.16) 0,rgb(0 0 0/.22) 58%,#000 100%)}
+.ct-ico{display:grid;place-items:center;width:58px;height:58px;border-radius:17px;color:var(--offwhite);background:linear-gradient(165deg,rgb(255 255 255/.26),rgb(255 255 255/0) 46%),linear-gradient(160deg,#8f72f0,#4c2b9e);border:1px solid rgb(255 255 255/.26);box-shadow:inset 0 1px 0 rgb(255 255 255/.5),inset 0 -2px 3px rgb(20 8 50/.4),0 8px 14px -8px rgb(4 2 12/.8)}
+.ct-ico svg{width:28px;height:28px}
+.ct-card[data-id=whatsapp] .ct-ico{background:linear-gradient(165deg,rgb(255 255 255/.3),rgb(255 255 255/0) 46%),linear-gradient(160deg,#3fb25f,#1d7138)}
+.ct-card[data-id=instagram] .ct-ico{background:linear-gradient(165deg,rgb(255 255 255/.3),rgb(255 255 255/0) 46%),linear-gradient(35deg,#e9a44f,#d9552e 28%,#c13584 58%,#7b3fbf 86%)}
+.ct-txt{display:grid;gap:4px;min-width:0}
+.ct-txt b{font-family:var(--font-display);font-weight:var(--h-weight);font-size:clamp(18px,1.55vw,22px);line-height:1.15;letter-spacing:var(--h-ls)}
+.ct-txt span{font-size:14.5px;line-height:1.4;color:color-mix(in srgb,var(--ink) 82%,transparent)}
+.ct-go{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid rgb(196 181 253/.45);color:var(--ink);transition:transform .3s var(--ease),background .3s var(--ease)}
+.ct-go svg{width:16px;height:16px}
+.ct-card:hover .ct-go,.ct-card:focus-visible .ct-go{transform:translateX(3px);background:rgb(196 181 253/.2)}
+.ct-nums{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:20;display:grid;gap:4px;padding:8px;border-radius:20px;background:linear-gradient(180deg,rgb(52 30 92/.97),rgb(28 16 52/.98));border:1px solid rgb(196 181 253/.5);box-shadow:0 24px 50px -16px rgb(8 4 22/.9)}
+.ct-nums[hidden]{display:none}
+.ct-num{display:flex;align-items:center;min-height:48px;padding:0 16px;border-radius:14px;font-size:16px;font-weight:500;text-decoration:none;color:var(--ink)}
+.ct-num:hover,.ct-num:focus-visible{background:rgb(196 181 253/.16);outline:0}
+.ct-num:focus-visible{box-shadow:inset 0 0 0 2px var(--lavender)}
+
+/* ---- phone ------------------------------------------------------------------------------------------------------------------------------------- */
+.ct-phone{--r:calc(var(--ph)*.092);--bz:calc(var(--ph)*.011);position:relative;width:calc(var(--ph)*.485);height:var(--ph);justify-self:center;perspective:1200px;z-index:3;pointer-events:none}
+.ct-enter,.ct-float,.ct-vib,.ct-tilt,.ct-body{position:absolute;inset:0;transform-style:preserve-3d}
+/* resting pose lives on the body in plain CSS (GSAP only ever touches the layers above it), so float, cursor tilt and card aim add to it without conflict */
+.ct-body{transform:rotateY(-7deg) rotateZ(2.5deg)}
+/* thickness: 14 stacked rounded slabs; each is a titanium side wall, brighter toward the front, with a lit upper edge */
+/* titanium: the walls alternate dark satin and polished bands, so the edge reads as machined metal instead of one lit outline */
+.ct-slab{position:absolute;inset:0;border-radius:var(--r);transform:translateZ(calc(var(--i)*-2px));
+  background:linear-gradient(180deg,rgb(255 255 255/.12),transparent 20%,transparent 80%,rgb(0 0 0/.4)),linear-gradient(90deg,#120b27,#6a55b4 9%,#1d1340 20%,#2f2162 38%,#8f7cd6 52%,#241852 66%,#3b2a7a 80%,#a592e6 92%,#1a1138);
+  box-shadow:inset 0 0 0 1px rgb(205 190 255/calc(.2 - var(--i)*.012))}
+.ct-front{position:absolute;inset:0;border-radius:var(--r);transform:translateZ(1px);
+  background:conic-gradient(from 200deg at 50% 50%,#e4dcff,#8470d0 6%,#150d2e 15%,#0d0820 24%,#6f5cc0 33%,#d8ccfb 41%,#2a1c58 52%,#0e0924 63%,#4a3a96 73%,#c9bcf6 82%,#1c1240 92%,#e4dcff);
+  box-shadow:0 0 0 1px rgb(8 4 20/.7),inset 1.5px 0 2px -1px rgb(255 255 255/.45),inset -2px 0 3px -1px rgb(205 190 255/.55),inset 0 2px 3px -1px rgb(255 255 255/.45),inset 0 -2px 3px -1px rgb(8 4 20/.7),0 0 40px -10px rgb(139 92 246/.32),0 34px 50px -26px rgb(3 1 10/.9)}
+/* bevel: a second hairline just inside the frame, bright upper left and dim lower right, then the black bezel */
+.ct-front::before{content:"";position:absolute;inset:calc(var(--bz)*.45);border-radius:calc(var(--r) - var(--bz)*.45);pointer-events:none;border:1px solid transparent;background:linear-gradient(145deg,rgb(255 255 255/.7),rgb(255 255 255/.06) 40%,rgb(0 0 0/.4) 70%,rgb(214 196 255/.55)) border-box;-webkit-mask:linear-gradient(#000 0 0) padding-box exclude,linear-gradient(#000 0 0);mask:linear-gradient(#000 0 0) exclude,linear-gradient(#000 0 0);-webkit-mask-composite:xor}
+.ct-bezel{position:absolute;inset:var(--bz);border-radius:calc(var(--r) - var(--bz));background:#030208;box-shadow:inset 0 0 0 1px #000,0 0 0 1px rgb(8 4 20/.8)}
+.ct-display{position:absolute;inset:calc(var(--ph)*.008);border-radius:calc(var(--r) - var(--bz) - var(--ph)*.008);overflow:hidden;font-size:calc(var(--ph)/36);color:var(--offwhite);isolation:isolate;
+  background:radial-gradient(100% 52% at 28% 0%,rgb(96 58 190/.55),transparent 70%),linear-gradient(180deg,#0c0720,#040209)}
+.ct-island{position:absolute;left:50%;top:calc(var(--ph)*.026);width:26%;height:calc(var(--ph)*.026);transform:translateX(-50%);border-radius:99px;background:#010007;z-index:3;box-shadow:0 0 0 1px rgb(255 255 255/.04)}
+.ct-island b{position:absolute;right:11%;top:50%;width:26%;aspect-ratio:1;transform:translateY(-50%);border-radius:50%;background:radial-gradient(circle at 35% 35%,#4c3a92,#120a2a 55%,#05030c)}
+/* hardware: antenna cuts across the frame and the side buttons (the buttons sit at mid thickness) */
+.ct-hw{position:absolute;display:block;border-radius:2px}
+.ct-hw--ant1,.ct-hw--ant2{height:1.5px;background:#06030f;width:calc(var(--bz) + 3px);transform:translateZ(1.5px);z-index:2;box-shadow:0 0 0 .5px rgb(205 190 255/.25)}
+.ct-hw--ant1{left:0;top:15%}.ct-hw--ant2{right:0;top:84%}
+.ct-hw--vol1,.ct-hw--vol2,.ct-hw--act,.ct-hw--pwr{width:3px;background:linear-gradient(90deg,#9a86dc,#3b2a6e 60%,#1d1238);transform:translateZ(-12px);box-shadow:inset 0 1px 0 rgb(255 255 255/.4)}
+.ct-hw--vol1{left:-2.5px;top:23%;height:7%}.ct-hw--vol2{left:-2.5px;top:32%;height:7%}.ct-hw--act{left:-2.5px;top:16%;height:3.5%}.ct-hw--pwr{right:-2.5px;top:28%;height:11%;background:linear-gradient(270deg,#9a86dc,#3b2a6e 60%,#1d1238)}
+.ct-display>*{position:absolute;inset:0}
+/* glass: a soft diagonal reflection, a thin lavender light along the lower edge, and an inner vignette so the OLED reads as sunk under the glass */
+.ct-sheen{pointer-events:none;z-index:6;background:linear-gradient(118deg,rgb(255 255 255/.1),rgb(255 255 255/.025) 26%,transparent 42%),linear-gradient(0deg,rgb(167 139 250/.1),transparent 18%);box-shadow:inset 0 0 0 1px rgb(255 255 255/.05),inset 0 0 22px 2px rgb(0 0 0/.55)}
+.ct-glare-clip{position:absolute;inset:0;border-radius:var(--r);overflow:hidden;pointer-events:none;z-index:5}
+.ct-glare{position:absolute;top:-10%;bottom:-10%;left:-20%;width:42%;transform:translateX(-150%) skewX(-18deg);background:linear-gradient(90deg,transparent,rgb(255 255 255/.2),transparent);mix-blend-mode:screen}
+.scr-dark{background:#020105;opacity:0;pointer-events:none;z-index:5}
+.scr-home{z-index:1;background:
+  linear-gradient(158deg,transparent 34%,rgb(120 84 220/.2) 44%,transparent 54%),
+  linear-gradient(204deg,transparent 56%,rgb(96 58 190/.26) 66%,transparent 80%),
+  radial-gradient(100% 52% at 28% 0%,rgb(96 58 190/.55),transparent 70%),linear-gradient(180deg,#0c0720,#040209)}
+.hm-logo{position:absolute;left:50%;top:13%;width:62%;transform:translateX(-50%);height:auto;filter:drop-shadow(0 2px 10px rgb(139 92 246/.35))}
+/* the apps rest on a faint glass dock, clearly below the branding */
+.hm-apps{position:absolute;left:11%;right:11%;top:51%;display:grid;grid-template-columns:1fr 1fr;gap:1.7em 1.5em;padding:1.5em 1.5em;border-radius:2.2em;background:linear-gradient(180deg,rgb(255 255 255/.07),rgb(255 255 255/.02));box-shadow:inset 0 1px 0 rgb(255 255 255/.14),inset 0 0 0 1px rgb(196 181 253/.08),0 14px 26px -14px rgb(0 0 0/.9)}
+/* liquid-glass app tiles: gloss on the upper half, a lit top edge, a dark inner base, a soft drop shadow; .is-on is the card-hover activation */
+.ct-app{--g:139 92 246;position:relative;display:grid;place-items:center;aspect-ratio:1;border-radius:28%;color:var(--offwhite);border:1px solid rgb(255 255 255/.26);overflow:hidden;
+  background:var(--ab,linear-gradient(160deg,#8a68ee,#43258f));
+  box-shadow:inset 0 1px 0 rgb(255 255 255/.6),inset 0 -3px 4px rgb(10 4 30/.45),inset 0 0 0 1px rgb(255 255 255/.07),0 7px 12px -5px rgb(0 0 0/.85);
+  transition:box-shadow .2s var(--ease)}
+.ct-app::before{content:"";position:absolute;inset:0 0 46%;border-radius:inherit;background:linear-gradient(180deg,rgb(255 255 255/.38),rgb(255 255 255/.04));pointer-events:none}
+.ct-app svg{position:relative;width:52%;height:52%;filter:drop-shadow(0 1px 1.5px rgb(0 0 0/.45))}
+.ct-app--whatsapp{--g:63 178 95;--ab:linear-gradient(160deg,#41b862,#176b33)}
+.ct-app--instagram{--g:217 85 46;--ab:linear-gradient(40deg,#e9a44f,#d9552e 30%,#c13584 60%,#6f3bb8)}
+.ct-app.is-on{box-shadow:inset 0 1px 0 rgb(255 255 255/.7),inset 0 -3px 4px rgb(10 4 30/.35),0 0 0 1px rgb(var(--g)/.7),0 0 20px 2px rgb(var(--g)/.7),0 7px 12px -5px rgb(0 0 0/.85)}
+.scr-app{z-index:2;opacity:0;visibility:hidden;display:grid;place-content:center;justify-items:center;gap:.7em;text-align:center;padding:0 1.2em;background:radial-gradient(100% 52% at 50% 0%,rgb(86 50 170/.5),transparent 72%),linear-gradient(180deg,#0b0620,#040209)}
+.scr-boot,.scr-lock{opacity:0;visibility:hidden;z-index:4}
+.scr-boot{display:grid;place-items:center;background:#030208}
+.scr-boot img{width:60%;height:auto}
+.scr-lock{display:grid;grid-template-rows:1fr auto 1fr;justify-items:center;align-items:center;padding:3em 0 1.6em;background:linear-gradient(158deg,transparent 34%,rgb(120 84 220/.2) 46%,transparent 58%),radial-gradient(100% 52% at 28% 0%,rgb(96 58 190/.55),transparent 70%),linear-gradient(180deg,#0c0720,#040209)}
+.lk-time{align-self:end;font-size:1.3em;letter-spacing:.06em;opacity:.8;margin-bottom:.6em}
+.lk-hello{font-family:var(--font-display);font-weight:600;font-size:3.6em;letter-spacing:.02em;line-height:1}
+.lk-bar{align-self:end;width:32%;height:.3em;border-radius:9px;background:rgb(255 255 255/.7)}
+/* call */
+.scr-app[data-id=call]{padding-top:3em;background:radial-gradient(90% 46% at 50% 30%,rgb(110 70 220/.4),transparent 70%),linear-gradient(180deg,#0b0620,#040209)}
+.cl-ring{position:absolute;left:50%;top:36%;width:7em;height:7em;margin:-3.5em 0 0 -3.5em}
+.cl-ring i{position:absolute;inset:0;border-radius:50%;border:1.5px solid rgb(196 181 253/.7);box-shadow:0 0 14px rgb(139 92 246/.35),inset 0 0 12px rgb(139 92 246/.25)}
+.cl-ico{display:grid;place-items:center;width:5.2em;height:5.2em;border-radius:50%;border:1px solid rgb(255 255 255/.3);background:radial-gradient(circle at 34% 26%,rgb(255 255 255/.42),transparent 42%),linear-gradient(160deg,#a384f7,#4f2aa8);box-shadow:inset 0 1.5px 0 rgb(255 255 255/.55),inset 0 -.5em .9em -.3em rgb(24 8 64/.6),0 .7em 1.1em -.4em rgb(4 2 14/.85),0 0 2.2em rgb(139 92 246/.55);margin-bottom:.8em;position:relative}
+.cl-ico svg{width:46%;height:46%;filter:drop-shadow(0 1px 1.5px rgb(30 10 80/.55))}
+.cl-id{font-family:var(--font-display);font-size:1.5em;font-weight:600;letter-spacing:.01em}.cl-sub{font-size:.95em;color:rgb(221 214 254/.72);margin-bottom:1em}
+.cl-num{width:100%;box-sizing:border-box;font-size:1.2em;font-weight:500;font-variant-numeric:tabular-nums;padding:.6em 1em;border-radius:99px;background:linear-gradient(180deg,rgb(255 255 255/.14),rgb(255 255 255/.05));border:1px solid rgb(196 181 253/.28);box-shadow:inset 0 1px 0 rgb(255 255 255/.22),0 .5em .8em -.5em rgb(0 0 0/.8)}
+/* whatsapp */
+/* status bar shared by the app screens: time left, signal and battery right, one line with the camera island */
+.st-bar{position:absolute;left:0;right:0;top:calc(var(--ph)*.026 + var(--ph)*.013 - .75em);display:flex;justify-content:space-between;align-items:center;padding:0 1.9em;font-size:.82em;font-weight:600;line-height:1.5em;color:rgb(255 255 255/.92);z-index:2}
+.st-ico{display:flex;gap:.4em;align-items:center}.st-ico svg{height:.95em;width:auto}
+/* whatsapp: dark-mode conversation. Surfaces #0b141a / #202c33, outgoing #005c4b: recognisably WhatsApp-style without using its logo */
+.scr-app[data-id=whatsapp]{display:flex;flex-direction:column;place-content:normal;justify-items:normal;padding:0;background:#0b141a}
+.wa-head{display:flex;align-items:center;gap:.6em;padding:3.1em .9em .7em;background:#1f2c34;color:#e9edef}
+.wa-head>svg{width:1.4em;height:1.4em;flex:none}.wa-head .wa-more{width:1.15em;height:1.15em;margin-left:auto;opacity:.8}
+.wa-av{display:grid;place-items:center;width:2.5em;height:2.5em;flex:none;border-radius:50%;background:#1d1238;box-shadow:0 0 0 1px rgb(255 255 255/.14)}.wa-av img{width:78%;height:auto}
+.wa-head b{font-size:1.08em;font-weight:600;text-align:left;line-height:1.15}
+.wa-chat{flex:1;display:flex;flex-direction:column;gap:.5em;padding:1em .8em;text-align:left;background:radial-gradient(circle at 1px 1px,rgb(255 255 255/.035) 1px,transparent 1.5px) 0 0/14px 14px,#0b141a}
+.wa-b{position:relative;display:block;margin:0;max-width:86%;padding:.5em .7em .35em;border-radius:.8em;font-size:1.04em;line-height:1.35;color:#e9edef;box-shadow:0 1px 1px rgb(0 0 0/.35)}
+.wa-b--out{align-self:flex-end;background:#005c4b;border-top-right-radius:.2em}
+.wa-b--in{align-self:flex-start;background:#202c33;border-top-left-radius:.2em}
+.wa-meta{display:flex;justify-content:flex-end;align-items:center;gap:.25em;margin-top:.15em;font-size:.72em;color:rgb(233 237 239/.6)}
+.wa-ticks{width:1.25em;height:auto;color:#53bdeb}
+.wa-slot{position:relative;display:flex}
+.wa-typing{position:absolute;left:0;top:0;display:flex;align-items:center;gap:.3em;padding:.85em .9em}.wa-typing i{width:.5em;height:.5em;border-radius:50%;background:#8696a0}
+.wa-input{display:flex;align-items:center;gap:.5em;padding:.55em .6em 1.5em;background:#0b141a}
+.wa-field{flex:1;display:flex;align-items:center;gap:.5em;padding:.55em .8em;border-radius:99px;background:#1f2c34;color:#8696a0}
+.wa-field svg{width:1.3em;height:1.3em;flex:none}.wa-field em{flex:1;font-style:normal;font-size:1em;text-align:left}
+.wa-send{display:grid;place-items:center;width:2.5em;height:2.5em;flex:none;border-radius:50%;background:#00a884;color:#0b141a}.wa-send svg{width:1.2em;height:1.2em}
+/* email: the envelope intro, then a dark compose sheet */
+.scr-app[data-id=email]{display:block;place-content:normal;justify-items:normal;padding:0;text-align:left;background:#0d0a18}
+.env{position:absolute;left:11%;top:32%;width:78%;height:11.5em;perspective:600px}
+.env i{position:absolute;display:block}
+.env-back{inset:0;border-radius:.9em;background:linear-gradient(160deg,#8d74e8,#4f30a6);box-shadow:0 14px 30px -10px rgb(8 4 22/.8),inset 0 0 0 1px rgb(255 255 255/.28),inset 0 1px 0 rgb(255 255 255/.4)}
+.env-pocket{inset:0;z-index:2;border-radius:.9em;background:linear-gradient(135deg,transparent 49.4%,rgb(255 255 255/.3) 50%,transparent 50.6%),linear-gradient(225deg,transparent 49.4%,rgb(255 255 255/.3) 50%,transparent 50.6%),linear-gradient(160deg,#a08bf0,#6644c4);clip-path:polygon(0 0,50% 52%,100% 0,100% 100%,0 100%)}
+.env-flap{left:0;right:0;top:0;height:56%;transform-origin:top;border-radius:.9em .9em 0 0;background:linear-gradient(180deg,#b9a8fa,#8269dc);clip-path:polygon(0 0,100% 0,50% 100%);transform:rotateX(178deg);z-index:0}
+.env-letter{position:absolute;left:9%;right:9%;top:8%;height:86%;z-index:1;display:grid;align-content:center;justify-items:center;gap:.5em;padding:.6em;border-radius:.7em;text-align:center;transform:translateY(-58%);
+  background:linear-gradient(170deg,rgb(255 255 255/.94),rgb(226 216 252/.92));color:#1b1130;box-shadow:0 10px 24px -8px rgb(8 4 22/.7)}
+.env-letter b{font-family:var(--font-display);font-size:1.05em}.env-letter span{font-size:.92em;line-height:1.3;overflow-wrap:anywhere}
+.em-bar{display:flex;align-items:center;gap:.7em;padding:3.2em .9em .8em;background:#17122b;border-bottom:1px solid rgb(196 181 253/.14)}
+.em-bar>svg{width:1.3em;height:1.3em;flex:none}.em-bar b{font-size:1.1em;font-weight:600}
+.em-bar>span{display:flex;gap:.9em;margin-left:auto}.em-bar>span svg{width:1.3em;height:1.3em}.em-bar .em-send{color:#c4b5fd}
+.em-row{display:flex;align-items:center;gap:.7em;padding:.8em .9em;border-bottom:1px solid rgb(255 255 255/.08);font-size:1em;color:#ece8fa}
+.em-row em{flex:none;width:3.3em;font-style:normal;color:rgb(221 214 254/.6)}
+.em-chip{min-width:0;padding:.3em .7em;border-radius:.9em;background:rgb(139 92 246/.28);border:1px solid rgb(196 181 253/.35);font-size:.7em;line-height:1.3;overflow-wrap:break-word}
+.em-body{margin:0;padding:1em .9em;font-size:1.02em;line-height:1.45;color:#e6e1f7}
+/* instagram: profile, with the three approved portfolio images as a miniature grid */
+.scr-app[data-id=instagram]{display:block;place-content:normal;justify-items:normal;padding:0;text-align:left;background:#0b0a10}
+.ig-top{display:flex;align-items:center;gap:.6em;padding:3.1em .9em .7em}
+.ig-top>svg{width:1.3em;height:1.3em;flex:none}.ig-top b{font-size:1.08em;font-weight:600}.ig-top .ig-more{margin-left:auto;width:1.05em;height:1.05em;transform:rotate(90deg)}
+.ig-prof{display:grid;grid-template-columns:auto 1fr;gap:.5em .9em;align-items:center;padding:.3em .9em .9em}
+.ig-av{display:grid;place-items:center;width:4em;height:4em;border-radius:50%;padding:.18em;background:linear-gradient(35deg,#e9a44f,#c13584,#6f3bb8)}
+.ig-av img{width:100%;height:100%;object-fit:contain;border-radius:50%;background:#1d1238;padding:.45em;box-sizing:border-box}
+.ig-name{display:grid;gap:.15em}.ig-name b{font-size:1.1em;font-weight:600}.ig-name em{font-style:normal;font-size:.9em;color:rgb(255 255 255/.55)}
+.ig-acts{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:.5em;margin-top:.3em}
+.ig-acts span{padding:.5em 0;border-radius:.6em;text-align:center;font-size:.95em;font-weight:600;background:#262a31}
+.ig-acts span:first-child{background:#4a5cf7}
+.ig-tabs{display:grid;place-items:center;padding:.5em 0;border-top:1px solid rgb(255 255 255/.1);border-bottom:1px solid rgb(255 255 255/.28)}.ig-tabs svg{width:1.25em;height:1.25em}
+.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.18em;margin-top:.18em}
+.ig-tile{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+/* arrival flash: a small lavender bloom on the phone's rim where a pulse lands (it rides with the phone, so it can never detach) */
+.ct-arrive{position:absolute;width:calc(var(--ph)*.2);aspect-ratio:1;margin:calc(var(--ph)*-.1) 0 0 calc(var(--ph)*-.1);border-radius:50%;pointer-events:none;opacity:0;transform:translateZ(3px);background:radial-gradient(closest-side,rgb(245 243 255/.95),rgb(167 139 250/.55) 38%,rgb(139 92 246/0))}
+.ct-arrive--call,.ct-arrive--email{left:0}.ct-arrive--whatsapp,.ct-arrive--instagram{left:100%}
+.ct-arrive--call,.ct-arrive--whatsapp{top:40%}.ct-arrive--email,.ct-arrive--instagram{top:64%}
+
+/* platform: static layers only. A wide diffuse lavender pool, a dark contact shadow, three rings (faint, mid, bright inner), and a faint reflection of the phone */
+.ct-plat{position:absolute;left:50%;bottom:calc(-10% - 18px);width:250%;height:17%;transform:translateX(-50%);z-index:-1}
+.ct-plat i,.ct-plat b{position:absolute;left:50%;top:50%;border-radius:50%;transform:translate(-50%,-50%)}
+.ct-plat i:nth-child(1){width:100%;height:150%;background:radial-gradient(closest-side,rgb(139 92 246/.34),rgb(89 45 160/.16) 55%,transparent)}
+.ct-plat i:nth-child(2){width:96%;height:100%;border:1px solid rgb(196 181 253/.22);background:radial-gradient(closest-side,rgb(60 30 120/.35),transparent)}
+.ct-plat i:nth-child(3){width:70%;height:70%;border:1px solid rgb(196 181 253/.45);box-shadow:0 0 22px rgb(139 92 246/.45),inset 0 0 20px rgb(139 92 246/.35)}
+.ct-plat i:nth-child(4){width:44%;height:44%;border:1.5px solid rgb(233 226 255/.8);box-shadow:0 0 14px rgb(196 181 253/.7),inset 0 0 12px rgb(167 139 250/.5);background:radial-gradient(closest-side,rgb(139 92 246/.35),transparent)}
+.ct-plat::after{content:"";position:absolute;left:50%;top:6%;width:17%;height:230%;transform:translateX(-50%);border-radius:0 0 40% 40%;background:linear-gradient(180deg,rgb(167 139 250/.28),transparent 70%);-webkit-mask:radial-gradient(closest-side,#000 50%,transparent);mask:radial-gradient(closest-side,#000 50%,transparent);pointer-events:none}
+.ct-plat b{width:46%;height:56%;top:50%;background:radial-gradient(closest-side,rgb(2 1 8/.62),rgb(2 1 8/.28) 55%,transparent)}
+
+/* ---- stacked layout (tablet portrait and phones): phone first, then a 2 x 2 grid ---------------------------------------------------------------- */
+@media (max-width:999px){
+  .ct-stage{--ph:clamp(330px,60vw,430px);grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;justify-items:center;padding-bottom:12px}
+  .ct-phone{grid-column:1/-1;margin-bottom:38px}
+  .ct-col{display:contents}
+  .ct-slot{width:100%;max-width:none}
+  .ct-links{display:none}
+  .ct-col--l .ct-slot[data-id=call]{order:1}.ct-col--l .ct-slot[data-id=email]{order:3}
+  .ct-col--r .ct-slot[data-id=whatsapp]{order:2}.ct-col--r .ct-slot[data-id=instagram]{order:4}
+  .ct-card{grid-template-columns:auto minmax(0,1fr) auto}
+}
+@media (max-width:699px){
+  .ct-panel{padding:28px 14px 16px}
+  .ct-stage{--ph:clamp(300px,82vw,380px);gap:12px;margin-top:28px}
+  .ct-card{display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:12px;min-height:150px;padding:16px;position:relative;border-radius:22px}
+  .ct-ico{width:48px;height:48px;border-radius:14px}.ct-ico svg{width:24px;height:24px}
+  .ct-txt b{font-size:17px}.ct-txt span{font-size:13px}
+  .ct-go{position:absolute;right:12px;top:12px;width:30px;height:30px}
+  .ct-nums{left:-4px;right:auto;width:max-content;min-width:100%}
+  .ct-slot[data-id=whatsapp] .ct-nums,.ct-slot[data-id=instagram] .ct-nums{right:0;left:auto}
+}
+@media (max-width:360px){.ct-txt span{font-size:12.5px}.ct-card{padding:14px}}
+@media (max-width:999px) and (min-width:700px){.ct-card{padding:18px}}
+@media (prefers-reduced-motion:reduce){.ct-card,.ct-go{transition:none}}
+/* short landscape screens (phones turned sideways): the phone must fit the viewport height */
+@media (max-height:500px) and (orientation:landscape){.ct-stage{--ph:clamp(240px,72vh,330px)}}

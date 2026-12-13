@@ -12,6 +12,7 @@ import './styles/services.css';
 import './styles/process.css';
 import './styles/clients.css';
 import './styles/reviews.css';
+import './styles/contact.css';
 import './styles/buttons.css';
 import App from './App.jsx';
 import { startPreloader } from './lib/preloader.js';

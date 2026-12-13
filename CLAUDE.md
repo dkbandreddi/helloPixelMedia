@@ -27,7 +27,7 @@ Hero animation site, now React + Vite (JavaScript). Read `README.md` first: it m
 
 ## Homepage (Midnight Studio direction)
 
-- Sections in order: Hero, About, Services, Process, Clients, Reviews, Blogs, closing CTA, footer. Each is its own component in `src/components/`, fed by data in `src/data/`.
+- Sections in order: Hero, About, Services, Process, Clients, Reviews, Blogs, Contact Hub (`ContactHub.jsx`: CSS 3D phone, four contact cards, GSAP choreography in `src/lib/contactFx.js`, data in `src/data/contact.js`), footer. Each is its own component in `src/components/`, fed by data in `src/data/`.
 - `AeroBackground` (mounted in `AppLayout`) is the global WebGPU background; with no WebGPU or on error it falls back to a CSS gradient. The hero Three.js canvas is transparent so the shards show through; the hero glow and vignette live in `src/styles/hero.css`.
 - Reviews and blog posts are clearly labelled placeholders. Never publish invented reviews, ratings or articles.
 - Client logos in `public/clients/` are temporary PDF extractions (see `public/clients/SOURCES.md`).

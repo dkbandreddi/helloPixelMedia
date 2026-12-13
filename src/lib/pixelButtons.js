@@ -2,7 +2,7 @@
 // flash; appear/exit speeds; click pulse; soft glow), shared by every button through ONE delegated listener set and ONE rAF loop.
 // A button gets a canvas only while it is hovered, keyboard-focused or just tapped; the canvas comes from a tiny pool and goes back when the exit
 // finishes, so idle buttons cost nothing (no canvas, no loop, no listeners of their own).
-const SEL = '.btn,.reviews-all,.svc-controls>button,.nav-toggle,.svc-pop-close,.svc-link,.about-cta,.links a,.rv-more,.svc-pop-card .svc-card-go';
+const SEL = '.btn,.reviews-all,.svc-controls>button,.nav-toggle,.svc-pop-close,.svc-link,.about-cta,.links a,.rv-more,.svc-pop-card .svc-card-go,.ct-card,.ct-num';
 const DARK = ['#C4B5FD', '#DDD6FE', '#F5F3FF'];  // lavender, pale lavender, white-lavender spark (on the midnight glass)
 const LIGHT = ['#8B5CF6', '#A78BFA', '#C4B5FD']; // violet family for the pale primary button, where light pixels would vanish
 const APPEAR = 0.26, EXIT = 0.22;                // seconds, as in PixelCard
