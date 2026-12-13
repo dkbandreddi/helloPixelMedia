@@ -983,11 +983,14 @@ export default function AeroShards({
   dpr = 2,
   className = '',
   style,
-  onError
+  onError,
+  onReady
 }) {
   const containerRef = useRef(null);
   const onErrorRef = useRef(onError);
   onErrorRef.current = onError;
+  const onReadyRef = useRef(onReady);
+  onReadyRef.current = onReady;
 
   const settings = {
     shard: parseColor(shardColor, [0.54, 0.42, 0.74]) ?? [0.54, 0.42, 0.74],
@@ -2031,7 +2034,7 @@ export default function AeroShards({
         state.last = now;
         const reduced = prefersReduced();
         state.clock += dt;
-        if (state.introAt < 0) state.introAt = state.clock;
+        if (state.introAt < 0) { state.introAt = state.clock; requestAnimationFrame(() => onReadyRef.current?.()); } // first frame is submitted below; ready once it has presented
         if (state.shards.length !== s.count) {
           state.shards = createShards(s.count, 1337);
           state.order = [];

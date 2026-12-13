@@ -1,15 +1,9 @@
 import { memo, useEffect, useRef, useSyncExternalStore } from 'react';
-import { getFailed, getPaused, setFailed, setPaused, subscribe } from '../lib/motionPref.js';
+import { getFailed, getPaused, setFailed, subscribe } from '../lib/motionPref.js';
+import { LOGO_SRC } from '../lib/logoSrc.js';
 
-const SRC = '/brand/hpm-animated-logo.webm';
 const POSTER = '/brand/hpm-animated-logo-poster.png';
-
-// Transparent WebM (VP9 + alpha) works in Chromium and Firefox. Safari and every iOS browser (all WebKit) decode the video but
-// drop the alpha channel, which would paint a black box, so they get the static logo. Not detectable by feature test without a canvas.
-const ua = navigator.userAgent;
-const WEBKIT = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ||
-  (/Safari/.test(ua) && !/Chrome|Chromium|CriOS|Edg|Android|FxiOS/.test(ua));
-const CAN = !WEBKIT && Boolean(document.createElement('video').canPlayType('video/webm; codecs="vp9"'));
+const SRC = LOGO_SRC, CAN = Boolean(SRC);
 
 const reducedMq = matchMedia('(prefers-reduced-motion: reduce)');
 const subReduced = fn => { reducedMq.addEventListener('change', fn); return () => reducedMq.removeEventListener('change', fn); };
@@ -42,17 +36,5 @@ export const LogoMedia = memo(function LogoMedia() {
   return (
     <video ref={ref} className="logo-vid" poster={POSTER} width="480" height="254" muted loop playsInline autoPlay preload="none"
       aria-hidden="true" tabIndex={-1} disablePictureInPicture disableRemotePlayback draggable={false} onError={setFailed} />
-  );
-});
-
-// Pause mechanism for the looping animation (WCAG 2.2.2). Revealed on hover/focus of the logo so it does not add visual weight.
-export const LogoMotionToggle = memo(function LogoMotionToggle() {
-  const reduced = useReduced(), paused = usePaused(), failed = useFailed();
-  if (!CAN || reduced || failed) return null; // nothing animated to pause
-  return (
-    <button type="button" className="logo-motion" aria-pressed={paused} onClick={() => setPaused(!paused)}
-      aria-label={paused ? 'Play logo animation' : 'Pause logo animation'}>
-      <svg viewBox="0 0 24 24" aria-hidden="true">{paused ? <path d="m8 5 11 7-11 7z" /> : <path d="M9 5v14M15 5v14" />}</svg>
-    </button>
   );
 });

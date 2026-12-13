@@ -1,13 +1,15 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { site } from '../data/site.js';
-import { LogoMedia, LogoMotionToggle } from './HeaderLogo.jsx';
+import { LogoMedia } from './HeaderLogo.jsx';
+import { scrollToSection } from '../lib/navScroll.js';
 
 export default function Nav({ navRef }) {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(site.nav[0].href);
-  const [pill, setPill] = useState(null);
-  const list = useRef(null);
+  const syncT = useRef(0);
+  const lock = useRef(false);            // true while a header click is scrolling: scroll-based detection must not light intermediate links
+  useEffect(() => () => clearTimeout(syncT.current), []);
   useEffect(() => {
     const on = () => setScrolled(scrollY > 40);
     on(); addEventListener('scroll', on, { passive: true });
@@ -20,47 +22,75 @@ export default function Nav({ navRef }) {
     return () => removeEventListener('keydown', esc);
   }, [open]);
 
+  // Header clearance: the capsule's real bottom edge (top inset + height, closed state) published as --header-clear, so anchors,
+  // sticky blocks and the veil all follow the actual header at every width and safe-area inset.
+  useLayoutEffect(() => {
+    const el = navRef?.current; if (!el) return undefined;
+    const set = () => {
+      if (el.classList.contains('is-open')) return; // the open mobile menu is an overlay: it must not move the page's clearance
+      const b = Math.round(el.getBoundingClientRect().bottom);
+      document.documentElement.style.setProperty('--header-bottom', `${b}px`);
+      document.documentElement.style.setProperty('--header-clear', `${b + 12}px`);
+    };
+    set();
+    const ro = new ResizeObserver(set); ro.observe(el);
+    addEventListener('resize', set);
+    return () => { ro.disconnect(); removeEventListener('resize', set); };
+  }, [navRef]);
+
   // active link = the section crossing a band just above the viewport middle (no scroll listener, no layout reads)
   useEffect(() => {
     const els = site.nav.map(l => document.querySelector(l.href)).filter(Boolean);
     const io = new IntersectionObserver(entries => {
+      if (lock.current) return;
       entries.forEach(e => { if (e.isIntersecting) setActive(`#${e.target.id}`); });
     }, { rootMargin: '-42% 0px -52% 0px' });
     els.forEach(el => io.observe(el));
     return () => io.disconnect();
   }, []);
 
-  // glass capsule position: measured only when the active link or the layout changes
-  useLayoutEffect(() => {
-    const place = () => {
-      const a = list.current?.querySelector('a[aria-current=true]');
-      setPill(a && a.offsetParent ? { x: a.offsetLeft, w: a.offsetWidth } : null);
-    };
-    place();
-    const ro = new ResizeObserver(place);
-    if (list.current) ro.observe(list.current);
-    document.fonts?.ready.then(place);
-    return () => ro.disconnect();
-  }, [active]);
+  const detect = () => {
+    const y = innerHeight * 0.45;
+    const hit = site.nav.map(l => document.querySelector(l.href)).find(el => { if (!el) return false; const r = el.getBoundingClientRect(); return r.top <= y && r.bottom > y; });
+    if (hit) setActive(`#${hit.id}`);
+  };
+
+  // header link click: highlight the destination now, scroll once, then hand detection back
+  const go = (e, href) => {
+    const el = document.querySelector(href);
+    setOpen(false); setActive(href);
+    if (!el) return;
+    e.preventDefault();
+    clearTimeout(syncT.current);
+    lock.current = true;
+    window.dispatchEvent(new CustomEvent('hpm:nav-start', { detail: href }));
+    scrollToSection(el, (arrived) => {
+      lock.current = false;
+      // interrupted: the highlight follows where the visitor actually is, not the abandoned destination (deferred, so a click that
+      // interrupts to start the next header scroll never flashes the section under the cursor)
+      if (!arrived) syncT.current = setTimeout(() => { if (!lock.current) detect(); }, 250);
+      else { history.replaceState(null, '', href); window.dispatchEvent(new CustomEvent('hpm:nav-arrive', { detail: href })); }
+    });
+  };
 
   return (
+    <>
+    <div className={`header-veil${scrolled ? ' is-on' : ''}`} aria-hidden="true" />
     <nav className={`nav lg lg--nav${scrolled ? ' is-scrolled' : ''}${open ? ' is-open' : ''}`} id="nav" aria-label="Main" ref={navRef}>
       <div className="logo-wrap">
-        <a className="logo" href="#hero" aria-label="Hello Pixel Media, home" onClick={() => { setOpen(false); setActive('#hero'); }}><LogoMedia /></a>
-        <LogoMotionToggle />
+        <a className="logo" href="#hero" aria-label="Hello Pixel Media, home" onClick={(e) => go(e, '#hero')}><LogoMedia /></a>
       </div>
-      <ul className="links" id="nav-links" ref={list} style={pill ? { '--ix': `${pill.x}px`, '--iw': `${pill.w}px` } : undefined}>
-        <li className={`nav-pill${pill ? ' is-on' : ''}`} aria-hidden="true" />
+      <ul className="links" id="nav-links">
         {site.nav.map(l => (
           <li key={l.href}>
-            <a href={l.href} aria-current={active === l.href ? 'true' : undefined} onClick={() => { setOpen(false); setActive(l.href); }}>{l.label}</a>
+            <a href={l.href} aria-current={active === l.href ? 'true' : undefined} onClick={(e) => go(e, l.href)}>{l.label}</a>
           </li>
         ))}
       </ul>
-      <a className="btn pri nav-cta" href="#contact">Let&rsquo;s Build Something</a>
       <button className="nav-toggle" type="button" aria-expanded={open} aria-controls="nav-links" onClick={() => setOpen(o => !o)}>
         <span className="sr-only">{open ? 'Close menu' : 'Open menu'}</span><i aria-hidden="true"></i>
       </button>
     </nav>
+    </>
   );
 }

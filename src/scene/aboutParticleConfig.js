@@ -3,6 +3,11 @@
 // Side-by-side (sticky) layout only when there is room for it; otherwise the section is a normal stacked flow.
 export const STICKY_QUERY = '(min-width: 900px) and (min-height: 640px)';
 
+// Autonomous mode (mouse-and-keyboard desktops/laptops): the sculpture forms, holds, releases and drifts on its own clock, in seconds.
+export const cycle = { form: 3, hold: 6, release: 2, drift: 1 };
+// Capability, not width: a landscape iPad is wide but touch-first, so it keeps the scroll-driven version.
+export const AUTO_QUERY = '(hover: hover) and (pointer: fine)';
+
 // Normalized scroll phases (0..1 over the About section). The GSAP timeline reads these.
 export const phases = {
   entrance: [0, 0.12], // the panel itself (clip, scale, lift, border and surface)

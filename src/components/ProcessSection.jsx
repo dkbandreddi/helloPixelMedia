@@ -1,14 +1,12 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useSyncExternalStore } from 'react';
 import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useReveal } from '../lib/reveal.js';
 import MaskedHeading from './reactbits/MaskedHeading.jsx';
 import ProcessDna from './ProcessDna.jsx';
 import useGlassSpot from './useGlassSpot.js';
-import { getPaused, setPaused, subscribe } from '../lib/motionPref.js';
 import { processSteps } from '../data/process.js';
 import { processConfig as cfg } from '../scene/processConfig.js';
 
-gsap.registerPlugin(ScrollTrigger);
 
 
 const headline = 'The DNA of\nMeaningful Growth.';
@@ -21,48 +19,35 @@ export default function ProcessSection() {
   const root = useRef(null), panel = useRef(null), spot = useRef(null), stage = useRef(null), list = useRef(null);
   const heading = useRef(null), sceneRef = useRef(null);
   const reduced = useReduced();
-  const paused = useSyncExternalStore(subscribe, getPaused);
   const state = useMemo(() => ({ lit: new Float32Array(6) }), []); // written by the entrance timeline, read by the DNA renderer
   useGlassSpot(panel, spot);
 
-  // Entrance: panel, label, masked headline, DNA, then the stages in order. Once only; never pins or touches scrolling.
-  useLayoutEffect(() => {
-    if (reduced) { state.lit.fill(1); return undefined; }
-    const q = gsap.utils.selector(root.current);
-    const ctx = gsap.context(() => {
-      const e = cfg.entrance, stages = q('.stage');
-      const hide = () => {
-        state.lit.fill(0);
-        gsap.set(q('.proc-panel'), { opacity: 0, y: 22 });
-        gsap.set(q('.eyebrow, .proc-lede'), { opacity: 0, y: 14 });
-        gsap.set(q('.proc-dna'), { opacity: 0 });
-        stages.forEach((s, i) => gsap.set(s, { opacity: 0, x: (processSteps[i].side === 'l' ? -1 : 1) * e.distance }));
-        gsap.set(q('.stage-line, .stage-node'), { scale: 0 });
-        q('.proc-panel')[0].classList.add('is-pre');
-      };
-      const run = () => {
-        const d = cfg.entrance;
-        const lit = () => sceneRef.current?.invalidate();
-        const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
-        tl.to(q('.proc-panel'), { opacity: 1, y: 0, duration: d.duration, clearProps: 'transform,opacity' }, 0)
-          .call(() => q('.proc-panel')[0].classList.remove('is-pre'), null, 0.15)
-          .to(q('.eyebrow'), { opacity: 1, y: 0, duration: d.duration * 0.8 }, 0.15)
-          .call(() => heading.current?.play(), null, 0.25)
-          .to(q('.proc-lede'), { opacity: 1, y: 0, duration: d.duration * 0.8 }, 0.5)
-          .to(q('.proc-dna'), { opacity: 1, duration: d.duration * 1.4, ease: 'power2.out' }, 0.45);
-        stages.forEach((s, i) => {
-          const at = 0.8 + i * d.stagger;
-          tl.to(s, { opacity: 1, x: 0, duration: d.duration, clearProps: 'transform,opacity' }, at)
-            .to(q('.stage-line')[i], { scale: 1, duration: d.duration * 0.7 }, at + 0.15)
-            .to(q('.stage-node')[i], { scale: 1, duration: d.duration * 0.5, ease: 'back.out(2)' }, at + 0.3)
-            .to(state.lit, { [i]: 1, duration: d.duration * 0.8, ease: 'power2.out', onUpdate: lit }, at + 0.3);
-        });
-      };
-      hide();
-      ScrollTrigger.create({ trigger: root.current, start: `top ${cfg.entrance.start}%`, once: true, onEnter: run });
-    }, root);
-    return () => ctx.revert();
-  }, [reduced, state]);
+  // Entrance (shared reveal): panel, label, masked headline, lede, the DNA fades in, then each stage with its line and node lighting the DNA in order
+  useLayoutEffect(() => { if (reduced) state.lit.fill(1); }, [reduced, state]);
+  useReveal(root, {
+    reduced,
+    steps: [
+      { sel: '.proc-panel', v: 'depth', at: 0, dur: 0.9 }, { sel: '.eyebrow', at: 0.15 }, { call: () => heading.current?.play(), at: 0.25 },
+      { sel: '.proc-lede', at: 0.5 }, { sel: '.proc-dna', v: 'fade', at: 0.45, dur: 1.3 },
+    ],
+    hide: (q) => {
+      const e = cfg.entrance;
+      q('.stage').forEach((s, i) => gsap.set(s, { opacity: 0, x: (processSteps[i].side === 'l' ? -1 : 1) * e.distance }));
+      gsap.set(q('.stage-line, .stage-node'), { scale: 0 });
+      q('.proc-panel')[0].classList.add('is-pre');
+    },
+    play: (tl, q) => {
+      const d = cfg.entrance, lit = () => sceneRef.current?.invalidate();
+      tl.call(() => q('.proc-panel')[0].classList.remove('is-pre'), null, 0.15);
+      q('.stage').forEach((s, i) => {
+        const at = 0.8 + i * d.stagger;
+        tl.to(s, { opacity: 1, x: 0, duration: d.duration, clearProps: 'transform,opacity' }, at)
+          .to(q('.stage-line')[i], { scale: 1, duration: d.duration * 0.7 }, at + 0.15)
+          .to(q('.stage-node')[i], { scale: 1, duration: d.duration * 0.5, ease: 'back.out(2)' }, at + 0.3)
+          .to(state.lit, { [i]: 1, duration: d.duration * 0.8, ease: 'power2.out', onUpdate: lit }, at + 0.3);
+      });
+    },
+  }, [state]);
 
   // Highlight a stage (pointer, keyboard focus or touch tap): CSS attributes + the matching DNA level. No React state, no layout reads.
   const activate = useCallback((i) => {
@@ -113,12 +98,6 @@ export default function ProcessSection() {
       <div className="wrap">
         <div className="proc-panel lg lg--proc" ref={panel}>
           <span className="lg-spot" ref={spot} aria-hidden="true" />
-          {!reduced && (
-            <button type="button" className="proc-motion lg-control" aria-pressed={paused} onClick={() => setPaused(!paused)}
-              aria-label={paused ? 'Resume DNA rotation' : 'Pause DNA rotation'}>
-              <svg viewBox="0 0 24 24" aria-hidden="true">{paused ? <path d="m8 5 11 7-11 7z" /> : <path d="M9 5v14M15 5v14" />}</svg>
-            </button>
-          )}
           <header className="proc-head">
             <p className="eyebrow">Our process</p>
             <MaskedHeading ref={heading} tag="h2" id="process-title" text={headline} accent="Meaningful Growth." trigger="manual" />
@@ -127,7 +106,7 @@ export default function ProcessSection() {
             </p>
           </header>
           <div className="proc-stage" ref={stage}>
-            <ProcessDna stage={stage} state={state} sceneRef={sceneRef} reduced={reduced} paused={paused} />
+            <ProcessDna stage={stage} state={state} sceneRef={sceneRef} reduced={reduced} />
             <ol className="proc-list" ref={list}>
               {processSteps.map((s, i) => (
                 <li key={s.title} className="stage" data-side={s.side} data-level={i} style={{ gridRow: i + 1 }} tabIndex={0}

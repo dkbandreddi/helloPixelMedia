@@ -4,7 +4,7 @@ export const Arrow = () => <svg viewBox="0 0 24 24" aria-hidden="true"><path d="
 
 // One card layout, shared by the Card Swap cards and the expanded preview so both look identical.
 // `mediaExtra` and `cta` (static span in the stack, real link in the preview) are the only differences.
-export default function ServiceCardFace({ service, index, total, frame, mediaExtra, cta, eager }) {
+export default function ServiceCardFace({ service, index, total, frame, mediaExtra, cta, eager, ctaLabel = 'Discuss this service' }) {
   return (
     <>
       <div className="svc-media">
@@ -17,7 +17,7 @@ export default function ServiceCardFace({ service, index, total, frame, mediaExt
         <div className="svc-card-top"><span>{service.category}</span><span>{pad(index)} / {total}</span></div>
         <h3>{service.title}</h3>
         <p>{service.blurb}</p>
-        {cta ?? <span className="svc-card-go">Discuss this service <Arrow /></span>}
+        {cta ?? <span className="svc-card-go">{ctaLabel} <Arrow /></span>}
       </div>
     </>
   );

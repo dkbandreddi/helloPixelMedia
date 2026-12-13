@@ -1,5 +1,4 @@
 import { useEffect, useRef, useState } from 'react';
-import { getPaused } from '../lib/motionPref.js';
 
 // Static double helix for when WebGL is unavailable. Same row geometry as the 3D scene: levels sit at (i + .5) / 6 of the height.
 const fallback = (() => {
@@ -32,7 +31,7 @@ function DnaFallback() {
 }
 
 // Mounts the DNA scene lazily (near the viewport) and owns its cleanup. The canvas is decorative.
-export default function ProcessDna({ stage, state, sceneRef, reduced, paused }) {
+export default function ProcessDna({ stage, state, sceneRef, reduced }) {
   const host = useRef(null);
   const [failed, setFailed] = useState(false);
 
@@ -42,7 +41,7 @@ export default function ProcessDna({ stage, state, sceneRef, reduced, paused }) 
     const start = async () => {
       const { createProcessDnaScene } = await import('../scene/createProcessDnaScene.js');
       if (cancelled) return;
-      scene = createProcessDnaScene({ container: el, stage: stage.current, state, staticMode: reduced, paused: getPaused(), onFail: () => setFailed(true) });
+      scene = createProcessDnaScene({ container: el, stage: stage.current, state, staticMode: reduced, onFail: () => setFailed(true) });
       sceneRef.current = scene;
     };
     const io = new IntersectionObserver(([en]) => { if (en.isIntersecting) { io.disconnect(); start(); } }, { rootMargin: '700px' });
@@ -53,7 +52,6 @@ export default function ProcessDna({ stage, state, sceneRef, reduced, paused }) 
     };
   }, [stage, state, sceneRef, reduced]);
 
-  useEffect(() => { sceneRef.current?.setPaused(paused); }, [paused, sceneRef]);
 
   return <div className="proc-dna" ref={host} aria-hidden="true">{failed && <DnaFallback />}</div>;
 }

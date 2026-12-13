@@ -4,8 +4,6 @@
 .clients .wrap{width:min(1320px,100% - 2*var(--pad-x))}
 .clients h2{font-size:clamp(28px,3.5vw,54px);text-wrap:balance}
 .clients-panel{--cl-pad:64px;--cl-head:48px;--cl-row-gap:20px;position:relative;overflow:clip;padding:var(--cl-pad)}
-.clients-motion{position:absolute;z-index:5;top:clamp(14px,2vw,24px);right:clamp(14px,2vw,24px);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--ink);cursor:pointer}
-.clients-motion svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .clients-head{position:relative;z-index:2;max-width:760px;margin:0 auto;text-align:center}
 .clients-head .eyebrow{margin-bottom:20px}
 .clients-lede{margin:24px auto 0;max-width:56ch;font-size:clamp(16px,1.3vw,18.5px);line-height:1.6;color:color-mix(in srgb,var(--lavender) 88%,var(--offwhite))}

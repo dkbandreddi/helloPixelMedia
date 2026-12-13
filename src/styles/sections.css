@@ -1,7 +1,9 @@
 html{scroll-behavior:smooth}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .page{position:relative;z-index:1}
-.sec{padding:var(--section-y) 0;scroll-margin-top:96px}
+:root{--header-gap:0px} /* extra space under the header when a section's glass panel is reached by an anchor; matches the approved About Us panel */
+@media (min-width:900px){:root{--header-gap:27px}}
+.sec{padding:var(--section-y) 0;scroll-margin-top:calc(var(--header-clear,96px) - var(--section-y) + var(--header-gap))}
 .hero{scroll-margin-top:0}
 .wrap{width:min(1240px,100% - 2*var(--pad-x));margin-inline:auto}
 .sec-head{max-width:920px;margin-bottom:clamp(36px,5vw,72px)}
@@ -13,17 +15,6 @@ html{scroll-behavior:smooth}
 
 
 /* Reviews */
-
-/* Blogs */
-.blog-grid{display:grid;grid-template-columns:1.3fr 1fr;gap:clamp(24px,4vw,64px)}
-.post{display:flex;flex-direction:column;gap:12px;padding:24px 0;border-top:1px solid var(--line)}
-.post-lead{border-top:0;padding-top:0}
-.post-cover{aspect-ratio:16/10;border-radius:18px;background:linear-gradient(135deg,var(--purple-royal),var(--purple-dark));display:grid;place-items:center;color:var(--lavender);font-size:13px;letter-spacing:.14em;text-transform:uppercase}
-.post-meta{margin:0;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--lavender)}
-.post h3{font-family:var(--font-display);font-size:clamp(20px,2vw,28px);font-weight:var(--h-weight);letter-spacing:var(--h-ls);line-height:1.15}
-.post-lead h3{font-size:clamp(26px,3vw,44px)}
-.post p{margin:0;color:var(--muted)}
-.post-list .post:first-child{border-top:0;padding-top:0}
 
 /* Closing CTA and footer */
 .closing{text-align:center}
@@ -38,5 +29,5 @@ html{scroll-behavior:smooth}
 .footer a:hover{color:var(--ink)}
 
 @media (max-width:899px){
-  .blog-grid,.footer-grid{grid-template-columns:minmax(0,1fr)}
+  .footer-grid{grid-template-columns:minmax(0,1fr)}
 }

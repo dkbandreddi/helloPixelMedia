@@ -1,4 +1,5 @@
-import { useRef } from 'react';
+import { useEffect, useRef } from 'react';
+import { markReady } from './lib/preloader.js';
 import AppLayout from './layout/AppLayout.jsx';
 import AeroBackground from './components/AeroBackground.jsx';
 import Nav from './components/Nav.jsx';
@@ -20,8 +21,21 @@ export default function App() {
     heroRef: useRef(null), hostRef: useRef(null), copyRef: useRef(null),
     navRef: useRef(null),
   };
+  const isAbout = window.location.pathname.replace(/\/$/, '') === '/about';
+  // the header and the hero copy are rendered in this commit; the /about stand-in has no Earth to wait for
+  // direct link to a #section: the page is client-rendered and the pinned About block changes the document height as it settles, so the
+  // browser's own jump can land short. Jump again as the layout settles, but only until the visitor scrolls themselves.
+  useEffect(() => {
+    const h = window.location.hash; if (!h || h === '#hero') return undefined;
+    let touched = false; const stop = () => { touched = true; };
+    ['wheel', 'touchstart', 'keydown'].forEach((e) => addEventListener(e, stop, { once: true, passive: true }));
+    const go = () => { if (!touched) document.querySelector(h)?.scrollIntoView({ behavior: 'instant' }); };
+    const ids = [300, 900, 1800].map((t) => setTimeout(go, t));
+    return () => { ids.forEach(clearTimeout); ['wheel', 'touchstart', 'keydown'].forEach((e) => removeEventListener(e, stop)); };
+  }, []);
+  useEffect(() => { markReady('react'); if (isAbout) markReady('earth'); }, [isAbout]);
   // smallest possible stand-in for the /about route until a real router is approved
-  if (window.location.pathname.replace(/\/$/, '') === '/about') {
+  if (isAbout) {
     return <AppLayout background={<AeroBackground />}><AboutPlaceholder /></AppLayout>;
   }
   return (

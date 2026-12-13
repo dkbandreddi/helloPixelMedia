@@ -14,6 +14,6 @@ export const processConfig = {
   camera: { parallax: 3, fov: 12, zoom: 1, tilt: 0, x: 0, y: 0 },
   layout: { rowHeight: 112, textGap: 16, connLen: 56, connOpacity: 0.55, node: 8 },
   hover: { lift: 12, scale: 1.04, glass: 0.5, border: 0.4, illum: 1, segWidth: 1 },
-  entrance: { duration: 0.9, stagger: 0.16, distance: 28, start: 72 },
+  entrance: { duration: 0.9, stagger: 0.16, distance: 28 },
   perf: { dprCap: 1.75, dprCapMobile: 1.25, adaptive: true },
 };

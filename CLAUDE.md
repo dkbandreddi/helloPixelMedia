@@ -54,3 +54,19 @@ Use these resources deliberately, not just because they exist. After each stage,
 - Gate 58 (word counts) and the 20-word hero paragraph: the hero and About copy is client-supplied (`copy: verbatim`).
 - Gate 19 buzzword "Empower": from the client's mission statement.
 - `#8B5CF6`: the client brief's proposed token. Client logos are the original JPEG/PNG artwork (white backgrounds included) on neutral pearl tiles.
+
+## Graphify workflow (project overrides)
+
+Global `~/.claude/CLAUDE.md` defines the graphify commands. The rules below take precedence for this project: use the graph only when it saves effort, and do not rebuild it after every edit.
+
+1. Graphify: architectural discovery, dependency tracing, cross-component debugging, impact analysis.
+2. Claude-Mem: history and earlier decisions (why something was built that way).
+3. ripgrep and targeted reads: verify what the graph or memory suggests.
+4. Skip graph queries for simple, isolated edits (one file, one rule, one string).
+5. Never load all of `graph.json` or the whole report; use scoped commands (`def`, `callers`, `query --budget`). Do not rerun the same query.
+6. Graph updates: git hooks rebuild it automatically (code only, no LLM, in the background) after `git commit`, a branch switch (`post-checkout`), a merge, and a finished rebase (`post-rewrite`; amends are covered by `post-commit`). They skip during a rebase or merge in progress and when `GRAPHIFY_SKIP_HOOK=1`. Uncommitted work is never picked up automatically, so run `graphify update .` by hand only before a graph query that depends on significant uncommitted architectural changes (new, moved or renamed modules, changed imports). Not after routine edits.
+7. Save tokens, never quality: read the source lines you will change.
+8. The source code is the final source of truth; if graph and code disagree, the code wins.
+9. The graph covers code only (`.graphifyignore` excludes Markdown, docs, `public/`, images, video). CSS and GLSL shaders are not represented adequately either: use ripgrep and targeted reads for them, plus Markdown and documentation.
+
+`graphify-out/` is git-ignored (local, regenerable). `.graphifyignore` is tracked.

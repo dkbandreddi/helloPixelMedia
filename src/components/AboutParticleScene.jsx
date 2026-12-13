@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 
 // Mounts the particle scene lazily (when the section is near the viewport) and owns its cleanup.
 // `state` is the object the scroll timeline writes into; `reduced` renders one still frame instead of animating.
-export default function AboutParticleScene({ state, pointer, reduced }) {
+export default function AboutParticleScene({ state, pointer, reduced, auto }) {
   const host = useRef(null);
   const [failed, setFailed] = useState(false);
 
@@ -12,14 +12,14 @@ export default function AboutParticleScene({ state, pointer, reduced }) {
     const start = async () => {
       const { createAboutParticleScene } = await import('../scene/createAboutParticleScene.js');
       if (cancelled) return;
-      scene = createAboutParticleScene({ container: el, state, pointer, staticMode: reduced, onFail: () => setFailed(true) });
+      scene = createAboutParticleScene({ container: el, state, pointer, staticMode: reduced, auto, onFail: () => setFailed(true) });
     };
     const io = new IntersectionObserver(([en]) => {
       if (en.isIntersecting) { io.disconnect(); start(); }
     }, { rootMargin: '800px' });
     io.observe(el);
     return () => { cancelled = true; io.disconnect(); scene && scene.dispose(); };
-  }, [state, pointer, reduced]);
+  }, [state, pointer, reduced, auto]);
 
   return (
     <div className="about-sculpture" ref={host}>

@@ -1,6 +1,7 @@
 import * as THREE from 'three';
 import gsap from 'gsap';
 import PATHS from './icon-paths.json';
+import { markReady, whenRevealed } from '../lib/preloader.js';
 import { LOGO_PLANES, cloneConfig } from './heroEarthConfig.js';
 import { earthVertex, earthFragment, atmoVertex, atmoFragment } from './earthShaders.js';
 
@@ -27,7 +28,7 @@ let renderer = null;
 try {
   renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
   if (!renderer.getContext()) throw new Error('no gl');
-} catch (e) { renderer = null; document.body.classList.add('nogl'); }
+} catch (e) { renderer = null; document.body.classList.add('nogl'); markReady('earth'); }
 
 if (renderer) {
 renderer.setClearColor(0x000000, 0);
@@ -164,7 +165,7 @@ Promise.all([load(`earth-day-${big}.jpg`, true), load(`earth-lights-${big}.jpg`,
     if (disposed) return;
     ready = true; invalidate(); playEntrance();
   })
-  .catch(() => { if (!disposed) document.body.classList.add('nogl'); });
+  .catch(() => { if (!disposed) document.body.classList.add('nogl'); markReady('earth'); });
 
 /* ---------- applying config ---------- */
 function applyAll() {
@@ -249,6 +250,7 @@ function playEntrance() {
     .to(I, { atmo: 1, duration: N.atmosphere, ease: 'power1.out' }, 0.15)
     .to(I, { lines: 1, duration: N.orbitLines, ease: 'power1.out' }, 0.45);
   I.logo.forEach((_, i) => tl.to(I.logo, { [i]: 1, duration: 0.5, ease: 'power2.out' }, 0.3 + i * N.logoStagger));
+  tl.pause(); whenRevealed(() => tl && tl.play()); // the entrance starts when the preloader leaves, so the visitor sees it
 }
 
 /* ---------- loop ---------- */
@@ -315,7 +317,7 @@ function frame(now) {
   const raw = (now - last) / 1000 || 0; last = now;
   step(Math.min(0.05, raw));
   renderer.render(scene, camera);
-  if (firstFrame && ready) { firstFrame = false; canvas.classList.add('on'); }
+  if (firstFrame && ready) { firstFrame = false; canvas.classList.add('on'); markReady('earth'); }
   if (CFG.performance.adaptive && !REDUCED && ready) adapt(raw * 1000);
   if (REDUCED && ++still > 4) setRunning(false);
 }

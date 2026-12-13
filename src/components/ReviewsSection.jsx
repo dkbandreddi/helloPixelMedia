@@ -1,17 +1,14 @@
 import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
-import gsap from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
+import { useReveal } from '../lib/reveal.js';
 import LogoLoop from './reactbits/LogoLoop.jsx';
 import MaskedHeading from './reactbits/MaskedHeading.jsx';
 import ReviewsGallery, { prefetchEffects } from './ReviewsGallery.jsx';
 import { Stars, Who, Arrow } from './ReviewParts.jsx';
 import useGlassSpot from './useGlassSpot.js';
-import { getPaused, setPaused, subscribe } from '../lib/motionPref.js';
 import { haze } from '../lib/haze.js';
 import { googleProfile, reviews as verified } from '../data/reviews.js';
 import { reviewsConfig } from '../scene/reviewsConfig.js';
 
-gsap.registerPlugin(ScrollTrigger);
 
 const list = verified;
 const headline = 'Real Experiences.\nMeaningful Relationships.';
@@ -37,7 +34,6 @@ export default function ReviewsSection() {
   const root = useRef(null), panel = useRef(null), spot = useRef(null), heading = useRef(null), gallery = useRef(null);
   const reduced = useMedia('(prefers-reduced-motion: reduce)');
   const small = useMedia('(max-width: 700px)');
-  const paused = useSyncExternalStore(subscribe, getPaused);
   const cfg = reviewsConfig;
   const [hold, setHold] = useState(false), [galleryOpen, setGalleryOpen] = useState(false);
   const timer = useRef(0);
@@ -53,27 +49,14 @@ export default function ReviewsSection() {
   const onOpen = useCallback((i, el) => gallery.current?.open(i, el), []);
   const renderItem = useCallback((item, key) => <Card key={key} review={item.review} index={item.index} onOpen={onOpen} onHold={onHold} />, [onOpen, onHold]);
 
-  // Entrance: panel, label, masked headline, lede, then the loop. Once only; never pins or touches scrolling.
-  useLayoutEffect(() => {
-    if (reduced) return undefined;
-    const q = gsap.utils.selector(root.current);
-    const ctx = gsap.context(() => {
-      const hide = () => { gsap.set(q('.reviews-panel'), { opacity: 0, y: 22 }); gsap.set(q('.eyebrow, .reviews-lede, .reviews-cta'), { opacity: 0, y: 14 }); gsap.set(q('.reviews-stage'), { opacity: 0, y: 18 }); };
-      const run = () => {
-        const d = cfg.entrance;
-        gsap.timeline({ defaults: { ease: 'power3.out' } })
-          .to(q('.reviews-panel'), { opacity: 1, y: 0, duration: d.duration, clearProps: 'transform,opacity' }, 0)
-          .to(q('.eyebrow'), { opacity: 1, y: 0, duration: d.duration * 0.8 }, 0.15)
-          .call(() => heading.current?.play(), null, 0.25)
-          .to(q('.reviews-lede'), { opacity: 1, y: 0, duration: d.duration * 0.8 }, 0.5)
-          .to(q('.reviews-stage'), { opacity: 1, y: 0, duration: d.duration * 1.2, ease: 'power2.out', clearProps: 'transform,opacity' }, 0.7)
-          .to(q('.reviews-cta'), { opacity: 1, y: 0, duration: d.duration * 0.8, clearProps: 'transform,opacity' }, 0.9);
-      };
-      hide();
-      ScrollTrigger.create({ trigger: root.current, start: `top ${cfg.entrance.start}%`, once: true, onEnter: run });
-    }, root);
-    return () => ctx.revert();
-  }, [reduced]);
+  // Entrance (shared reveal): panel, label, masked headline, lede, then the carousel container as one piece (never the duplicated marquee items) and the link
+  useReveal(root, {
+    reduced,
+    steps: [
+      { sel: '.reviews-panel', v: 'depth', at: 0, dur: 0.9 }, { sel: '.eyebrow', at: 0.15 }, { call: () => heading.current?.play(), at: 0.25 },
+      { sel: '.reviews-lede', at: 0.5 }, { sel: '.reviews-stage', v: 'depth', at: 0.7, dur: 1 }, { sel: '.reviews-cta', at: 0.9 },
+    ],
+  });
 
   // warm the effect chunks (Laser Flow, Pixel Card) when the section nears the viewport; nothing is instantiated until a card is opened
   useEffect(() => {
@@ -95,19 +78,13 @@ export default function ReviewsSection() {
     '--rv-lift': `${c.anim.lift}px`, '--rv-scale': c.anim.scale, '--rv-in': `${c.anim.inMs}ms`, '--rv-out': `${c.anim.outMs}ms`,
     '--rv-shadow': haze(k, k.hazeIntensity, 1), '--rv-shadow-hot': haze(k, k.hazeIntensity * 2, 1.35), '--rv-row': `${c.section.rowSpacing}px`,
   }), [c, k, W.w, W.h, pad, head]);
-  const speed = paused || hold || galleryOpen ? 0 : c.anim.speed;
+  const speed = hold || galleryOpen ? 0 : c.anim.speed;
 
   return (
     <section className="sec reviews" id="reviews" aria-labelledby="reviews-title" ref={root}>
       <div className="wrap">
         <div className="reviews-panel lg lg--reviews" ref={panel} style={vars}>
           <span className="lg-spot" ref={spot} aria-hidden="true" />
-          {!reduced && list.length > 0 && (
-            <button type="button" className="reviews-motion lg-control" aria-pressed={paused} onClick={() => setPaused(!paused)}
-              aria-label={paused ? 'Resume review movement' : 'Pause review movement'}>
-              <svg viewBox="0 0 24 24" aria-hidden="true">{paused ? <path d="m8 5 11 7-11 7z" /> : <path d="M9 5v14M15 5v14" />}</svg>
-            </button>
-          )}
           <header className="reviews-head">
             <p className="eyebrow">Client testimonials</p>
             <MaskedHeading ref={heading} tag="h2" id="reviews-title" text={headline} accent="Meaningful Relationships." trigger={reduced ? 'view' : 'manual'} />

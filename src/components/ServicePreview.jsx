@@ -1,3 +1,4 @@
+import { bindSwipe } from '../lib/swipe.js';
 import { forwardRef, lazy, Suspense, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { createPortal, flushSync } from 'react-dom';
 import gsap from 'gsap';
@@ -35,7 +36,7 @@ const FOCUSABLE = 'button, a[href], [tabindex]:not([tabindex="-1"])';
  * a four-sided SVG laser frame continues the beam around the card. Both are pinned at the FINAL geometry, so nothing resizes while the card moves.
  */
 const ServicePreview = forwardRef(function ServicePreview(
-  { services, total, cfg, card, frames, reduced, small, getFront, onSelect, onVisibility, onClosed }, ref
+  { services, total, cfg, card, frames, reduced, small, getFront, onSelect, onVisibility, onClosed, scope = 'services', noun = 'service', ctaLabel = 'Discuss this service', ctaHref = () => '#contact' }, ref
 ) {
   const modal = useRef(null);
   const backdrop = useRef(null);
@@ -62,7 +63,7 @@ const ServicePreview = forwardRef(function ServicePreview(
   const viewRef = useRef(view); viewRef.current = view;
 
   const fxOk = () => !live.current.reduced && !live.current.small;
-  const slotOf = i => document.querySelector(`.svc-stack [data-swap-index="${i}"]`);
+  const slotOf = i => document.querySelector(`#${scope} .svc-stack [data-swap-index="${i}"]`);
 
   // One progress value p (0 = stack card, 1 = expanded) drives transform / opacity only. The dialog is laid out ONCE at its final size, so
   // nothing re-flows per frame: it is scaled and translated from the stack card's rect (FLIP), with the corner radius counter-scaled.
@@ -222,7 +223,7 @@ const ServicePreview = forwardRef(function ServicePreview(
     s.laser = false; s.open = false;
     setGhost(null);
     live.current.onVisibility?.(false);
-    if (!nav) document.querySelector('.svc-stack [data-front] .svc-card')?.focus({ preventScroll: true });
+    if (!nav) document.querySelector(`#${scope} .svc-stack [data-front] .svc-card`)?.focus({ preventScroll: true });
     live.current.onClosed?.();
   };
 
@@ -234,7 +235,7 @@ const ServicePreview = forwardRef(function ServicePreview(
     const { expand: ex, laser } = live.current.cfg;
     const dur = instant || live.current.reduced ? 0 : ex.returnDuration;
     // the stack was kept in sync while browsing, so the selected service now sits in the front slot: collapse onto it
-    const front = document.querySelector('.svc-stack [data-front]');
+    const front = document.querySelector(`#${scope} .svc-stack [data-front]`);
     if (front && s.p >= 0.999) s.from = { ...measure(front).from, shade: 0 };
     setPx(false);
     const sd = ex.sideDistance, d = dur ? Math.min(0.18, dur) : 0;
@@ -386,6 +387,7 @@ const ServicePreview = forwardRef(function ServicePreview(
     const m = modal.current;
     m.addEventListener('wheel', onScroll, { passive: false });
     m.addEventListener('touchmove', onScroll, { passive: false });
+    const unswipe = bindSwipe(m, dir => { if (st.current.open && !st.current.closing) go(dir); });
     return () => {
       document.removeEventListener('keydown', onKey, true);
       document.removeEventListener('focusin', onFocus);
@@ -393,6 +395,7 @@ const ServicePreview = forwardRef(function ServicePreview(
       window.removeEventListener('resize', onResize);
       m.removeEventListener('wheel', onScroll);
       m.removeEventListener('touchmove', onScroll);
+      unswipe();
       kill(); killLayers();
     };
   }, []);
@@ -404,16 +407,16 @@ const ServicePreview = forwardRef(function ServicePreview(
   const n = services.length;
   const layer = (idx, key, outgoing) => (
     <div key={key} ref={el => { if (el) layers.current[key] = el; else delete layers.current[key]; }} className="svc-pop-layer" aria-hidden={outgoing ? 'true' : undefined}>
-      <ServiceCardFace service={services[idx]} index={idx} total={total} frame={frames[services[idx].id]} eager
-        cta={outgoing ? <span className="svc-card-go">Discuss this service <Arrow /></span>
-          : <a className="svc-card-go" href="#contact" onClick={() => close(true, true)}>Discuss this service <Arrow /></a>} />
+      <ServiceCardFace service={services[idx]} index={idx} total={total} frame={frames[services[idx].id]} eager ctaLabel={ctaLabel}
+        cta={outgoing ? <span className="svc-card-go">{ctaLabel} <Arrow /></span>
+          : <a className="svc-card-go" href={ctaHref(services[idx])} onClick={() => close(true, true)}>{ctaLabel} <Arrow /></a>} />
     </div>
   );
   // previous / next service as one accessible button. Pixel Card (2D canvas, hover/focus only) on desktop, static dots on touch.
   const side = (dir, el) => {
     const idx = (view.cur + dir + n) % n, sv = services[idx], word = dir < 0 ? 'Previous' : 'Next';
     const props = {
-      role: 'button', 'aria-label': `${word} service: ${sv.title}`, 'aria-keyshortcuts': dir < 0 ? 'ArrowLeft' : 'ArrowRight',
+      role: 'button', 'aria-label': `${word} ${noun}: ${sv.title}`, 'aria-keyshortcuts': dir < 0 ? 'ArrowLeft' : 'ArrowRight',
       onClick: () => go(dir), onKeyDown: e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); go(dir); } },
     };
     const body = (
@@ -438,7 +441,7 @@ const ServicePreview = forwardRef(function ServicePreview(
     );
   };
   return createPortal(
-    <div ref={modal} className="svc-modal" style={{ visibility: 'hidden' }} role="dialog" aria-modal="true" aria-label="Service preview">
+    <div ref={modal} className="svc-modal" style={{ visibility: 'hidden' }} role="dialog" aria-modal="true" aria-label={`${noun[0].toUpperCase()}${noun.slice(1)} preview`}>
       <div ref={backdrop} className="svc-backdrop" aria-hidden="true" />
       <div ref={pop} className="svc-pop" tabIndex={-1}>
         <div ref={shadow} className="svc-pop-shadow" aria-hidden="true" />

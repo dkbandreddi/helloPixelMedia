@@ -1,6 +1,7 @@
 import { forwardRef, lazy, Suspense, useCallback, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import gsap from 'gsap';
+import { bindSwipe } from '../lib/swipe.js';
 import { googleProfile } from '../data/reviews.js';
 import { Stars, Who, Arrow } from './ReviewParts.jsx';
 import { servicesConfig } from '../scene/servicesConfig.js';
@@ -141,7 +142,9 @@ const ReviewsGallery = forwardRef(function ReviewsGallery({ reviews, cfg, reduce
     const onFocus = (e) => { if (st.current.open && !modal.current.contains(e.target) && !e.target.closest?.('.nav')) pop.current?.focus({ preventScroll: true }); };
     const onResize = () => { st.current.geo = geometry(); setState((x) => ({ ...x, geo: st.current.geo })); requestAnimationFrame(() => apply(st.current.p)); };
     document.addEventListener('keydown', onKey); document.addEventListener('focusin', onFocus); addEventListener('resize', onResize);
-    return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('focusin', onFocus); removeEventListener('resize', onResize); };
+    const unswipe = bindSwipe(modal.current, (d) => go(d));
+    return () => {
+      unswipe(); document.removeEventListener('keydown', onKey); document.removeEventListener('focusin', onFocus); removeEventListener('resize', onResize); };
   }, [state.on, close, go, geometry, apply]);
   useEffect(() => () => { st.current.tween?.kill(); lockScroll(false); }, []);
 

@@ -12,8 +12,28 @@
 <link rel="preload" href="/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/instrument-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/cinzel-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{if(sessionStorage.getItem("hpm-seen"))document.documentElement.className="pl-skip"}catch(e){}</script>
+<style>
+/* branded preloader: pure HTML + CSS so it shows before any script and never depends on WebGL or WebGPU */
+#preloader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#150D29;transition:opacity .5s cubic-bezier(.22,1,.36,1)}
+#preloader.is-leaving{opacity:0;pointer-events:none}
+/* the video is always visible (never opacity 0): WebKit may refuse to start a muted video it considers hidden, and the poster is the still-logo fallback */
+#preloader .pl-logo{display:block;width:clamp(200px,42vw,340px);aspect-ratio:480/254;object-fit:contain;background:transparent}
+#preloader .pl-bar{position:relative;overflow:hidden;width:180px;height:3px;margin-top:24px;border-radius:2px;background:#382761}
+#preloader .pl-run,#preloader .pl-fill{position:absolute;inset:0;border-radius:inherit;background:#C4B5FD;box-shadow:0 0 10px rgba(196,181,253,.55)}
+#preloader .pl-run{width:38%;animation:pl-sweep 1.3s cubic-bezier(.45,0,.25,1) infinite;transition:opacity .2s}
+#preloader .pl-fill{transform:scaleX(0);transform-origin:left;transition:transform .35s cubic-bezier(.22,1,.36,1)}
+#preloader.is-done .pl-fill{transform:scaleX(1)}
+#preloader.is-done .pl-run{opacity:0}
+@keyframes pl-sweep{from{transform:translateX(-100%)}to{transform:translateX(263%)}}
+@media (max-width:600px){#preloader .pl-bar{width:132px;margin-top:22px}}
+html.preloading{overflow:hidden}
+html.pl-skip #preloader{display:none}
+@media (prefers-reduced-motion:reduce){#preloader{transition-duration:.15s}#preloader .pl-run{width:100%;animation:pl-pulse 1.6s ease-in-out infinite}@keyframes pl-pulse{50%{opacity:.35}}}
+</style>
 </head>
 <body data-mode="dark" data-layout="side">
+<div id="preloader" role="status" aria-label="Loading Hello Pixel Media"><video class="pl-logo" poster="/brand/hpm-animated-logo-poster.png" width="480" height="254" muted loop playsinline autoplay preload="auto" aria-hidden="true" tabindex="-1" disablepictureinpicture></video><div class="pl-bar" aria-hidden="true"><i class="pl-run"></i><i class="pl-fill"></i></div></div>
 <div id="root"></div>
 <script type="module" src="/src/main.jsx"></script>
 </body>

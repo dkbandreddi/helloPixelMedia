@@ -7,8 +7,6 @@
 .process h2{font-size:clamp(28px,3.5vw,54px);text-wrap:balance}
 .proc-panel{position:relative;overflow:clip;padding:var(--lg-proc-pad)}
 .proc-panel.is-pre::before{opacity:0}
-.proc-motion{position:absolute;z-index:5;top:clamp(14px,2vw,24px);right:clamp(14px,2vw,24px);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--ink);cursor:pointer}
-.proc-motion svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 
 .proc-head{position:relative;z-index:2;max-width:760px;margin:0 auto;text-align:center}
 .proc-head .eyebrow{margin-bottom:20px}
@@ -58,9 +56,9 @@
 }
 /* mobile: one timeline. The DNA runs down the left edge; all six stages sit on its right in order. */
 @media (max-width:820px){
-  .proc-stage{--dna-w:84px;--conn-len:16px;--text-gap:12px}
+  .proc-stage{--dna-w:104px;--conn-len:16px;--text-gap:14px}
   .proc-dna{left:0;translate:none}
-  .proc-list{grid-template-columns:var(--dna-w) minmax(0,1fr);grid-template-rows:repeat(6,minmax(112px,1fr))}
+  .proc-list{grid-template-columns:var(--dna-w) minmax(0,1fr);grid-template-rows:repeat(6,minmax(148px,1fr))}
   .stage[data-side]{--dir:270deg;--org:right;grid-column:2;flex-direction:row-reverse;justify-content:flex-end;margin-right:0;margin-left:calc(var(--dna-w)*(var(--ex-r) - .5))}
   .stage[data-side] .stage-text{text-align:left;margin:0 0 0 var(--text-gap);max-width:none}
   .stage-text::before{inset:-10px -12px}
@@ -68,7 +66,7 @@
 }
 @media (max-width:420px){
   .proc-panel{--lg-proc-pad:16px}
-  .proc-stage{--dna-w:60px;--conn-len:12px;--text-gap:12px}
+  .proc-stage{--dna-w:76px;--conn-len:12px;--text-gap:12px}
   .stage h3{font-size:17px}
   .stage p{font-size:14.5px}
 }

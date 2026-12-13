@@ -1,0 +1,18 @@
+# Graphify scope: source code only (free AST pass, no LLM)
+node_modules/
+dist/
+.git/
+.hallmark/
+shots/
+docs/
+resources/
+Google reviews/
+public/
+*.png
+*.jpg
+*.jpeg
+*.JPG
+*.webm
+*.mov
+*.md
+package-lock.json

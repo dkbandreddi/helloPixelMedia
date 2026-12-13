@@ -1,5 +1,10 @@
 /* Services: asymmetrical editorial layout inside one Liquid Glass panel. */
-.services{overflow-x:clip}
+.services{overflow-x:clip;position:relative;isolation:isolate}
+/* Transition from About: a soft violet haze that straddles the seam between the two sections (no edge, no extra canvas; the Aero Shards stay
+   visible through it). It sits behind the content, fades to nothing on every side and never takes pointer events. */
+.services::before{content:"";position:absolute;z-index:-1;left:0;right:0;top:calc(var(--section-y)*-.6);height:calc(var(--section-y)*1.5);pointer-events:none;
+  background:radial-gradient(58% 52% at 50% 46%,color-mix(in srgb,var(--purple-royal) 28%,transparent),transparent 74%),
+    linear-gradient(180deg,transparent,color-mix(in srgb,var(--purple-dark) 34%,transparent) 55%,transparent)}
 /* the glass panel (tokens in glass.css) wraps the whole composition; it never clips, so lifted cards and stack shadows stay visible.
    Same outer width as the About stage so the two panels line up. */
 .services .wrap{width:min(1320px,100% - 2*var(--pad-x))}
@@ -59,7 +64,7 @@
 .svc-media::after{content:"";position:absolute;inset:auto 0 0;height:28%;background:linear-gradient(to top,color-mix(in srgb,var(--midnight) 55%,transparent),transparent);pointer-events:none;z-index:2}
 .svc-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(var(--z,1));transition:transform .8s var(--ease)}
 .svc-stack .card-swap-slot.is-lift .svc-media img{transform:scale(calc(var(--z,1)*var(--svc-zoom,1.05)))}
-.svc-card-body{flex:1;display:flex;flex-direction:column;min-height:0;padding:1.125em 1.375em 1em;border-top:1px solid color-mix(in srgb,var(--lavender) 22%,transparent)}
+.svc-card-body{touch-action:pan-y;flex:1;display:flex;flex-direction:column;min-height:0;padding:1.125em 1.375em 1em;border-top:1px solid color-mix(in srgb,var(--lavender) 22%,transparent)}
 .svc-card-top{display:flex;justify-content:space-between;gap:.75em;font-size:.8em;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--lavender);font-variant-numeric:tabular-nums}
 .svc-card-body h3{margin:.4em 0 0;font-family:var(--font-display);font-size:1.24em;font-weight:var(--h-weight);letter-spacing:var(--h-ls);line-height:1.15;color:var(--ink)}
 .svc-card-body p{margin:.4em 0 0;font-size:.94em;line-height:1.4;color:var(--muted)}
@@ -72,7 +77,7 @@
 .svc-ghost{opacity:0!important}
 .svc-card{cursor:pointer}
 .svc-card:focus-visible{outline:2px solid var(--lavender);outline-offset:-4px;border-radius:inherit}
-.svc-modal{position:fixed;inset:0;z-index:15;visibility:hidden}
+.svc-modal{position:fixed;inset:0;z-index:15;visibility:hidden;touch-action:pan-y} /* vertical scroll stays native; horizontal swipes go to lib/swipe.js */
 .svc-backdrop{position:absolute;inset:0;opacity:0;background:var(--midnight);touch-action:none}
 .svc-pop{position:fixed;font-size:16px;outline:0;transform-origin:50% 50%}
 .svc-pop-card{position:absolute;inset:0;outline:0;font-size:calc(var(--f,16)*1px);transform-origin:50% 50%;contain:layout style;box-shadow:0 18px 36px -18px rgba(8,4,22,.7)}
@@ -105,7 +110,9 @@
 @keyframes svc-in{from{opacity:0;transform:translateY(8px)}}
 @media (prefers-reduced-motion:reduce){.svc-info{animation:none}.svc-card img,.svc-link svg,.svc-card-go svg,.svc-pop-card .svc-card-go svg{transition:none}}
 @media (max-width:899px){
-  .svc-grid{grid-template-columns:minmax(0,1fr)}
+  .svc-grid{grid-template-columns:minmax(0,1fr);row-gap:12px}
+  /* the stage reserves padding for the fanned cards; pull the stack up toward its controls and trim the empty tail below it */
+  .svc-stage{margin-top:-12px;margin-bottom:-16px}
 }
 
 

@@ -1,6 +1,6 @@
 /* About: a glass stage. Stacked flow by default; the sticky side-by-side stage only where there is room (STICKY_QUERY in aboutParticleConfig.js).
    Hallmark · dismissed 67/54 (About) · the "About us" eyebrow and the Mumbai · Bengaluru line are requested content in the approved label style */
-.about{position:relative;padding:calc(var(--section-y)*.6) 0 calc(var(--section-y)*.8);scroll-margin-top:0}
+.about{position:relative;padding:calc(var(--section-y)*.6) 0 calc(var(--section-y)*.8);scroll-margin-top:max(0px,calc(var(--header-clear,96px) - var(--section-y)*.6))} /* stacked: an anchor jump leaves the panel's top border clear of the floating header */
 .about-stage{position:relative;width:min(1320px,100% - 2*var(--pad-x));margin-inline:auto}
 
 /* The panel: translucent midnight surface that dims the shards behind it; they stay visible around it */
@@ -61,12 +61,17 @@
 .about-soon p{margin:0;max-width:46ch;color:var(--muted)}
 
 @media (min-width:900px) and (min-height:640px){
-  .about{height:290vh;padding:0}
-  .about-stage{position:sticky;top:0;height:100vh;padding-top:84px;padding-bottom:28px;display:flex;align-items:center}
+  .about{height:290vh;padding:0;scroll-margin-top:0}
+  .about-stage{position:sticky;top:0;height:100vh;padding-top:var(--header-clear,96px);padding-bottom:28px;display:flex;align-items:center}
   .about-panel{width:100%;height:min(100%,720px);display:flex;align-items:center}
   .about-sculpture{position:absolute;inset:0;height:auto;margin:0}
   .about-copy{max-width:min(50%,640px)}
   .about-title{font-size:clamp(30px,3.2vw,50px)}
+}
+/* autonomous particles (pointer devices): nothing scroll-driven is left in the section, so the pinned 290vh runway goes; the stage keeps its size and clearance */
+@media (min-width:900px) and (min-height:640px){
+  .about[data-motion=auto]{height:auto}
+  .about[data-motion=auto] .about-stage{position:relative;height:100vh}
 }
 @media (prefers-reduced-motion:reduce) and (min-width:900px) and (min-height:640px){
   .about{height:auto;padding:calc(var(--section-y)*.6) 0}

@@ -5,3 +5,6 @@ shots/
 .DS_Store
 .claude/settings.local.json
 *.log
+
+# Graphify output (local, regenerable)
+graphify-out/

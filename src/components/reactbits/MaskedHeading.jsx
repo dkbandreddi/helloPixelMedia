@@ -1,3 +1,4 @@
+import { whenRevealed } from '../../lib/preloader.js';
 import { Fragment, forwardRef, useId, useImperativeHandle, useLayoutEffect, useMemo, useRef } from 'react';
 import { createPortal } from 'react-dom';
 import { gsap } from 'gsap';
@@ -43,6 +44,7 @@ const MaskedHeading = forwardRef(function MaskedHeading({ text, tag: Tag = 'h2',
   useLayoutEffect(() => {
     const root = rootRef.current, measure = measureRef.current;
     if (!root || !measure) return undefined;
+    const revealedRef = { current: false };
     let alive = true, io, fontTimer = 0, loadTimer = 0;
     const states = glyphs.map(() => ({ y: 0, s: 0.0001 }));
     statesRef.current = states;
@@ -87,6 +89,7 @@ const MaskedHeading = forwardRef(function MaskedHeading({ text, tag: Tag = 'h2',
     const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
     const play = () => {
       if (playedRef.current || !readyRef.current) return;
+      if (!revealedRef.current) { whenRevealed(() => { revealedRef.current = true; if (alive) play(); }); return; } // wait behind the preloader
       playedRef.current = true;
       if (reduced()) { settle(); return; }
       const m = headingMotion, size = parseFloat(getComputedStyle(measure).fontSize) || 48;

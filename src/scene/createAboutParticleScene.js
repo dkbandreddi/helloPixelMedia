@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import vertexShader from './shaders/aboutParticleVertex.glsl?raw';
 import fragmentShader from './shaders/aboutParticleFragment.glsl?raw';
-import { aboutParticleConfig as cfg, layouts, pickCount, STICKY_QUERY } from './aboutParticleConfig.js';
+import { aboutParticleConfig as cfg, cycle, layouts, pickCount, STICKY_QUERY } from './aboutParticleConfig.js';
 
 const FOV = 35;
 // The three words come from the official logo file, split into separate transparent PNGs (assetScale = bitmap px per PIXEL-bitmap px).
@@ -98,9 +98,10 @@ function buildAttributes(logo, count) {
 
 /**
  * Independent particle scene for the About section. `state` ({assemble, exit, arrive}) is written by the
- * scroll timeline; this module only reads it. Returns { dispose }.
+ * scroll timeline; this module only reads it. With `auto` it ignores `state` and runs its own looping clock inside the same render loop
+ * (state.seek = seconds jumps that clock, e.g. to the start of the hold when arriving through the header). Returns { dispose }.
  */
-export function createAboutParticleScene({ container, state, pointer = null, staticMode = false, onFail = () => {} }) {
+export function createAboutParticleScene({ container, state, pointer = null, staticMode = false, auto = false, onFail = () => {} }) {
   let renderer;
   try {
     renderer = new THREE.WebGLRenderer({ alpha: true, antialias: false, powerPreference: 'low-power' });
@@ -136,7 +137,7 @@ export function createAboutParticleScene({ container, state, pointer = null, sta
   const onLost = (e) => { e.preventDefault(); onFail(new Error('webglcontextlost')); };
   canvas.addEventListener('webglcontextlost', onLost);
 
-  let cssW = 1, cssH = 1;
+  let cssW = 1, cssH = 1, sized = false;
   const view = { vw: 1, vh: 1, scale: 1, x: 0, y: 0 };
   function layout() {
     const stacked = !window.matchMedia(STICKY_QUERY).matches;
@@ -159,8 +160,12 @@ export function createAboutParticleScene({ container, state, pointer = null, sta
 
   function resize() {
     const r = container.getBoundingClientRect();
-    cssW = Math.max(1, Math.round(r.width)); cssH = Math.max(1, Math.round(r.height));
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, cfg.dprCap, window.innerWidth < 700 ? 1.5 : 9));
+    const w = Math.max(1, Math.round(r.width)), h = Math.max(1, Math.round(r.height));
+    const ratio = Math.min(window.devicePixelRatio || 1, cfg.dprCap);
+    // a mobile URL bar showing or hiding fires the observer without changing the box: reallocating (and clearing) the canvas then would flicker
+    if (w === cssW && h === cssH && ratio === renderer.getPixelRatio() && sized) return;
+    sized = true; cssW = w; cssH = h;
+    renderer.setPixelRatio(ratio);
     renderer.setSize(cssW, cssH, false);
     layout();
     if (!raf) renderOnce();
@@ -205,8 +210,19 @@ export function createAboutParticleScene({ container, state, pointer = null, sta
     if (!raf) renderOnce();
   }
 
+  const total = cycle.form + cycle.hold + cycle.release + cycle.drift, ease = (x) => x * x * (3 - 2 * x);
+  let clock = 0, run = 0;
+  // form (dispersed -> logo), hold, release (logo -> dispersed, the same path back), drift; the loop closes on itself, so there is no reset to hide
+  function stepCycle(dt) {
+    if (state.seek != null) { clock = state.seek; run = 1; state.seek = null; }
+    clock = (clock + dt) % total; run += dt;
+    const { form, hold, release } = cycle;
+    const a = clock < form ? ease(clock / form) : clock < form + hold ? 1 : clock < form + hold + release ? ease(1 - (clock - form - hold) / release) : 0;
+    return { assemble: a, exit: 0, arrive: Math.min(1, run / 0.8) };
+  }
+
   function frame(dt) {
-    const s = state;
+    const s = auto && !staticMode ? stepCycle(dt) : state;
     live.assemble = Math.min(1, s.assemble * cfg.speed); live.exit = s.exit; live.arrive = s.arrive;
     uniforms.uTime.value += dt;
     uniforms.uAssemble.value = live.assemble;

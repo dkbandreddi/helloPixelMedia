@@ -131,7 +131,7 @@ export function createProcessDnaScene({ container, stage, state, staticMode, pau
     shared.uBright.value = l.brightness; shared.uGlow.value = l.glow; shared.uHigh.value = l.highlight;
     shared.uShimSpd.value = p.shimmerSpeed; shared.uShimAmt.value = p.shimmerAmount; shared.uHover.value = h.illum;
     lineMat.uniforms.uTrans.value = l.transparency; lineMat.uniforms.uThread.value = l.threadOpacity;
-    lineMat.uniforms.uWidth.value = cfg.geometry.thickness * dprNow;
+    lineMat.uniforms.uWidth.value = cfg.geometry.thickness * (mobile ? 1.2 : 1) * dprNow; // a phone-sized helix reads thin, so its fibres are 20% heavier
     pointMat.uniforms.uTravel.value = p.movement ? 0.02 * p.speed : 0; pointMat.uniforms.uSize.value = p.size;
     pointMat.uniforms.uGoldShare.value = p.gold; pointMat.uniforms.uPBright.value = p.brightness;
     invalidate();

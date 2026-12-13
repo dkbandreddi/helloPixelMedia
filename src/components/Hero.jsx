@@ -10,7 +10,7 @@ export default function Hero({ heroRef, copyRef, hostRef }) {
         <MaskedHeading tag="h1" text={"Where dreams\nbecome brands."} accent="brands." trigger="load" still />
         <p className="lede">We transform ideas into powerful digital experiences through strategy, creativity, technology and production &mdash; helping brands stand out, connect and grow.</p>
         <p className="statement">Strategy. Creativity. Production. Growth.</p>
-        <div className="ctas"><a className="btn pri" href="#contact">Let&rsquo;s Build Something</a><a className="btn ghost" href="#services">Explore Our Services</a></div>
+        <div className="ctas"><a className="btn ghost" href="#services">Explore Our Services</a></div>
       </div>
     </header>
   );
