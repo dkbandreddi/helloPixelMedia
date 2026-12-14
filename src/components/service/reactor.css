@@ -1,0 +1,54 @@
+/* SEO Intelligence Orbit (ReactorSection.jsx). The canvas is transparent and floats over the global Aero background; the module controls are real HTML below it. */
+.rx{container-type:inline-size}
+.rx-head{display:grid;gap:12px;justify-items:center;text-align:center;margin:0 auto;max-width:62ch}
+.rx-head>*{margin:0}
+.rx-head h2{font-size:clamp(28px,6cqw,40px);text-wrap:balance}
+.rx-lead{font-size:17px;line-height:1.6;color:color-mix(in srgb,var(--ink) 78%,transparent);text-shadow:0 1px 14px var(--rx-shade)}
+.rx-stage{position:relative;margin:8px auto 0;width:100%;max-width:1120px;aspect-ratio:4/3}
+.rx-3d{position:absolute;inset:0;pointer-events:none}
+.rx-canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.rx-fb{position:absolute;inset:0;width:100%;height:100%}
+.rx-fb-fib{fill:none;stroke:var(--lavender);stroke-opacity:.35;stroke-width:.5}
+.rx-fb-fib.on{stroke-opacity:1}
+.rx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+@container (min-width:640px){.rx-stage{aspect-ratio:16/9}}
+@container (min-width:960px){.rx-stage{aspect-ratio:2/1}}
+/* stationary module controls: two columns on narrow containers, three on wide */
+.rx-ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;max-width:1120px;margin:8px auto 0}
+@container (min-width:640px){.rx-ctl{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@container (min-width:1000px){.rx-ctl{grid-template-columns:repeat(6,minmax(0,1fr))}}
+.rx-mod{display:flex;align-items:center;gap:8px;min-height:48px;padding:8px 12px;border-radius:14px;color:var(--ink);font:inherit;font-size:14px;text-align:left;cursor:pointer;
+  background:var(--rx-glass);border:1px solid color-mix(in srgb,var(--lavender) 24%,transparent);transition:border-color .2s,background-color .2s}
+.rx-mod:hover{border-color:color-mix(in srgb,var(--lavender) 55%,transparent)}
+.rx-mod[aria-pressed="true"]{border-color:var(--lavender);background:var(--rx-glass-hi)}
+.rx-mod:active{border-color:var(--gold)}
+.rx-mod:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.rx-dot{display:grid;place-items:center;width:32px;height:32px;flex:none;border-radius:50%;border:1px solid color-mix(in srgb,var(--lavender) 45%,transparent)}
+.rx-dot svg{width:18px;height:18px;fill:none;stroke:var(--lavender);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+/* floating nameplates (positioned by the scene from the projected orbs; decorative, the controls below carry the names) */
+.rx-tags{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.rx-tag{position:absolute;left:0;top:0;white-space:nowrap;padding:5px 13px;border-radius:999px;font-size:14px;font-weight:500;line-height:1.2;color:var(--ink);will-change:transform;
+  background:linear-gradient(180deg,rgb(52 32 96/.82),rgb(21 13 41/.88));border:1px solid color-mix(in srgb,var(--lavender) 42%,transparent);box-shadow:0 6px 16px -8px rgb(8 4 22/.8),inset 0 1px 0 rgb(255 255 255/.14);
+  transition:border-color .3s var(--ease),box-shadow .3s var(--ease),color .3s var(--ease)}
+.rx-tag[data-on]{border-color:color-mix(in srgb,var(--gold) 70%,var(--lavender));color:#fff;box-shadow:0 0 18px -4px rgb(196 181 253/.6),0 6px 16px -8px rgb(8 4 22/.8),inset 0 1px 0 rgb(255 255 255/.22)}
+.rx-tags[data-solo] .rx-tag:not([data-on]){display:none}
+@container (max-width:560px){.rx-tag{font-size:13px;padding:4px 11px}}
+.rx-intro{display:grid;gap:12px 40px;max-width:1040px;margin:clamp(24px,5cqw,40px) auto 0;padding:20px 24px;border-radius:18px;background:color-mix(in srgb,var(--rx-glass) 55%,transparent);border:1px solid color-mix(in srgb,var(--lavender) 18%,transparent)}
+.rx-intro h3{margin:0;font-size:clamp(20px,3cqw,26px);line-height:1.2;text-wrap:balance}
+.rx-intro p{margin:0 0 10px;font-size:16px;line-height:1.6;color:color-mix(in srgb,var(--ink) 82%,transparent)}
+.rx-intro p:last-child{margin:0}
+@container (min-width:900px){.rx-intro{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);align-items:center}.rx-intro>div{padding-left:40px;border-left:1px solid color-mix(in srgb,var(--lavender) 22%,transparent)}}
+/* the six service panels share one grid cell: the section keeps the height of the tallest, only the selected one shows */
+.rx-panels{display:grid;max-width:1040px;margin:16px auto 0}
+.rx-panel{grid-area:1/1;padding:20px 24px;border-radius:18px;visibility:hidden;opacity:0;transition:opacity .2s var(--ease),visibility 0s .2s;
+  background:var(--rx-glass);border:1px solid color-mix(in srgb,var(--lavender) 24%,transparent)}
+.rx-panel[data-on]{visibility:visible;opacity:1;transition-delay:0s}
+.rx-panel h3{margin:0 0 8px;font-size:22px}
+.rx-panel>p{margin:0 0 14px;font-size:16px;line-height:1.55;color:color-mix(in srgb,var(--ink) 84%,transparent);max-width:62ch}
+.rx-list{display:grid;gap:8px 32px;margin:0;padding:0;list-style:none}
+@container (min-width:640px){.rx-list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.rx-list li{position:relative;padding-left:26px;font-size:15px;line-height:1.45}
+.rx-list li::before{content:"";position:absolute;left:0;top:.3em;width:14px;height:14px;background:var(--gold);
+  -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 4.8' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat;
+  mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3 8.5l3.2 3.2L13 4.8' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain no-repeat}
+@media (prefers-reduced-motion:reduce){.rx-mod,.rx-panel,.rx-tag{transition:none}}

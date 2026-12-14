@@ -1,0 +1,93 @@
+/* Service routes (Phase 1 functional preview, loaded only with the service route chunks). Tokens only; final design comes in Phase 2. */
+.route-hold{min-height:100svh}
+.sv-page{position:relative;z-index:1;padding:calc(var(--header-clear,96px) + 4px) 0 clamp(48px,7vw,96px)}
+.sv-wrap{display:grid;gap:24px;width:min(1320px,100% - 2*var(--pad-x));margin-inline:auto}
+.sv-crumbs ol{display:flex;flex-wrap:wrap;gap:2px 8px;margin:0;padding:0;list-style:none;font-size:14px;color:var(--muted)}
+.sv-crumbs li{min-width:0;overflow-wrap:anywhere}
+.sv-crumbs li+li::before{content:"/";margin-right:8px;color:var(--lavender);opacity:.45}
+.sv-crumbs a{color:var(--muted);text-decoration:none;border-radius:6px;transition:color .18s var(--ease)}.sv-crumbs a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.sv-crumbs [aria-current]{color:var(--ink)}
+.sv-hold{min-height:60svh}
+/* Service navigation: compact glass disclosure below 768px, the sticky Services Dock from 768px up. */
+.lg--sv{--lg-alpha:.64;--lg-radius:22px;--lg-bf:none;--lg-edge:.45;min-width:0}
+.sv-nav-toggle{background:none;border:0;display:flex;align-items:center;gap:12px;width:100%;min-height:54px;padding:8px 16px;text-align:left;color:var(--ink);cursor:pointer;border-radius:inherit}
+.sv-nav-toggle-l{flex:none;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lavender)}
+.sv-nav-toggle-c{flex:1;min-width:0;font-weight:600;overflow-wrap:anywhere}
+.sv-chev{flex:none;width:18px;height:18px;transition:transform .22s var(--ease)}.sv-nav.is-open .sv-chev{transform:rotate(180deg)}
+.sv-nav-toggle:focus-visible{outline:2px solid var(--lavender);outline-offset:-3px}
+.sv-nav-panel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .22s var(--ease),visibility 0s .22s}
+.sv-nav.is-open .sv-nav-panel{grid-template-rows:1fr;visibility:visible;transition-delay:0s}
+.sv-nav-in{min-height:0;overflow:hidden;padding:0 8px}
+.sv-nav.is-open .sv-nav-in{padding-bottom:8px}
+.sv-nav-h{display:none;margin:0;padding:16px 14px 12px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lavender);border-bottom:1px solid rgb(196 181 253/.16)}
+.sv-nav ul{display:grid;gap:2px;margin:6px 0 0;padding:0;list-style:none}
+.sv-nav-t{min-width:0;overflow-wrap:anywhere}
+.sv-nav-link{min-height:48px}
+.sv-nav-all{display:flex;align-items:center;min-height:48px;margin:4px 0 0;padding:8px 14px 8px 18px;border-radius:14px;color:var(--lavender);font-weight:600;text-decoration:none;border-top:1px solid rgb(196 181 253/.16);border-top-left-radius:0;border-top-right-radius:0;transition:color .18s var(--ease),background-color .18s var(--ease)}
+@media (hover:hover){.sv-nav-all:hover{color:#fff;background:rgb(196 181 253/.09)}}
+.sv-nav-all[aria-current=page]{color:#fff}
+.sv-nav-all:focus-visible{outline:2px solid var(--lavender);outline-offset:-2px}
+.sv-list a{display:flex;align-items:center;gap:12px;min-height:40px;padding:4px 12px;border-radius:12px;color:var(--muted);text-decoration:none;transition:color .2s var(--ease),background-color .2s var(--ease)}
+.sv-list a:hover{color:var(--ink);background:color-mix(in srgb,var(--lavender) 12%,transparent)}
+.sv-page :focus-visible{outline:2px solid var(--lavender);outline-offset:2px}
+.sv-body h1,.sv-404 h1{margin:0 0 12px;font-family:var(--font-display);font-weight:var(--h-weight);font-size:var(--h-section);line-height:var(--h-lh);color:var(--h-ink);text-wrap:balance}
+.sv-kicker{margin:0 0 8px;font-size:14px;color:var(--gold)}
+.sv-tagline{margin:0 0 24px;font-size:18px;color:var(--muted);max-width:60ch}
+.sv-visual{margin:0 0 24px;position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:24px;background:color-mix(in srgb,var(--midnight) 70%,transparent)}
+.sv-visual img,.sv-anim{position:absolute;inset:0;width:100%;height:100%}
+.sv-visual img{object-fit:cover}
+.sv-visual--scene{aspect-ratio:15/16;overflow:visible;border-radius:0;background:none;margin:0;container-type:inline-size}
+.sv-visual--scene img{border-radius:24px;object-fit:cover}
+/* SEO hero: copy left, scene right (stacks when the content column is narrow). Container query, so it follows the space left by the sidebar. */
+.sv-body:has(.sv-hero){container-type:inline-size}
+.sv-hero{display:grid;gap:clamp(20px,4cqw,40px);align-items:center}
+.sv-hero-copy{display:grid;gap:14px;align-content:center}
+.sv-hero-copy>*{margin:0}
+.sv-eyebrow{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.sv-body .sv-hero h1{margin:0;font-size:clamp(30px,8.4cqw,46px)}
+.sv-hero-copy{text-shadow:0 1px 14px rgb(21 13 41/.95),0 0 3px rgb(21 13 41/.55)} /* the Aero Shards drift behind the copy: keep it readable */
+.sv-hero-tag{font-size:clamp(18px,3cqw,22px);color:var(--lavender);font-weight:500;text-wrap:balance}
+.sv-hero-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.sv-hero-text{max-width:46ch;font-size:17px;line-height:1.6;color:color-mix(in srgb,var(--ink) 78%,transparent)}
+.sv-hero .sv-cta{margin-top:6px;text-shadow:none}
+@container (min-width:720px){
+  .sv-hero{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(8px,2cqw,24px)}
+  .sv-body .sv-hero h1{font-size:clamp(30px,4.4cqw,46px)}
+}
+.sv-text{max-width:65ch;font-size:17px;line-height:1.6}
+.sv-cta{display:inline-flex;max-width:100%;white-space:normal;text-align:center}
+.sv-related{margin-top:32px;border-top:1px solid var(--line);padding-top:16px}
+.sv-related h2{margin:0 0 8px;font-size:16px}
+.sv-related ul{display:flex;flex-wrap:wrap;gap:8px 20px;margin:0;padding:0;list-style:none}
+.sv-related a{color:var(--lavender)}
+.sv-list{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.sv-list a{border:1px solid var(--line);padding:12px 16px;border-radius:16px;color:var(--ink)}
+.sv-li-t{display:grid;gap:2px}.sv-li-t span{color:var(--muted);font-size:15px}
+.sv-404{min-height:70svh;display:grid;align-content:center}
+.sv-404-links{display:flex;flex-wrap:wrap;gap:12px}
+/* Services Dock (768px up): a sticky glass bar under the header, the same width as the header. It sticks inside <main>, so it releases before the footer.
+   Its top follows the header's real bottom edge (--header-bottom, published by Nav.jsx), never a fixed number. */
+@media (min-width:768px){
+  .sv-dock{--dock-h:68px;--lg-alpha:.93;position:sticky;z-index:15;top:calc(var(--header-bottom,84px) + 10px);width:min(1320px,100% - 2*clamp(12px,1.7vw,24px));margin:0 auto 20px;height:var(--dock-h)}
+  .sv-nav-toggle{display:none}
+  .sv-nav-panel{grid-template-rows:1fr;visibility:visible;transition:none;height:100%}
+  .sv-nav-in{overflow:visible;padding:0;height:100%;display:flex;align-items:stretch;gap:4px;padding:6px 8px}
+  .sv-dock-rail{position:relative;flex:1;min-width:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;overscroll-behavior-x:contain;
+    mask-image:linear-gradient(90deg,transparent 0,#000 var(--fl,0px),#000 calc(100% - var(--fr,0px)),transparent 100%)}
+  .sv-dock-rail::-webkit-scrollbar{display:none}
+  .sv-dock-rail[data-l="1"]{--fl:28px}.sv-dock-rail[data-r="1"]{--fr:28px}
+  .sv-nav ul{display:flex;gap:2px;height:100%;margin:0;min-width:max-content}
+  .sv-nav li{display:flex}
+  .sv-nav-link{flex-direction:column;justify-content:center;gap:1px;min-height:0;height:100%;padding:4px clamp(8px,1vw,14px);border-radius:14px;text-align:center;white-space:nowrap;font-size:14px}
+  .sv-nav-link .sv-no{font-size:12px;min-width:0;line-height:1.2}
+  .sv-nav-full,.sv-all-l{display:none}
+  /* the active marker is a short bar under the label (the sidebar's left bar is for the vertical list) */
+  .sv-dock .sv-nav-link::before{left:50%;right:auto;top:auto;bottom:4px;width:22px;height:2px;margin-left:-11px}
+  .sv-nav-all{flex:none;align-self:center;margin:0;min-height:44px;border:0;border-radius:14px;padding:8px 14px;white-space:nowrap;font-size:14px}
+}
+@media (max-width:767.98px){.sv-nav-short,.sv-all-s{display:none}.sv-dock{margin:0 auto 16px;width:min(1320px,100% - 2*var(--pad-x))}}
+.sv-page :where([id],a,button,[tabindex]){scroll-margin-top:calc(var(--header-bottom,84px) + 68px + 28px)}
+@media (prefers-reduced-motion:reduce){.sv-list a,.sv-nav-panel,.sv-chev,.sv-crumbs a{transition:none}}
+.rx-hold{min-height:520px}
+.bf-hold{min-height:900px}
+.jy-hold-sec{min-height:860px}

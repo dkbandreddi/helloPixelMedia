@@ -1,3 +1,4 @@
+import { Link } from 'react-router';
 import { bindSwipe } from '../lib/swipe.js';
 import { forwardRef, lazy, Suspense, useEffect, useImperativeHandle, useRef, useState } from 'react';
 import { createPortal, flushSync } from 'react-dom';
@@ -36,7 +37,7 @@ const FOCUSABLE = 'button, a[href], [tabindex]:not([tabindex="-1"])';
  * a four-sided SVG laser frame continues the beam around the card. Both are pinned at the FINAL geometry, so nothing resizes while the card moves.
  */
 const ServicePreview = forwardRef(function ServicePreview(
-  { services, total, cfg, card, frames, reduced, small, getFront, onSelect, onVisibility, onClosed, scope = 'services', noun = 'service', ctaLabel = 'Discuss this service', ctaHref = () => '#contact' }, ref
+  { services, total, cfg, card, frames, reduced, small, getFront, onSelect, onVisibility, onClosed, scope = 'services', noun = 'service', ctaLabel = 'Discuss this service', ctaHref = () => '#contact', ctaInternal = false }, ref
 ) {
   const modal = useRef(null);
   const backdrop = useRef(null);
@@ -409,7 +410,9 @@ const ServicePreview = forwardRef(function ServicePreview(
     <div key={key} ref={el => { if (el) layers.current[key] = el; else delete layers.current[key]; }} className="svc-pop-layer" aria-hidden={outgoing ? 'true' : undefined}>
       <ServiceCardFace service={services[idx]} index={idx} total={total} frame={frames[services[idx].id]} eager ctaLabel={ctaLabel}
         cta={outgoing ? <span className="svc-card-go">{ctaLabel} <Arrow /></span>
-          : <a className="svc-card-go" href={ctaHref(services[idx])} onClick={() => close(true, true)}>{ctaLabel} <Arrow /></a>} />
+          : ctaInternal
+            ? <Link className="svc-card-go" to={ctaHref(services[idx])} onClick={() => close(true, true)}>{ctaLabel} <Arrow /></Link>
+            : <a className="svc-card-go" href={ctaHref(services[idx])} onClick={() => close(true, true)}>{ctaLabel} <Arrow /></a>} />
     </div>
   );
   // previous / next service as one accessible button. Pixel Card (2D canvas, hover/focus only) on desktop, static dots on touch.

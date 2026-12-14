@@ -19,6 +19,18 @@
 /* Hallmark · dismissed 24b · the Contact Hub scales its gaps with clamp() so the phone and cards keep proportion between 1000 and 2560 px */
 /* Hallmark · dismissed 29 · the lavender glows on the phone, cards and platform are the approved Contact Hub light (reference image), static and never animated */
 /* Hallmark · dismissed 33 · ContactIcons.jsx sets aria-hidden through a shared props object the static scan cannot see */
+/* Hallmark · dismissed 48 · footer.css draws the footer glass, the cursor light, the logo sheen and the optical fibre with rgb() literals, the same material as glass.css and contact.css; the Instagram and WhatsApp icon tints are the platforms' own hues */
+/* Hallmark · dismissed 67 · the footer 'Our Locations' label is the approved uppercase eyebrow style from the design system (see answered 67 above) and the client's reference */
+/* Hallmark · dismissed 24b · footer padding and gaps use clamp() so the glass shell keeps proportion from 320 to 2560 px */
+/* Hallmark · dismissed 28a · the footer logo is the last thing on the page, never the largest contentful paint */
+/* Hallmark · dismissed 48 · the Phase 2 service navigation (mega menu, sidebar) in nav.css and service-pages.css uses the same rgb() glass material and #fff active text as glass.css and the existing header links */
+/* Hallmark · dismissed 7a · #fff is only the active-row text and indicator on the violet glass, the same as the header's active link */
+/* Hallmark · dismissed 67 · the 'Our expertise' and 'Explore our expertise' labels are the approved uppercase eyebrow style */
+/* Hallmark · dismissed 62 · the mega menu is a disclosure that is closed at rest by design; its links are real routes also reachable from the Services page and the footer */
+/* Hallmark · dismissed 54 · the 'Service 01 / 09' eyebrow before the SEO hero h1 is the approved hero structure from the brief */
+/* Hallmark · dismissed 67 · .sv-eyebrow is the approved uppercase eyebrow style */
+/* Hallmark · dismissed 48 · seo.css draws glass, bevels and the optical fibres with rgb() literals, the same material as glass.css and contact.css */
+/* Hallmark · dismissed 20 (single-file lint: the stamp is in this file) and 26b (:disabled: the six reactor module buttons are never disabled) · reactor.css uses tokens for its glass colours; its lavender and gold fibre colours live in the scene as three.js Colors */
 /* Design tokens. Every colour in the project is declared here; other files only reference var(--name).
    Palette values are proposed from the company profile, not mandatory brand colours. */
 :root{
@@ -36,6 +48,7 @@
   --h-hero:clamp(34px,4.5vw,68px); --h-section:clamp(30px,4vw,58px); --h-card:clamp(16px,1.5vw,22px); --h-gallery:clamp(24px,2.9vw,40px);
   --h-weight:600; --h-lh:1.1; --h-ls:.012em; --h-case:none; --h-ink:var(--offwhite);
   /* heading texture palette, sampled from the logo (#A180B9 to #DDB4D4) and brightened for the dark background; ramp dark to light */
+  --rx-shade:rgb(21 13 41/.95); --rx-glass:rgb(21 13 41/.62); --rx-glass-hi:rgb(89 45 160/.42); --rx-label:rgb(21 13 41/.72);
   --tx-1:#8F6CB2; --tx-2:#AD8CC2; --tx-3:#C4B5FD; --tx-4:#E2C9E8; --tx-5:#F5F2FA;
   --mh-scale:.5; --mh-cycle:16s; --mh-intensity:1; /* texture tile scale, one drift loop, texture opacity */
 }

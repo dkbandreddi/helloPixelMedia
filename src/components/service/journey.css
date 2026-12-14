@@ -1,0 +1,92 @@
+/* Search Journey section (JourneySection.jsx + src/service-animations/seo-journey.jsx). Layout follows the width the service sidebar leaves (container
+   units), and the stage reserves its aspect ratio so nothing shifts when the lazy chunk arrives. Transform and opacity only; no backdrop blur is animated. */
+.jy{container-type:inline-size}
+.jy-head{display:grid;gap:12px;justify-items:center;text-align:center;margin:0 auto;max-width:62ch}
+.jy-head>*{margin:0}
+.jy-head h2{font-size:clamp(28px,6cqw,40px);text-wrap:balance}
+.jy-lead{font-size:17px;line-height:1.6;color:color-mix(in srgb,var(--ink) 78%,transparent);text-shadow:0 1px 14px var(--rx-shade)}
+
+.jy-wrap{position:relative;max-width:1000px;margin:0 auto}
+.jy-stage{position:relative;container-type:inline-size;width:100%}
+.jy-hold{aspect-ratio:800/470}
+.jy-wrap[data-mode=vert] .jy-hold{aspect-ratio:360/648}
+.jy-fib{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.jy-traces path{fill:none;stroke:var(--lavender);stroke-opacity:.18;stroke-width:1.2}
+.jy-traces circle{fill:none;stroke:var(--lavender);stroke-opacity:.3;stroke-width:1.2}
+.jy-halo,.jy-rhalo{fill:none;stroke:var(--lavender);stroke-opacity:.16;stroke-width:9;stroke-linecap:round}
+.jy-core,.jy-rcore{fill:none;stroke:var(--lavender);stroke-width:1.8;stroke-linecap:round;stroke-dasharray:1 1}
+.jy-rcore{stroke-opacity:.4;stroke-width:1.2}
+.jy-rhalo{stroke-opacity:.07;stroke-width:6}
+.jy-core{transition:stroke .3s var(--ease)}
+.jy-seg.is-hot .jy-core{stroke:var(--offwhite)}
+.jy-seg.is-hot .jy-halo{stroke-opacity:.3;transition:stroke-opacity .3s var(--ease)}
+.jy-end{fill:var(--offwhite);opacity:.9}
+.jy-pset path{fill:none;stroke-linecap:round;opacity:0}
+.jy-p1{stroke:#fff;stroke-width:3.4}.jy-p2{stroke:var(--lavender);stroke-width:3}.jy-p3{stroke:var(--lavender);stroke-width:2.2}
+
+/* a unit: three SVG layers (prism, glass, symbol) on separate CSS 3D depths, label below (or beside on the vertical pathway) */
+.jy-unit{position:absolute;width:var(--W);padding:0;margin:0;border:0;background:none;color:inherit;font:inherit;text-align:center;cursor:pointer;border-radius:20px;-webkit-tap-highlight-color:transparent}
+.jy-unit:focus-visible{outline:2px solid var(--lavender);outline-offset:8px}
+.jy-art{position:relative;display:block;width:var(--W);height:calc(var(--W) * .8333);perspective:700px}
+.jy-3d{position:absolute;inset:0;display:block;transform-style:preserve-3d;transform:rotateX(8deg);transition:transform .45s var(--ease)}
+.jy-3d svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.jy-3d svg:nth-child(2){transform:translateZ(9px)}.jy-3d svg:nth-child(3){transform:translateZ(18px)}
+.jy-shadow{position:absolute;left:6%;right:6%;bottom:-2%;height:24%;border-radius:50%;background:radial-gradient(closest-side,var(--rx-shade),transparent);transition:transform .45s var(--ease),opacity .45s var(--ease)}
+.jy-rip{opacity:0;transform-box:fill-box}
+.jy-flash{opacity:0}
+.jy-hot{opacity:0;transition:opacity .35s var(--ease)}
+.jy-gsel{opacity:.55;transition:opacity .35s var(--ease)}
+.jy-unit.is-sel .jy-gsel,.jy-unit[data-hot] .jy-gsel{opacity:1}
+.jy-unit[data-hot] .jy-3d{transform:translateY(-9px) rotateX(15deg)}
+.jy-unit[data-hot] .jy-shadow{transform:scale(.86);opacity:.7}
+.jy-unit[data-hot] .jy-hot{opacity:1}
+.jy-unit.is-sel .jy-hot{opacity:.45}
+.jy-lab{display:grid;gap:2px;margin-top:6px;transition:transform .45s var(--ease)}
+.jy-no{font-size:13px;color:var(--accent);font-variant-numeric:tabular-nums}
+.jy-lab strong{font-size:17px;line-height:1.25;color:var(--offwhite);font-weight:600}
+.jy-lab em{font-size:14px;font-style:normal;color:var(--muted)}
+.jy-unit.is-sel .jy-lab strong{color:#fff}
+
+/* vertical pathway (narrow containers): the label sits beside the unit and the button spans both */
+.jy-stage[data-mode=vert] .jy-unit{width:auto;right:3%;display:grid;grid-template-columns:var(--W) minmax(0,1fr);column-gap:14px;text-align:left}
+.jy-stage[data-mode=vert] .jy-lab{align-self:start;margin:calc(var(--W) * .22) 0 0}
+.jy-stage[data-mode=vert] .jy-lab strong{font-size:18px}
+
+/* information panel: all six texts are stacked invisibly to reserve the tallest height; the live region shows the selected one */
+.jy-panel{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:center;padding:24px;margin-top:24px}
+.jy-pbody{display:grid;min-width:0}
+.jy-pbody>*{grid-area:1/1}
+.jy-pcur{display:grid;gap:6px;align-content:start;animation:jy-in .4s var(--ease)}
+.jy-psize{display:grid;visibility:hidden}
+.jy-psize>div{grid-area:1/1;display:grid;gap:6px;align-content:start}
+.jy-psize p,.jy-psize h3{margin:0}
+.jy-pcur>*,.jy-psize>*{margin:0}
+.jy-pno{font-size:14px;color:var(--accent);font-variant-numeric:tabular-nums}
+.jy-ph3{font-size:clamp(22px,4cqw,28px);font-family:var(--font-display);color:var(--offwhite);line-height:1.2}
+.jy-plab{font-size:15px;color:var(--lavender)}
+.jy-ptext{font-size:16px;line-height:1.6;color:color-mix(in srgb,var(--ink) 84%,transparent);max-width:62ch}
+.jy-pnav{display:flex;gap:8px}
+.jy-pbtn{width:44px;height:44px;display:grid;place-items:center;padding:0;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--offwhite);cursor:pointer;transition:opacity .25s var(--ease),border-color .25s var(--ease)}
+.jy-pbtn:hover:not(:disabled){border-color:var(--lavender)}
+.jy-pbtn:active:not(:disabled){transform:scale(.96)}
+.jy-pbtn:focus-visible{outline:2px solid var(--lavender);outline-offset:3px}
+.jy-pbtn:disabled{opacity:.35;cursor:default}
+.jy-pbtn svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@container (max-width:560px){.jy-panel{grid-template-columns:minmax(0,1fr);padding:20px}.jy-pnav{justify-content:flex-end}}
+@keyframes jy-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+
+/* static fallback if the visual chunk fails */
+.jy-fallback{display:grid;gap:12px;margin:0;padding:0;list-style:none;counter-reset:jy}
+.jy-fallback li{padding:16px 20px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+.jy-fallback strong{display:block;color:var(--offwhite);font-size:17px}
+.jy-fallback span{color:var(--lavender);font-size:14px}
+.jy-fallback p{margin:6px 0 0;font-size:15px;line-height:1.55;color:color-mix(in srgb,var(--ink) 80%,transparent)}
+
+/* Pixel Card canvas is clipped to the hex so it never shows as a rectangle over the label */
+.jy-unit .px-cv{clip-path:polygon(calc(var(--W) * .933) calc(var(--W) * .383),calc(var(--W) * .933) calc(var(--W) * .5),calc(var(--W) * .717) calc(var(--W) * .717),calc(var(--W) * .283) calc(var(--W) * .717),calc(var(--W) * .067) calc(var(--W) * .5),calc(var(--W) * .067) calc(var(--W) * .383),calc(var(--W) * .283) calc(var(--W) * .167),calc(var(--W) * .717) calc(var(--W) * .167))}
+
+@media (prefers-reduced-motion:reduce){
+  .jy-3d,.jy-shadow,.jy-lab,.jy-hot,.jy-gsel,.jy-core,.jy-pbtn{transition:none}
+  .jy-pcur{animation:none}
+  .jy-unit[data-hot] .jy-3d{transform:rotateX(8deg)}
+}

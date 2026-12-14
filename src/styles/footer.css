@@ -1,0 +1,119 @@
+/* Glass Command Center footer. One glass shell (no backdrop blur: the Aero Shards animate behind it), three modular panels with the shared
+   cursor light, a location strip, a utility bar. Entrance is driven by useReveal (src/components/Footer.jsx); everything here is its final, readable state. */
+.lg--footer{--lg-alpha:.66;--lg-bf:none;--lg-radius:32px}
+.footer{position:relative;z-index:1;padding:clamp(4px,1.5vw,20px) 0 clamp(28px,4vw,56px);overflow-x:clip;font-size:15px}
+.ft-wrap{position:relative}
+.footer p{margin:0}
+.footer ul{list-style:none;margin:0;padding:0}
+.footer a{text-decoration:none}
+.ft-ambient{position:absolute;inset:-60px -4% -40px;z-index:-1;pointer-events:none;
+  background:radial-gradient(60% 70% at 50% 40%,rgb(139 92 246/.2),transparent 72%)}
+.ft-shell{overflow:clip;grid-template-columns:minmax(0,1fr);padding:clamp(18px,2.6vw,36px);display:grid;gap:clamp(14px,1.8vw,22px)}
+/* one highlight travelling the upper edge (animated once by the entrance timeline, invisible at rest) */
+.ft-sweep{position:absolute;z-index:5;top:0;left:0;width:100%;height:1px;opacity:0;pointer-events:none;
+  background:linear-gradient(90deg,transparent 8%,rgb(196 181 253/.7) 34%,rgb(245 242 250) 50%,rgb(196 181 253/.7) 66%,transparent 92%)}
+
+.ft-grid{display:grid;grid-template-columns:minmax(190px,1.1fr) minmax(150px,.85fr) minmax(190px,1.1fr) minmax(280px,1.5fr);gap:clamp(12px,1.6vw,20px);align-items:stretch}
+.ft-brand{display:flex;flex-direction:column;justify-content:center;gap:16px;padding-right:clamp(0px,1vw,12px)}
+.ft-logo{position:relative;display:block;width:clamp(160px,16vw,230px);aspect-ratio:1687/607}
+.ft-logo img{display:block;width:100%;height:100%}
+/* metallic pass: a lavender-white band masked to the logo's own alpha, played once */
+.ft-logo::after{content:"";position:absolute;inset:0;opacity:0;pointer-events:none;
+  -webkit-mask:url(/brand/hpm-logo.png) center/100% 100% no-repeat;mask:url(/brand/hpm-logo.png) center/100% 100% no-repeat;
+  background:linear-gradient(105deg,transparent 40%,rgb(196 181 253/.55) 46%,rgb(255 255 255/.95) 50%,rgb(221 214 254/.6) 54%,transparent 60%) 140% 0/300% 100% no-repeat}
+.ft-logo.is-shine::after{animation:ft-shine 1.3s cubic-bezier(.45,0,.2,1) 1 both}
+@keyframes ft-shine{0%{opacity:1;background-position:140% 0}85%{opacity:1}100%{opacity:0;background-position:-40% 0}}
+.ft-where{color:var(--muted);font-size:16px}
+.ft-social{display:flex;gap:12px}
+
+/* icon tiles: Pixel Card canvas is added on hover by pixelButtons.js (selector list there) */
+.ft-ico{position:relative;isolation:isolate;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;color:var(--lavender)}
+.ft-ico svg{width:20px;height:20px}
+.ft-ico--instagram{color:#f0a6d4}
+.ft-ico--whatsapp{color:#8fe0b0}
+
+.ft-panel{--lg-edge:.4;position:relative;isolation:isolate;padding:clamp(16px,1.8vw,24px);border-radius:22px;
+  background:linear-gradient(160deg,rgb(255 255 255/.06),transparent 40%),linear-gradient(180deg,rgb(var(--lg-tint)/.7),rgb(var(--lg-deep)/.72));
+  transition:box-shadow .3s var(--ease)}
+.ft-panel .lg-spot{z-index:-1;background:radial-gradient(260px circle at calc(var(--mx,50)*1px) calc(var(--my,50)*1px),rgb(167 139 250/.2),transparent 70%)}
+.ft-panel:hover,.ft-panel:has(:focus-visible){--lg-edge:.7}
+/* Pixel Card on the whole panel (engine: pixelButtons.js, on demand from the shared pool). Masked like the Contact Hub cards, but more
+   strongly toward the edges and corners because these panels hold more text. */
+.ft-panel>.px-cv{opacity:.5;-webkit-mask-image:radial-gradient(ellipse 72% 78% at 50% 50%,rgb(0 0 0/.05) 0,rgb(0 0 0/.1) 55%,#000 100%);mask-image:radial-gradient(ellipse 72% 78% at 50% 50%,rgb(0 0 0/.05) 0,rgb(0 0 0/.1) 55%,#000 100%)}
+.ft-h{margin:0 0 12px;font-family:var(--font-display);font-weight:var(--h-weight);font-size:17px;letter-spacing:.04em;color:var(--offwhite)}
+.ft-links{display:grid;gap:2px}
+.ft-links a{display:flex;align-items:center;gap:8px;min-height:36px;color:var(--muted);transition:color .2s var(--ease),transform .2s var(--ease),background-color .2s var(--ease)}
+.ft-links li{margin-inline:-8px}
+.ft-links a{padding:0 8px;border-radius:10px}
+.ft-arr{width:14px;height:14px;flex:none;opacity:0;transition:opacity .2s var(--ease)}
+.ft-links a:hover,.ft-links a:focus-visible{color:var(--offwhite);transform:translateX(3px);background:rgb(196 181 253/.1)}
+.ft-links a:hover .ft-arr,.ft-links a:focus-visible .ft-arr{opacity:1}
+.ft-links a:focus-visible,.ft-mail:focus-visible,.ft-nums a:focus-visible,.ft-top:focus-visible,.ft-ico:focus-visible,.ft-legal a:focus-visible{outline:2px solid var(--lavender);outline-offset:2px}
+
+.ft-cgrid{display:grid;gap:16px}
+.ft-sub{display:flex;align-items:center;gap:8px;margin-bottom:8px;font-size:13px;font-weight:600;color:var(--lavender)}
+.ft-sub svg{width:15px;height:15px}
+.ft-nums{display:grid;gap:2px}
+.ft-nums a,.ft-mail{display:inline-block;color:var(--offwhite);transition:color .2s var(--ease)}
+.ft-nums a{padding:4px 0;font-size:17px;font-variant-numeric:tabular-nums}
+.ft-mail{padding:4px 0;font-size:16px;overflow-wrap:anywhere}
+.ft-nums a:hover,.ft-mail:hover{color:var(--lavender)}
+
+/* location strip */
+.ft-loc{--lg-edge:.3;position:relative;display:flex;align-items:center;gap:clamp(16px,4vw,56px);padding:12px clamp(16px,2vw,28px);border-radius:20px;
+  background:linear-gradient(180deg,rgb(var(--lg-tint)/.55),rgb(var(--lg-deep)/.6))}
+.ft-loc-t{flex:none;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.ft-net{flex:1;display:flex;align-items:center;justify-content:center;gap:12px;min-width:0}
+.ft-city{flex:none;font-size:15px;color:var(--offwhite)}
+.ft-fiber{flex:1 1 auto;min-width:0;max-width:460px;height:auto;overflow:visible}
+.ft-fib-glow,.ft-fib,.ft-pulse path{fill:none}
+.ft-fib-glow{stroke:rgb(167 139 250/.16);stroke-width:6}
+.ft-fib{stroke:rgb(196 181 253/.6);stroke-width:1.4}
+.ft-pulse path{stroke-linecap:round;stroke-dasharray:70 3000;stroke-dashoffset:70}
+.ft-pl-t3{stroke:rgb(167 139 250/.2);stroke-width:5;stroke-dasharray:360 3000;stroke-dashoffset:360}
+.ft-pl-t2{stroke:rgb(196 181 253/.32);stroke-width:4;stroke-dasharray:240 3000;stroke-dashoffset:240}
+.ft-pl-t1{stroke:rgb(221 214 254/.5);stroke-width:3;stroke-dasharray:130 3000;stroke-dashoffset:130}
+.ft-pl-halo{stroke:rgb(139 92 246/.45);stroke-width:11}
+.ft-pl-core{stroke:rgb(250 248 255);stroke-width:2.4;stroke-dasharray:60 3000;stroke-dashoffset:60}
+.ft-nd-core{fill:#ddd6fe}
+.ft-nd-halo{opacity:.55;transform-box:fill-box;transform-origin:center}
+.ft-pulse{opacity:0}
+
+/* utility bar */
+.ft-bar{display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap;padding-top:clamp(12px,1.4vw,18px);border-top:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);color:var(--muted);font-size:14px}
+.ft-legal{display:flex;gap:20px}
+.ft-legal a{color:var(--muted)}
+.ft-legal a:hover{color:var(--offwhite)}
+.ft-top{margin-left:auto;display:flex;align-items:center;gap:12px;color:var(--offwhite);border-radius:999px}
+.ft-top-btn{position:relative;isolation:isolate;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--offwhite)}
+.ft-top-btn svg{width:20px;height:20px;transition:transform .25s var(--ease)}
+.ft-top:hover .ft-top-btn,.ft-top:focus-visible .ft-top-btn{background:linear-gradient(180deg,rgb(255 255 255/.22),rgb(196 181 253/.12));border-color:rgb(196 181 253/.6)}
+.ft-top:hover svg,.ft-top:focus-visible svg{transform:translateY(-3px)}
+
+@media (max-width:1100px){
+  .ft-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ft-brand{grid-column:1/-1;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 32px}
+  .ft-rest{display:grid;gap:12px}
+  .ft-contact{grid-column:1/-1}
+  .ft-cgrid{grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr))}
+}
+@media (max-width:700px){
+  .ft-brand{flex-direction:column;align-items:flex-start}
+  .ft-loc{flex-direction:column;align-items:stretch;gap:10px}
+  .ft-city{font-size:14px}
+  .ft-net{gap:8px}
+}
+@media (max-width:430px){
+  .ft-grid{grid-template-columns:minmax(0,1fr)}
+}
+/* touch: no pointer light; a pressed state instead */
+@media (hover:none){
+  .ft-links a:active{background:rgb(196 181 253/.16);color:var(--offwhite)}
+  .ft-top:active .ft-top-btn{transform:scale(.95)}
+}
+/* reduced motion: a static highlight, no travelling light, no slide */
+@media (prefers-reduced-motion:reduce){
+  .ft-panel:hover{background:linear-gradient(160deg,rgb(196 181 253/.1),transparent 55%),linear-gradient(180deg,rgb(var(--lg-tint)/.7),rgb(var(--lg-deep)/.72))}
+  .ft-links a,.ft-top-btn svg,.ft-arr{transition:none}
+  .ft-links a:hover,.ft-links a:focus-visible,.ft-top:hover svg,.ft-top:focus-visible svg{transform:none}
+}

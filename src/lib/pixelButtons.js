@@ -2,7 +2,8 @@
 // flash; appear/exit speeds; click pulse; soft glow), shared by every button through ONE delegated listener set and ONE rAF loop.
 // A button gets a canvas only while it is hovered, keyboard-focused or just tapped; the canvas comes from a tiny pool and goes back when the exit
 // finishes, so idle buttons cost nothing (no canvas, no loop, no listeners of their own).
-const SEL = '.btn,.reviews-all,.svc-controls>button,.nav-toggle,.svc-pop-close,.svc-link,.about-cta,.links a,.rv-more,.svc-pop-card .svc-card-go,.ct-card,.ct-num';
+const SEL = '.btn,.reviews-all,.svc-controls>button,.nav-toggle,.svc-pop-close,.svc-link,.about-cta,.links>li>a,.sv-nav-link,.mm-link,.rv-more,.svc-pop-card .svc-card-go,.ct-card,.ct-num,.ft-ico,.ft-top-btn,.ft-panel,.jy-unit';
+const NAVITEM = '.sv-nav-link,.mm-link';
 const DARK = ['#C4B5FD', '#DDD6FE', '#F5F3FF'];  // lavender, pale lavender, white-lavender spark (on the midnight glass)
 const LIGHT = ['#8B5CF6', '#A78BFA', '#C4B5FD']; // violet family for the pale primary button, where light pixels would vanish
 const APPEAR = 0.26, EXIT = 0.22;                // seconds, as in PixelCard
@@ -20,7 +21,7 @@ function make(el) {
   el.appendChild(cv);
   const w = cv.offsetWidth, h = cv.offsetHeight;
   if (!w || !h) { cv.remove(); pool.push(cv); return null; }
-  const small = Math.min(w, h) < 46, gap = small ? 4 : 6, px = small ? 2.2 : 3.6; // small icon buttons: finer, sparser, so the icon stays readable
+  const small = Math.min(w, h) < 46 && !el.matches(NAVITEM), panel = el.matches('.ft-panel'), item = el.matches(NAVITEM), gap = small ? 4 : panel ? 8 : item ? 9 : 6, px = small ? 2.2 : panel ? 3.2 : item ? 3 : 3.6; // service navigation rows (sidebar, mega menu): wide and short, so they get the sparse panel-like grid, not the dense icon one; small icon buttons: finer, sparser, so the icon stays readable; footer panels (lots of text): coarser and lighter
   const ratio = Math.min(devicePixelRatio || 1, 2);
   cv.width = Math.round(w * ratio); cv.height = Math.round(h * ratio);
   const cols = Math.floor((w - 1) / gap) + 1, rows = Math.floor((h - 1) / gap) + 1, n = cols * rows;
@@ -51,7 +52,7 @@ function schedule(I) {
 }
 
 function release(I) {
-  clearTimeout(I.timer); I.io.disconnect(); live.delete(I); byEl.delete(I.el);
+  clearTimeout(I.timer); I.io.disconnect(); live.delete(I); byEl.delete(I.el); if (hovered === I.el) hovered = null;
   I.ctx.clearRect(0, 0, I.w, I.h); I.cv.remove(); pool.push(I.cv);
 }
 
@@ -120,7 +121,7 @@ function frame(now) {
   raf = 0;
   const dt = last ? Math.min(0.05, (now - last) / 1000) : 1 / 60; last = now;
   for (const I of live) {
-    if (!I.el.isConnected) { release(I); continue; }
+    if (!I.el.isConnected || (I.el.checkVisibility && !I.el.checkVisibility({ visibilityProperty: true }))) { release(I); continue; }
     I.dt = dt; I.t += dt;
     for (const u of I.pulses) { u.r += (I.far / 0.4) * dt; u.p = Math.max(0, 1 - u.r / (I.far + 20)); }
     I.pulses = I.pulses.filter((u) => u.p > 0);
@@ -157,7 +158,7 @@ export function startPixelButtons() {
     start(t, e);
     byEl.get(t) && (byEl.get(t).timer = setTimeout(() => stop(t), 650));
   }, { passive: true });
-  document.addEventListener('focusin', (e) => { const t = target(e); if (t && t.matches(':focus-visible')) start(t); });
-  document.addEventListener('focusout', (e) => { const t = target(e); if (t && t !== hovered) stop(t); });
+  document.addEventListener('focusin', (e) => { const t = target(e); if (t && t.matches(':focus-visible,.ft-panel:has(:focus-visible)')) start(t); });
+  document.addEventListener('focusout', (e) => { const t = target(e); if (t && t !== hovered && !t.contains(e.relatedTarget)) stop(t); }); // focus moving inside the same target keeps its effect running
   document.addEventListener('visibilitychange', () => { if (document.hidden) [...live].forEach(release); });
 }

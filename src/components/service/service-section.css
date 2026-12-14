@@ -1,0 +1,19 @@
+/* Service page section panels (ServiceSection.jsx): the homepage Liquid Glass surface (.lg in glass.css) with a service-page variant. No backdrop blur, same
+   decision as the homepage Services panel: several large blurred surfaces over the animating Aero Shards cost too much to composite. */
+.sv-page{--svs-gap:clamp(20px,4vw,56px);--svs-pad:clamp(18px,3.4vw,48px)}
+.lg--svs{--lg-alpha:.46;--lg-radius:clamp(22px,3vw,32px);--lg-bf:none;min-width:0}
+.svs{margin-top:var(--svs-gap);padding:var(--svs-pad)}
+.svs--bare{padding:0}
+.svs[data-tone=quiet]{--lg-alpha:.34}
+.sv-hero.svs{margin-top:0;padding-bottom:calc(var(--svs-pad) * .6)}
+.rx-hold,.bf-hold,.jy-hold-sec,.sp-hold{margin-top:var(--svs-gap)}
+/* entrance accents (both invisible at rest) */
+h2 .svs-sent{display:inline-block}
+.svs h2{line-height:1.16}
+/* wide enough that a heading breaks between sentences; the lead paragraph keeps a readable measure */
+.svs .rx-head,.svs .bf-head,.svs .jy-head,.svs .sp-head{max-width:min(48rem,100%)}
+.svs .rx-head p:not(.sv-eyebrow),.svs .bf-head p:not(.sv-eyebrow),.svs .jy-head p:not(.sv-eyebrow),.svs .sp-head p:not(.sv-eyebrow){max-width:62ch;margin-inline:auto}
+.svs-glow{position:absolute;left:8%;right:8%;top:-28px;height:150px;z-index:-1;pointer-events:none;opacity:0;background:radial-gradient(50% 60% at 50% 0,rgb(196 181 253/.5),transparent 72%)}
+.svs-ring{position:absolute;inset:0;z-index:5;border-radius:inherit;padding:1.5px;pointer-events:none;overflow:hidden;
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.svs-ring i{position:absolute;top:0;bottom:0;left:0;width:36%;opacity:0;background:linear-gradient(100deg,transparent,rgb(245 242 250/.95) 50%,transparent)}

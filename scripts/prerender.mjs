@@ -1,0 +1,100 @@
+// Static prerender for the finished routes (no framework, no new dependency): serves dist/ locally, loads each published route in the installed Chrome via
+// puppeteer-core (already a dev dependency) with reduced motion (so no entrance has hidden anything), and writes the rendered #root plus the page's own
+// head metadata into a copy of dist/index.html. The client still boots with createRoot and replaces the markup, so nothing hydrates and nothing can mismatch.
+// Also writes the 404 page, sitemap.xml, robots.txt and .htaccess from the same registry. Run after `vite build`: `npm run build:static`.
+// Chrome: CHROME_PATH or the default macOS location. STAGING=1 writes a robots.txt / header that blocks indexing.
+import { createServer } from 'node:http';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import { existsSync } from 'node:fs';
+import { extname, join, resolve } from 'node:path';
+import puppeteer from 'puppeteer-core';
+import { services } from '../src/data/services.js';
+import { site } from '../src/data/site.js';
+
+const DIST = resolve('dist'), STAGING = process.env.STAGING === '1';
+const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
+const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.webm': 'video/webm', '.mov': 'video/quicktime' };
+const published = services.filter((s) => s.published);
+const template = await readFile(join(DIST, 'index.html'), 'utf8');
+
+const server = createServer(async (req, res) => {
+  const path = decodeURIComponent(req.url.split('?')[0]); let file = join(DIST, path);
+  if (!file.startsWith(DIST) || !existsSync(file) || path.endsWith('/')) file = join(DIST, 'index.html');
+  try { res.writeHead(200, { 'content-type': TYPES[extname(file)] || 'application/octet-stream' }); res.end(await readFile(file)); } catch { res.writeHead(404); res.end(); }
+});
+await new Promise((r) => server.listen(0, '127.0.0.1', r));
+const origin = `http://127.0.0.1:${server.address().port}`;
+const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+const setTag = (html, re, tag) => (re.test(html) ? html.replace(re, tag) : html.replace('</head>', `${tag}\n</head>`));
+
+function page(html, { title, description, path, noindex, ld, root, css = [] }) {
+  const url = site.url + path;
+  html = html.replace(/<title>.*?<\/title>/s, `<title>${esc(title)}</title>`);
+  html = setTag(html, /<meta name="description"[^>]*>/, `<meta name="description" content="${esc(description)}">`);
+  html = setTag(html, /<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}">`);
+  html = setTag(html, /<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(title)}">`);
+  html = setTag(html, /<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(description)}">`);
+  html = setTag(html, /<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}">`);
+  html = setTag(html, /<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(title)}">`);
+  html = html.replace(/<script type="application\/ld\+json">.*?<\/script>\n?/s, '');
+  if (ld) html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n</head>`);
+  // the route's own (lazy) stylesheets, so the markup is styled even before the script has loaded the chunks
+  css.filter((h) => !html.includes(h)).forEach((h) => { html = html.replace('</head>', `<link rel="stylesheet" href="${h}">\n</head>`); });
+  if (noindex) html = html.replace('</head>', '<meta name="robots" content="noindex">\n</head>');
+  return root == null ? html : html.replace('<div id="root"></div>', `<div id="root">${root}</div>`);
+}
+
+const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-sandbox'] });
+const out = [];
+for (const s of published) {
+  const pg = await browser.newPage(); await pg.setViewport({ width: 1440, height: 900 });
+  await pg.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
+  await pg.goto(origin + s.canonicalPath, { waitUntil: 'load' });
+  await pg.waitForFunction(() => document.querySelectorAll('section.svs').length >= 8 && document.querySelectorAll('.fq-item').length >= 1, { timeout: 60000 });
+  await pg.evaluate(() => document.fonts.ready); await new Promise((r) => setTimeout(r, 1500));
+  const snap = await pg.evaluate(() => {
+    const root = document.getElementById('root').cloneNode(true);
+    root.querySelectorAll('canvas,.rx-tags,.svs-glow,.svs-ring').forEach((n) => n.remove());   // decorative, drawn by the client
+    root.querySelectorAll('.sv-visual--scene > *').forEach((n) => n.remove());                  // the hero scene is a CSS-3D stage that only makes sense animated; the figure keeps its role and alt text
+    root.querySelectorAll('[style]').forEach((n) => { n.removeAttribute('style'); });          // transient inline state from animations (positions, opacity)
+    return { css: [...document.querySelectorAll('link[rel=stylesheet]')].map((l) => l.getAttribute('href')), root: root.innerHTML, ld: document.head.querySelector('script[data-page-ld]')?.textContent };
+  });
+  await pg.close();
+  const file = join(DIST, 'services', `${s.slug}.html`); await mkdir(join(DIST, 'services'), { recursive: true });
+  await writeFile(file, page(template, { title: s.seoTitle, description: s.metaDescription, path: s.canonicalPath, ld: snap.ld ? JSON.parse(snap.ld) : null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname) }));
+  out.push(`${s.canonicalPath} -> services/${s.slug}.html (${snap.root.length} chars)`);
+}
+await browser.close(); server.close();
+
+await writeFile(join(DIST, '404.html'), page(template, { title: 'Page not found | Hello Pixel Media', description: 'This page does not exist.', path: '/404', noindex: true }));
+const urls = ['/', ...published.map((s) => s.canonicalPath)]; // lastmod omitted on purpose: no invented dates
+await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${site.url}${u === '/' ? '/' : u}</loc></url>`).join('\n')}\n</urlset>\n`);
+await writeFile(join(DIST, 'robots.txt'), STAGING ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
+const open = services.filter((s) => !s.published).map((s) => s.slug).join('|');
+await writeFile(join(DIST, '.htaccess'), `# Generated by scripts/prerender.mjs from the route registry. Review on Hostinger before use; do not overwrite an existing WordPress .htaccess.
+Options -MultiViews
+DirectorySlash Off
+ErrorDocument 404 /404.html
+${STAGING ? 'Header set X-Robots-Tag "noindex, nofollow"\n' : ''}<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteBase /
+# HTTPS
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !https
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+# real files (assets, prerendered pages, sitemap, robots) are served as they are
+RewriteCond %{REQUEST_FILENAME} -f
+RewriteRule ^ - [L]
+# prerendered pages
+${published.map((s) => `RewriteRule ^services/${s.slug}/?$ /services/${s.slug}.html [L]`).join('\n')}
+# unfinished service pages: the SPA shell, kept out of the index
+RewriteRule ^services/(${open})/?$ /index.html [L,E=HPM_NOINDEX:1]
+# the other app routes
+RewriteRule ^(services/?)?$ /index.html [L]
+# anything else: a genuine 404 (served from /404.html)
+</IfModule>
+<IfModule mod_headers.c>
+Header set X-Robots-Tag "noindex" env=HPM_NOINDEX
+</IfModule>
+`);
+console.log(out.join('\n'));

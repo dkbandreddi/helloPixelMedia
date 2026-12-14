@@ -1,0 +1,66 @@
+/* Sections 5-8 (WhyCards, FaqAccordion, RelatedServices, ContactCta). Calmer than the animated sections: layout follows the width the sidebar leaves
+   (container units), nothing here loops, and only transform/opacity are animated (the FAQ height uses grid rows on one element). */
+.sp{container-type:inline-size}
+.sp-head{display:grid;gap:12px;justify-items:center;text-align:center;margin:0 auto 32px;max-width:62ch}
+.sp-head>*{margin:0}
+.sp-head h2,.cx h2{font-size:clamp(28px,6cqw,40px);text-wrap:balance;margin:0}
+.sp-lead{font-size:17px;line-height:1.6;color:color-mix(in srgb,var(--ink) 78%,transparent);text-shadow:0 1px 14px var(--rx-shade);margin:0}
+.sp-h3{display:block;margin:0;font-size:18px;line-height:1.3;font-weight:600;color:var(--offwhite)}
+.sp-t{display:block;margin:0;font-size:15px;line-height:1.55;color:color-mix(in srgb,var(--ink) 80%,transparent)}
+.sp-hold{min-height:1600px}
+
+/* why */
+.wy-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.wy-sub{margin:0 0 16px;text-align:center;font-size:clamp(18px,2.6cqw,22px);color:var(--lavender)}
+/* five cards: 2 + 2 + a full-width one on two columns; 3 over 2 (the lower two wider) on six columns, so no card is left alone */
+@container (min-width:480px){.wy-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wy-card:last-child{grid-column:1/-1}}
+@container (min-width:900px){.wy-grid{grid-template-columns:repeat(6,minmax(0,1fr))}.wy-card{grid-column:span 2}.wy-card:nth-child(n+4){grid-column:span 3}}
+.cx-tag{font-family:var(--font-display);font-size:clamp(18px,3cqw,24px);color:var(--lavender)}
+.cx-btns{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px}
+.wy-card{display:flex;flex-direction:column;gap:8px;padding:24px 20px}
+.wy-sym{display:grid;place-items:center;width:72px;height:72px;margin-bottom:8px;border-radius:20px;border:1px solid color-mix(in srgb,var(--lavender) 28%,transparent);background:linear-gradient(160deg,rgb(196 181 253/.2),rgb(89 45 160/.12) 60%,rgb(21 13 41/.4));box-shadow:inset 0 1px 0 rgb(255 255 255/.22),0 8px 16px -8px var(--rx-shade)}
+.wy-sym svg{width:44px;height:44px;overflow:visible}
+.wy-sym .dr{stroke-dasharray:1}
+.wy-sym .gold{stroke:#F4B740}
+
+/* faq */
+.fq-list{display:grid;gap:12px;max-width:860px;margin:0 auto;padding:0;list-style:none}
+.fq-item{border:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);border-radius:18px;background:linear-gradient(180deg,rgb(196 181 253/.07),rgb(21 13 41/.5));transition:border-color .3s var(--ease),box-shadow .3s var(--ease)}
+.fq-item:hover{border-color:color-mix(in srgb,var(--lavender) 44%,transparent)}
+.fq-item.is-open{border-color:color-mix(in srgb,var(--lavender) 62%,transparent);box-shadow:0 0 0 1px rgb(196 181 253/.18),0 10px 28px -14px rgb(139 92 246/.6)}
+.fq-q{margin:0;font-size:17px}
+.fq-q button{display:flex;align-items:center;justify-content:space-between;gap:16px;width:100%;min-height:56px;padding:12px 20px;border:0;border-radius:inherit;background:none;color:var(--offwhite);font:inherit;font-weight:600;line-height:1.4;text-align:left;cursor:pointer}
+.fq-q button:focus-visible{outline:2px solid var(--lavender);outline-offset:-2px}
+.fq-ico{position:relative;flex:none;width:24px;height:24px}
+.fq-ico::before,.fq-ico::after{content:"";position:absolute;left:5px;right:5px;top:11px;height:2px;border-radius:1px;background:var(--lavender);transition:transform .3s var(--ease)}
+.fq-ico::after{transform:rotate(90deg)}
+.is-open .fq-ico::after{transform:rotate(0)}
+.fq-panel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .3s var(--ease),visibility .3s}
+.is-open .fq-panel{grid-template-rows:1fr;visibility:visible}
+.fq-in{min-height:0;overflow:hidden}
+.fq-in p{margin:0;padding:0 20px 20px;font-size:16px;line-height:1.65;color:color-mix(in srgb,var(--ink) 86%,transparent)}
+
+/* related */
+.rs-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin:0;padding:0;list-style:none}
+@container (min-width:640px){.rs-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.rs-card{display:flex;flex-direction:column;gap:8px;height:100%;padding:12px 12px 20px;color:inherit;text-decoration:none}
+.rs-img{display:block;aspect-ratio:16/10;overflow:hidden;border-radius:14px;margin-bottom:8px;background:var(--band)}
+.rs-img img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+.rs-card .sp-h3,.rs-card .sp-t,.rs-go{padding:0 8px}
+.rs-go{display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding-top:8px;font-size:15px;font-weight:600;color:var(--lavender)}
+.rs-go svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s var(--ease)}
+.rs-card:focus-visible{outline:2px solid var(--lavender);outline-offset:3px}
+@media (hover:hover){.rs-card:hover .rs-img img{transform:scale(1.05)}.rs-card:hover .rs-go svg{transform:translateX(3px)}}
+
+/* cta */
+.cx-panel{position:relative;isolation:isolate;display:grid;gap:12px;justify-items:center;text-align:center;padding:clamp(120px,22cqw,140px) clamp(20px,5cqw,48px) clamp(32px,6cqw,48px);overflow:hidden;border-radius:inherit;background:radial-gradient(60% 50% at 50% 12%,rgb(139 92 246/.28),transparent 70%)}
+.cx-panel>*{margin:0}
+.cx-fib{position:absolute;left:0;top:28px;width:100%;height:120px;z-index:-1;pointer-events:none}
+.cx-halo,.cx-core,.cx-pulse{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.cx-halo{stroke:var(--lavender);stroke-opacity:.14;stroke-width:7}
+.cx-core{stroke:var(--lavender);stroke-width:1.6;stroke-dasharray:1}
+.cx-pulse{stroke:#fff;stroke-width:3;opacity:0}
+.cx-lens{position:absolute;top:32px;left:50%;width:64px;height:64px;margin-left:-32px;filter:none}
+.cx-btn{margin-top:0}
+
+@media (prefers-reduced-motion:reduce){.fq-panel,.fq-ico::before,.fq-ico::after,.fq-item,.rs-img img,.rs-go svg{transition:none}}

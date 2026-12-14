@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
+import { Link } from 'react-router';
 import { useReveal } from '../lib/reveal.js';
 import CardSwap, { Card } from './reactbits/CardSwap.jsx';
 import MaskedHeading from './reactbits/MaskedHeading.jsx';
@@ -211,7 +212,7 @@ export default function CardShowcase({ id, items: services, cfg, copy, cta, noun
               ))}
             </div>
             <p className="sr-only" aria-live="polite" aria-atomic="true">{pad(active)}, {s.category}. {s.title}. {s.text}</p>
-            <a className="svc-link" href={cta.href(s)}>{cta.label} <Arrow /></a>
+            {cta.internal ? <Link className="svc-link" to={cta.href(s)}>{cta.label} <Arrow /></Link> : <a className="svc-link" href={cta.href(s)}>{cta.label} <Arrow /></a>}
           </div>
 
           <div className="svc-controls" data-reveal>
@@ -290,7 +291,7 @@ export default function CardShowcase({ id, items: services, cfg, copy, cta, noun
       </div>
       </div>
       </div>
-      <ServicePreview ref={preview} scope={id} noun={noun} ctaLabel={cta.label} ctaHref={cta.href} services={services} total={total} cfg={cfg} frames={cfg.images} card={c}
+      <ServicePreview ref={preview} scope={id} noun={noun} ctaLabel={cta.label} ctaHref={cta.href} ctaInternal={cta.internal} services={services} total={total} cfg={cfg} frames={cfg.images} card={c}
         reduced={reduced} small={small} getFront={() => frontRef.current} onSelect={select}
         onVisibility={v => { setPreviewOpen(v); if (v) { engage(); setLift(null); } else restoring.current = true; }}
         onClosed={() => {

@@ -1,0 +1,20 @@
+/* Growth Engine section (BenefitsSection.jsx / BenefitCard.jsx). Cards reuse the footer's Liquid Glass panel (.ft-panel); layout follows the width the
+   service sidebar leaves, not the viewport. */
+.bf{container-type:inline-size;}
+.bf-head{display:grid;gap:12px;justify-items:center;text-align:center;margin:0 auto;max-width:62ch}
+.bf-head>*{margin:0}
+.bf-head h2{font-size:clamp(28px,6cqw,40px);text-wrap:balance}
+.bf-lead{font-size:17px;line-height:1.6;color:color-mix(in srgb,var(--ink) 78%,transparent);text-shadow:0 1px 14px var(--rx-shade)}
+.bf-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;margin-top:32px}
+@container (min-width:480px){.bf-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (min-width:900px){.bf-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.bf-card{display:flex;flex-direction:column;gap:8px;padding:16px 16px 24px}
+.bf-vis{position:relative;aspect-ratio:4/3;margin:0 0 8px;display:grid;place-items:center}
+.bf-art{position:absolute;inset:0;transition:transform .35s var(--ease);perspective:640px}
+.bf-art svg{display:block;width:100%;height:100%;overflow:visible;transition:transform .5s var(--ease);transform:rotateY(-6deg) rotateX(2deg)}
+/* the six sculptures are drawn at different fill ratios: even out their visual scale (individual `scale`, so the hover transform is untouched) */
+.bf-card:nth-child(5) .bf-art{scale:1.14;translate:0 -18px}.bf-card:nth-child(3) .bf-art{scale:.92}
+@media (hover:hover){.bf-card:hover .bf-art{transform:translateY(-4px)}.bf-card:hover .bf-art svg{transform:rotateY(5deg) rotateX(4deg)}}
+.bf-h{margin:0;font-size:18px;line-height:1.3;color:var(--offwhite)}
+.bf-t{margin:0;font-size:15px;line-height:1.55;color:color-mix(in srgb,var(--ink) 80%,transparent)}
+@media (prefers-reduced-motion:reduce){.bf-art,.bf-art svg{transition:none}.bf-card:hover .bf-art,.bf-card:hover .bf-art svg{transform:none}}

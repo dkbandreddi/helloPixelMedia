@@ -1,0 +1,28 @@
+// JSON-LD built only from approved, verified data (site.js, the service registry). No ratings, reviews, prices, street addresses or awards.
+import { site } from './site.js';
+
+const abs = (p) => site.url + p;
+export const organizationLd = {
+  '@type': 'Organization', '@id': `${site.url}/#organization`, name: site.name, url: `${site.url}/`, logo: abs(site.logo),
+  email: site.email, telephone: site.phones[0].href.replace('tel:', ''), sameAs: [site.instagram],
+};
+
+// FAQPage is deliberately not emitted: Google limits FAQ rich results to authoritative government and health sites, so it would add markup with no eligible benefit.
+export const serviceLd = (s) => ({
+  '@context': 'https://schema.org',
+  '@graph': [
+    organizationLd,
+    {
+      '@type': 'Service', '@id': `${abs(s.canonicalPath)}#service`, name: s.title, serviceType: s.title, description: s.metaDescription,
+      url: abs(s.canonicalPath), provider: { '@id': organizationLd['@id'] },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${site.url}/` },
+        { '@type': 'ListItem', position: 2, name: 'Services', item: abs('/services') },
+        { '@type': 'ListItem', position: 3, name: s.title, item: abs(s.canonicalPath) },
+      ],
+    },
+  ],
+});

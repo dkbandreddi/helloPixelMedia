@@ -22,6 +22,7 @@ const damp = (a, b, k, dt) => a + (b - a) * (1 - Math.exp(-k * dt));
 const canvas = document.createElement('canvas');
 canvas.id = 'gl'; canvas.setAttribute('aria-hidden', 'true'); canvasHost.appendChild(canvas);
 const ac = new AbortController(), signal = ac.signal;
+let compiling = null, flushDispose = null; // three polls compileAsync with its own timer: disposing materials meanwhile makes that timer throw 'isReady' of undefined
 let raf = 0, disposed = false, heroIO = null, heroRO = null, disposeScene = () => {}, tl = null;
 
 let renderer = null;
@@ -161,7 +162,8 @@ Promise.all([load(`earth-day-${big}.jpg`, true), load(`earth-lights-${big}.jpg`,
     earthU.uDay.value = day; earthU.uLights.value = lights; earthU.uRelief.value = relief; earthU.uClouds.value = clouds;
     applyAll();
     texs.forEach(t => renderer.initTexture(t)); icons.forEach(ic => renderer.initTexture(ic.tex));
-    try { await renderer.compileAsync(scene, camera); } catch (e) { /* first render compiles instead */ }
+    try { await (compiling = renderer.compileAsync(scene, camera)); } catch (e) { /* first render compiles instead */ }
+    compiling = null; flushDispose && flushDispose();
     if (disposed) return;
     ready = true; invalidate(); playEntrance();
   })
@@ -360,7 +362,7 @@ return {
     cancelAnimationFrame(raf);
     ac.abort();
     heroIO && heroIO.disconnect(); heroRO && heroRO.disconnect();
-    disposeScene();
+    if (compiling) flushDispose = disposeScene; else disposeScene();
     canvas.remove();
     const b = document.body;
     b.classList.remove('nogl'); b.dataset.layout = 'side';

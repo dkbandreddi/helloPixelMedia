@@ -6,6 +6,9 @@ import { ScrollToPlugin } from 'gsap/ScrollToPlugin';
 gsap.registerPlugin(ScrollToPlugin);
 let tween = null, cancel = null;
 
+// stop a running header scroll without calling its end callback (used when the route changes mid-scroll)
+export const cancelScroll = () => cancel?.();
+
 export function scrollToSection(el, onEnd) {
   cancel?.(); // a scroll this one supersedes is dropped silently: its caller has already moved on, so it must not run its end callback or leave listeners behind
   const root = document.documentElement;

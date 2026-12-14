@@ -2,14 +2,14 @@
 
 Hero animation site, now React + Vite (JavaScript). Read `README.md` first: it maps the code.
 
-- Commands: `npm install`, `npm run dev` (http://localhost:5173, localhost only, live reload), `npm run build` (output in `dist/`), `npm run preview` (http://localhost:4173).
+- Commands: `npm install`, `npm run dev` (http://localhost:5173, localhost only, live reload), `npm run build` (output in `dist/`), `npm run preview` (http://localhost:4173), `npm run build:static` (build + static prerender of published service pages, sitemap, robots, .htaccess; see `docs/ROUTING.md`, Stage 7).
 - The Three.js scene lives in `src/scene/createHeroScene.js` and is mounted by `src/components/HeroScene.jsx`. `createHeroScene()` returns `{ dispose }`; any new listener, observer, loop or GPU resource must be released there.
 - `dist/` is a normal Vite build and needs a server (it no longer opens from `file://`).
 - Keep `three` pinned to exact versions (three 0.170.0): a different three can change tone mapping and the look.
 - Visual check: with the dev server running, `python3 tools/screenshot.py` (needs Playwright), then look at `shots/*.png`.
 - Approved direction so far: dark cinematic default, platform colours on the tiles, procedural laptop (swappable for a GLB through `buildProceduralLaptop()`), no GSAP, coins off by default, the pixel "P" screen signature.
 - Brief rules to keep: don't invent statistics or results; keep headline, navigation and CTAs as HTML, never in the canvas; respect prefers-reduced-motion; don't add animation libraries without a clear reason.
-- Installed on purpose: `vgpu` 0.3.1 (needed by React Bits Aero Shards) and two React Bits sources copied into `src/components/reactbits/` (AeroShards, LogoLoop, plus MaskedHeading). `puppeteer-core` (dev only, for Hallmark's rendered checks; it downloads no browser and uses the installed Chrome). Still not installed: Tailwind, GSAP, motion, shadcn runtime deps, a router. The site is ONE scrolling page (no routes).
+- Installed on purpose: `vgpu` 0.3.1 (needed by React Bits Aero Shards) and two React Bits sources copied into `src/components/reactbits/` (AeroShards, LogoLoop, plus MaskedHeading). `puppeteer-core` (dev only, for Hallmark's rendered checks; it downloads no browser and uses the installed Chrome). Still not installed: Tailwind, motion, shadcn runtime deps. `react-router` 8.5.4 is installed on purpose (approved for the multi-page service architecture; see `docs/ROUTING.md`). The homepage is one scrolling page at `/`; service pages are `/services` and `/services/:slug`.
 
 ## React Bits integration
 
