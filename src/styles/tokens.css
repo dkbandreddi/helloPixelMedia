@@ -31,6 +31,9 @@
 /* Hallmark · dismissed 67 · .sv-eyebrow is the approved uppercase eyebrow style */
 /* Hallmark · dismissed 48 · seo.css draws glass, bevels and the optical fibres with rgb() literals, the same material as glass.css and contact.css */
 /* Hallmark · dismissed 20 (single-file lint: the stamp is in this file) and 26b (:disabled: the six reactor module buttons are never disabled) · reactor.css uses tokens for its glass colours; its lavender and gold fibre colours live in the scene as three.js Colors */
+/* Hallmark · dismissed 48 · obsidian.css re-declares the palette tokens and the Smoked Glass .ft-panel fill; its single rgb(255 255 255/.04) is the same top-edge sheen glass.css and footer.css draw with rgb() literals, a material highlight and not a theme colour */
+/* Hallmark · dismissed 48 and 67 · web-development.css draws a miniature cinematic website for a fictional studio (its own midnight-blue photographic identity, glass planes, phone bezel) with local --wd-* custom properties and rgb() literals, and its tracked mini-nav labels are part of that illustration; they are material inside an aria-hidden figure, not Hello Pixel Media theme colours or labels. Rule 20: the stamp lives at the top of this file */
+/* Hallmark dismissal (about-page.css): rule 48 = the glass highlights and masks of the portrait frame and final optical glass (white alphas, #000 mask stops) are material, not palette; rule 67 = the About eyebrow and designation labels follow the approved label system; rule 26a = focus-visible comes from service-pages.css (.sv-page :focus-visible); rule 24b = sub-4px-scale gaps in the page layout are intentional; rule 20 = single-file stamp lives here. */
 /* Design tokens. Every colour in the project is declared here; other files only reference var(--name).
    Palette values are proposed from the company profile, not mandatory brand colours. */
 :root{

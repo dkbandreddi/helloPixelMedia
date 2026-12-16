@@ -15,6 +15,7 @@ const DIST = resolve('dist'), STAGING = process.env.STAGING === '1';
 const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.webm': 'video/webm', '.mov': 'video/quicktime' };
 const published = services.filter((s) => s.published);
+const drafts = services.filter((s) => !s.published && s.prerender); // prerendered (hero HTML in the build) but noindex, never in the sitemap
 const template = await readFile(join(DIST, 'index.html'), 'utf8');
 
 const server = createServer(async (req, res) => {
@@ -31,7 +32,7 @@ function page(html, { title, description, path, noindex, ld, root, css = [] }) {
   const url = site.url + path;
   html = html.replace(/<title>.*?<\/title>/s, `<title>${esc(title)}</title>`);
   html = setTag(html, /<meta name="description"[^>]*>/, `<meta name="description" content="${esc(description)}">`);
-  html = setTag(html, /<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}">`);
+  html = noindex ? html.replace(/<link rel="canonical"[^>]*>\n?/, '') : setTag(html, /<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}">`); // same rule as usePage: no canonical while a page is noindex
   html = setTag(html, /<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(title)}">`);
   html = setTag(html, /<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(description)}">`);
   html = setTag(html, /<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}">`);
@@ -46,11 +47,11 @@ function page(html, { title, description, path, noindex, ld, root, css = [] }) {
 
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-sandbox'] });
 const out = [];
-for (const s of published) {
+for (const s of [...published, ...drafts]) {
   const pg = await browser.newPage(); await pg.setViewport({ width: 1440, height: 900 });
   await pg.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
   await pg.goto(origin + s.canonicalPath, { waitUntil: 'load' });
-  await pg.waitForFunction(() => document.querySelectorAll('section.svs').length >= 8 && document.querySelectorAll('.fq-item').length >= 1, { timeout: 60000 });
+  await pg.waitForFunction((pub, sol) => (document.querySelectorAll('section.svs').length >= 8 && document.querySelectorAll('.fq-item').length >= 1) || (!pub && document.querySelector('#sv-h1') && (!sol || (document.querySelectorAll('.as-card').length >= 4 && document.querySelectorAll('.pa-card').length >= 6 && document.querySelectorAll('.pl-m').length >= 7 && document.querySelectorAll('.fq-item').length >= 10 && document.querySelector('#campaign-activation .ca-btn')))), { timeout: 60000 }, s.published, Boolean(s.hero?.solutions));
   await pg.evaluate(() => document.fonts.ready); await new Promise((r) => setTimeout(r, 1500));
   const snap = await pg.evaluate(() => {
     const root = document.getElementById('root').cloneNode(true);
@@ -61,8 +62,25 @@ for (const s of published) {
   });
   await pg.close();
   const file = join(DIST, 'services', `${s.slug}.html`); await mkdir(join(DIST, 'services'), { recursive: true });
-  await writeFile(file, page(template, { title: s.seoTitle, description: s.metaDescription, path: s.canonicalPath, ld: snap.ld ? JSON.parse(snap.ld) : null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname) }));
+  await writeFile(file, page(template, { title: s.seoTitle, description: s.metaDescription, path: s.canonicalPath, noindex: !s.published, ld: snap.ld ? JSON.parse(snap.ld) : null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname) }));
   out.push(`${s.canonicalPath} -> services/${s.slug}.html (${snap.root.length} chars)`);
+}
+// /about (draft): prerendered with its real copy for no-JS readers and crawlers, but noindex and not in the sitemap until the page is approved
+{
+  const pg = await browser.newPage(); await pg.setViewport({ width: 1440, height: 900 });
+  await pg.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
+  await pg.goto(origin + '/about', { waitUntil: 'load' });
+  await pg.waitForFunction(() => document.querySelector('#ab-h1') && document.querySelectorAll('.vr').length === 2 && document.querySelectorAll('.ab-card').length === 3, { timeout: 60000 });
+  await pg.evaluate(() => document.fonts.ready); await new Promise((r) => setTimeout(r, 1000));
+  const snap = await pg.evaluate(() => {
+    const root = document.getElementById('root').cloneNode(true);
+    root.querySelectorAll('canvas,.svs-glow,.svs-ring').forEach((n) => n.remove());
+    root.querySelectorAll('[style]').forEach((n) => { n.removeAttribute('style'); });
+    return { css: [...document.querySelectorAll('link[rel=stylesheet]')].map((l) => l.getAttribute('href')), root: root.innerHTML };
+  });
+  await pg.close();
+  await writeFile(join(DIST, 'about.html'), page(template, { title: 'About Hello Pixel Media | Creative Digital Agency', description: 'Meet the people behind Hello Pixel Media, a creative digital agency combining design, technology, strategy and digital craftsmanship.', path: '/about', noindex: true, ld: null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname) }));
+  out.push(`/about -> about.html (${snap.root.length} chars)`);
 }
 await browser.close(); server.close();
 
@@ -70,7 +88,7 @@ await writeFile(join(DIST, '404.html'), page(template, { title: 'Page not found 
 const urls = ['/', ...published.map((s) => s.canonicalPath)]; // lastmod omitted on purpose: no invented dates
 await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${site.url}${u === '/' ? '/' : u}</loc></url>`).join('\n')}\n</urlset>\n`);
 await writeFile(join(DIST, 'robots.txt'), STAGING ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
-const open = services.filter((s) => !s.published).map((s) => s.slug).join('|');
+const open = services.filter((s) => !s.published && !s.prerender).map((s) => s.slug).join('|');
 await writeFile(join(DIST, '.htaccess'), `# Generated by scripts/prerender.mjs from the route registry. Review on Hostinger before use; do not overwrite an existing WordPress .htaccess.
 Options -MultiViews
 DirectorySlash Off
@@ -87,6 +105,9 @@ RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
 # prerendered pages
 ${published.map((s) => `RewriteRule ^services/${s.slug}/?$ /services/${s.slug}.html [L]`).join('\n')}
+${drafts.map((s) => `RewriteRule ^services/${s.slug}/?$ /services/${s.slug}.html [L,E=HPM_NOINDEX:1]`).join('\n')}
+# About Us (draft: prerendered, noindex)
+RewriteRule ^about/?$ /about.html [L,E=HPM_NOINDEX:1]
 # unfinished service pages: the SPA shell, kept out of the index
 RewriteRule ^services/(${open})/?$ /index.html [L,E=HPM_NOINDEX:1]
 # the other app routes

@@ -25,7 +25,7 @@ export default function ServiceVisual({ service }) {
   // module fails to load or crashes; the figure's aspect ratio is fixed in CSS, so nothing shifts while the chunk downloads.
   if (service.hero && Animation) {
     return (
-      <figure className="sv-visual sv-visual--scene" role="img" aria-label={service.hero.sceneAlt}>
+      <figure className="sv-visual sv-visual--scene" data-scene={service.id} role="img" aria-label={service.hero.sceneAlt}>
         <Boundary key={service.id} fallback={still}>
           <Suspense fallback={null}><Animation service={service} /></Suspense>
         </Boundary>

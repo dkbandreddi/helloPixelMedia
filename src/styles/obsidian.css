@@ -1,0 +1,25 @@
+/* Obsidian Violet: global material calibration. Loaded last from main.jsx; it only re-declares tokens and a few surface alphas.
+   Rollback: delete the './styles/obsidian.css' import in src/main.jsx (glass.css keeps the old rim colour as the --lg-rim default).
+   Principle: less ambient illumination, more intentional illumination. The Aero Shards renderer, shard colours and DPR are untouched; the
+   darker surround (the .aero-bg gradient is built from --midnight, --deep and --purple-dark) is what lets them read. */
+:root{
+  --midnight:#050409;        /* Obsidian Black: page and shard backdrop (was #150D29) */
+  --deep:#0C0815;            /* Midnight Violet: localized ambient (was #1c1030) */
+  --purple-dark:#15101F;     /* Smoked Amethyst: text-heavy glass (was #24143F) */
+  --surface-raised:#21182F;  /* elevated glass: raised controls and menus */
+  --lg-tint:21 16 31;        /* rgb of --purple-dark */
+  --lg-deep:12 8 21;         /* rgb of --deep */
+  --lg-rim:161 139 203;      /* glass edge reflections #A18BCB (was lavender 196 181 253) */
+  --bg:#0C0815; --band:#050409; --ink:#F2EEFA; --muted:#B4A9C8;
+  --glow:#6B42C9; --glow-deep:#3B1D85; /* hero halo behind the Earth, quieter (was #8250f0 / #5028aa) */
+  --gold:#D4B77A;            /* champagne gold (was #F4B740) */
+}
+/* Smoked Glass: text-heavy surfaces take a stronger dark tint (higher alpha, same blur). Crystal Glass keeps the lower alphas
+   (.lg--contact .4, .lg--footer .66, hero and sculpture environments) so the background still shows through them. */
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  @media (prefers-reduced-transparency:no-preference){
+    :root{--lg-about-alpha:.62;--lg-proc-alpha:.62;--lg-svc-alpha:.62}
+  }
+}
+:root .ft-panel{background:linear-gradient(160deg,rgb(255 255 255/.04),transparent 40%),linear-gradient(180deg,rgb(var(--lg-tint)/.82),rgb(var(--lg-deep)/.84))}
+:root .lg--sv{--lg-alpha:.72}

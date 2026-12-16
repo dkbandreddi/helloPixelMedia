@@ -1,0 +1,91 @@
+/* Google Ads Section 02: The Campaign Gallery (AdvertisingSolutions.jsx). Cards sit on the shared .ft-panel glass (footer.css); this file adds the layout, the
+   disclosure and the four sculptures. Sculpture colours are all tokens or color-mix of tokens (stop and fill classes below), no literals. Motion: CSS transitions on translate/opacity/transform only, fine pointers only, none for reduced motion. */
+.as-kicker{font-family:var(--font-display);font-size:clamp(18px,2.8cqw,22px);line-height:1.35;color:var(--lavender)}
+.as-intro strong{color:var(--offwhite);font-weight:600}
+.as-intro{font-size:15.5px;line-height:1.6;color:color-mix(in srgb,var(--ink) 74%,transparent);text-shadow:0 1px 14px var(--rx-shade)}
+.as-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:20px;align-items:start}
+@container (min-width:620px){.as-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.as-card.ft-panel>.px-cv{opacity:.2} /* Pixel Card dots stay a quiet texture here, so the sculpture is the focal point (local to these four cards) */
+.as-card{display:flex;flex-direction:column;gap:12px;padding:clamp(16px,2.2cqw,24px);min-width:0}
+.as-top{display:flex;align-items:center;gap:12px}
+.as-tag{margin-left:auto;padding:8px 12px;border-radius:999px;font-size:11px;font-weight:600;letter-spacing:.14em;color:var(--lavender);border:1px solid color-mix(in srgb,var(--lavender) 30%,transparent);white-space:nowrap}
+.as-no{font-family:var(--font-display);font-size:28px;line-height:1;color:var(--gold)}
+.as-ico{display:grid;place-items:center;width:40px;height:40px;border-radius:12px;border:1px solid color-mix(in srgb,var(--lavender) 28%,transparent);background:color-mix(in srgb,var(--purple-dark) 60%,transparent)}
+.as-ico svg{width:22px;height:22px;fill:none;stroke:var(--lavender);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.as-h3{margin:4px 0 0;font-size:clamp(20px,2.6cqw,24px);line-height:1.25;font-weight:600;color:var(--offwhite)}
+.as-t{margin:0;font-size:15.5px;line-height:1.6;color:color-mix(in srgb,var(--ink) 84%,transparent)}
+.as-ideal{margin:0;padding-top:12px;border-top:1px solid color-mix(in srgb,var(--lavender) 16%,transparent);font-size:14.5px;line-height:1.55;color:color-mix(in srgb,var(--ink) 74%,transparent)}
+.as-ideal span{color:var(--gold);font-weight:600}
+/* disclosure: the FAQ's plus-to-minus language, panel collapsed with grid rows + visibility (content stays in the document), grows without clipping */
+.as-btn{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;min-height:48px;margin-top:4px;padding:12px 16px;border-radius:14px;cursor:pointer;text-align:left;font:inherit;font-weight:600;font-size:15px;color:var(--offwhite);
+  border:1px solid color-mix(in srgb,var(--lavender) 30%,transparent);background:color-mix(in srgb,var(--purple-dark) 55%,transparent);transition:border-color .25s var(--ease),background-color .25s var(--ease)}
+.as-btn:active{transform:translateY(1px)}
+.as-btn:focus-visible{outline:2px solid var(--lavender);outline-offset:2px}
+.is-open .as-btn{border-color:color-mix(in srgb,var(--lavender) 60%,transparent)}
+.as-pm{position:relative;flex:none;width:22px;height:22px}
+.as-pm::before,.as-pm::after{content:"";position:absolute;left:4px;right:4px;top:10px;height:2px;border-radius:1px;background:var(--lavender);transition:transform .3s var(--ease)}
+.as-pm::after{transform:rotate(90deg)}.is-open .as-pm::after{transform:rotate(0)}
+.as-panel{display:grid;grid-template-rows:0fr;visibility:hidden;transition:grid-template-rows .3s var(--ease),visibility .3s}
+.is-open .as-panel{grid-template-rows:1fr;visibility:visible}
+.as-pin{min-height:0;overflow:hidden}
+.as-lead{margin:12px 0 8px;font-size:14.5px;color:var(--lavender)}
+.as-list{display:grid;gap:8px;margin:0 0 4px;padding:0;list-style:none}
+.as-list li{position:relative;padding-left:20px;font-size:15px;line-height:1.5;color:color-mix(in srgb,var(--ink) 88%,transparent)}
+.as-list li::before{content:"";position:absolute;left:3px;top:.62em;width:6px;height:6px;border-radius:2px;transform:rotate(45deg);background:var(--gold)}
+
+/* sculptures (ads-sculptures.jsx): one SVG each. Classes carry every colour so the static prerender keeps them. */
+.as-scwrap{margin:-4px -8px -4px;background:radial-gradient(closest-side at 50% 54%,color-mix(in srgb,var(--midnight) 62%,transparent),transparent)} /* a local dark pool: separates the glass from the Aero Shards */
+.as-sc{display:block}
+.as-svg{display:block;width:100%;height:auto;overflow:visible}
+.st-w{stop-color:var(--offwhite)}.st-l{stop-color:var(--lavender)}.st-v{stop-color:var(--violet)}.st-d{stop-color:var(--midnight)}
+.st-g{stop-color:var(--gold)}.st-gl{stop-color:color-mix(in srgb,var(--gold) 55%,var(--offwhite))}.st-gd{stop-color:color-mix(in srgb,var(--gold) 55%,var(--midnight))}
+.as-rear{fill:color-mix(in srgb,var(--midnight) 72%,transparent);stroke:color-mix(in srgb,var(--lavender) 16%,transparent);stroke-width:1}
+.as-hi{fill:none;stroke:color-mix(in srgb,var(--offwhite) 75%,transparent);stroke-width:1;stroke-linecap:round}
+.as-line{fill:var(--lavender)}
+.as-halo{fill:none;stroke:var(--offwhite);stroke-width:1.6;opacity:0;transition:opacity .3s var(--ease)}
+.as-tx{font-family:var(--font-body,inherit)}.as-tx-w{fill:var(--offwhite)}.as-tx-g{fill:var(--gold)}.as-tx-d{fill:var(--midnight)}
+.as-pill,.as-cta{fill:color-mix(in srgb,var(--gold) 16%,transparent);stroke:color-mix(in srgb,var(--gold) 70%,transparent);stroke-width:.8}
+.as-cta{fill:var(--gold);stroke:none}
+.as-dot{fill:var(--lavender);opacity:.7}.as-dot-g{fill:var(--gold);opacity:1}
+.as-m1{fill:color-mix(in srgb,var(--lavender) 36%,transparent)}.as-m2{fill:color-mix(in srgb,var(--violet) 42%,transparent)}
+.as-ic{fill:none;stroke:var(--lavender);stroke-width:2;stroke-linecap:round}
+.as-arrow{fill:color-mix(in srgb,var(--purple-dark) 70%,transparent);stroke:var(--lavender);stroke-width:1.2}
+.as-arrow-p{fill:none;stroke:var(--offwhite);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.as-adedge{fill:none;stroke:color-mix(in srgb,var(--gold) 55%,transparent);stroke-width:.9}
+.as-back{opacity:.72}
+/* shopping */
+.as-side--l{transform:rotate(-6deg);transform-origin:73px 85px}.as-side--r{transform:rotate(6deg);transform-origin:247px 85px}
+.as-inset{fill:color-mix(in srgb,var(--midnight) 88%,transparent);stroke:color-mix(in srgb,var(--lavender) 24%,transparent);stroke-width:.8}
+.as-bag{stroke:color-mix(in srgb,var(--offwhite) 60%,transparent);stroke-width:.8;stroke-linejoin:round}
+.as-handle{fill:none;stroke:var(--lavender);stroke-width:3;stroke-linecap:round}
+.as-hl{fill:none;stroke:color-mix(in srgb,var(--offwhite) 55%,transparent);stroke-width:1.2;stroke-linecap:round}
+.as-band{fill:none;stroke:var(--lavender);stroke-width:7;stroke-linecap:round}
+.as-cup{fill:color-mix(in srgb,var(--violet) 80%,var(--lavender));stroke:color-mix(in srgb,var(--offwhite) 45%,transparent);stroke-width:.8}
+.as-shine{fill:none;stroke:color-mix(in srgb,var(--gold) 40%,var(--offwhite));stroke-width:1.5;stroke-linecap:round}
+.as-gem-a{fill:color-mix(in srgb,var(--offwhite) 62%,var(--lavender))}.as-gem-b{fill:color-mix(in srgb,var(--lavender) 60%,transparent)}
+.as-gem-l{fill:none;stroke:color-mix(in srgb,var(--offwhite) 80%,transparent);stroke-width:.7;stroke-linejoin:round}
+/* video */
+.as-spec2{fill:color-mix(in srgb,var(--offwhite) 9%,transparent)}
+.as-rear-line{fill:none;stroke:color-mix(in srgb,var(--lavender) 22%,transparent);stroke-width:.8}
+.as-horizon{fill:none;stroke:color-mix(in srgb,var(--gold) 60%,transparent);stroke-width:1}
+.as-chip-ad{fill:var(--gold)}
+.as-disc{fill:color-mix(in srgb,var(--violet) 62%,var(--midnight));stroke:color-mix(in srgb,var(--lavender) 70%,transparent);stroke-width:1.2}
+.as-disc-ring{fill:none;stroke:color-mix(in srgb,var(--offwhite) 28%,transparent);stroke-width:.8}
+.as-halo-c{fill:none;stroke:var(--offwhite);stroke-width:1.4;opacity:0;transition:opacity .3s var(--ease)}
+.as-tri{fill:var(--offwhite)}
+.as-track{fill:color-mix(in srgb,var(--offwhite) 18%,transparent)}
+.as-prog{fill:var(--lavender)}.as-knob{fill:var(--gold)}
+/* hover (fine pointers only): short, one-shot transitions that return on leave */
+.as-fg,.as-fl,.as-side,.as-hero,.as-playg,.as-prog,.as-knob{transition:transform .35s var(--ease)}
+.as-playg,.as-prog{transform-box:fill-box}.as-playg{transform-origin:center}.as-prog{transform-origin:left center}
+@media (hover:hover) and (pointer:fine){
+  .as-card:hover .as-halo,.as-card:hover .as-halo-c{opacity:.85}
+  .as-card:hover .as-fg{transform:translate(-2px,-4px)}
+  .as-card:hover .as-fl{transform:translate(4px,-5px)}
+  .as-card:hover .as-side--l{transform:translateX(-7px) rotate(-8deg)}.as-card:hover .as-side--r{transform:translateX(7px) rotate(8deg)}
+  .as-card:hover .as-hero{transform:translateY(-5px)}
+  .as-card:hover .as-playg{transform:translateY(-2px) scale(1.08)}
+  .as-card:hover .as-prog{transform:scaleX(1.5)}.as-card:hover .as-knob{transform:translateX(41px)}
+  .as-btn:hover{border-color:color-mix(in srgb,var(--lavender) 55%,transparent)}
+}
+@media (prefers-reduced-motion:reduce){.as-halo,.as-halo-c,.as-fg,.as-fl,.as-side,.as-hero,.as-playg,.as-prog,.as-knob,.as-panel,.as-pm::before,.as-pm::after,.as-btn{transition:none}}

@@ -1,6 +1,9 @@
 // Nine individual services in card order. `image` files live in public/images/services/ (see docs for sources).
 // google-business-profile and tv-commercials still use temporary placeholders until dedicated images arrive.
 import { SEO_CONTENT } from './seo-content.js';
+import { GOOGLE_ADS_CONTENT as G } from './google-ads-content.js';
+import { ADS_VIEW as V } from './google-ads-view.js';
+import { WEB_DEV_CONTENT as W } from './web-development-content.js';
 const SLUGS = {
   seo: 'seo', 'google-ads': 'google-ads', 'web-development': 'web-development', 'app-development': 'mobile-app-development',
   'meta-ads': 'meta-advertising', 'graphic-design': 'graphic-design', 'google-business-profile': 'google-business-profile-management',
@@ -36,6 +39,13 @@ const HERO = {
     contact: C.contact,
     deferred: C.deferred,
   },
+  // Google Ads: hero + scene, then the five sections below it (solutions, advantage, pipeline, faq, activation). Copy: google-ads-content.js; grouping and labels: google-ads-view.js.
+  'google-ads': { eyebrow: G.hero.eyebrow, h1: G.hero.h1, paragraphs: G.hero.paragraphs, capabilities: G.hero.capabilities, ctas: G.hero.ctas, solutions: { ...G.solutions, extra: G.hero.extra },
+    advantage: { ...G.advantage, ...V.advantage, agencyIntro: G.solutions.intro.paragraphs.slice(3) }, pipeline: { ...G.process, ...V.pipeline },
+    faq: { ...V.faq, items: G.faq, comparison: G.comparison }, activation: { ...G.activation, ...V.activation },
+    sceneAlt: G.scene.alt, scene: G.scene, meta: G.meta },
+  // Web Development & Design: hero + scene only (Stage 1). Copy: web-development-content.js.
+  'web-development': { eyebrow: W.hero.eyebrow, h1: W.hero.h1, paragraphs: W.hero.paragraphs, capabilities: W.hero.capabilities, ctas: W.hero.ctas, sceneAlt: W.scene.alt, scene: W.scene, meta: W.meta },
 };
 export const services = [
   { id: 'seo', category: 'Digital Marketing', title: 'Search Engine Optimization', blurb: 'Rank higher and earn relevant organic traffic.', text: 'Improve search visibility, attract relevant organic traffic and strengthen your online presence through targeted search optimization strategies.' },
@@ -61,6 +71,7 @@ export const services = [
   metaDescription: HERO[s.id]?.meta?.description ?? `${s.blurb} Hello Pixel Media is a digital marketing agency in Mumbai and Bengaluru.`,
   canonicalPath: `/services/${SLUGS[s.id]}`,
   published: s.id === 'seo',                   // only finished pages are indexable and listed in the sitemap; the rest get noindex until their content is approved
+  prerender: s.id === 'google-ads' || s.id === 'web-development',             // draft pages are prerendered (hero HTML in the build) but stay noindex and out of the sitemap until `published`
   animation: s.id,                             // id of the optional animation module: src/service-animations/<id>.jsx (none exist yet)
   // Content the client has not supplied. Left empty on purpose (no invented deliverables, results, process or questions); Phase 2 fills them in.
   hero: HERO[s.id] ?? null,                    // optional dedicated hero block (see HERO above)

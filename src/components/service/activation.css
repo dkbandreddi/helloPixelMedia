@@ -1,0 +1,26 @@
+/* Google Ads Section 06 (CampaignActivation.jsx). Narrow: copy then the sculpture, then the coverage block. Wide: copy left, a compact sculpture right. */
+.ca-main{display:grid;gap:24px;justify-items:center;text-align:center}
+.ca-copy{display:grid;gap:12px;justify-items:center;max-width:62ch}
+.ca-copy>*{margin:0}
+.ca-copy h2{font-size:clamp(28px,5.4cqw,40px);line-height:1.18;text-wrap:balance}
+.ca-sign{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--gold)}
+.ca-art{width:min(100%,300px);order:-1}
+.ca-svg{display:block;width:100%;height:auto;overflow:visible}
+.ca-glow{opacity:1}
+.ca-fibre{fill:none;stroke:color-mix(in srgb,var(--lavender) 45%,transparent);stroke-width:1;stroke-linecap:round}
+.ca-ring-in{fill:none;stroke:color-mix(in srgb,var(--lavender) 34%,transparent);stroke-width:.8}
+.ca-halo{opacity:0;transition:none}
+.ca-facet{fill:none;stroke:color-mix(in srgb,var(--offwhite) 62%,transparent);stroke-width:.7;stroke-linejoin:round}
+@container (min-width:860px){
+  .ca-main{grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:40px;justify-items:stretch;text-align:left;align-items:center}
+  .ca-copy{justify-items:start;max-width:none}
+  .ca-art{order:0;justify-self:center;width:min(100%,340px)}
+  .ca-main .cx-btns{justify-content:flex-start}
+}
+.ca-local{display:grid;gap:12px;margin-top:clamp(28px,4cqw,44px);padding-top:clamp(24px,4cqw,36px);border-top:1px solid color-mix(in srgb,var(--lavender) 16%,transparent);max-width:78ch}
+.ca-local>*{margin:0}
+.ca-h3{font-size:clamp(20px,3.2cqw,26px);line-height:1.25;text-wrap:balance}
+.ca-lead{font-weight:600;color:var(--offwhite);font-size:15.5px}
+.ca-list{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.ca-list li{padding:8px 16px;border-radius:999px;border:1px solid color-mix(in srgb,var(--lavender) 28%,transparent);background:rgb(var(--lg-deep)/.45);font-size:14px;color:color-mix(in srgb,var(--ink) 88%,transparent)}
+.ca-btn{white-space:normal;text-align:center;max-width:100%} /* the secondary label is long: wrap inside the panel on narrow screens instead of overflowing */

@@ -16,6 +16,7 @@ import './styles/reviews.css';
 import './styles/contact.css';
 import './styles/footer.css';
 import './styles/buttons.css';
+import './styles/obsidian.css';
 import App from './App.jsx';
 import { startPreloader } from './lib/preloader.js';
 import { startPixelButtons } from './lib/pixelButtons.js';

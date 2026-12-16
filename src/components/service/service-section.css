@@ -6,7 +6,7 @@
 .svs--bare{padding:0}
 .svs[data-tone=quiet]{--lg-alpha:.34}
 .sv-hero.svs{margin-top:0;padding-bottom:calc(var(--svs-pad) * .6)}
-.rx-hold,.bf-hold,.jy-hold-sec,.sp-hold{margin-top:var(--svs-gap)}
+.rx-hold,.bf-hold,.jy-hold-sec,.sp-hold,.as-hold,.pa-hold,.pl-hold,.ga-hold{margin-top:var(--svs-gap)}
 /* entrance accents (both invisible at rest) */
 h2 .svs-sent{display:inline-block}
 .svs h2{line-height:1.16}

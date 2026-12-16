@@ -1,0 +1,61 @@
+/* Cinematic Layer Assembly (web-development.jsx). Geometry, transforms and easing are the approved prototype's. Text sizes use cqw of the figure (container-type is set
+   on .sv-visual--scene), so the miniature website scales as one piece. The miniature keeps its own cinematic blue identity (--wd-*); the page around it stays
+   Hello Pixel Media. Hover separation = a class toggle + CSS transitions on transform; only transform, opacity and border-color change. */
+.wd{--wd-sky:3 7 17;--wd-text:#d1d9e6;--wd-soft:#d3dceb;--wd-edge:color-mix(in srgb,var(--muted) 60%,transparent);--wd-edge-hi:rgb(196 181 253/.8);
+  --wd-ease:cubic-bezier(.2,.75,.2,1);position:absolute;inset:0;perspective:1400px;font-family:var(--font-body);color:var(--ink);
+  background:radial-gradient(ellipse,rgb(var(--lg-tint)/.9),transparent 72%)}
+.wd-defs{position:absolute}
+.wd-plane{position:absolute;left:5%;top:28%;width:86%;aspect-ratio:1.85;border:1px solid var(--wd-edge);border-radius:9px;overflow:hidden;text-align:left;
+  transform:rotateX(5deg) rotateY(-10deg);transition:transform .85s var(--wd-ease),border-color .85s var(--wd-ease);
+  background:rgb(161 139 203/.016);box-shadow:0 3px 0 rgb(161 139 203/.27),0 10px 22px rgb(0 0 0/.27)}
+.is-conv .wd-plane{transition-duration:1.2s}
+.wd-p1{--x:-7%;--y:-64%}.wd-p2{--x:-3.5%;--y:-32%}.wd-p3{--x:0%;--y:0%}.wd-p4{--x:3.5%;--y:32%}.wd-p5{--x:7%;--y:64%}
+.is-open .wd-plane{transform:translate(var(--x),var(--y)) rotateX(34deg) rotateY(-15deg) scale(.87);border-color:var(--wd-edge-hi)}
+
+/* 01 landscape: the photograph, with a light local gradient only where the copy sits */
+.wd-land img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.wd-land::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgb(var(--wd-sky)/.69),transparent 45%,transparent 60%,rgb(var(--wd-sky)/.63))}
+/* 02 crystal */
+.wd-p2 svg{width:100%;height:100%;display:block}
+/* 03 editorial */
+.wd-sm{font-size:1cqw;letter-spacing:.12em;color:var(--wd-soft)}
+.wd-p{font-size:1.25cqw;line-height:1.5;color:var(--wd-text)}
+.wd-h,.wd-h3{font-weight:400;color:var(--ink)}
+.wd-h{font-size:4cqw;line-height:1.04;letter-spacing:-.045em;margin:1.2cqw 0}
+.wd-h3{font-size:2.1cqw;line-height:1.25;margin:1.5cqw 0}
+.wd-head{position:absolute;left:4%;top:27%;width:39%;text-shadow:0 2px 8px #000}
+.wd-journal{position:absolute;right:9%;top:28%;width:23%;border-top:1px solid rgb(196 181 253/.47);padding-top:1cqw}
+.wd-grid{display:grid;grid-template-columns:1fr 1fr;margin-top:1.2cqw;background:rgb(5 9 20/.4);border:1px solid rgb(161 139 203/.4)}
+.wd-grid div{padding:.9cqw;font-size:1cqw;border:1px solid rgb(161 139 203/.2)}
+.wd-grid small{display:block;color:var(--muted);font-size:.8cqw}
+/* 04 interface */
+.wd-nav{position:absolute;top:6%;left:4%;right:4%;display:flex;justify-content:space-between;align-items:center;font-size:1.1cqw;letter-spacing:.1em}
+.wd-brand{font-size:1.7cqw;font-weight:700}
+.wd-links{display:flex;gap:1.6cqw}
+.wd-caps{position:absolute;left:4%;bottom:6%;width:34%;border-top:1px solid rgb(196 181 253/.4);padding-top:1cqw;display:flex;gap:1cqw;font-size:1cqw;line-height:1.7}
+.wd-thumb{width:27%;background:url(/images/web-development/cinematic-landscape.webp) center/cover}
+/* 05 optical glass */
+.wd-glass{background:linear-gradient(125deg,rgb(228 216 255/.08),transparent 30%,transparent 80%,rgb(161 139 203/.07));border-top-color:#eee5ff}
+.wd-shine{position:absolute;inset:0;background:linear-gradient(115deg,transparent 38%,rgb(224 234 255/.2) 50%,transparent 62%);transform:translateX(-120%)}
+.is-polish .wd-shine{animation:wd-shine 1.3s both}
+@keyframes wd-shine{to{transform:translateX(120%)}}
+/* the mobile version: beside the website at rest, aside and quieter when the layers separate */
+.wd-phone{position:absolute;right:-3%;top:54%;width:19%;aspect-ratio:1/1.94;border:2px solid var(--muted);border-radius:12px;overflow:hidden;text-align:left;pointer-events:none;
+  background:linear-gradient(rgb(var(--wd-sky)/.33),rgb(var(--wd-sky)/.6)),url(/images/web-development/cinematic-landscape.webp) center/cover;
+  box-shadow:4px 4px 0 #49365e,0 12px 20px rgb(0 0 0/.53);transform:rotate(-5deg);transition:transform .8s var(--wd-ease),opacity .8s var(--wd-ease)}
+.is-run .wd-phone{transition:transform .8s var(--wd-ease)}
+.is-open .wd-phone{transform:translateX(25px) rotate(-5deg) scale(.9);opacity:.2}
+.wd-phone svg{position:absolute;left:30.5%;top:46%;width:39%;height:30%}
+.wd-pnav{position:absolute;top:8%;left:9%;font-size:1.3cqw}
+.wd-ptitle{position:absolute;top:20%;left:9%;font-size:2.4cqw;line-height:1.15}
+.wd-pfoot{position:absolute;bottom:0;width:100%;box-sizing:border-box;background:rgb(5 9 20/.87);padding:1.2cqw;font-size:1cqw;line-height:1.6}
+/* the repeating cycle (class is-auto, set only by the controller): staggered per plane, no overshoot. Out peels the front layer first (0.92 s + up to 0.28 s = 1.2 s);
+   back locks the landscape first and the glass last (0.92 s + up to 0.48 s = 1.4 s). Hover never uses these (it removes is-auto): it keeps the approved 0.85 s, no stagger. */
+.is-auto.is-open .wd-plane{transition-duration:.92s}
+.is-auto:not(.is-open) .wd-plane{transition-duration:.92s;transition-timing-function:cubic-bezier(.5,0,.15,1)}
+.is-auto.is-open .wd-p5{transition-delay:0s}.is-auto.is-open .wd-p4{transition-delay:.07s}.is-auto.is-open .wd-p3{transition-delay:.14s}.is-auto.is-open .wd-p2{transition-delay:.21s}.is-auto.is-open .wd-p1{transition-delay:.28s}
+.is-auto:not(.is-open) .wd-p1{transition-delay:0s}.is-auto:not(.is-open) .wd-p2{transition-delay:.12s}.is-auto:not(.is-open) .wd-p3{transition-delay:.24s}.is-auto:not(.is-open) .wd-p4{transition-delay:.36s}.is-auto:not(.is-open) .wd-p5{transition-delay:.48s}
+.is-auto.is-open .wd-phone{transition-duration:.9s}
+.is-auto:not(.is-open) .wd-phone{transition-duration:.9s;transition-delay:.5s}
+.is-cyc.is-polish .wd-shine{animation-duration:.6s}
+@media (prefers-reduced-motion:reduce){.wd *{transition:none!important;animation:none!important}}

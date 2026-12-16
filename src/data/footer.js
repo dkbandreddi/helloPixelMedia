@@ -6,7 +6,7 @@ import { serviceBySlug, servicePath } from './services.js';
 const svc = (slug) => servicePath(serviceBySlug(slug));
 
 export const footerExplore = [
-  { label: 'Home', href: '#hero' }, { label: 'About Us', href: '#about' }, { label: 'Our Process', href: '#process' },
+  { label: 'Home', href: '#hero' }, { label: 'About Us', href: '/about' }, { label: 'Our Process', href: '#process' },
   { label: 'Our Clients', href: '#clients' }, { label: 'Testimonials', href: '#reviews' }, { label: 'Blogs', href: '#blogs' },
 ];
 

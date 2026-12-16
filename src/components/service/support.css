@@ -64,3 +64,16 @@
 .cx-btn{margin-top:0}
 
 @media (prefers-reduced-motion:reduce){.fq-panel,.fq-ico::before,.fq-ico::after,.fq-item,.rs-img img,.rs-go svg{transition:none}}
+
+/* Google Ads FAQ 10: the paid-vs-organic comparison inside the expanded answer (FaqComparison.jsx) */
+.fq-cmp{display:grid;gap:12px;margin:0;padding:4px 20px 20px}
+.fq-cmp>*{margin:0}
+.fq-in .fq-cmp p{padding:0} /* .fq-in p pads a plain answer; the comparison's own paragraphs sit inside .fq-cmp's padding */
+.fq-cmp-h{font-size:17px;line-height:1.35;color:var(--lavender)}
+.fq-cmp-lead,.fq-cmp-p{font-size:15.5px;line-height:1.6;color:color-mix(in srgb,var(--ink) 84%,transparent)}
+.fq-cmp-p a{color:var(--lavender);font-weight:600;text-underline-offset:3px}
+.fq-cmp-cols{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+@container (min-width:620px){.fq-cmp-cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fq-cmp-cols section{padding:14px 16px;border-radius:14px;border:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);background:rgb(21 13 41/.4)}
+.fq-cmp-cols h5{margin:0 0 8px;font-size:15px;font-weight:600;color:var(--gold)}
+.fq-cmp-cols ul{display:grid;gap:6px;margin:0;padding:0 0 0 18px;font-size:14.5px;line-height:1.5;color:color-mix(in srgb,var(--ink) 84%,transparent)}

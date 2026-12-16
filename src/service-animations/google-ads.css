@@ -1,0 +1,45 @@
+/* The Conversion Engine (google-ads.jsx). One unit = --u (the figure is 500 units wide). Real CSS 3D: the funnel is three SVG layers at different depths and the
+   capsules float in front, all inside one gently tilted base. No backdrop-filter and no filter anywhere; only opacity and transform animate. */
+.ga{--u:calc(100cqw / 500);--ga-lav:196 181 253;--ga-grn:110 231 183;position:absolute;inset:0;perspective:1400px;perspective-origin:50% 30%}
+.ga-base{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(4deg) rotateY(-6deg)}
+.ga-glow{position:absolute;left:-6%;top:12%;width:112%;height:76%;translate:0 0 calc(var(--u) * -50);
+  background:radial-gradient(closest-side,color-mix(in srgb,var(--violet) 28%,transparent),color-mix(in srgb,var(--purple-royal) 12%,transparent) 58%,transparent)}
+.ga-L{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+.ga-back{translate:0 0 calc(var(--u) * -26)}
+.ga-faces{translate:0 0 calc(var(--u) * -6)}
+.ga-rims,.ga-fib,.ga-parts{translate:0 0 calc(var(--u) * 6)}
+.ga-fib{translate:0 0 calc(var(--u) * 10)}.ga-parts{translate:0 0 calc(var(--u) * 14)}
+.ga-inner{fill:rgb(var(--lg-tint)/.55);stroke:none}
+.ga-edge{fill:none;stroke:rgb(var(--ga-lav)/.42);stroke-width:1.2}
+.ga-rim{fill:none;stroke:rgb(var(--ga-lav)/.62);stroke-width:1.4}
+.ga-rim2{fill:none;stroke:color-mix(in srgb,var(--violet) 45%,transparent);stroke-width:1}
+.ga-ring:nth-child(4) .ga-rim{stroke:color-mix(in srgb,var(--gold) 70%,transparent)}
+.ga-stage{position:absolute;translate:-50% -50% calc(var(--u) * 8);font-size:max(10.5px,calc(var(--u) * 12.5));font-weight:600;letter-spacing:.03em;white-space:nowrap;color:var(--offwhite);text-shadow:0 1px 6px var(--rx-shade)}
+
+/* fibres: a faint wide stroke, a fine core, and a short dash that travels (pathLength 100). --fo is the group's brightness, tweened by the entrance */
+.ga-fib g{--fo:.6;opacity:var(--fo)}
+.ga-fglow{fill:none;stroke:rgb(var(--ga-lav)/.16);stroke-width:5;stroke-linecap:round}
+.ga-fcore{fill:none;stroke:rgb(var(--ga-lav)/.7);stroke-width:1.3;stroke-linecap:round}
+.ga-pulse{fill:none;stroke:var(--offwhite);stroke-width:2.4;stroke-linecap:round;stroke-dasharray:6 100;stroke-dashoffset:6;opacity:0}
+.ga-dot{fill:rgb(var(--ga-lav)/.95)}
+.ga-fib g.is-out .ga-fcore{stroke:rgb(var(--ga-grn)/.65)}.ga-fib g.is-out .ga-fglow{stroke:rgb(var(--ga-grn)/.14)}.ga-fib g.is-out .ga-dot{display:none}
+.ga-fib g.is-hot .ga-fcore{stroke:var(--offwhite);stroke-width:1.8}.ga-fib g.is-hot .ga-fglow{stroke:rgb(var(--ga-lav)/.4)}
+.ga-part{fill:var(--ink)}
+
+/* capsules: lavender glass, one tinted icon; the outcome capsules take the restrained green. Dimensions come inline in --u units. */
+.ga-ch,.ga-out{position:absolute;display:flex;align-items:center;justify-content:center;box-sizing:border-box;color:var(--ink);
+  background:linear-gradient(150deg,color-mix(in srgb,var(--offwhite) 24%,transparent),color-mix(in srgb,var(--lavender) 9%,transparent) 40%,color-mix(in srgb,var(--violet) 12%,transparent) 64%,rgb(var(--lg-tint)/.5)),rgb(var(--lg-tint)/.8);
+  border:1px solid color-mix(in srgb,var(--offwhite) 20%,transparent);
+  box-shadow:inset 0 1px 0 color-mix(in srgb,var(--offwhite) 50%,transparent),inset 0 -1px 0 color-mix(in srgb,var(--midnight) 60%,transparent),inset 0 0 18px -8px color-mix(in srgb,var(--lavender) 40%,transparent),0 3px 0 color-mix(in srgb,var(--purple-dark) 85%,transparent),0 22px 26px -16px color-mix(in srgb,var(--midnight) 90%,transparent)}
+.ga-ch{flex-direction:column;gap:calc(var(--u) * 4);border-radius:calc(var(--u) * 22)}
+.ga-ch svg{width:max(16px,calc(var(--u) * 22));height:max(16px,calc(var(--u) * 22));fill:none;stroke:var(--tint);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.ga-ch[data-i="3"] svg path:last-child{fill:var(--tint);stroke:none}
+.ga-ch b,.ga-out b{font-weight:600;font-size:max(11.5px,calc(var(--u) * 14.5));line-height:1.1}
+.ga-out{--lit:.55;border-radius:calc(var(--u) * 20);border-color:rgb(var(--ga-grn)/.45);
+  background:linear-gradient(150deg,rgb(var(--ga-grn)/.2),rgb(var(--ga-grn)/.05) 45%,color-mix(in srgb,rgb(var(--ga-grn)) 10%,var(--midnight))),color-mix(in srgb,rgb(var(--ga-grn)) 8%,var(--midnight));
+  box-shadow:inset 0 1px 0 rgb(var(--ga-grn)/.45),0 3px 0 color-mix(in srgb,rgb(var(--ga-grn)) 12%,var(--midnight)),0 22px 26px -16px color-mix(in srgb,var(--midnight) 90%,transparent)}
+.ga-out b{position:relative;z-index:1;color:color-mix(in srgb,rgb(var(--ga-grn)) 25%,var(--offwhite))}
+.ga-out::after{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;opacity:var(--lit);
+  background:radial-gradient(80% 120% at 50% 100%,rgb(var(--ga-grn)/.42),transparent 70%);box-shadow:0 0 calc(var(--u) * 22) -4px rgb(var(--ga-grn)/.4),inset 0 0 0 1px rgb(var(--ga-grn)/.55)}
+@media (hover:hover){.ga-ch{transition:border-color .2s}.ga-ch:hover{border-color:rgb(var(--ga-lav)/.6)}}
+@media (prefers-reduced-motion:reduce){.ga-ch{transition:none}}

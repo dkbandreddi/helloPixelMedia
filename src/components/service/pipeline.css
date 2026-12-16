@@ -1,0 +1,46 @@
+/* Google Ads Section 04 (CampaignPipeline.jsx). Narrow: one column, a fibre runs down the symbol column. Wide (container >= 960px): four modules on row 1, then
+   modules 05 to 07 on row 2 placed right to left (serpentine), the fibre of module 04 dropping to 05. DOM order never changes. Transform/opacity only. */
+.pl{--pl-gap:28px;--pl-pad:18px;--pl-tile:60px}
+.pl-kicker{font-family:var(--font-display);font-size:clamp(18px,2.8cqw,22px);line-height:1.35;color:var(--lavender)}
+.pl-head{margin-bottom:clamp(24px,4cqw,36px)}
+.pl-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--pl-gap);margin:0;padding:0;list-style:none;counter-reset:none}
+.pl-m{position:relative;display:grid;grid-template-columns:var(--pl-tile) minmax(0,1fr);gap:0 16px;align-items:start;padding:var(--pl-pad);border-radius:20px;border:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);background:linear-gradient(160deg,color-mix(in srgb,var(--lavender) 9%,transparent),rgb(var(--lg-deep)/.5));transition:border-color .3s var(--ease)}
+.pl-lit{position:absolute;inset:-1px;border-radius:inherit;border:1px solid var(--lavender);box-shadow:0 0 0 1px color-mix(in srgb,var(--lavender) 25%,transparent),0 8px 26px -10px color-mix(in srgb,var(--violet) 70%,transparent);opacity:0;pointer-events:none}
+.pl-tile{display:block;width:var(--pl-tile);height:var(--pl-tile)}
+.pl-svg{display:block;width:100%;height:100%;overflow:visible}
+.pl-body{display:grid;gap:8px;min-width:0}
+.pl-body>*{margin:0}
+.pl-no{font-size:20px}
+.pl-m .sp-h3{font-size:17px}
+.pl-m .sp-t{font-size:14.5px}
+
+/* tile symbols (the glass material classes come from solutions.css) */
+.pl-s{fill:none;stroke:var(--lavender);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pl-g{fill:none;stroke:var(--gold);stroke-width:3;stroke-linecap:round}
+.pl-b{fill:color-mix(in srgb,var(--lavender) 22%,transparent);stroke:var(--lavender);stroke-width:1.6;stroke-linejoin:round}
+.pl-bg{fill:color-mix(in srgb,var(--gold) 38%,transparent);stroke:var(--gold);stroke-width:1.6;stroke-linejoin:round}
+.pl-d{fill:var(--lavender)}.pl-n{fill:var(--gold)}
+
+/* fibre: base line always visible, .pl-pu is the one-shot pulse (scaled along its length by --s, invisible at rest) */
+.pl-fb{position:absolute;display:block;background:linear-gradient(var(--fd,90deg),color-mix(in srgb,var(--lavender) 28%,transparent),color-mix(in srgb,var(--lavender) 62%,transparent));border-radius:2px;transition:background .3s var(--ease)}
+.pl-pu{position:absolute;inset:-1px;display:block;border-radius:2px;opacity:0;--s:0;background:linear-gradient(var(--fd,90deg),transparent,var(--offwhite));box-shadow:0 0 8px var(--lavender);will-change:auto}
+/* narrow: down the symbol column */
+.pl-fb{left:calc(var(--pl-pad) + var(--pl-tile)/2 - 1.5px);top:100%;width:3px;height:var(--pl-gap);--fd:180deg}
+.pl-pu{transform-origin:top;transform:scaleY(var(--s))}
+@media (hover:hover) and (pointer:fine){.pl-m:hover{border-color:color-mix(in srgb,var(--lavender) 60%,transparent)}.pl-m:hover .pl-fb{background:var(--lavender)}}
+.pl-m:focus-within .pl-fb{background:var(--lavender)}
+
+@container (min-width:960px){
+  .pl-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .pl-m{display:flex;flex-direction:column;gap:16px}
+  .pl-m:nth-child(n+5){grid-row:2}
+  .pl-m:nth-child(5){grid-column:4}.pl-m:nth-child(6){grid-column:3}.pl-m:nth-child(7){grid-column:2}
+  /* row 1 flows right (fibre leaves the right edge at the tile's height); module 04 drops to 05; row 2 flows left */
+  .pl-fb{top:calc(var(--pl-pad) + var(--pl-tile)/2 - 1.5px);left:100%;width:var(--pl-gap);height:3px;--fd:90deg}
+  .pl-pu{transform-origin:left;transform:scaleX(var(--s))}
+  .pl-m:nth-child(4) .pl-fb{top:100%;left:calc(50% - 1.5px);width:3px;height:var(--pl-gap);--fd:180deg}
+  .pl-m:nth-child(4) .pl-pu{transform-origin:top;transform:scaleY(var(--s))}
+  .pl-m:nth-child(n+5) .pl-fb{left:auto;right:100%;--fd:270deg}
+  .pl-m:nth-child(n+5) .pl-pu{transform-origin:right;transform:scaleX(var(--s))}
+}
+@media (prefers-reduced-motion:reduce){.pl-m,.pl-fb{transition:none}}

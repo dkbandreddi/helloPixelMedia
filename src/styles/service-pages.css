@@ -8,7 +8,7 @@
 .sv-crumbs a{color:var(--muted);text-decoration:none;border-radius:6px;transition:color .18s var(--ease)}.sv-crumbs a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .sv-crumbs [aria-current]{color:var(--ink)}
 .sv-hold{min-height:60svh}
-/* Service navigation: compact glass disclosure below 768px, the sticky Services Dock from 768px up. */
+/* Service navigation: compact glass disclosure below 768px, the Services Dock (not sticky) from 768px up. */
 .lg--sv{--lg-alpha:.64;--lg-radius:22px;--lg-bf:none;--lg-edge:.45;min-width:0}
 .sv-nav-toggle{background:none;border:0;display:flex;align-items:center;gap:12px;width:100%;min-height:54px;padding:8px 16px;text-align:left;color:var(--ink);cursor:pointer;border-radius:inherit}
 .sv-nav-toggle-l{flex:none;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lavender)}
@@ -65,10 +65,10 @@
 .sv-li-t{display:grid;gap:2px}.sv-li-t span{color:var(--muted);font-size:15px}
 .sv-404{min-height:70svh;display:grid;align-content:center}
 .sv-404-links{display:flex;flex-wrap:wrap;gap:12px}
-/* Services Dock (768px up): a sticky glass bar under the header, the same width as the header. It sticks inside <main>, so it releases before the footer.
-   Its top follows the header's real bottom edge (--header-bottom, published by Nav.jsx), never a fixed number. */
+/* Services Dock (768px up): a glass bar under the header, the same width as the header. It scrolls away with the page (the main header is the only sticky bar);
+   anchor offsets use the header's real bottom edge (--header-bottom, published by Nav.jsx). */
 @media (min-width:768px){
-  .sv-dock{--dock-h:68px;--lg-alpha:.93;position:sticky;z-index:15;top:calc(var(--header-bottom,84px) + 10px);width:min(1320px,100% - 2*clamp(12px,1.7vw,24px));margin:0 auto 20px;height:var(--dock-h)}
+  .sv-dock{--dock-h:68px;--lg-alpha:.93;position:relative;z-index:15;width:min(1320px,100% - 2*clamp(12px,1.7vw,24px));margin:0 auto 20px;height:var(--dock-h)}
   .sv-nav-toggle{display:none}
   .sv-nav-panel{grid-template-rows:1fr;visibility:visible;transition:none;height:100%}
   .sv-nav-in{overflow:visible;padding:0;height:100%;display:flex;align-items:stretch;gap:4px;padding:6px 8px}
@@ -86,8 +86,20 @@
   .sv-nav-all{flex:none;align-self:center;margin:0;min-height:44px;border:0;border-radius:14px;padding:8px 14px;white-space:nowrap;font-size:14px}
 }
 @media (max-width:767.98px){.sv-nav-short,.sv-all-s{display:none}.sv-dock{margin:0 auto 16px;width:min(1320px,100% - 2*var(--pad-x))}}
-.sv-page :where([id],a,button,[tabindex]){scroll-margin-top:calc(var(--header-bottom,84px) + 68px + 28px)}
+.sv-page :where([id],a,button,[tabindex]){scroll-margin-top:calc(var(--header-bottom,84px) + 28px)}
 @media (prefers-reduced-motion:reduce){.sv-list a,.sv-nav-panel,.sv-chev,.sv-crumbs a{transition:none}}
 .rx-hold{min-height:520px}
+.as-hold{min-height:900px}.pa-hold{min-height:1900px}.pl-hold{min-height:900px}.ga-hold{min-height:1900px}
 .bf-hold{min-height:900px}
 .jy-hold-sec{min-height:860px}
+/* Google Ads hero (sv-hero--long: a full-sentence H1 and a chip row): equal columns, a calmer H1 size, a 5:6 scene (data-scene reserves it before the chunk loads) */
+.sv-visual--scene[data-scene=google-ads]{aspect-ratio:5/6;width:100%;max-width:500px;justify-self:center}
+/* Web Development hero: the cinematic assembly is wide (1.35:1, room above and below for the separated layers). data-scene reserves its box before the chunk loads. */
+.sv-visual--scene[data-scene=web-development]{aspect-ratio:1.35;width:100%;max-width:760px;justify-self:center}
+.sv-hero-caps{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.sv-hero-caps li{padding:5px 12px;border-radius:999px;font-size:13.5px;color:var(--lavender);border:1px solid rgb(196 181 253/.28);background:rgb(36 20 63/.45)}
+.sv-hero .btn[disabled]{cursor:not-allowed;color:var(--muted);border-style:dashed}
+@container (min-width:720px){
+  .sv-hero--long{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .sv-body .sv-hero--long h1{font-size:clamp(28px,3.5cqw,42px)}
+}
