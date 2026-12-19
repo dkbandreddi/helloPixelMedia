@@ -8,4 +8,4 @@ const WEBKIT = /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel'
 const probe = document.createElement('video');
 export const LOGO_SRC = WEBKIT
   ? (probe.canPlayType('video/mp4; codecs="hvc1"') ? '/brand/hpm-animated-logo.mov' : '')
-  : (probe.canPlayType('video/webm; codecs="vp9"') ? '/brand/hpm-animated-logo.webm' : '');
+  : (probe.canPlayType('video/webm; codecs="vp9"') ? '/brand/hpm-animated-logo-240.webm' : '');

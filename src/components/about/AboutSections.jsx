@@ -7,26 +7,14 @@ import { ABOUT } from '../../data/about-content.js';
 import { scrollToSection } from '../../lib/navScroll.js';
 import ServiceSection from '../service/ServiceSection.jsx';
 import { useArrival } from './useArrival.js';
-import { PrismHero, PixelIdentity, VisionSphere, MissionPrism, ValuesLayers, InfinityGlass } from './about-art.jsx';
+import CrystalGenesis from './CrystalGenesis.jsx';
+import { PixelIdentity, VisionSphere, MissionPrism, ValuesLayers, InfinityGlass } from './about-art.jsx';
 
 const rise = { opacity: 0, y: 18 };
 const rest = { opacity: 1, y: 0, clearProps: 'transform,opacity' };
 
 export function AboutHero() {
-  const h = ABOUT.hero, art = useRef(null);
-  useArrival(art, (q) => { // a golden pixel lights, glass planes assemble around it, five optical fibres emerge (about 2.5 s, once)
-    gsap.set(q('.ab-px'), { scale: 0, transformOrigin: '50% 50%' });
-    gsap.set(q('.ab-px-glow'), { opacity: 0 });
-    gsap.set(q('.ab-pl-top'), { opacity: 0, y: -34 }); gsap.set(q('.ab-pl-left'), { opacity: 0, x: -34 }); gsap.set(q('.ab-pl-right'), { opacity: 0, x: 34 });
-    gsap.set(q('.ab-fibre-line'), { strokeDashoffset: 1 });
-    gsap.set(q('.ab-fibre-dot,.ab-fibre-label'), { opacity: 0 });
-    return gsap.timeline({ delay: 0.35, defaults: { ease: 'power2.out' } })
-      .to(q('.ab-px'), { scale: 1, duration: 0.5, ease: 'back.out(2)' }, 0)
-      .to(q('.ab-px-glow'), { keyframes: { opacity: [0, 1, 0.55] }, duration: 0.9, ease: 'sine.inOut' }, 0.1)
-      .to(q('.ab-pl'), { opacity: 1, x: 0, y: 0, duration: 0.8, stagger: 0.14, ease: 'power3.out' }, 0.5)
-      .to(q('.ab-fibre-line'), { strokeDashoffset: 0, duration: 0.9, stagger: 0.1, ease: 'power2.inOut' }, 1.25)
-      .to(q('.ab-fibre-dot,.ab-fibre-label'), { opacity: 1, duration: 0.5, stagger: 0.05 }, 1.9);
-  }, { threshold: 0.2 });
+  const h = ABOUT.hero;
   const jump = (e) => { // anchor to the leadership section: eased scroll, the URL keeps the hash, the heading gets focus
     const el = document.getElementById(h.cta.target);
     if (!el || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -41,7 +29,7 @@ export function AboutHero() {
         <p className="ab-lead">{h.text}</p>
         <p className="ab-ctas"><a className="btn pri" href={`#${h.cta.target}`} onClick={jump}>{h.cta.label}</a></p>
       </div>
-      <div className="ab-hero-art" ref={art}><PrismHero /></div>
+      <div className="ab-hero-art"><CrystalGenesis /></div>
     </ServiceSection>
   );
 }
@@ -80,15 +68,17 @@ function DnaCard({ c }) {
   useArrival(el, (q) => { // the card rises in, then its sculpture materializes (once)
     gsap.set(el.current, { opacity: 0, y: 26, scale: 0.98 });
     gsap.set(q('.ab-s-shape'), { opacity: 0, scale: 0.86, transformOrigin: '50% 50%' });
-    gsap.set(q('.ab-s-gold,.ab-s-glow'), { opacity: 0 }); gsap.set(q('.ab-s-beam'), { strokeDashoffset: 1 });
+    // each sculpture has its own parts (beam, glow, gold); tween only the parts this one actually has
+    const has = (sel) => q(sel).length > 0;
+    gsap.set(q('.ab-s-gold,.ab-s-glow'), { opacity: 0 }); if (has('.ab-s-beam')) gsap.set(q('.ab-s-beam'), { strokeDashoffset: 1 });
     gsap.set(q('.ab-card-body > *'), { opacity: 0, y: 12 });
-    return gsap.timeline({ defaults: { ease: 'expo.out' } })
+    const tl = gsap.timeline({ defaults: { ease: 'expo.out' } })
       .to(el.current, { opacity: 1, y: 0, scale: 1, duration: 0.8, clearProps: 'transform,opacity' }, 0)
-      .to(q('.ab-s-shape'), { opacity: 1, scale: 1, duration: 0.9, clearProps: 'transform,opacity' }, 0.25)
-      .to(q('.ab-s-beam'), { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.9)
-      .to(q('.ab-s-gold'), { opacity: 1, duration: 0.5, ease: 'sine.out' }, 1.0)
-      .to(q('.ab-s-glow'), { keyframes: { opacity: [0, 1, 0.6] }, duration: 0.9, ease: 'sine.inOut' }, 1.0)
-      .to(q('.ab-card-body > *'), { opacity: 1, y: 0, duration: 0.6, stagger: 0.08, clearProps: 'transform,opacity' }, 0.55);
+      .to(q('.ab-s-shape'), { opacity: 1, scale: 1, duration: 0.9, clearProps: 'transform,opacity' }, 0.25);
+    if (has('.ab-s-beam')) tl.to(q('.ab-s-beam'), { strokeDashoffset: 0, duration: 0.6, ease: 'power2.inOut' }, 0.9);
+    if (has('.ab-s-gold')) tl.to(q('.ab-s-gold'), { opacity: 1, duration: 0.5, ease: 'sine.out' }, 1.0);
+    if (has('.ab-s-glow')) tl.to(q('.ab-s-glow'), { keyframes: { opacity: [0, 1, 0.6] }, duration: 0.9, ease: 'sine.inOut' }, 1.0);
+    return tl.to(q('.ab-card-body > *'), { opacity: 1, y: 0, duration: 0.6, stagger: 0.08, clearProps: 'transform,opacity' }, 0.55);
   }, { threshold: 0.3 });
   return (
     <article ref={el} className={`ab-card lg lg--svs ab-card--${c.id}`}>

@@ -17,7 +17,7 @@ export default function Nav({ navRef }) {
   useEffect(() => () => clearTimeout(syncT.current), []);
   useEffect(() => { setOpen(false); if (!isHome) { cancelScroll(); lock.current = false; clearTimeout(syncT.current); } }, [pathname]); // eslint-disable-line react-hooks/exhaustive-deps
   // real URL for each header link on every route (so it can be opened in a new tab); on the homepage the in-page anchors are used as before
-  const hrefOf = (h) => (h === '#about' ? '/about' : isHome ? h : h === '#hero' ? '/' : h === '#services' ? '/services' : `/${h}`);
+  const hrefOf = (h) => (h === '#about' ? '/about' : h === '#blogs' ? '/blog' : isHome ? h : h === '#hero' ? '/' : h === '#services' ? '/services' : `/${h}`);
   useEffect(() => {
     const on = () => setScrolled(scrollY > 40);
     on(); addEventListener('scroll', on, { passive: true });
@@ -69,6 +69,7 @@ export default function Nav({ navRef }) {
   const go = (e, href) => {
     if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return; // new tab / window: the real href handles it
     setOpen(false);
+    if (href === '#blogs') { e.preventDefault(); if (pathname === '/blog') scrollTo({ top: 0, behavior: 'smooth' }); else navigate('/blog'); return; } // the Insights page
     if (href === '#about') { e.preventDefault(); if (pathname === '/about') scrollTo({ top: 0, behavior: 'smooth' }); else navigate('/about'); return; } // the About Us page
     if (!isHome) { // another route: go to the destination URL; the homepage jumps to its section once it has mounted
       e.preventDefault();
@@ -92,7 +93,7 @@ export default function Nav({ navRef }) {
     });
   };
 
-  const current = isHome ? active : inServices ? '#services' : pathname === '/about' ? '#about' : null;
+  const current = isHome ? active : inServices ? '#services' : pathname === '/about' ? '#about' : pathname.startsWith('/blog') ? '#blogs' : null;
   return (
     <>
     <div className={`header-veil${scrolled ? ' is-on' : ''}`} aria-hidden="true" />

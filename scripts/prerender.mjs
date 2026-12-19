@@ -10,6 +10,7 @@ import { extname, join, resolve } from 'node:path';
 import puppeteer from 'puppeteer-core';
 import { services } from '../src/data/services.js';
 import { site } from '../src/data/site.js';
+import { articles, BLOG, isPublished, articlePath } from '../src/data/articles.js';
 
 const DIST = resolve('dist'), STAGING = process.env.STAGING === '1';
 const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
@@ -28,7 +29,7 @@ const origin = `http://127.0.0.1:${server.address().port}`;
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const setTag = (html, re, tag) => (re.test(html) ? html.replace(re, tag) : html.replace('</head>', `${tag}\n</head>`));
 
-function page(html, { title, description, path, noindex, ld, root, css = [] }) {
+function page(html, { title, description, path, noindex, ld, root, css = [], ogType = 'website' }) {
   const url = site.url + path;
   html = html.replace(/<title>.*?<\/title>/s, `<title>${esc(title)}</title>`);
   html = setTag(html, /<meta name="description"[^>]*>/, `<meta name="description" content="${esc(description)}">`);
@@ -36,6 +37,7 @@ function page(html, { title, description, path, noindex, ld, root, css = [] }) {
   html = setTag(html, /<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(title)}">`);
   html = setTag(html, /<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(description)}">`);
   html = setTag(html, /<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}">`);
+  html = setTag(html, /<meta property="og:type"[^>]*>/, `<meta property="og:type" content="${ogType}">`);
   html = setTag(html, /<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(title)}">`);
   html = html.replace(/<script type="application\/ld\+json">.*?<\/script>\n?/s, '');
   if (ld) html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n</head>`);
@@ -51,11 +53,11 @@ for (const s of [...published, ...drafts]) {
   const pg = await browser.newPage(); await pg.setViewport({ width: 1440, height: 900 });
   await pg.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
   await pg.goto(origin + s.canonicalPath, { waitUntil: 'load' });
-  await pg.waitForFunction((pub, sol) => (document.querySelectorAll('section.svs').length >= 8 && document.querySelectorAll('.fq-item').length >= 1) || (!pub && document.querySelector('#sv-h1') && (!sol || (document.querySelectorAll('.as-card').length >= 4 && document.querySelectorAll('.pa-card').length >= 6 && document.querySelectorAll('.pl-m').length >= 7 && document.querySelectorAll('.fq-item').length >= 10 && document.querySelector('#campaign-activation .ca-btn')))), { timeout: 60000 }, s.published, Boolean(s.hero?.solutions));
+  await pg.waitForFunction((pub, sol, web, soc, met, app, gbp, cine, tvc) => (document.querySelectorAll('section.svs').length >= 8 && document.querySelectorAll('.fq-item').length >= 1) || (!pub && document.querySelector('#sv-h1') && (!soc || (document.querySelector('.smh3-fin') && document.querySelectorAll('.sx-card').length >= 7 && document.querySelectorAll('.fq-item').length >= 10 && document.querySelector('#attention-gateway .ca-btn'))) && (!cine || (document.querySelectorAll('.cv-frame').length >= 3 && document.querySelectorAll('.cv-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#final-frame .ca-btn'))) && (!tvc || (document.querySelectorAll('.tv-slot').length >= 6 && document.querySelectorAll('.cv-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#broadcast-gateway .ca-btn'))) && (!gbp || (document.querySelectorAll('.gb-b').length >= 11 && document.querySelectorAll('.mb-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#discovery-gateway .ca-btn'))) && (!app || (document.querySelectorAll('.ap-plate').length >= 6 && document.querySelectorAll('.mb-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#launch-gateway .ca-btn'))) && (!met || (document.querySelectorAll('.mh-in').length >= 10 && document.querySelectorAll('.ma-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 12 && document.querySelector('#conversion-gateway .ca-btn'))) && (!web || document.querySelectorAll('.wx-card').length >= 7 && document.querySelectorAll('.fq-item').length >= 12 && document.querySelector('#creation-gateway .ca-btn')) && (!sol || (document.querySelectorAll('.as-card').length >= 4 && document.querySelectorAll('.pa-card').length >= 6 && document.querySelectorAll('.pl-m').length >= 7 && document.querySelectorAll('.fq-item').length >= 10 && document.querySelector('#campaign-activation .ca-btn')))), { timeout: 60000 }, s.published, Boolean(s.hero?.solutions), Boolean(s.hero?.gallery), Boolean(s.hero?.social), Boolean(s.hero?.ma), Boolean(s.hero?.app), Boolean(s.hero?.gbp), Boolean(s.hero?.cine), Boolean(s.hero?.tvc));
   await pg.evaluate(() => document.fonts.ready); await new Promise((r) => setTimeout(r, 1500));
   const snap = await pg.evaluate(() => {
     const root = document.getElementById('root').cloneNode(true);
-    root.querySelectorAll('canvas,.rx-tags,.svs-glow,.svs-ring').forEach((n) => n.remove());   // decorative, drawn by the client
+    root.querySelectorAll('canvas,.rx-tags,.svs-glow,.svs-ring,.smh-world,.mh-scene,.ap-scene,.gb-scene,.gb-closing svg,.cv-scene,.tv-scene').forEach((n) => n.remove());   // decorative, drawn by the client
     root.querySelectorAll('.sv-visual--scene > *').forEach((n) => n.remove());                  // the hero scene is a CSS-3D stage that only makes sense animated; the figure keeps its role and alt text
     root.querySelectorAll('[style]').forEach((n) => { n.removeAttribute('style'); });          // transient inline state from animations (positions, opacity)
     return { css: [...document.querySelectorAll('link[rel=stylesheet]')].map((l) => l.getAttribute('href')), root: root.innerHTML, ld: document.head.querySelector('script[data-page-ld]')?.textContent };
@@ -82,10 +84,30 @@ for (const s of [...published, ...drafts]) {
   await writeFile(join(DIST, 'about.html'), page(template, { title: 'About Hello Pixel Media | Creative Digital Agency', description: 'Meet the people behind Hello Pixel Media, a creative digital agency combining design, technology, strategy and digital craftsmanship.', path: '/about', noindex: true, ld: null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname) }));
   out.push(`/about -> about.html (${snap.root.length} chars)`);
 }
+// /blog and /blog/<slug> (Blogs): prerendered with the full article text for no-JS readers and crawlers. Drafts are noindex and out of the sitemap; a published article is indexable.
+const blogPages = [{ path: BLOG.path, file: 'blog.html', title: BLOG.seoTitle, description: BLOG.metaDescription, noindex: !articles.some(isPublished), gate: '.bl-sec' },
+  ...articles.map((a) => ({ path: articlePath(a), file: `blog/${a.slug}.html`, title: a.seoTitle, description: a.metaDescription, noindex: !isPublished(a), og: 'article', gate: '.bl-prose h2' }))];
+for (const b of blogPages) {
+  const pg = await browser.newPage(); await pg.setViewport({ width: 1440, height: 900 });
+  await pg.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
+  await pg.goto(origin + b.path, { waitUntil: 'load' });
+  await pg.waitForSelector(b.gate, { timeout: 60000 });
+  await pg.evaluate(() => document.fonts.ready); await new Promise((r) => setTimeout(r, 800));
+  const snap = await pg.evaluate(() => {
+    const root = document.getElementById('root').cloneNode(true);
+    root.querySelectorAll('canvas,.bl-progress').forEach((n) => n.remove());
+    root.querySelectorAll('[style]').forEach((n) => { n.removeAttribute('style'); });
+    return { css: [...document.querySelectorAll('link[rel=stylesheet]')].map((l) => l.getAttribute('href')), root: root.innerHTML, ld: document.head.querySelector('script[data-page-ld]')?.textContent };
+  });
+  await pg.close();
+  await mkdir(join(DIST, 'blog'), { recursive: true });
+  await writeFile(join(DIST, b.file), page(template, { title: b.title, description: b.description, path: b.path, noindex: b.noindex, ld: snap.ld ? JSON.parse(snap.ld) : null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname), ogType: b.og }));
+  out.push(`${b.path} -> ${b.file} (${snap.root.length} chars)`);
+}
 await browser.close(); server.close();
 
 await writeFile(join(DIST, '404.html'), page(template, { title: 'Page not found | Hello Pixel Media', description: 'This page does not exist.', path: '/404', noindex: true }));
-const urls = ['/', ...published.map((s) => s.canonicalPath)]; // lastmod omitted on purpose: no invented dates
+const urls = ['/', ...published.map((s) => s.canonicalPath), ...(articles.some(isPublished) ? [BLOG.path] : []), ...articles.filter(isPublished).map(articlePath)]; // lastmod omitted on purpose: no invented dates
 await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${site.url}${u === '/' ? '/' : u}</loc></url>`).join('\n')}\n</urlset>\n`);
 await writeFile(join(DIST, 'robots.txt'), STAGING ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
 const open = services.filter((s) => !s.published && !s.prerender).map((s) => s.slug).join('|');
@@ -108,6 +130,9 @@ ${published.map((s) => `RewriteRule ^services/${s.slug}/?$ /services/${s.slug}.h
 ${drafts.map((s) => `RewriteRule ^services/${s.slug}/?$ /services/${s.slug}.html [L,E=HPM_NOINDEX:1]`).join('\n')}
 # About Us (draft: prerendered, noindex)
 RewriteRule ^about/?$ /about.html [L,E=HPM_NOINDEX:1]
+# Blogs (blog): drafts are prerendered and noindex; a published article drops the flag
+${articles.some(isPublished) ? 'RewriteRule ^blog/?$ /blog.html [L]' : 'RewriteRule ^blog/?$ /blog.html [L,E=HPM_NOINDEX:1]'}
+${articles.map((a) => `RewriteRule ^blog/${a.slug}/?$ /blog/${a.slug}.html [L${isPublished(a) ? '' : ',E=HPM_NOINDEX:1'}]`).join('\n')}
 # unfinished service pages: the SPA shell, kept out of the index
 RewriteRule ^services/(${open})/?$ /index.html [L,E=HPM_NOINDEX:1]
 # the other app routes

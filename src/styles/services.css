@@ -149,3 +149,9 @@
 .svc-perim-glow{stroke:var(--pc,var(--violet));stroke-width:calc(var(--pw,1.8)*4.2px);opacity:calc(.3*var(--pg,1))}
 .svc-perim-core{stroke:color-mix(in srgb,var(--pc,var(--violet)) 14%,#fff);stroke-width:calc(var(--pw,1.8)*1px)}
 .svc-perim-pulse{stroke:#fff;stroke-width:calc(var(--pw,1.8)*1.4px);opacity:0}
+
+/* Homepage blog showcase: client line and the "Explore All Blogs" link (additive, used by CardShowcase when an item has `client` / copy has `more`). */
+.svc-card-client,.svc-info-client{margin:0;font-size:14px;color:var(--champagne,#D4B77A)}
+.svc-more{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-size:15px;font-weight:500;color:var(--lavender);text-decoration:none;border-bottom:1px solid currentColor;align-self:flex-start;width:fit-content}
+.svc-more svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.5}
+.svc-more:hover{color:var(--offwhite)}

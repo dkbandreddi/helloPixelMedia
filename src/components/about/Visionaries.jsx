@@ -7,7 +7,7 @@
 // Timeline (seconds): A 0-.6 emerge from depth . B .6-1.6 rapid rotation . C 1.6-2.7 sideways sweep . D 2.7-3.5 deceleration and dock . E 3.5-4.4 locking + reveal.
 // Rotation: 1980 deg = 5.5 turns, plain numeric tween (never normalised): start 1980 (rear-facing), end 0 (front). Founder tweens 1980 -> 0 (clockwise seen from
 // above), co-founder -1980 -> 0 (counter-clockwise). Mobile: 900 deg (2.5 turns), small travel, timeline x1.4 faster. Triggered per row by useArrival.
-import { useRef } from 'react';
+import { Fragment, useRef } from 'react';
 import { gsap } from 'gsap';
 import { ABOUT } from '../../data/about-content.js';
 import { useArrival } from './useArrival.js';
@@ -33,8 +33,13 @@ function build(q, row, side) {
   gsap.set(q('.vr-glass'), { opacity: 0 });
   gsap.set(q('.vr-shine'), { xPercent: -130, opacity: 0 });
   gsap.set(corners, { opacity: 0 });
+  gsap.set(q('.vr-chamber'), { opacity: 0 });
+  gsap.set(q('.vr-chap'), { opacity: 0, y: 10 });
 
   tl.set(fly, { visibility: 'visible' }, 0)
+    // chapter chamber: the glass surface and perimeter form first, the portrait flight is already under way (the chamber never clips it: it is a decorative sibling)
+    .to(q('.vr-chamber'), { opacity: 1, duration: 0.8, ease: 'power1.out' }, 0)
+    .to(q('.vr-chap'), { opacity: 1, y: 0, duration: 0.5, ease: 'power2.out' }, 0.35)
     .to(faces, { opacity: 1, duration: 0.35, ease: 'power1.out' }, 0)
     // angular travel: one continuous tween, fastest early, decelerating into the dock (power2.out over 3.5 s: ~70% done at 1.6 s, ~95% at 2.7 s)
     .to(turn, { rotationY: 0, duration: 3.5, ease: 'power2.out' }, 0)
@@ -56,6 +61,7 @@ function build(q, row, side) {
     .to(copy[2], { opacity: 1, y: 0, duration: 0.45, ease: 'power2.out' }, 3.78)    // biography
     .to(q('.vr-rule'), { scaleX: 1, opacity: 1, duration: 0.45, ease: 'power2.inOut' }, 3.9)
     .to(copy[4], { opacity: 1, y: 0, duration: 0.45, ease: 'power2.out' }, 3.98)    // philosophy
+    .set(q('.vr-chap'), { clearProps: 'transform' }, 4.5)
     .set(copy, { clearProps: 'transform' }, 4.5)
     .set(fly, { clearProps: 'transform,visibility' }, 4.5)
     .set(turn, { clearProps: 'transform' }, 4.5);
@@ -68,6 +74,9 @@ function Row({ p }) {
   useArrival(row, (q, el) => build(q, el, p.side), { threshold: 0.3 });
   return (
     <article ref={row} className={`vr vr--${p.side}`} aria-labelledby={`vr-n-${p.id}`}>
+      <div className="vr-chamber" aria-hidden="true" />
+      <p className="vr-chap" aria-hidden="true"><span>{p.chapter}</span><i /></p>
+      <div className="vr-body">
       <div className="vr-stage">
         <div className="vr-frame" aria-hidden="true"><i className="vr-c vr-c1" /><i className="vr-c vr-c2" /><i className="vr-c vr-c3" /><i className="vr-c vr-c4" /></div>
         <div className="vr-fly">
@@ -87,7 +96,31 @@ function Row({ p }) {
         <span className="vr-rule" aria-hidden="true" />
         <p className="vr-phil">{p.philosophy}</p>
       </div>
+      </div>
     </article>
+  );
+}
+
+// Optical fibre between the two chapters: drawn once when it scrolls into view (just before chapter 02 materialises), one brief glow, then static.
+function Fibre() {
+  const el = useRef(null);
+  useArrival(el, (q) => {
+    gsap.set(q('.vis-fl'), { scaleY: 0, transformOrigin: '50% 0' });
+    gsap.set(q('.vis-fs'), { opacity: 0, scale: 0.6 });
+    gsap.set(q('.vis-fg'), { opacity: 0 });
+    return gsap.timeline({ defaults: { ease: 'power2.out' } })
+      .to(q('.vis-fl')[0], { scaleY: 1, duration: 0.45 }, 0)
+      .to(q('.vis-fs'), { opacity: 1, scale: 1, duration: 0.35 }, 0.4)
+      .to(q('.vis-fl')[1], { scaleY: 1, duration: 0.45 }, 0.6)
+      .to(q('.vis-fg'), { keyframes: { opacity: [0, 1, 0] }, duration: 0.9, ease: 'sine.inOut' }, 0.7)
+      .set(q('.vis-fl, .vis-fs'), { clearProps: 'transform' }, 1.7);
+  }, { threshold: 0.6 });
+  return (
+    <div className="vis-fibre" ref={el} aria-hidden="true">
+      <i className="vis-fl" />
+      <span className="vis-fs"><i /><i /><i /><i /><b className="vis-fg" /></span>
+      <i className="vis-fl" />
+    </div>
   );
 }
 
@@ -104,7 +137,7 @@ export default function Visionaries() {
         <h2 id="vis-h2">{V.h2}</h2>
         <p className="vis-line">{V.line}</p>
       </header>
-      {V.people.map((p) => <Row key={p.id} p={p} />)}
+      {V.people.map((p, i) => <Fragment key={p.id}>{i > 0 && <Fibre />}<Row p={p} /></Fragment>)}
     </section>
   );
 }

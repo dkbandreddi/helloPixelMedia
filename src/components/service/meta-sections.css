@@ -1,0 +1,110 @@
+/* Meta Ads sections 2-7 (MetaSections.jsx). Builds on solutions.css (.as-card + disclosure), benefits.css (.bf-card), support.css (.sp-head, FAQ) and activation.css (.ca-*).
+   Static: the shared entrance, one finite connector draw, short transform/opacity hovers. Colours are tokens or color-mix of tokens. */
+.ma :where(p,ul,ol){margin:0}
+.ma :where(ul,ol){padding:0;list-style:none}
+.ma-h3{margin:0;font-family:var(--font-display);font-size:clamp(20px,3cqw,26px);line-height:1.2;color:var(--offwhite);text-wrap:balance}
+.ma-h4{margin:0;font-size:16px;line-height:1.3;font-weight:600;color:var(--offwhite)}
+.ma-cap{font-size:13.5px;line-height:1.5;color:color-mix(in srgb,var(--ink) 66%,transparent)}
+.ma-cap a,.ma-contact a{color:var(--lavender);font-weight:600;text-underline-offset:3px}
+.ma-cap a:focus-visible,.ma-contact a:focus-visible{outline:2px solid var(--lavender);outline-offset:3px;border-radius:4px}
+.ma-note{text-align:center;margin-top:6px}
+.ma svg :where(.a){fill:none;stroke:var(--lavender);stroke-opacity:.72;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.ma svg :where(.a.g){stroke:var(--gold);stroke-opacity:.9}
+.ma svg :where(.f){fill:color-mix(in srgb,var(--lavender) 9%,transparent);stroke:color-mix(in srgb,var(--lavender) 40%,transparent);stroke-width:1.2}
+.ma svg :where(.f.g2,.s2){fill:color-mix(in srgb,var(--gold) 16%,transparent);stroke:color-mix(in srgb,var(--gold) 55%,transparent)}
+.ma svg :where(.s,.d){fill:var(--gold)}
+.ma svg .dash{stroke-dasharray:4 5}
+.ma svg .t{font-family:var(--font-display);font-size:30px;fill:var(--gold)}
+
+/* 2 precision */
+.ma-split{display:grid;gap:clamp(20px,3cqw,36px);align-items:center;margin-top:8px}
+.ma-intro{display:grid;gap:12px;max-width:68ch}
+.ma-target-wrap{margin:0;display:grid;gap:8px}
+.ma-target{display:block;width:100%;height:auto;overflow:visible}
+.ma-tcap{display:flex;justify-content:space-between;gap:12px;font-size:11.5px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,var(--ink) 62%,transparent)}
+.ma-bgrid .bf-vis{aspect-ratio:16/10}
+.ma-bsvg{display:block;width:62%;height:auto;margin:auto;overflow:visible}
+.ma-bsvg :where(.a){fill:none;stroke:var(--lavender);stroke-opacity:.72;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.ma-bsvg :where(.a.g){stroke:var(--gold);stroke-opacity:.9}
+.ma-bsvg :where(.f){fill:color-mix(in srgb,var(--lavender) 9%,transparent);stroke:color-mix(in srgb,var(--lavender) 40%,transparent);stroke-width:1.2}
+.ma-bsvg :where(.s){fill:var(--gold)}
+.ma-bsvg{transition:transform .4s var(--ease)}
+.bf-card:hover .ma-bsvg{transform:translateY(-4px)}
+
+/* 3 ecosystem */
+.ma-tally{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:color-mix(in srgb,var(--ink) 70%,transparent)}
+.ma-tally strong{color:var(--gold);font-family:var(--font-display);font-size:1.5em;letter-spacing:0;margin-right:2px}
+.ma-eintro{display:grid;gap:10px;margin-top:6px;max-width:72ch}
+.ma-sgrid{margin-top:18px;gap:clamp(14px,2cqw,20px)}
+.ma-svc{overflow:hidden}
+.ma-art{margin:-4px -4px 2px;padding:6px 6px 0;border-radius:12px;background:radial-gradient(120% 90% at 50% 0%,color-mix(in srgb,var(--violet) 22%,transparent),transparent 70%)}
+.ma-svg{display:block;width:100%;height:auto;overflow:visible}
+.ma-svc .as-top{align-items:baseline;justify-content:space-between}
+.ma-concept{font-size:11px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:color-mix(in srgb,var(--lavender) 80%,transparent);text-align:right}
+.ma-count{font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)}
+.ma-qual{margin:10px 0 4px;padding:10px 12px;border-left:2px solid var(--gold);font-size:14px;line-height:1.5;color:color-mix(in srgb,var(--ink) 82%,transparent);background:color-mix(in srgb,var(--gold) 7%,transparent);border-radius:0 8px 8px 0}
+.ma-svc.ma-s-leads .ma-svg,.ma-svc.ma-s-retarget .ma-svg{transform:scale(.98)}
+
+/* 4 campaign: 3x3 blueprint on wide panels, a vertical timeline on phones */
+.ma-cam{background-image:linear-gradient(color-mix(in srgb,var(--lavender) 5%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--lavender) 5%,transparent) 1px,transparent 1px);background-size:44px 44px}
+.ma-steps{position:relative;display:grid;gap:14px;margin-top:26px;padding-left:28px}
+.ma-rail{position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),color-mix(in srgb,var(--lavender) 40%,transparent));border-radius:2px}
+.ma-st{position:relative;display:grid;gap:6px;align-content:start;padding:16px 16px 18px;border-radius:16px;border:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);background:linear-gradient(160deg,color-mix(in srgb,var(--elevated,#21182f) 88%,transparent),color-mix(in srgb,var(--smoked,#15101f) 92%,transparent));box-shadow:0 14px 30px rgb(5 4 9/.35)}
+.ma-st::before{content:"";position:absolute;left:-26px;top:22px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 20%,transparent)}
+.ma-sico{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;border:1px solid color-mix(in srgb,var(--lavender) 28%,transparent);background:color-mix(in srgb,var(--purple-dark) 60%,transparent)}
+.ma-sico svg{width:20px;height:20px;fill:none;stroke:var(--lavender);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.ma-sno{position:absolute;right:14px;top:10px;font-family:var(--font-display);font-size:30px;line-height:1;color:color-mix(in srgb,var(--gold) 85%,transparent)}
+.ma-st p{font-size:14.5px;line-height:1.55;color:color-mix(in srgb,var(--ink) 78%,transparent)}
+@container (min-width:900px){
+  .ma-steps{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 38px;padding-left:0;counter-reset:s}
+  .ma-rail{display:none}
+  .ma-st::before{display:none}
+  /* directional connectors: a champagne rule with an arrowhead to the next card; the last card of a row drops to the next row */
+  .ma-st:not(:nth-of-type(3n),:last-of-type)::after{content:"";position:absolute;left:100%;top:50%;width:38px;height:1px;background:linear-gradient(90deg,var(--gold),color-mix(in srgb,var(--gold) 30%,transparent))}
+  .ma-st:not(:nth-of-type(3n),:last-of-type)::before{content:"";display:block;position:absolute;left:calc(100% + 30px);top:calc(50% - 4px);width:8px;height:8px;border:0;border-top:1px solid var(--gold);border-right:1px solid var(--gold);transform:rotate(45deg);background:none;box-shadow:none;border-radius:0}
+  .ma-st:nth-of-type(3n):not(:last-of-type)::after{content:"";position:absolute;left:50%;top:100%;width:1px;height:34px;background:linear-gradient(var(--gold),color-mix(in srgb,var(--gold) 30%,transparent))}
+}
+
+/* 5 advantage */
+.ma-vs{position:relative;display:grid;gap:clamp(14px,2cqw,20px);margin-top:22px}
+.ma-pan{display:grid;gap:14px;align-content:start;padding:clamp(18px,2.6cqw,26px)}
+.ma-pan--g{border-color:color-mix(in srgb,var(--gold) 28%,transparent)}
+.ma-pan h3::after{content:"";display:block;width:36px;height:2px;margin-top:10px;background:var(--lavender);border-radius:2px}
+.ma-pan--g h3::after{background:var(--gold)}
+.ma-join{display:none;width:84px;height:auto}
+.ma-appr{display:grid;gap:10px;margin-top:clamp(22px,3cqw,32px);padding-top:clamp(18px,2.6cqw,26px);border-top:1px solid color-mix(in srgb,var(--lavender) 16%,transparent);max-width:78ch}
+.ma-tiles{display:grid;gap:14px;margin-top:22px;grid-template-columns:minmax(0,1fr)}
+.ma-tile{display:grid;gap:8px;align-content:start;padding:16px;border-radius:16px;border:1px solid color-mix(in srgb,var(--lavender) 20%,transparent);background:color-mix(in srgb,var(--smoked,#15101f) 78%,transparent);transition:transform .35s var(--ease),border-color .35s}
+.ma-tile:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
+.ma-tile p{font-size:14.5px;line-height:1.55;color:color-mix(in srgb,var(--ink) 78%,transparent)}
+.ma-tart{display:block;width:100%;height:auto;max-height:76px;margin-bottom:4px;overflow:visible}
+.ma-whead{display:grid;gap:12px;max-width:70ch}
+.ma-advs{display:grid;gap:0;margin-top:clamp(22px,3cqw,32px);counter-reset:a;grid-template-columns:minmax(0,1fr)}
+.ma-adv{display:grid;gap:6px;align-content:start;padding:18px 0 18px 56px;position:relative;border-top:1px solid color-mix(in srgb,var(--lavender) 16%,transparent)}
+.ma-adv p{font-size:15px;line-height:1.55;color:color-mix(in srgb,var(--ink) 78%,transparent)}
+.ma-ano{position:absolute;left:0;top:16px;font-family:var(--font-display);font-size:30px;line-height:1;color:var(--gold)}
+.ma-lhead{display:grid;gap:12px;max-width:72ch}
+.ma-dir{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.ma-dir li{padding:8px 14px;border-radius:999px;font-size:14px;color:var(--lavender);border:1px solid color-mix(in srgb,var(--lavender) 28%,transparent);background:color-mix(in srgb,var(--purple-dark) 45%,transparent)}
+.ma-close{margin-top:18px;max-width:72ch}
+
+/* 7 gateway */
+.ma-contact{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:6px}
+.ma-gateart svg{display:block;width:100%;height:auto;overflow:visible}
+.ma-arch{fill:none;stroke:color-mix(in srgb,var(--lavender) 40%,transparent);stroke-width:1.4}
+.ma-arch2{stroke:color-mix(in srgb,var(--lavender) 24%,transparent)}
+.ma-beam{fill:none;stroke:var(--gold);stroke-width:1.6;stroke-dasharray:1;stroke-linecap:round;filter:drop-shadow(0 0 2px color-mix(in srgb,var(--gold) 60%,transparent))}
+.ma-floor{fill:none;stroke:color-mix(in srgb,var(--lavender) 30%,transparent);stroke-width:1}
+.ma-inf{fill:none;stroke:var(--lavender);stroke-width:5;stroke-linecap:round;stroke-linejoin:round;filter:drop-shadow(0 0 5px color-mix(in srgb,var(--violet) 70%,transparent))}
+
+@container (min-width:720px){
+  .ma-split{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr)}
+  .ma-sgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ma-vs{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+  .ma-join{display:block;position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:1;background:color-mix(in srgb,var(--bg) 85%,transparent);border-radius:50%}
+  .ma-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .ma-advs{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4cqw,56px)}
+}
+@container (min-width:600px){.ma-bgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (min-width:1100px){.ma-bgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (prefers-reduced-motion:reduce){.ma-tile,.ma-bsvg{transition:none}.ma-tile:hover,.bf-card:hover .ma-bsvg{transform:none}}

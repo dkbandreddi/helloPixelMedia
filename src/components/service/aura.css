@@ -1,0 +1,44 @@
+/* AURA, the fictional demonstration app (aura-ui.jsx). Everything is in em: the parent sets font-size, so the app scales with its stage. Plate content area: 25.6em x 55.6em. */
+.au,.au-nav,.au-lg,.au-api,.au-dt,.au-sc{position:absolute;inset:0;border-radius:3.9em;overflow:hidden;color:#f3eeff;font-family:var(--font-body)}
+.au{padding:3.2em 2em 12em;display:flex;flex-direction:column;gap:1.2em;background:radial-gradient(120% 60% at 50% 0%,#2a1c49,#0c0815 62%)}
+.au-status{display:flex;justify-content:space-between;align-items:center;font-size:1.4em;font-weight:600;padding:0 1.2em}
+.au-status i{width:2.4em;height:1.1em;border-radius:.4em;border:.12em solid rgb(243 238 255/.7)}
+.au-head{display:flex;justify-content:space-between;align-items:center;margin-top:.6em}
+.au-head span{display:block;font-size:1.5em;color:#b7a8dc}
+.au-head strong{font-family:var(--font-display);font-size:3em;font-weight:600;line-height:1.1}
+.au-av{width:3.8em;height:3.8em;border-radius:50%;background:linear-gradient(140deg,#c4b5fd,#592da0);border:.2em solid #d4b77a}
+.au-focus{position:relative;display:grid;grid-template-columns:auto 1fr;gap:0 1.6em;align-items:center;padding:1.5em;border-radius:2.2em;background:linear-gradient(150deg,#4a2f86,#24143f);border:.1em solid rgb(196 181 253/.4)}
+.au-focus span{display:block;font-size:1.4em;color:#d9ceff}
+.au-focus strong{font-size:3em;font-weight:600;font-variant-numeric:tabular-nums;line-height:1.1}
+.au-ring{grid-row:1/3;width:6.4em;height:6.4em;transform:rotate(-90deg)}
+.au-ring circle{fill:none;stroke:rgb(196 181 253/.25);stroke-width:4}
+.au-ring .on{stroke:#d4b77a;stroke-linecap:round}
+.au-focus em{grid-column:1/-1;justify-self:start;margin-top:.8em;padding:.6em 1.8em;border-radius:99em;background:#f3eeff;color:#1b1130;font-style:normal;font-weight:600;font-size:1.5em}
+.au-lab{margin:.6em 0 0;font-size:1.5em;font-weight:600;color:#b7a8dc}
+.au-row{display:flex;align-items:center;gap:1.2em;padding:1.1em 1.4em;border-radius:1.6em;background:#15101f;border:.1em solid rgb(196 181 253/.16)}
+.au-row i{width:1em;height:1em;border-radius:50%;background:#d4b77a}
+.au-row span{flex:1;font-size:1.6em}
+.au-row b{font-size:1.4em;font-weight:500;color:#b7a8dc;font-variant-numeric:tabular-nums}
+.au-done{margin-top:auto;display:grid;gap:.8em;font-size:1.4em;color:#b7a8dc}
+.au-done u{display:block;height:.6em;border-radius:99em;background:rgb(196 181 253/.2);text-decoration:none}
+.au-done s{display:block;width:60%;height:100%;border-radius:inherit;background:#c4b5fd}
+/* navigation layer: outlined bars */
+.au-nav{pointer-events:none}
+.au-top{position:absolute;left:0;right:0;top:0;height:7.4em;display:flex;justify-content:space-between;align-items:flex-end;padding:0 2.4em 1.1em;font-size:1.3em;letter-spacing:.3em;color:#d4b77a;font-weight:600}
+.au-top i{width:2.4em;height:.3em;border-radius:1em;background:rgb(196 181 253/.5);margin-bottom:.6em}
+.au-tabs{position:absolute;left:1.6em;right:1.6em;bottom:4.2em;height:6.4em;display:flex;justify-content:space-around;align-items:center;border-radius:3.2em;background:rgb(21 16 31/.92);border:.1em solid rgb(196 181 253/.4)}
+.au-tabs span{display:grid;place-items:center;width:4.4em;height:4.4em;border-radius:50%;color:#b7a8dc}
+.au-tabs span.on{background:#c4b5fd;color:#1b1130}
+.au-tabs svg{width:2.2em;height:2.2em;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.au-home{position:absolute;left:50%;bottom:1.3em;width:9em;height:.45em;margin-left:-4.5em;border-radius:1em;background:rgb(243 238 255/.7)}
+/* back layers: wireframe plates */
+.au-lg,.au-api,.au-dt,.au-sc{display:flex;flex-direction:column;gap:1.6em;padding:6em 2.4em 4em;background:rgb(21 16 31/.5);border:.12em solid rgb(196 181 253/.4)}
+.au-mod{display:block;padding:1.2em 1.6em;border-radius:1.2em;font-size:1.6em;border:.1em solid rgb(196 181 253/.5);background:rgb(33 24 47/.9);text-align:center}
+.au-mod--g{border-color:#d4b77a;color:#d4b77a;margin-top:auto}
+.au-lg svg{width:100%;height:auto;fill:none;stroke:#d4b77a;stroke-width:1.2;stroke-linecap:round}
+.au-api p{display:flex;align-items:center;gap:1em;margin:0;padding:1.2em 1.4em;border-radius:1.2em;background:rgb(33 24 47/.9);border:.1em solid rgb(196 181 253/.3);font-size:1.5em;font-family:ui-monospace,Menlo,monospace}
+.au-api b{color:#d4b77a;font-weight:600}.au-api span{flex:1}.au-api i{width:.8em;height:.8em;border-radius:50%;background:#c4b5fd}
+.au-dt,.au-sc{align-items:center;justify-content:center}
+.au-dt svg,.au-sc svg{width:72%;height:auto;overflow:visible}
+.au-dt path,.au-sc path,.au-sc rect{fill:rgb(196 181 253/.08);stroke:#c4b5fd;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.au-dt g:nth-of-type(2) path,.au-sc g:nth-of-type(2) path{stroke:#d4b77a}

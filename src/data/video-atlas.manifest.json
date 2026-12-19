@@ -1,0 +1,601 @@
+{
+ "_generated": "by tools/video-atlas/build_video_atlas.py; do not edit",
+ "atlases": [
+  {
+   "id": "atlas-a",
+   "file": "/videos/atlas/atlas-a.mp4",
+   "width": 1920,
+   "height": 1080,
+   "fps": 24,
+   "duration": 3
+  }
+ ],
+ "clips": [
+  {
+   "id": "cake-p",
+   "category": "Chocolate hazelnut cake revealed on a turntable, black studio background",
+   "screens": [
+    "panel-0",
+    "panel-1",
+    "panel-4",
+    "wall-left",
+    "wall-right"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 0.41,
+   "loopDuration": 3,
+   "aspect": 0.5632,
+   "keep": true,
+   "atlas": 0,
+   "rect": [
+    1571,
+    538,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"Cake.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "cake2-p",
+   "category": "Bakery interior and cake display (Caviure signage visible)",
+   "screens": [
+    "panel-0",
+    "panel-1",
+    "panel-4",
+    "wall-left",
+    "wall-right"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 0.82,
+   "loopDuration": 3,
+   "aspect": 0.5632,
+   "atlas": 0,
+   "rect": [
+    1726,
+    538,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"cake2.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "cake2-l",
+   "category": "Bakery interior and cake display (Caviure signage visible)",
+   "screens": [
+    "wall-left",
+    "wall-right",
+    "ceiling",
+    "panel-0",
+    "panel-1",
+    "panel-4"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.6
+   ],
+   "offset": 1.23,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    0,
+    0,
+    464,
+    261
+   ],
+   "source": "Supplied reference \"cake2.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "clothing-p",
+   "category": "Embroidered kurta garments held up in a boutique",
+   "screens": [
+    "panel-0",
+    "panel-3",
+    "wall-left",
+    "wall-right"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 1.64,
+   "loopDuration": 3,
+   "aspect": 0.5632,
+   "atlas": 0,
+   "rect": [
+    0,
+    807,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"clothing .mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "clothing-l",
+   "category": "Embroidered kurta garments held up in a boutique",
+   "screens": [
+    "wall-left",
+    "wall-right",
+    "ceiling",
+    "panel-0",
+    "panel-3"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.35
+   ],
+   "offset": 2.05,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    472,
+    0,
+    464,
+    261
+   ],
+   "source": "Supplied reference \"clothing .mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "clothing2-p",
+   "category": "Jewellery and embroidered buttons, hands in close-up",
+   "screens": [
+    "panel-0",
+    "panel-2",
+    "wall-left",
+    "wall-right"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 2.46,
+   "loopDuration": 3,
+   "aspect": 0.5632,
+   "atlas": 0,
+   "rect": [
+    155,
+    807,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"clothing 2.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "clothing2-l",
+   "category": "Jewellery and embroidered buttons, hands in close-up",
+   "screens": [
+    "wall-left",
+    "wall-right",
+    "ceiling",
+    "panel-0",
+    "panel-2"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 2.87,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    944,
+    0,
+    464,
+    261
+   ],
+   "source": "Supplied reference \"clothing 2.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "clothing2-l2",
+   "category": "Jewellery and embroidered buttons, hands in close-up",
+   "screens": [
+    "wall-left",
+    "wall-right",
+    "ceiling"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.65
+   ],
+   "offset": 0.28,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    1416,
+    0,
+    464,
+    261
+   ],
+   "source": "Supplied reference \"clothing 2.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "haircut1-p",
+   "category": "Salon haircut and blow-dry (RUA badge overlay)",
+   "screens": [
+    "panel-3",
+    "wall-left",
+    "wall-right"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 0.69,
+   "loopDuration": 3,
+   "aspect": 0.5632,
+   "atlas": 0,
+   "rect": [
+    310,
+    807,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"Haircut 1.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "haircut1-l",
+   "category": "Salon haircut and blow-dry (RUA badge overlay)",
+   "screens": [
+    "wall-left",
+    "wall-right",
+    "ceiling",
+    "panel-3"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.4
+   ],
+   "offset": 1.1,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    0,
+    269,
+    464,
+    261
+   ],
+   "source": "Supplied reference \"Haircut 1.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "haircut1-l2",
+   "category": "Salon haircut and blow-dry (RUA badge overlay)",
+   "screens": [
+    "wall-left",
+    "wall-right",
+    "ceiling"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.55
+   ],
+   "offset": 1.51,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    472,
+    269,
+    464,
+    261
+   ],
+   "source": "Supplied reference \"Haircut 1.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "haircut2-p",
+   "category": "Hair styling transformation in a salon (RUA badge)",
+   "screens": [
+    "panel-3",
+    "wall-left",
+    "wall-right"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 1.92,
+   "loopDuration": 3,
+   "aspect": 0.5632,
+   "atlas": 0,
+   "rect": [
+    465,
+    807,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"haircut 2.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "haircut2-l",
+   "category": "Hair styling transformation in a salon (RUA badge)",
+   "screens": [
+    "wall-left",
+    "wall-right",
+    "ceiling",
+    "panel-3"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.45
+   ],
+   "offset": 2.33,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    944,
+    269,
+    464,
+    261
+   ],
+   "source": "Supplied reference \"haircut 2.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "haircut4-p",
+   "category": "Foil colouring to finished curls (RUA badge)",
+   "screens": [
+    "panel-3",
+    "wall-left",
+    "wall-right"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 2.74,
+   "loopDuration": 3,
+   "aspect": 0.5632,
+   "atlas": 0,
+   "rect": [
+    620,
+    807,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"Haircut4.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "haircut4-l",
+   "category": "Foil colouring to finished curls (RUA badge)",
+   "screens": [
+    "wall-left",
+    "wall-right",
+    "ceiling",
+    "panel-3"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.4
+   ],
+   "offset": 0.15,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    1416,
+    269,
+    464,
+    261
+   ],
+   "source": "Supplied reference \"Haircut4.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "necklace-p",
+   "category": "Gold initial necklace advert",
+   "screens": [
+    "panel-2",
+    "panel-4"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 0.56,
+   "loopDuration": 3,
+   "aspect": 0.5632,
+   "keep": true,
+   "atlas": 0,
+   "rect": [
+    775,
+    807,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"New.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "redad-p",
+   "category": "Red jewellery campaign advert (offer text)",
+   "screens": [
+    "panel-2",
+    "panel-4"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 0.97,
+   "loopDuration": 3,
+   "aspect": 0.5632,
+   "keep": true,
+   "atlas": 0,
+   "rect": [
+    1085,
+    807,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"New2.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "osj-p",
+   "category": "Behind-the-scenes: makeup session then a facial treatment",
+   "screens": [
+    "panel-1",
+    "wall-left",
+    "wall-right"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 1.38,
+   "loopDuration": 3,
+   "aspect": 0.5632,
+   "atlas": 0,
+   "rect": [
+    930,
+    807,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"OSJ.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "osj-l",
+   "category": "Behind-the-scenes: makeup session then a facial treatment",
+   "screens": [
+    "wall-left",
+    "wall-right",
+    "ceiling",
+    "panel-1"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.55
+   ],
+   "offset": 1.79,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    944,
+    538,
+    464,
+    261
+   ],
+   "source": "Supplied reference \"OSJ.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "bts-p",
+   "category": "Behind-the-scenes on a set: monitors and crew (low resolution, phone-forwarded)",
+   "screens": [
+    "panel-1",
+    "wall-left",
+    "wall-right"
+   ],
+   "placeholder": false,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 2.2,
+   "loopDuration": 1.5,
+   "aspect": 0.5632,
+   "atlas": 0,
+   "rect": [
+    1416,
+    538,
+    147,
+    261
+   ],
+   "source": "Supplied reference \"WhatsApp Video 2026-12-19 at 2.08.32 PM.mp4\" (client/third-party content, publication permission unconfirmed)",
+   "license": "UNCONFIRMED: not cleared for public use"
+  },
+  {
+   "id": "mx42664",
+   "category": "corporate storytelling",
+   "screens": [
+    "panel-5"
+   ],
+   "placeholder": true,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 1.81,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    0,
+    538,
+    464,
+    261
+   ],
+   "source": "https://mixkit.co/free-stock-video/professional-woman-working-in-an-office-42664/",
+   "license": "Mixkit Stock Video Free License (commercial use, no attribution required)"
+  },
+  {
+   "id": "mx4800",
+   "category": "personal branding / lifestyle",
+   "screens": [
+    "panel-5"
+   ],
+   "placeholder": true,
+   "crop": [
+    0.5,
+    0.5
+   ],
+   "offset": 2.18,
+   "loopDuration": 3,
+   "aspect": 1.7778,
+   "atlas": 0,
+   "rect": [
+    472,
+    538,
+    464,
+    261
+   ],
+   "source": "https://mixkit.co/free-stock-video/woman-meditating-with-her-dog-in-the-sunset-4800/",
+   "license": "Mixkit Stock Video Free License (commercial use, no attribution required)"
+  }
+ ]
+}

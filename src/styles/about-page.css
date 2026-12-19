@@ -11,29 +11,86 @@
 
 /* 1. Beyond the Pixel: compact */
 .ab-hero{display:grid;gap:clamp(12px,3vw,32px);align-items:center}
+.ab-hero{overflow:clip}
 .ab-hero.svs{padding-block:clamp(20px,3vw,36px)}
 .ab-hero-copy{display:grid;gap:12px;align-content:center}
 @media (min-width:768px){.ab-hero{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr)}}
 .ab-hero-art{min-width:0;display:grid;place-items:center}
-.ab-prism{width:100%;height:auto;max-height:260px;overflow:visible}
-.ab-pl{stroke:rgb(var(--lg-rim)/.85);stroke-width:1.2;stroke-linejoin:round}
-.ab-px{fill:var(--gold);transform-box:fill-box}
-.ab-fibre-line{fill:none;stroke:color-mix(in srgb,var(--lavender) 70%,transparent);stroke-width:1.4;stroke-linecap:round;stroke-dasharray:1}
-.ab-fibre-dot{fill:var(--gold)}
-.ab-fibre-label{fill:var(--muted);font:500 11px var(--font-body)}
-@media (max-width:560px){.ab-fibre-label{display:none}}
+/* The Crystal Genesis (CrystalGenesis.jsx). --u is one crystal; the rig angle (-24deg, -34deg) must match RX / RY in the component. Tokens + CSS3D, no canvas. */
+.cg{--u:min(12vw,58px);--p:calc(var(--u)*1.16);position:relative;width:100%;display:grid;justify-items:center;gap:clamp(8px,1.6vw,20px);padding-bottom:calc(var(--u)*.5)}
+@media (min-width:768px){.cg{--u:clamp(50px,6.4vw,100px)}}
+.cg::before{content:"";position:absolute;inset:4% 0 14%;z-index:-1;pointer-events:none;background:radial-gradient(closest-side,rgb(var(--lg-deep)/.78),rgb(var(--lg-deep)/.4) 60%,transparent)} /* localized dark backdrop, not a global overlay */
+.cg-scene{position:relative;width:100%;height:calc(var(--u)*6);perspective:calc(var(--u)*10);display:grid;place-items:center}
+.cg-halo{position:absolute;left:50%;top:50%;width:calc(var(--u)*4.6);aspect-ratio:1;translate:-50% -50%;border-radius:50%;pointer-events:none;
+  background:radial-gradient(closest-side,rgb(212 183 122/.34),rgb(212 183 122/.1) 55%,transparent)}
+.cg-scene::after{content:"";position:absolute;left:50%;bottom:calc(var(--u)*.1);width:calc(var(--u)*3.4);height:calc(var(--u)*.5);translate:-50% 0;pointer-events:none;
+  background:radial-gradient(closest-side,rgb(196 181 253/.22),transparent)} /* restrained grounding reflection, no pedestal */
+.cg-rig{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(-24deg) rotateY(-34deg)}
+.cg-pos,.cg-hov,.cg-in{position:absolute;left:calc(var(--u)/-2);top:calc(var(--u)/-2);width:var(--u);height:var(--u);transform-style:preserve-3d}
+.cg-pos{transform:translate3d(calc(var(--ix)*var(--p)),calc(var(--iy)*var(--p)),calc(var(--iz)*var(--p)))}
+.cg-hov,.cg-in{left:0;top:0}
+.cg:not(.is-done) .cg-in,.cg.is-open .cg-hov{will-change:transform}
+/* crystal material (light): rounded glass block, three visible faces per outer block, bright edge, lavender fill, inner glow */
+.cg-f{position:absolute;inset:0;border-radius:calc(var(--u)*.18);border:1.5px solid rgb(228 220 255/.85);transition:opacity 1.1s var(--ease);
+  box-shadow:inset 0 0 calc(var(--u)*.28) rgb(170 150 255/.5),0 0 calc(var(--u)*.1) rgb(170 150 255/.3);background:var(--fm)}
+.f-t{--fm:linear-gradient(160deg,rgb(240 236 255/.42),rgb(165 145 255/.24));transform:rotateX(90deg) translateZ(calc(var(--u)/2))}
+.f-f{--fm:linear-gradient(150deg,rgb(215 205 255/.3),rgb(140 120 250/.22));transform:translateZ(calc(var(--u)/2))}
+.f-r{--fm:linear-gradient(200deg,rgb(125 105 240/.26),rgb(215 205 255/.34));transform:rotateY(90deg) translateZ(calc(var(--u)/2))}
+.f-b{transform:rotateX(-90deg) translateZ(calc(var(--u)/2))}
+.f-k{transform:rotateY(180deg) translateZ(calc(var(--u)/2))}
+.f-l{transform:rotateY(-90deg) translateZ(calc(var(--u)/2))}
+/* the Hello Pixel Media brand core: champagne-gold crystal, luminous centre, the official logo on a plane inside it (billboarded to face the viewer) */
+.cg-core .cg-f{opacity:var(--o,1);border-color:rgb(255 232 180/.8);box-shadow:inset 0 0 calc(var(--u)*.22) rgb(212 183 122/.65);--fm:linear-gradient(150deg,rgb(255 214 120/.5),rgb(200 130 40/.5))}
+.cg-core{transform:scale(.74)} /* the brand core is a smaller gold block inside the lattice; hover scales it up */
+.cg-veil:not(.cg-core) .cg-f{opacity:.42}
+.cg.is-hover .cg-pos:not(.cg-core) .cg-f{opacity:.5}
+.cg.is-hover .cg-veil:not(.cg-core) .cg-f{opacity:.3} /* hover: the surrounding blocks dim, the core leads */ /* the seven blocks between the viewer and the core stay clearer, so the gold core reads through them */
+.cg-bb{position:absolute;left:50%;top:50%;transform-origin:0 0;pointer-events:none}
+.cg-lum{width:calc(var(--u)*1.1);aspect-ratio:1;margin:calc(var(--u)*-.55) 0 0 calc(var(--u)*-.55);left:50%;top:50%;transform-origin:50% 50%;border-radius:50%;opacity:calc(var(--lo,1)*var(--o,1));
+  transform:rotateY(34deg) rotateX(24deg) translateZ(-3px) scale(var(--lm,1));
+  background:radial-gradient(closest-side,rgb(60 30 8/.5) 0 30%,rgb(255 196 100/.62) 78%,transparent)}
+.cg-logo{width:calc(var(--u)*.96);height:auto;opacity:calc(var(--lo,1)*var(--o,1));
+  transform:rotateY(34deg) rotateX(24deg) translate(-50%,-50%);
+  filter:brightness(1.35) saturate(1.15) drop-shadow(0 0 calc(var(--u)*.04) rgb(255 200 110/.9))}
+.cg-sweep{position:absolute;left:50%;top:50%;width:calc(var(--u)*4.4);height:calc(var(--u)*4.4);translate:-50% -50%;pointer-events:none;overflow:hidden;opacity:0;border-radius:50%;
+  -webkit-mask:radial-gradient(closest-side,#000 70%,transparent);mask:radial-gradient(closest-side,#000 70%,transparent)}
+.cg-sw{position:absolute;inset:-20% 0;width:34%;left:33%;transform:skewX(-24deg);background:linear-gradient(90deg,transparent,rgb(255 255 255/.4),transparent)}
+.cg-caps{position:relative;z-index:1;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0;padding:0;list-style:none}
+.cg-caps li{display:flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;font-size:13px;font-weight:500;color:var(--lavender);
+  border:1px solid rgb(var(--lg-rim)/.4);background:linear-gradient(180deg,rgb(var(--lg-tint)/.8),rgb(var(--lg-deep)/.88))}
+.cg-caps li::before{content:"";width:6px;height:6px;rotate:45deg;background:var(--gold)}
 
 /* 2. The Visionaries */
-.vis{display:grid;gap:clamp(56px,8vw,120px);padding-block:clamp(24px,5vw,64px)}
+.vis{display:grid;gap:0;padding-block:clamp(24px,5vw,64px)}
+.vis-head{margin-bottom:clamp(32px,5vw,64px)}
 .vis-head{display:grid;gap:10px;justify-items:center;text-align:center}
 .vis-line{margin:0;color:var(--lavender);font-size:clamp(16px,1.5vw,20px)}
-.vr{position:relative;display:grid;align-items:center;gap:clamp(28px,5vw,88px);justify-items:center}
+.vr{position:relative;isolation:isolate;display:grid;gap:clamp(16px,2.4vw,28px);padding:clamp(18px,2.6vw,32px) clamp(18px,4vw,56px) clamp(24px,3.4vw,44px)}
+/* chapter chamber: decorative smoked-glass sibling BEHIND the content (no overflow or clip on .vr, so the flying portrait is never cut); tokens only, no blur */
+.vr-chamber{position:absolute;inset:0;z-index:-1;border-radius:32px;pointer-events:none;border:1px solid rgb(var(--lg-rim)/.3);
+  background:linear-gradient(160deg,rgb(255 255 255/.05),transparent 38%),linear-gradient(180deg,rgb(var(--lg-tint)/.8),rgb(var(--lg-deep)/.88));
+  box-shadow:inset 0 1px 0 rgb(255 255 255/.1),0 40px 80px -44px rgb(0 0 0/.85)}
+.vr-chamber::before,.vr-chamber::after{content:"";position:absolute;width:40px;height:40px;border:0 solid var(--gold);opacity:.6}
+.vr-chamber::before{top:-1px;left:-1px;border-top-width:2px;border-left-width:2px;border-top-left-radius:32px}
+.vr-chamber::after{bottom:-1px;right:-1px;border-bottom-width:2px;border-right-width:2px;border-bottom-right-radius:32px}
+.vr-chap{display:flex;align-items:center;gap:16px;margin:0;font-size:12px;font-weight:600;letter-spacing:.16em;color:var(--gold)}
+.vr-chap i{flex:1;height:1px;background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 55%,transparent),transparent)}
+.vr--right .vr-chap{flex-direction:row-reverse}
+.vr--right .vr-chap i{background:linear-gradient(270deg,color-mix(in srgb,var(--gold) 55%,transparent),transparent)}
+.vr-body{display:grid;align-items:center;gap:clamp(28px,5vw,88px);justify-items:center}
 @media (min-width:768px){
-  .vr{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);justify-items:stretch}
-  .vr--right{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
+  .vr-body{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);justify-items:stretch}
+  .vr--right .vr-body{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr)}
   .vr--right .vr-stage{order:2}
   .vr--right .vr-copy{justify-self:end}
 }
+/* optical fibre between the chapters */
+.vis-fibre{display:grid;justify-items:center;grid-template-rows:1fr auto 1fr;height:clamp(80px,8vw,112px)}
+.vis-fl{width:1px;background:linear-gradient(180deg,transparent,color-mix(in srgb,var(--gold) 70%,transparent) 30%,color-mix(in srgb,var(--gold) 70%,transparent) 70%,transparent)}
+.vis-fs{position:relative;display:grid;grid-template-columns:repeat(2,6px);gap:2px;padding:4px}
+.vis-fs>i{width:6px;height:6px;background:rgb(var(--lg-rim)/.6)}
+.vis-fs>i:nth-child(4){background:var(--gold)}
+.vis-fg{position:absolute;inset:-8px;border-radius:50%;opacity:0;background:radial-gradient(circle,color-mix(in srgb,var(--gold) 55%,transparent),transparent 70%)}
 .vr-stage{position:relative;width:min(calc(100% - 28px),440px);aspect-ratio:4/5;margin:14px;justify-self:center;perspective:1600px}
 .vr-frame{position:absolute;inset:-14px;border-radius:30px;border:1px solid rgb(var(--lg-rim)/.38);background:linear-gradient(150deg,rgb(var(--lg-tint)/.55),rgb(var(--lg-deep)/.35));box-shadow:inset 0 1px 0 rgb(255 255 255/.12),0 30px 60px -30px rgb(0 0 0/.7);transition:border-color .45s var(--ease)}
 .vr-c{position:absolute;width:30px;height:30px;border:0 solid var(--gold);opacity:.55;transition:opacity .45s var(--ease)}

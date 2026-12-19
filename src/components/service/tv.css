@@ -1,0 +1,91 @@
+/* TV Commercials & Digital Ads: the six-screen hero (TvHero.jsx), the fictional AURA artwork (tv-art.jsx) and the parts of sections 2-5 that cinema.css does not cover.
+   Illustrative only: AURA, its bottle and all six screens are original concept art, not client work and not live placements. */
+.tvh,.tv-fmt,.tv-rights{--tv-gold:#d4b77a;--tv-gold-hi:#ecd9a8;--tv-lav:#c4b5fd;--tv-ink:#0c0815;--tv-ink2:#15101f;--tv-ink3:#21182f}
+.tvh .sv-eyebrow{color:var(--tv-gold);letter-spacing:.2em;font-size:11.5px}
+.tvh-copy .sv-hero-text{max-width:54ch}
+.tv-defs{position:absolute;width:0;height:0;overflow:hidden}
+
+/* stage: one 900x600 box under a perspective; the world turns to a three-quarter view, each screen is a slot > pos > screen */
+.tv-fig{margin:0;display:grid;gap:12px;justify-items:center;min-width:0}
+.tv-stage{width:100%;max-width:780px}
+.tv-box{--px:0;--py:0;--sr:0;--k:1;position:relative;aspect-ratio:900/600;perspective:1700px;perspective-origin:50% 38%}
+.tv-scene{position:absolute;inset:0}
+.tv-world{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateX(calc(5deg + var(--py) * -3deg)) rotateY(calc(-11deg * var(--k) + var(--sr) * 1deg + var(--px) * 5deg))}
+.tv-deck{position:absolute;left:1%;top:50%;width:98%;height:66%;border-radius:36px;transform:translateZ(-60px) rotateX(72deg);background:linear-gradient(160deg,#2b2145,#120c20 60%,#0a0713);border:1px solid color-mix(in srgb,var(--tv-gold) 45%,transparent);box-shadow:0 0 0 6px #0c0815,0 0 0 7px color-mix(in srgb,var(--tv-lav) 20%,transparent)}
+.tv-slot{position:absolute;transform-style:preserve-3d}
+.tv-pos{transform-style:preserve-3d;transform:translateZ(var(--z,0px)) rotateY(calc(var(--ry,0deg) * var(--k)))}
+.tv-s{--ar:16/9;--leg:46px;position:relative;width:100%;aspect-ratio:var(--ar);padding:clamp(2px,.5vw,5px);border-radius:5px;background:#0b0813;box-shadow:0 0 0 1px color-mix(in srgb,var(--tv-gold) 50%,transparent),3px 4px 0 #171127,6px 8px 0 #0d0a17,0 26px 38px rgb(0 0 0/.5);transition:filter .3s}
+.tv-s::before{content:"";position:absolute;left:calc(50% - 2px);top:100%;width:4px;height:var(--leg);background:linear-gradient(#4a3d6e,#120c1f)}
+.tv-glass{position:relative;height:100%;overflow:hidden;border-radius:3px;background:#07050e}
+.tv-glass svg{display:block;width:100%;height:100%}
+.tv-glass::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(112deg,rgb(255 255 255/.15) 0,rgb(255 255 255/0) 30%),linear-gradient(0deg,rgb(196 181 253/.06),transparent 40%)}
+.tv-slot.is-dim .tv-s{filter:brightness(.42) saturate(.55)}
+.tv-slot.is-hl .tv-s{box-shadow:0 0 0 2px var(--tv-gold-hi),3px 4px 0 #171127,6px 8px 0 #0d0a17,0 26px 38px rgb(0 0 0/.5)}
+
+.tv-flagship{left:27%;top:35%;width:46%}
+.tv-cinema{left:-1%;top:44%;width:24%}.tv-cinema .tv-s{--ar:21/9;--leg:60px}.tv-cinema .tv-pos{--ry:24deg;--z:-60px}
+.tv-ctv{left:0;top:65%;width:22%}.tv-ctv .tv-pos{--ry:20deg;--z:-20px}.tv-ctv .tv-s{--leg:30px}
+.tv-video{left:76%;top:41%;width:24%}.tv-video .tv-pos{--ry:-24deg;--z:-60px}
+.tv-mobile{left:85%;top:64%;width:9%}.tv-mobile .tv-s{--ar:9/16;--leg:0px;border-radius:12px;padding:3px}.tv-mobile .tv-s::before{display:none}.tv-mobile .tv-glass{border-radius:9px}.tv-mobile .tv-pos{--ry:-16deg;--z:60px}
+.tv-billboard{left:27%;top:0;width:46%}.tv-billboard .tv-s{--ar:3/1;--leg:92px;padding:clamp(3px,.8vw,8px);border-radius:3px;box-shadow:0 0 0 1px color-mix(in srgb,var(--tv-gold) 60%,transparent),0 0 0 4px #15101f,0 0 0 5px color-mix(in srgb,var(--tv-lav) 25%,transparent),0 30px 40px rgb(0 0 0/.5)}.tv-billboard .tv-s::before{left:20%;width:6px}.tv-billboard .tv-s::after{content:"";position:absolute;left:calc(80% - 6px);top:100%;width:6px;height:var(--leg);background:linear-gradient(#4a3d6e,#120c1f)}.tv-billboard .tv-pos{--z:-200px}
+.tv-flagship .tv-s{--leg:56px;box-shadow:0 0 0 1px color-mix(in srgb,var(--tv-gold) 65%,transparent),3px 4px 0 #171127,6px 8px 0 #0d0a17,0 30px 44px rgb(0 0 0/.55)}
+.tv-links{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.tv-link{fill:none;stroke:var(--tv-gold);stroke-opacity:.75;stroke-width:2.2;stroke-dasharray:1;stroke-dashoffset:0;vector-effect:non-scaling-stroke}
+
+.tv-keyl{margin:6px 0 0;font-size:12px;color:var(--muted)}
+.tv-key{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:780px}
+.tv-key button{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border:1px solid color-mix(in srgb,var(--tv-lav) 22%,transparent);border-radius:999px;background:rgb(21 16 31/.7);color:var(--offwhite);font:inherit;font-size:13px;cursor:pointer;transition:border-color .2s,background .2s}
+.tv-key button b{color:var(--tv-gold);font-weight:600;font-size:11px}.tv-key button i{font-style:normal;color:var(--muted);font-size:11.5px}
+.tv-key button:hover{border-color:color-mix(in srgb,var(--tv-gold) 60%,transparent)}.tv-key button:active{transform:translateY(1px)}
+.tv-key button[aria-pressed=true]{border-color:var(--tv-gold);background:rgb(212 183 122/.14)}
+.tv-key button:focus-visible{outline:2px solid var(--lavender);outline-offset:2px}
+.tv-note{margin:0;font-size:12.5px;line-height:1.55;color:var(--muted);max-width:60ch;text-align:center}
+@media (max-width:1023px){.tv-box{--k:.55}}
+@media (max-width:719px){
+  .tv-box{aspect-ratio:auto;perspective:none}
+  .tv-scene{position:relative;inset:auto}
+  .tv-world{position:relative;inset:auto;transform:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 10px;align-items:start}
+  .tv-deck,.tv-cinema,.tv-ctv{display:none}
+  .tv-slot{position:static;width:auto}
+  .tv-pos{transform:none}
+  .tv-s::before,.tv-billboard .tv-s::after{display:none}
+  .tv-flagship,.tv-billboard{grid-column:1/-1}
+  .tv-mobile{grid-column:2;grid-row:2/4;justify-self:center;width:62%}.tv-video{grid-column:1;grid-row:2}
+  .tv-s,.tv-billboard .tv-s{box-shadow:0 0 0 1px color-mix(in srgb,var(--tv-gold) 50%,transparent),0 10px 24px rgb(0 0 0/.45)}
+  .tv-key button{padding:6px 12px}
+}
+
+/* section 2 art: the eight scenes fill the shared .cv-media frame */
+.tv-scene-art{display:block;width:100%;height:100%}
+
+/* section 3: format illustration, claims and rights */
+.tv-fmt-row{display:flex;flex-wrap:wrap;align-items:flex-end;gap:14px 18px;margin:0;padding:0;list-style:none}
+.tv-fmt-row li{display:grid;gap:8px;flex:0 1 auto}
+.tv-fmt-row .tv-f{height:clamp(110px,15cqw,170px);border-radius:3px;overflow:hidden;box-shadow:0 0 0 1px color-mix(in srgb,var(--tv-gold) 45%,transparent),0 10px 24px rgb(0 0 0/.4)}
+.tv-fmt-row .tv-f svg{display:block;width:100%;height:100%}
+.tv-fmt-row b{font-weight:600;font-size:14px;color:var(--offwhite)}.tv-fmt-row b i{font-style:normal;color:var(--tv-gold);margin-right:6px}
+.tv-fmt-row span{font-size:12.5px;line-height:1.45;color:var(--muted);max-width:18ch}
+.tv-rights ol{margin:0;padding:0;list-style:none;display:grid;gap:0 clamp(20px,3cqw,40px);grid-template-columns:repeat(2,minmax(0,1fr))}
+.tv-rights li{padding:14px 0;border-top:1px solid color-mix(in srgb,var(--tv-lav) 16%,transparent)}
+.tv-rights h4{margin:0 0 4px}.tv-rights p{margin:0;font-size:14.5px;line-height:1.55;color:var(--muted)}
+@media (max-width:719px){
+  .tv-fmt-row{gap:10px 12px}.tv-fmt-row .tv-f{height:92px}.tv-fmt-row span{max-width:none}
+  .tv-fmt-row li:nth-child(6){flex:1 0 100%}.tv-fmt-row li:nth-child(6) .tv-f{height:auto;width:100%;max-width:320px}
+  .tv-rights ol{grid-template-columns:minmax(0,1fr)}.tv-rights li{padding:10px 0}.tv-rights p{font-size:14px;line-height:1.5}
+}
+@media (prefers-reduced-motion:reduce){.tv-s,.tv-key button{transition:none}}
+
+/* section 5: one monumental display on a plinth (static) */
+.tv-final{--leg:44px;perspective:1300px;width:100%;max-width:520px;margin-inline:auto;padding-bottom:12px}
+.tv-final .tv-s{transform:rotateY(-13deg) rotateX(3deg);transform-origin:50% 100%}
+.tv-plinth{height:58px;width:92%;margin:52px auto 0;border-radius:50%;background:radial-gradient(ellipse at 50% 30%,#2b2145,#0d0818 70%);border:1px solid color-mix(in srgb,var(--tv-gold) 45%,transparent);box-shadow:0 18px 30px rgb(0 0 0/.5),inset 0 -6px 14px rgb(0 0 0/.5)}
+@media (max-width:719px){.tv-final{max-width:340px}.tv-plinth{height:38px;margin-top:40px}}
+
+.tv-f--wide{aspect-ratio:16/9}.tv-f--pano{aspect-ratio:21/9}.tv-f--tall{aspect-ratio:9/16}.tv-f--portrait{aspect-ratio:4/5}.tv-f--square{aspect-ratio:1/1}.tv-f--board{aspect-ratio:3/1}
+
+/* the scenes are drawn 16:9, so every gallery card shows them uncropped on desktop (cinema.css varies the ratio per card for photographs) */
+.cv-house .cv-svc .cv-media,.cv-house .cv-s07 .cv-media{aspect-ratio:16/9}
+@media (max-width:719px){.cv-house .cv-svc .cv-media{aspect-ratio:2/1}}
+
+.cv-house .as-intro,.cv-craft .as-intro{max-width:54ch}.cv-craft .mb-qual,.cv-house .mb-qual{max-width:58ch}
+@media (max-width:360px){.tvh .sv-cta{padding-inline:14px;font-size:14px}}

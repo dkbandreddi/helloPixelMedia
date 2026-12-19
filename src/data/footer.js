@@ -1,24 +1,15 @@
 // Footer content. Contact details and verified destinations come from site.js / contact.js; nothing is duplicated here.
 // Explore links are homepage sections (each also exists in site.nav, so they reuse the header's own click handler); Expertise links are routes.
 import { site, contact } from './contact.js';
-import { serviceBySlug, servicePath } from './services.js';
-
-const svc = (slug) => servicePath(serviceBySlug(slug));
+import { services, servicePath } from './services.js';
 
 export const footerExplore = [
   { label: 'Home', href: '#hero' }, { label: 'About Us', href: '/about' }, { label: 'Our Process', href: '#process' },
-  { label: 'Our Clients', href: '#clients' }, { label: 'Testimonials', href: '#reviews' }, { label: 'Blogs', href: '#blogs' },
+  { label: 'Our Clients', href: '#clients' }, { label: 'Testimonials', href: '#reviews' }, { label: 'Blogs', href: '/blog' },
 ];
 
-// Each entry points to its dedicated service page ('Digital Marketing' is the category, so it opens the first service in it, SEO; 'All Services' opens the overview).
-export const footerExpertise = [
-  { label: 'Digital Marketing', href: svc('seo') },
-  { label: 'Web Development', href: svc('web-development') },
-  { label: 'Mobile App Development', href: svc('mobile-app-development') },
-  { label: 'Graphic Design', href: svc('graphic-design') },
-  { label: 'Video Production', href: svc('video-production') },
-  { label: 'All Services', href: '/services' },
-];
+// One link per service, in registry order and with the registry titles (src/data/services.js is the only place the order and names live).
+export const footerExpertise = services.map((s) => ({ label: s.title, href: servicePath(s) }));
 
 // Add { label, href } entries here once the Privacy Policy / Terms of Use pages exist; the bar renders them automatically.
 export const footerLegal = [];

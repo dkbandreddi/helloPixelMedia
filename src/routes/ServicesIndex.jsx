@@ -6,7 +6,7 @@ import { usePage } from '../lib/usePage.js';
 export default function ServicesIndex() {
   usePage({
     title: 'Services | Hello Pixel Media',
-    description: 'SEO, Google Ads, web and app development, Meta advertising, graphic design and video production from Hello Pixel Media in Mumbai and Bengaluru.',
+    description: 'SEO, Google Ads, web and app development, Meta advertising, social media marketing and video production from Hello Pixel Media in Mumbai and Bengaluru.',
     path: '/services',
   });
   return (

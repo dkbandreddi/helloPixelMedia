@@ -31,9 +31,9 @@ export const servicesConfig = {
     'web-development': { x: 50, y: 45, zoom: 1 },
     'app-development': { x: 50, y: 50, zoom: 1 },
     'meta-ads': { x: 50, y: 58, zoom: 1 },
-    'graphic-design': { x: 50, y: 55, zoom: 1 },
-    'google-business-profile': { x: 50, y: 50, zoom: 1 },
+    'social-media-marketing': { x: 52, y: 50, zoom: 1 },
+    'google-business-profile': { x: 48, y: 50, zoom: 1 },
     'videography': { x: 50, y: 75, zoom: 1 },
-    'tv-commercials': { x: 50, y: 50, zoom: 1 },
+    'tv-commercials': { x: 40, y: 50, zoom: 1 },
   },
 };

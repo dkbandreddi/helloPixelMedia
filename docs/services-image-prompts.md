@@ -11,7 +11,6 @@ Shared art direction (append to every prompt): *photorealistic cinematic still, 
 | web-development-design.webp | Premium website interfaces on a desktop monitor and a smartphone side by side in a sophisticated design studio, abstract UI, soft violet light. |
 | social-media-marketing.webp | A modern smartphone held upright showing abstract social media content, surrounded by floating creative assets and engagement icons (hearts, comments) as soft light shapes. |
 | social-media-ads.webp | A premium advertising composition: mobile screens with abstract ad creatives, a bold call-to-action button and conversion-style rising indicators, glossy dark surface. |
-| graphic-designing.webp | A creative studio flat-lay: abstract typography blocks, brand identity cards, packaging boxes, stationery and colour swatches on a dark desk, violet light. |
 | product-shoot.webp | A professional product photography studio: one carefully illuminated glass perfume bottle on a reflective plinth, softbox and camera on a tripod, dramatic cinematic lighting. |
 | tv-commercials.webp | A professional commercial filmmaking set: cinema camera on a rig, production lights, monitor and dramatic haze with violet backlight. |
 

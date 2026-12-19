@@ -26,3 +26,24 @@ export const serviceLd = (s) => ({
     },
   ],
 });
+
+// Blog: BlogPosting + BreadcrumbList from the visible article. Dates and image are included only when they exist (no invented dates); the author is the organisation.
+export const articleLd = (a, path, categoryName, imageSrc) => ({
+  '@context': 'https://schema.org',
+  '@graph': [
+    organizationLd,
+    {
+      '@type': 'BlogPosting', '@id': `${abs(path)}#article`, headline: a.title, description: a.metaDescription, url: abs(path), mainEntityOfPage: abs(path),
+      articleSection: categoryName, inLanguage: 'en', author: { '@id': organizationLd['@id'] }, publisher: { '@id': organizationLd['@id'] },
+      ...(a.publishedAt ? { datePublished: a.publishedAt } : {}), ...(a.modifiedAt ? { dateModified: a.modifiedAt } : {}), ...(imageSrc ? { image: abs(imageSrc) } : {}),
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${site.url}/` },
+        { '@type': 'ListItem', position: 2, name: 'Blogs', item: abs('/blog') },
+        { '@type': 'ListItem', position: 3, name: a.title, item: abs(path) },
+      ],
+    },
+  ],
+});

@@ -1,0 +1,78 @@
+/* Meta Ads hero, "The Audience Engine" (MetaHero.jsx). Obsidian Violet: smoked glass, lavender light, champagne pathways. Units: 1cqw = 1% of the stage width. */
+.mh-hold{min-height:420px;padding:clamp(24px,4vw,48px)}
+.mh.sv-hero--long{align-items:center}
+.mh-copy .sv-hero-text{max-width:52ch}
+.mh .sv-eyebrow{color:#e2c58a;letter-spacing:.2em;font-size:11.5px}
+
+.mh-fig{margin:0;display:grid;gap:14px;justify-items:center;min-width:0}
+.mh-art{--tilt:56deg;--rz:-16deg;container-type:inline-size;position:relative;width:100%;max-width:640px;aspect-ratio:1/.9;perspective:1500px;perspective-origin:50% 38%}
+.mh-scene{position:absolute;inset:0;transform-style:preserve-3d}
+.mh-plane{position:absolute;left:50%;top:58%;width:0;height:0;transform-style:preserve-3d;transform:rotateX(var(--tilt)) rotateZ(var(--rz))}
+
+/* rings: three stacked smoked-glass bands (a border), a dashed tick scale, a lit inner and outer edge, and an extruded dark underside */
+.mh-ring{position:absolute;display:block;border-radius:50%;box-sizing:border-box;left:calc(var(--d) * -.5cqw);top:calc(var(--d) * -.5cqw);width:calc(var(--d) * 1cqw);height:calc(var(--d) * 1cqw);transform-style:preserve-3d;
+  border:calc(var(--w) * 1cqw) solid rgb(84 58 140/.5);background:radial-gradient(circle,rgb(139 92 246/.1),transparent 70%);
+  box-shadow:0 0 0 1px rgb(196 181 253/.7),inset 0 0 0 1px rgb(196 181 253/.5),0 0 2.4cqw rgb(139 92 246/.45),inset 0 0 2.4cqw rgb(139 92 246/.35)}
+.mh-ring::before{content:"";position:absolute;inset:calc(var(--w) * .32cqw);border-radius:50%;border:calc(var(--w) * .36cqw) dashed rgb(226 197 138/.55)}
+.mh-ring::after{content:"";position:absolute;inset:calc(var(--w) * -1cqw);border-radius:50%;border:calc(var(--w) * 1cqw) solid rgb(12 8 21/.9);transform:translateZ(-1.8cqw)}
+.mh-r1{--d:68;--w:3.4;transform:translateZ(0)}
+.mh-r2{--d:46;--w:3;transform:translateZ(1.8cqw)}
+.mh-r3{--d:24;--w:2.5;transform:translateZ(3.6cqw)}
+.mh-shadow{position:absolute;left:-8cqw;top:-8cqw;width:16cqw;height:16cqw;border-radius:50%;background:radial-gradient(circle,rgb(139 92 246/.5),rgb(139 92 246/.12) 55%,transparent 72%);transform:translateZ(4cqw)}
+.mh-paths{position:absolute;left:-50cqw;top:-50cqw;width:100cqw;height:100cqw;transform:translateZ(4.2cqw);overflow:visible}
+.mh-path{fill:none;stroke:#d4b77a;stroke-width:.34;stroke-linecap:round;stroke-dasharray:1;stroke-opacity:.9;filter:drop-shadow(0 0 .8px rgb(212 183 122/.8))}
+.mh-path--out{stroke-width:.45;stroke:#e2c58a}
+
+/* billboards: sit at a plane coordinate, lifted by --z, counter-rotated so they face the viewer */
+.mh-bb{position:absolute;left:0;top:0;display:block;transform-style:preserve-3d;
+  transform:translate3d(calc(var(--x) * 1cqw),calc(var(--y) * 1cqw),calc(var(--z,0) * 1cqw)) rotateZ(calc(var(--rz) * -1)) rotateX(calc(var(--tilt) * -1)) translate(-50%,-50%)}
+.mh-in{display:block}
+.mh-pill{display:inline-block;white-space:nowrap;padding:.5cqw 1.5cqw;border-radius:999px;font:600 clamp(8.5px,1.65cqw,12px)/1.2 var(--font-body);letter-spacing:.02em;color:var(--lavender);
+  background:rgb(21 16 31/.88);border:1px solid rgb(196 181 253/.34);box-shadow:0 .8cqw 1.8cqw rgb(5 4 9/.55)}
+.mh-pill--sig{color:#e2c58a;border-color:rgb(212 183 122/.4)}
+.mh-pill--dest{display:inline-flex;align-items:center;gap:.9cqw;color:#f3eeff;background:rgb(33 24 47/.92);border-color:rgb(226 197 138/.5)}
+.mh-pill--dest i{width:1.5cqw;height:1.5cqw;border-radius:50%;background:#e2c58a;box-shadow:0 0 1.4cqw rgb(226 197 138/.8)}
+
+/* creative panels: glass cards with abstract, fictional content (no metrics, no real brands) */
+.mh-panel{position:relative;display:block;border-radius:1.4cqw;border:1px solid rgb(196 181 253/.32);background:linear-gradient(160deg,rgb(52 38 78/.92),rgb(21 16 31/.94));box-shadow:0 1.6cqw 3.6cqw rgb(5 4 9/.6),inset 0 1px 0 rgb(255 255 255/.12);overflow:hidden}
+.mh-panel b,.mh-panel i,.mh-panel u,.mh-panel s{position:absolute;display:block;text-decoration:none}
+.mh-reel{width:11cqw;height:19.5cqw}
+.mh-reel b{inset:0;background:radial-gradient(circle at 30% 24%,rgb(196 181 253/.7),transparent 46%),linear-gradient(180deg,rgb(89 45 160/.7),rgb(21 13 41/.2))}
+.mh-reel i{left:50%;top:44%;width:3.4cqw;height:3.4cqw;margin:-1.7cqw;border-radius:50%;background:rgb(255 255 255/.18);border:1px solid rgb(255 255 255/.5)}
+.mh-reel i::after{content:"";position:absolute;left:1.35cqw;top:.95cqw;border:.75cqw solid transparent;border-left:1.2cqw solid #fff;border-right:0}
+.mh-reel u{left:12%;right:12%;bottom:7%;height:.5cqw;border-radius:9px;background:rgb(255 255 255/.55)}
+.mh-feed{width:16cqw;height:17.5cqw}
+.mh-feed s{left:7%;top:6%;width:2.6cqw;height:2.6cqw;border-radius:50%;background:#c4b5fd}
+.mh-feed b{left:7%;right:7%;top:19%;height:56%;border-radius:.8cqw;background:radial-gradient(circle at 70% 30%,rgb(226 197 138/.75),transparent 40%),linear-gradient(135deg,#592da0,#24143f)}
+.mh-feed i{left:7%;bottom:7%;width:44%;height:.7cqw;border-radius:9px;background:rgb(196 181 253/.55)}
+.mh-feed u{right:7%;bottom:5.2%;width:30%;height:3cqw;border-radius:99px;background:#d4b77a}
+.mh-car{width:17cqw;height:12cqw;background:none;border:0;box-shadow:none;overflow:visible}
+.mh-car b{width:8.6cqw;height:10.6cqw;top:0;border-radius:1.2cqw;border:1px solid rgb(196 181 253/.34);box-shadow:0 1.4cqw 3cqw rgb(5 4 9/.6)}
+.mh-car b:nth-child(1){left:0;background:linear-gradient(160deg,#3a2570,#1a1030);transform:rotate(-7deg)}
+.mh-car b:nth-child(2){left:3.6cqw;top:.6cqw;background:linear-gradient(160deg,#592da0,#24143f)}
+.mh-car b:nth-child(3){left:7.4cqw;top:1.2cqw;background:radial-gradient(circle at 60% 28%,rgb(226 197 138/.7),transparent 42%),linear-gradient(160deg,#6b3fc0,#24143f);transform:rotate(6deg)}
+.mh-story{width:11cqw;height:11cqw;border-radius:50%;background:none}
+.mh-story i{inset:.9cqw;border-radius:50%;background:radial-gradient(circle at 36% 30%,rgb(196 181 253/.8),rgb(89 45 160/.6) 55%,rgb(21 13 41/.9));border:.5cqw solid rgb(212 183 122/.8)}
+
+/* the core: a lit pedestal under a floating mark */
+.mh-core{position:relative;display:grid;place-items:center;width:17cqw;height:17cqw}
+.mh-halo{position:absolute;inset:-3cqw;border-radius:50%;background:radial-gradient(circle,rgb(139 92 246/.55),rgb(139 92 246/.14) 52%,transparent 70%)}
+.mh-mark{position:relative;width:16cqw;height:auto;filter:drop-shadow(0 1.2cqw 1.6cqw rgb(5 4 9/.7)) drop-shadow(0 0 1.4cqw rgb(196 181 253/.5))}
+
+.mh-key{display:grid;gap:8px;width:100%;max-width:640px}
+.mh-key ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0;padding:0;list-style:none}
+.mh-key li{display:grid;gap:3px;padding:10px 12px;border-radius:12px;border:1px solid rgb(196 181 253/.2);background:rgb(21 16 31/.55)}
+.mh-key strong{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#e2c58a}
+.mh-key span{font-size:12.5px;line-height:1.45;color:var(--muted)}
+.mh-note{margin:0;font-size:12px;color:var(--muted);text-align:center}
+
+/* tablet: calmer depth */
+@media (max-width:1023px){.mh-fig{overflow-x:clip}.mh-art{--tilt:46deg;perspective:none;max-width:560px}.mh-plane{scale:.84}.mh-pill--sig{display:none}}
+/* phones: a compact, flat-ish composition, fewer floating pieces */
+@media (max-width:640px){
+  .mh-art{--tilt:40deg;aspect-ratio:1/.8;max-width:420px}.mh-plane{scale:.82}
+  .mh-pill--sig,.mh-story,.mh-car{display:none}
+  .mh-panel.mh-feed{width:13cqw;height:14cqw}
+  .mh-key span{font-size:12px}
+}
+@media (prefers-reduced-motion:reduce){.mh-art{perspective-origin:50% 38%}}

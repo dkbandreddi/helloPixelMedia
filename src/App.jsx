@@ -8,6 +8,8 @@ const ServiceShell = lazy(() => import('./routes/ServiceShell.jsx'));
 const ServicesIndex = lazy(() => import('./routes/ServicesIndex.jsx'));
 const ServiceDetail = lazy(() => import('./routes/ServiceDetail.jsx'));
 const About = lazy(() => import('./routes/About.jsx'));
+const Blog = lazy(() => import('./routes/Blog.jsx'));
+const BlogArticle = lazy(() => import('./routes/BlogArticle.jsx'));
 const NotFound = lazy(() => import('./routes/NotFound.jsx'));
 
 export default function App() {
@@ -19,6 +21,10 @@ export default function App() {
         <Route path="services" element={<ServiceShell />}>
           <Route index element={<ServicesIndex />} />
           <Route path=":slug" element={<ServiceDetail />} />
+        </Route>
+        <Route path="blog">
+          <Route index element={<Blog />} />
+          <Route path=":slug" element={<BlogArticle />} />
         </Route>
         <Route path="*" element={<NotFound />} />
       </Route>

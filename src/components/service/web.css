@@ -1,0 +1,108 @@
+/* Website Design & Development sections 2 to 5 (WebSections.jsx). Builds on solutions.css (.as-card, disclosure), support.css (.sp-head, FAQ) and activation.css (.ca-*).
+   Static: the only motion is the shared entrance and short transform/opacity hovers on fine pointers. Colours are tokens or color-mix of tokens. */
+.wx-h3{margin:0;font-family:var(--font-display);font-size:clamp(22px,3.6cqw,30px);line-height:1.2;color:var(--offwhite);text-wrap:balance}
+.wx-h4{margin:0;font-size:16px;line-height:1.3;font-weight:600;color:var(--offwhite)}
+.wx-h5{margin:0;font-size:15px;line-height:1.3;font-weight:600;color:var(--offwhite)}
+.wx :where(p){margin:0}
+.wx-phil{display:grid;gap:10px;justify-items:center;text-align:center;max-width:70ch;margin:0 auto 28px}
+.wx-phil .wx-h3{margin-bottom:4px}
+@container (min-width:900px){.wx-phil{display:block;max-width:none;column-count:2;column-gap:44px;text-align:left}.wx-phil .wx-h3{column-span:all;text-align:center;margin-bottom:14px}.wx-phil .as-intro{margin:0 0 10px;break-inside:avoid}}
+.wx-note{margin-top:14px;text-align:center;font-size:13px;color:color-mix(in srgb,var(--ink) 62%,transparent)}
+.wx-cap{font-size:13px;line-height:1.5;color:color-mix(in srgb,var(--ink) 66%,transparent)}
+.wx-cap a,.wx-phil2 a{color:var(--lavender);font-weight:600;text-underline-offset:3px}
+.wx-kick{font-weight:600;font-size:15.5px;line-height:1.45;color:var(--lavender)}
+.wx-ico{display:grid;place-items:center;flex:none;width:40px;height:40px;border-radius:12px;border:1px solid color-mix(in srgb,var(--lavender) 28%,transparent);background:color-mix(in srgb,var(--purple-dark) 60%,transparent)}
+.wx-ico svg{width:22px;height:22px;fill:none;stroke:var(--lavender);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* cards: two columns when the panel is wide; the Animation & Motion card spans both */
+.wx-grid{gap:clamp(14px,2cqw,20px)}
+.wx-art{margin:-2px -4px 0}
+.wx-svg{display:block;width:100%;height:auto;overflow:visible}
+@container (min-width:720px){
+  .wx-card.wx-wide{display:grid;grid-column:1/-1;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);column-gap:clamp(20px,3cqw,36px);row-gap:12px;align-content:start}
+  .wx-card.wx-wide>*{grid-column:2}
+  .wx-card.wx-wide>.wx-art{grid-column:1;grid-row:1/span 9;align-self:center;margin:0}
+  .wx-card.wx-wide>.as-top{display:none}
+}
+.wx-sub{display:grid;gap:12px;margin-top:clamp(28px,4cqw,44px);padding-top:clamp(24px,3.6cqw,36px);border-top:1px solid color-mix(in srgb,var(--lavender) 16%,transparent)}
+.wx-sub>.wx-h3,.wx-sub>.as-intro,.wx-blk>.wx-h3,.wx-blk>.as-intro{max-width:70ch}
+.wx-six,.wx-seven,.wx-sevenp,.wx-diff,.wx-techgrid,.wx-chips,.wx-vitals ul{margin:0;padding:0;list-style:none}
+.wx-six,.wx-seven,.wx-sevenp,.wx-techgrid,.wx-diff{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}
+.wx-six li,.wx-seven li,.wx-sevenp li{display:grid;gap:6px;align-content:start;padding:14px 16px;border-radius:16px;border:1px solid color-mix(in srgb,var(--lavender) 16%,transparent);background:rgb(var(--lg-deep)/.4)}
+.wx-six p,.wx-seven p,.wx-sevenp p,.wx-diff p,.wx-tcard p,.wx-stages p{font-size:14.5px;line-height:1.55;color:color-mix(in srgb,var(--ink) 80%,transparent)}
+@container (min-width:520px){.wx-six,.wx-seven,.wx-sevenp,.wx-techgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@container (min-width:900px){.wx-six,.wx-techgrid{grid-template-columns:repeat(3,minmax(0,1fr))}.wx-seven{grid-template-columns:repeat(4,minmax(0,1fr))}.wx-sevenp{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+/* engineering blueprint */
+.wx-blk{display:grid;gap:12px;margin-top:clamp(28px,4cqw,48px)}
+.wx-blk:first-of-type{margin-top:0}
+.wx-tcard{display:grid;gap:8px;align-content:start;padding:16px 18px;border-radius:18px}
+.wx-chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px!important}
+.wx-chips li{padding:4px 10px;border-radius:999px;font-size:12.5px;color:var(--lavender);border:1px solid color-mix(in srgb,var(--lavender) 26%,transparent)}
+/* four connected modules: a static line runs through the numbered nodes (horizontal on desktop, vertical on mobile) */
+.wx-phases{position:relative;display:grid;gap:16px;margin:8px 0 0;padding:0;list-style:none;counter-reset:ph}
+.wx-phases::before{content:"";position:absolute;left:19px;top:20px;bottom:20px;width:2px;background:linear-gradient(var(--gold),color-mix(in srgb,var(--lavender) 40%,transparent))}
+.wx-phase{position:relative;display:grid;align-content:start;gap:10px;padding:16px 18px 18px 56px;border-radius:20px}
+.wx-pno{position:absolute;left:-1px;top:14px;display:grid;place-items:center;width:40px;height:40px;border-radius:50%;font-family:var(--font-display);font-size:15px;color:var(--midnight);background:var(--gold);box-shadow:0 0 0 4px var(--bg)}
+.wx-pname{font-family:var(--font-display);font-size:20px;color:var(--gold)}
+.wx-stages{display:grid;gap:12px;margin:0;padding:0;list-style:none}
+.wx-stages li{display:grid;gap:4px;padding-top:10px;border-top:1px solid color-mix(in srgb,var(--lavender) 16%,transparent)}
+.wx-stages li:first-child{padding-top:0;border-top:0}
+.wx-sno{font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--lavender)}
+@container (min-width:900px){
+  .wx-phases{grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;padding-top:28px}
+  .wx-phases::before{left:6%;right:6%;top:20px;bottom:auto;width:auto;height:2px;background:linear-gradient(90deg,var(--gold),color-mix(in srgb,var(--lavender) 40%,transparent))}
+  .wx-phase{padding:34px 16px 18px}
+  .wx-pno{left:16px;top:-28px}
+}
+.wx-vitals{display:grid;gap:8px;margin-top:6px;padding:14px 16px;border-radius:16px;border:1px dashed color-mix(in srgb,var(--gold) 45%,transparent)}
+.wx-vl{font-size:13.5px;color:color-mix(in srgb,var(--ink) 72%,transparent)}
+.wx-vitals ul{display:flex;flex-wrap:wrap;gap:8px}
+.wx-vitals li{padding:6px 14px;border-radius:999px;font-size:14px;color:var(--offwhite);border:1px solid color-mix(in srgb,var(--gold) 40%,transparent)}
+.wx-vitals strong{color:var(--gold);margin-right:4px}
+.wx-phil2{font-family:var(--font-display);font-size:clamp(17px,2.6cqw,21px);color:var(--lavender)}
+.wx-phil2 a{font-family:var(--font-body,inherit);font-size:15px;margin-left:8px}
+/* the seven differences: a compact editorial list with gold markers, two columns when wide */
+.wx-diff{gap:0 36px}
+.wx-diff li{position:relative;display:grid;gap:4px;padding:12px 0 12px 22px;border-top:1px solid color-mix(in srgb,var(--lavender) 14%,transparent)}
+.wx-diff li::before{content:"";position:absolute;left:3px;top:19px;width:7px;height:7px;border-radius:2px;transform:rotate(45deg);background:var(--gold)}
+@container (min-width:720px){.wx-diff{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* creation gateway */
+.wx-brand{font-size:12px;font-weight:600;letter-spacing:.2em;color:var(--lavender)}
+.wx-ipart{width:min(100%,240px)}
+.wx-ip{width:100%}
+
+/* illustration colours (classes only; the SVGs carry no inline colour so the static prerender keeps them) */
+.wx-sh{fill:rgb(8 4 22/.42)}
+.wx-f{fill:color-mix(in srgb,var(--midnight) 86%,transparent);stroke:color-mix(in srgb,var(--lavender) 26%,transparent);stroke-width:1}
+.wx-edge{stroke:color-mix(in srgb,var(--lavender) 58%,transparent)}
+.wx-bar{fill:color-mix(in srgb,var(--purple-dark) 90%,transparent)}
+.wx-gf{fill:var(--gold)}.wx-g{fill:var(--gold)}.wx-lf{fill:color-mix(in srgb,var(--lavender) 60%,transparent)}
+.wx-o{fill:color-mix(in srgb,var(--offwhite) 82%,transparent)}.wx-o2{fill:color-mix(in srgb,var(--offwhite) 62%,transparent)}
+.wx-t{fill:color-mix(in srgb,var(--offwhite) 24%,transparent)}
+.wx-l{fill:color-mix(in srgb,var(--lavender) 46%,transparent)}.wx-v{fill:color-mix(in srgb,var(--violet) 50%,var(--midnight))}
+.wx-lo{fill:color-mix(in srgb,var(--lavender) 16%,transparent);stroke:color-mix(in srgb,var(--lavender) 30%,transparent);stroke-width:.8}
+.wx-m{fill:color-mix(in srgb,var(--lavender) 18%,transparent)}
+.wx-form{fill:color-mix(in srgb,var(--purple-dark) 80%,transparent);stroke:color-mix(in srgb,var(--gold) 45%,transparent);stroke-width:.8}
+.wx-wire,.wx-trail,.wx-arrow{fill:none;stroke:color-mix(in srgb,var(--lavender) 60%,transparent);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.wx-trail{stroke-dasharray:3 4}.wx-arrow-g,.wx-up{stroke:var(--gold)}
+.wx-code{fill:none;stroke:var(--lavender);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.wx-pane{stroke-width:1}
+.wx-p1{fill:color-mix(in srgb,var(--midnight) 90%,transparent);stroke:color-mix(in srgb,var(--lavender) 60%,transparent)}
+.wx-p2{fill:color-mix(in srgb,var(--purple-dark) 80%,transparent);stroke:color-mix(in srgb,var(--lavender) 34%,transparent)}
+.wx-p3{fill:color-mix(in srgb,var(--violet) 22%,transparent);stroke:color-mix(in srgb,var(--lavender) 22%,transparent)}
+.wx-cursor{fill:var(--offwhite);stroke:var(--gold);stroke-width:1}
+.wx-dash{stroke-dasharray:4 3}.wx-dashbox{fill:none;stroke:color-mix(in srgb,var(--lavender) 40%,transparent);stroke-width:1;stroke-dasharray:3 3}
+.wx-hot{fill:none;stroke:var(--gold);stroke-width:1.6}
+.wx-old{stroke:color-mix(in srgb,var(--offwhite) 20%,transparent);fill:color-mix(in srgb,var(--ink) 10%,var(--midnight))}
+.wx-old-bar{fill:color-mix(in srgb,var(--offwhite) 16%,transparent)}.wx-old-b{fill:color-mix(in srgb,var(--offwhite) 20%,transparent)}.wx-old-c{fill:color-mix(in srgb,var(--offwhite) 34%,transparent)}
+.wx-cf-t{fill:color-mix(in srgb,var(--offwhite) 16%,transparent)}.wx-cf-l{fill:color-mix(in srgb,var(--lavender) 12%,transparent)}.wx-cf-r{fill:color-mix(in srgb,var(--violet) 18%,transparent)}
+.wx-ce{fill:none;stroke:color-mix(in srgb,var(--offwhite) 62%,transparent);stroke-width:1;stroke-linejoin:round}
+.wx-c2 .wx-ce{stroke:color-mix(in srgb,var(--lavender) 70%,transparent)}.wx-c3 .wx-ce{stroke:color-mix(in srgb,var(--gold) 55%,var(--offwhite))}
+.wx-gcore{fill:var(--gold);stroke:color-mix(in srgb,var(--gold) 50%,var(--offwhite));stroke-width:1}.wx-gedge{fill:none;stroke:color-mix(in srgb,var(--midnight) 45%,transparent);stroke-width:1}
+
+/* hover (fine pointers): a short lift, transform only */
+.wx-card .wx-art{transition:transform .35s var(--ease)}
+@media (hover:hover) and (pointer:fine){.wx-card:hover .wx-art{transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.wx-card .wx-art{transition:none}}

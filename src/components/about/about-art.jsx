@@ -1,31 +1,9 @@
 // Decorative SVG sculptures for the About Us page (all aria-hidden, no canvas, no WebGL). Colours come from the page tokens through CSS (currentColor and
 // the .ab-* classes in about-page.css); the only literals are gradient stops inside <defs>, in the Obsidian Violet palette.
-import { ABOUT } from '../../data/about-content.js';
 
 const Grad = ({ id, a = 0.34, b = 0.04 }) => (
   <linearGradient id={id} x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#C4B5FD" stopOpacity={a} /><stop offset="1" stopColor="#6B42C9" stopOpacity={b} /></linearGradient>
 );
-
-// Hero: a dimensional optical glass prism around one golden pixel; five optical fibres leave it (creativity, design, technology, strategy, growth).
-export function PrismHero() {
-  const ys = [50, 100, 150, 200, 250];
-  return (
-    <svg className="ab-prism" viewBox="0 0 520 300" aria-hidden="true" focusable="false">
-      <defs><Grad id="pr-a" a=".42" b=".06" /><Grad id="pr-b" a=".22" b=".02" /><Grad id="pr-c" a=".3" b=".05" />
-        <radialGradient id="pr-glow"><stop offset="0" stopColor="#D4B77A" stopOpacity=".75" /><stop offset="1" stopColor="#D4B77A" stopOpacity="0" /></radialGradient></defs>
-      <g className="ab-fibres">{ys.map((y, i) => (
-        <g key={y} className="ab-fibre"><path className="ab-fibre-line" pathLength="1" d={`M205 150 C 270 150, 300 ${y}, 380 ${y} L 440 ${y}`} /><circle className="ab-fibre-dot" cx="440" cy={y} r="3.5" />
-          <text className="ab-fibre-label" x="452" y={y + 4}>{ABOUT.hero.fibres[i]}</text></g>))}</g>
-      <g className="ab-prism-glass">
-        <polygon className="ab-pl ab-pl-top" points="130,52 205,92 130,132 55,92" fill="url(#pr-a)" />
-        <polygon className="ab-pl ab-pl-left" points="55,92 130,132 130,228 55,188" fill="url(#pr-b)" />
-        <polygon className="ab-pl ab-pl-right" points="130,132 205,92 205,188 130,228" fill="url(#pr-c)" />
-      </g>
-      <circle className="ab-px-glow" cx="130" cy="140" r="34" fill="url(#pr-glow)" />
-      <rect className="ab-px" x="123" y="133" width="14" height="14" />
-    </svg>
-  );
-}
 
 // Story: pixels converging into a diamond (a rhombus of 25 squares, gold at the centre).
 const CELLS = [];

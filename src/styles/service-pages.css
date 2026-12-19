@@ -63,7 +63,7 @@
 .sv-list{display:grid;gap:8px;margin:0;padding:0;list-style:none}
 .sv-list a{border:1px solid var(--line);padding:12px 16px;border-radius:16px;color:var(--ink)}
 .sv-li-t{display:grid;gap:2px}.sv-li-t span{color:var(--muted);font-size:15px}
-.sv-404{min-height:70svh;display:grid;align-content:center}
+.sv-404{min-height:100svh;display:grid;align-content:center}
 .sv-404-links{display:flex;flex-wrap:wrap;gap:12px}
 /* Services Dock (768px up): a glass bar under the header, the same width as the header. It scrolls away with the page (the main header is the only sticky bar);
    anchor offsets use the header's real bottom edge (--header-bottom, published by Nav.jsx). */

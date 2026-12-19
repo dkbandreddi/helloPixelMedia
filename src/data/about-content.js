@@ -19,18 +19,20 @@ export const ABOUT = {
     line: 'Different perspectives. One extraordinary vision.',
     people: [
       { // the first photograph supplied; swap `photo` / `alt` here if the roles are the other way round
-        id: 'founder', side: 'left', designation: '01 / FOUNDER', name: 'Riya Bachchan',
+        id: 'founder', side: 'left', chapter: 'CHAPTER 01 / THE FOUNDER', designation: '01 / FOUNDER', name: 'Riya Bachchan',
         photo: '/images/about/founder.webp', width: 960, height: 1200,
         alt: 'Portrait of Riya Bachchan, founder of Hello Pixel Media, smiling, with long dark hair and a black blazer',
-        bio: 'Creative thinking. Purposeful innovation. Turning ideas into digital experiences.',
-        philosophy: 'Different perspectives. Shared ambition.',
+        // client-supplied biography, verbatim (2026-12-19): the first three paragraphs form the bio, the last ("She believes...") is the philosophy line
+        bio: 'Riya Bachchan is the founder of Hello Pixel Media, with a passion for creativity, branding and digital marketing. She started Hello Pixel Media with a vision to help businesses build a strong and unique brand identity. Her focus is on creative content, brand storytelling and social media strategies that help businesses connect with their customers.',
+        philosophy: 'She believes that good marketing is not just about selling a product but also about building trust, creating an impression and making a brand memorable.',
       },
       {
-        id: 'co-founder', side: 'right', designation: '02 / CO-FOUNDER', name: 'Khushal',
+        id: 'co-founder', side: 'right', chapter: 'CHAPTER 02 / THE CO-FOUNDER', designation: '02 / CO-FOUNDER', name: 'Khushal Dhokya',
         photo: '/images/about/co-founder.webp', width: 871, height: 1089,
-        alt: 'Portrait of Khushal, co-founder of Hello Pixel Media, in a black blazer and a patterned white shirt',
-        bio: 'Design with intent. Technology with purpose. Building experiences that people remember.',
-        philosophy: 'Different perspectives. Shared ambition.',
+        alt: 'Portrait of Khushal Dhokya, co-founder of Hello Pixel Media, in a black blazer and a patterned white shirt',
+        // client-supplied biography, verbatim (2026-12-19)
+        bio: 'Khushal Dhokya is the co-founder of Hello Pixel Media, with a strong background in digital marketing, social media management and business development. He focuses on combining creative ideas with smart marketing strategies to help businesses grow online. His expertise includes performance marketing, Meta Ads, Google Ads, content production and website development.',
+        philosophy: "He believes in understanding every business's goals and creating customized digital marketing strategies that generate quality leads, improve brand visibility and support business growth.",
       },
     ],
   },

@@ -199,6 +199,7 @@ export default function CardShowcase({ id, items: services, cfg, copy, cta, noun
           <p className="eyebrow" data-reveal>{copy.eyebrow}</p>
           <MaskedHeading ref={heading} tag="h2" id={`${id}-title`} text={copy.headline} accent={copy.accent} trigger="manual" />
           <p className="sec-lede" data-reveal>{copy.lede}</p>
+          {copy.more && <Link className="svc-more" to={copy.more.href} data-reveal>{copy.more.label} <Arrow /></Link>}
 
           <div className="svc-active" data-reveal>
             {/* every service is stacked in one grid cell, so the cell is always as tall as the longest one: nothing below it ever moves */}
@@ -207,6 +208,7 @@ export default function CardShowcase({ id, items: services, cfg, copy, cta, noun
                 <div className={`svc-info${i === active ? ' is-on' : ''}`} key={x.id} aria-hidden="true">
                   <p className="svc-info-meta">{pad(i)} &middot; {x.category}</p>
                   <h3>{x.title}</h3>
+                  {x.client && <p className="svc-info-client">{x.client}</p>}
                   <p>{x.text}</p>
                 </div>
               ))}
