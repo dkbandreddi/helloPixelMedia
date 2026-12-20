@@ -11,8 +11,8 @@ Last updated 2026-12-20. This is the stage roadmap. The performance-only plan st
 | 2B | Runtime performance | Complete | `audit/stage-2b-runtime-investigation.md`, `stage-2b-targeted-validation.md` |
 | 2C | Technical SEO and static prerendering | Complete | `audit/stage-2c-implementation.md` |
 | 2D | Design system and code quality | Complete (committed locally, not pushed) | `audit/stage-2d-implementation.md` |
-| 2E | Legal, privacy and data governance | In progress (2E.1 done and committed; 2E.2 waits for owner answers) | `audit/stage-2e-legal-privacy-investigation.md` |
-| 3A | Production readiness and final QA | Pending | n/a |
+| 2E | Legal, privacy and data governance | Complete: 2E.1 investigation done; 2E.2 implementation skipped by project decision (2026-12-20) | `audit/stage-2e-legal-privacy-investigation.md` |
+| 3A | Production readiness and final QA | In progress | `audit/stage-3a-acceptance.md` |
 | 3B | Hosting, migration and deployment | Pending | n/a |
 | 3C | Post-launch verification | Pending | n/a |
 
@@ -28,4 +28,4 @@ Stage 2D, to Stage 3A: separate preloader opening verification; targeted check o
 
 Content and rights: on 2026-12-20 the owner approved public accessibility of all existing media (atlas video, social-tunnel images, blog photos, client logos, founder photos and bios, reviews, portfolio media). No access control, filtering or permission register is planned. The existing `SOURCES.md` and `CREDITS.md` records stay as written; the approval is not verification of third-party rights. Still open as technical records: Earth texture source check, brand icon source, draft pages and articles hold claims to confirm, the WhatsApp number is not verified as a WhatsApp Business number.
 
-Stage 2E.2 and 3A inputs: owner answers to the 10-question 2E.1 questionnaire (section 12 of the report); legal pages (only the ones the report finds necessary); the legal footer slot `footerLegal` in `src/data/footer.js` is empty.
+Stage 2E (closed): 2E.2 was skipped by project decision. No privacy policy, terms, cookie policy, banner, consent tool or analytics was created, and the questionnaire was not pursued. The unresolved legal and business points remain documented limitations in the 2E.1 report, not a compliance claim. `footerLegal` in `src/data/footer.js` stays empty.
