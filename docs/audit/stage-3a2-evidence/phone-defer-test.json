@@ -1,0 +1,154 @@
+{
+"chromium-normal": {
+"requests": {
+"old": {
+"initial_phone_requests": 9,
+"phone_requests_after": 9
+},
+"new": {
+"initial_phone_requests": 0,
+"phone_requests_after": 9
+}
+},
+"pixels_differing_over_24": {
+"p0.0": 58,
+"p0.2": 0,
+"p0.4": 0,
+"p0.6": 2563,
+"p0.8": 669,
+"p0.9": 1750,
+"p0.97": 1881,
+"rev0.4": 2296
+}
+},
+"chromium-jump": {
+"requests": {
+"old": {
+"initial_phone_requests": 9,
+"phone_requests_after": 9
+},
+"new": {
+"initial_phone_requests": 0,
+"phone_requests_after": 9
+}
+},
+"pixels_differing_over_24": {
+"jump-1.5s": 1653,
+"jump-6s": 1991
+}
+},
+"chromium-jump-slow": {
+"requests": {
+"old": {
+"initial_phone_requests": 8,
+"phone_requests_after": 9
+},
+"new": {
+"initial_phone_requests": 0,
+"phone_requests_after": 9
+}
+},
+"pixels_differing_over_24": {
+"jump-1.5s": 108418,
+"jump-6s": 3241
+}
+},
+"chromium-normal-slow": {
+"requests": {
+"old": {
+"initial_phone_requests": 8,
+"phone_requests_after": 9
+},
+"new": {
+"initial_phone_requests": 0,
+"phone_requests_after": 9
+}
+},
+"pixels_differing_over_24": {
+"p0.0": 0,
+"p0.2": 136,
+"p0.4": 92,
+"p0.6": 144,
+"p0.8": 293,
+"p0.9": 2119,
+"p0.97": 2448,
+"rev0.4": 429
+}
+},
+"firefox-normal": {
+"requests": {
+"old": {
+"initial_phone_requests": 9,
+"phone_requests_after": 9
+},
+"new": {
+"initial_phone_requests": 0,
+"phone_requests_after": 9
+}
+},
+"pixels_differing_over_24": {
+"p0.0": 0,
+"p0.2": 0,
+"p0.4": 1422,
+"p0.6": 11,
+"p0.8": 62,
+"p0.9": 18904,
+"p0.97": 109,
+"rev0.4": 2756
+}
+},
+"firefox-jump": {
+"requests": {
+"old": {
+"initial_phone_requests": 9,
+"phone_requests_after": 9
+},
+"new": {
+"initial_phone_requests": 0,
+"phone_requests_after": 9
+}
+},
+"pixels_differing_over_24": {
+"jump-1.5s": 4761,
+"jump-6s": 289
+}
+},
+"webkit-normal": {
+"requests": {
+"old": {
+"initial_phone_requests": 9,
+"phone_requests_after": 9
+},
+"new": {
+"initial_phone_requests": 0,
+"phone_requests_after": 9
+}
+},
+"pixels_differing_over_24": {
+"p0.0": 98,
+"p0.2": 43,
+"p0.4": 10442,
+"p0.6": 52,
+"p0.8": 10,
+"p0.9": 2644,
+"p0.97": 2393,
+"rev0.4": 1812
+}
+},
+"webkit-jump": {
+"requests": {
+"old": {
+"initial_phone_requests": 9,
+"phone_requests_after": 9
+},
+"new": {
+"initial_phone_requests": 0,
+"phone_requests_after": 9
+}
+},
+"pixels_differing_over_24": {
+"jump-1.5s": 4776,
+"jump-6s": 1622
+}
+}
+}

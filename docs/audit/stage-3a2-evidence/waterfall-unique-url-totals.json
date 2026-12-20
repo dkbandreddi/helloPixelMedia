@@ -1,0 +1,72 @@
+[
+{
+"case": "desktop:home",
+"old_requests": 52,
+"new_requests": 52,
+"old_bytes": 2760703,
+"new_bytes": 2664505
+},
+{
+"case": "desktop:seo",
+"old_requests": 40,
+"new_requests": 40,
+"old_bytes": 960078,
+"new_bytes": 863702
+},
+{
+"case": "desktop:social(media-heavy)",
+"old_requests": 52,
+"new_requests": 42,
+"old_bytes": 3862323,
+"new_bytes": 3290535
+},
+{
+"case": "desktop:about",
+"old_requests": 29,
+"new_requests": 29,
+"old_bytes": 1049783,
+"new_bytes": 953579
+},
+{
+"case": "desktop:blog",
+"old_requests": 36,
+"new_requests": 36,
+"old_bytes": 1395592,
+"new_bytes": 1299393
+},
+{
+"case": "mobile:home",
+"old_requests": 47,
+"new_requests": 47,
+"old_bytes": 2337136,
+"new_bytes": 2240932
+},
+{
+"case": "mobile:seo",
+"old_requests": 40,
+"new_requests": 40,
+"old_bytes": 960078,
+"new_bytes": 863702
+},
+{
+"case": "mobile:social(media-heavy)",
+"old_requests": 49,
+"new_requests": 48,
+"old_bytes": 1628972,
+"new_bytes": 1530282
+},
+{
+"case": "mobile:about",
+"old_requests": 29,
+"new_requests": 29,
+"old_bytes": 1049783,
+"new_bytes": 953579
+},
+{
+"case": "mobile:blog",
+"old_requests": 34,
+"new_requests": 34,
+"old_bytes": 1379466,
+"new_bytes": 1283267
+}
+]

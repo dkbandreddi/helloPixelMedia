@@ -1,0 +1,95 @@
+{
+"chromium-old-mobile390": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"chromium-old-desktop-reduced": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"chromium-old-reload@0.9": {
+"phone_requests": 9,
+"scrollY": 3867,
+"shot": null
+},
+"chromium-new-mobile390": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"chromium-new-desktop-reduced": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"chromium-new-reload@0.9": {
+"phone_requests": 9,
+"scrollY": 3867,
+"shot": null
+},
+"chromium-reload@0.9-pixels-over-24": 164,
+"firefox-old-mobile390": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"firefox-old-desktop-reduced": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"firefox-old-reload@0.9": {
+"phone_requests": 9,
+"scrollY": 3867,
+"shot": null
+},
+"firefox-new-mobile390": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"firefox-new-desktop-reduced": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"firefox-new-reload@0.9": {
+"phone_requests": 9,
+"scrollY": 3867,
+"shot": null
+},
+"firefox-reload@0.9-pixels-over-24": 240,
+"webkit-old-mobile390": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"webkit-old-desktop-reduced": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"webkit-old-reload@0.9": {
+"phone_requests": 9,
+"scrollY": 3866,
+"shot": null
+},
+"webkit-new-mobile390": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"webkit-new-desktop-reduced": {
+"phone_requests_at_load": 9,
+"grid_imgs_loaded": 9,
+"of": 9
+},
+"webkit-new-reload@0.9": {
+"phone_requests": 9,
+"scrollY": 3866,
+"shot": null
+},
+"webkit-reload@0.9-pixels-over-24": 122
+}

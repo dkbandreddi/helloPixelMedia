@@ -1,0 +1,122 @@
+{
+"chromium-desktop-normal-/services/social-media-marketing": {
+"elements": 4284,
+"diff": 0,
+"examples": []
+},
+"chromium-desktop-normal-/services/seo": {
+"elements": 4941,
+"diff": 0,
+"examples": []
+},
+"chromium-desktop-reduced-/services/social-media-marketing": {
+"elements": 4348,
+"diff": 0,
+"examples": []
+},
+"chromium-desktop-reduced-/services/seo": {
+"elements": 4957,
+"diff": 0,
+"examples": []
+},
+"chromium-mobile-normal-/services/social-media-marketing": {
+"elements": 4332,
+"diff": 0,
+"examples": []
+},
+"chromium-mobile-normal-/services/seo": {
+"elements": 4941,
+"diff": 0,
+"examples": []
+},
+"chromium-mobile-reduced-/services/social-media-marketing": {
+"elements": 4348,
+"diff": 0,
+"examples": []
+},
+"chromium-mobile-reduced-/services/seo": {
+"elements": 4981,
+"diff": 0,
+"examples": []
+},
+"firefox-desktop-normal-/services/social-media-marketing": {
+"elements": 4284,
+"diff": 0,
+"examples": []
+},
+"firefox-desktop-normal-/services/seo": {
+"elements": 4941,
+"diff": 0,
+"examples": []
+},
+"firefox-desktop-reduced-/services/social-media-marketing": {
+"elements": 4348,
+"diff": 0,
+"examples": []
+},
+"firefox-desktop-reduced-/services/seo": {
+"elements": 4957,
+"diff": 0,
+"examples": []
+},
+"firefox-mobile-normal-/services/social-media-marketing": {
+"elements": 4332,
+"diff": 0,
+"examples": []
+},
+"firefox-mobile-normal-/services/seo": {
+"elements": 4941,
+"diff": 0,
+"examples": []
+},
+"firefox-mobile-reduced-/services/social-media-marketing": {
+"elements": 4348,
+"diff": 0,
+"examples": []
+},
+"firefox-mobile-reduced-/services/seo": {
+"elements": 4981,
+"diff": 0,
+"examples": []
+},
+"webkit-desktop-normal-/services/social-media-marketing": {
+"elements": 4288,
+"diff": 0,
+"examples": []
+},
+"webkit-desktop-normal-/services/seo": {
+"elements": 4945,
+"diff": 0,
+"examples": []
+},
+"webkit-desktop-reduced-/services/social-media-marketing": {
+"elements": 4352,
+"diff": 0,
+"examples": []
+},
+"webkit-desktop-reduced-/services/seo": {
+"elements": 4961,
+"diff": 0,
+"examples": []
+},
+"webkit-mobile-normal-/services/social-media-marketing": {
+"elements": 4336,
+"diff": 0,
+"examples": []
+},
+"webkit-mobile-normal-/services/seo": {
+"elements": 4993,
+"diff": 0,
+"examples": []
+},
+"webkit-mobile-reduced-/services/social-media-marketing": {
+"elements": 4352,
+"diff": 0,
+"examples": []
+},
+"webkit-mobile-reduced-/services/seo": {
+"elements": 4985,
+"diff": 0,
+"examples": []
+}
+}

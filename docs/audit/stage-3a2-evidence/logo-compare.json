@@ -1,0 +1,128 @@
+{
+"chromium-desktop-/-.ft-logo": {
+"size": [
+230,
+84
+],
+"identical": true
+},
+"chromium-desktop-/-.hm-logo": {
+"size": [
+126,
+49
+],
+"identical": true
+},
+"chromium-desktop-/about-.cg-logo": {
+"size": [
+75,
+29
+],
+"identical": true
+},
+"chromium-mobile-/-.ft-logo": {
+"size": [
+160,
+58
+],
+"identical": true
+},
+"chromium-mobile-/-.hm-logo": {
+"size": [
+91,
+36
+],
+"identical": true
+},
+"chromium-mobile-/about-.cg-logo": {
+"size": [
+38,
+16
+],
+"identical": true
+},
+"firefox-desktop-/-.ft-logo": {
+"size": [
+230,
+84
+],
+"identical": true
+},
+"firefox-desktop-/-.hm-logo": {
+"size": [
+126,
+49
+],
+"identical": true
+},
+"firefox-desktop-/about-.cg-logo": {
+"size": [
+75,
+29
+],
+"identical": true
+},
+"firefox-mobile-/-.ft-logo": {
+"size": [
+160,
+58
+],
+"identical": true
+},
+"firefox-mobile-/-.hm-logo": {
+"size": [
+91,
+35
+],
+"identical": true
+},
+"firefox-mobile-/about-.cg-logo": {
+"size": [
+38,
+16
+],
+"identical": true
+},
+"webkit-desktop-/-.ft-logo": {
+"size": [
+230,
+83
+],
+"identical": true
+},
+"webkit-desktop-/-.hm-logo": {
+"size": [
+126,
+49
+],
+"identical": true
+},
+"webkit-desktop-/about-.cg-logo": {
+"size": [
+75,
+29
+],
+"identical": true
+},
+"webkit-mobile-/-.ft-logo": {
+"size": [
+160,
+59
+],
+"identical": true
+},
+"webkit-mobile-/-.hm-logo": {
+"size": [
+90,
+36
+],
+"identical": true
+},
+"webkit-mobile-/about-.cg-logo": {
+"size": [
+38,
+15
+],
+"identical": true
+}
+}

@@ -1,6 +1,6 @@
 # Project roadmap (stage-based)
 
-Last updated 2026-12-20. This is the stage roadmap. The performance-only plan stays in `docs/performance/roadmap.md` (not changed). Reports live in `docs/audit/`.
+Last updated 2026-12-20 (Stage 3A.2 complete). This is the stage roadmap. The performance-only plan stays in `docs/performance/roadmap.md` (not changed). Reports live in `docs/audit/`.
 
 ## Status
 
@@ -13,7 +13,9 @@ Last updated 2026-12-20. This is the stage roadmap. The performance-only plan st
 | 2D | Design system and code quality | Complete (committed locally, not pushed) | `audit/stage-2d-implementation.md` |
 | 2E | Legal, privacy and data governance | Complete: 2E.1 investigation done; 2E.2 implementation skipped by project decision (2026-12-20) | `audit/stage-2e-legal-privacy-investigation.md` |
 | 3A | Production readiness and final QA | Complete (acceptance passed; D1 accessible-name defect fixed and verified) | `audit/stage-3a-acceptance.md` |
-| 3B | Hosting, migration and deployment | Pending | n/a |
+| 3A.1 | Final cleanup investigation | Complete (commits `82d29e3`, `729625c`) | `audit/stage-3a-final-cleanup-investigation.md` |
+| 3A.2 | Final cleanup and optimisation | Complete (committed locally, not pushed) | `audit/stage-3a-final-cleanup-implementation.md` |
+| 3B | Hosting, migration and deployment | Pending (needs approval) | n/a |
 | 3C | Post-launch verification | Pending | n/a |
 
 ## Outstanding deferred items by stage
@@ -30,4 +32,4 @@ Content and rights: on 2026-12-20 the owner approved public accessibility of all
 
 Stage 2E (closed): 2E.2 was skipped by project decision. No privacy policy, terms, cookie policy, banner, consent tool or analytics was created, and the questionnaire was not pursued. The unresolved legal and business points remain documented limitations in the 2E.1 report, not a compliance claim. `footerLegal` in `src/data/footer.js` stays empty.
 
-Stage 3A (closed): open accessibility findings F8 and F9 stay acknowledged; optional minor item: ReviewsGallery SVG `calc()` attributes invalid in WebKit. Stage 3B needs the hosting requirements H1 to H8 in `audit/stage-3a-acceptance.md` (WordPress plan, LiteSpeed rewrite and header verification with `STAGING=1`, hostname, security and caching headers, real-device and real-GPU checks).
+Stage 3A (closed): open accessibility findings F8 and F9 stay acknowledged; the ReviewsGallery SVG `calc()` warning was fixed in Stage 3A.2. Stage 3B needs the hosting requirements H1 to H8 in `audit/stage-3a-acceptance.md` (WordPress plan, LiteSpeed rewrite and header verification with `STAGING=1`, hostname, security and caching headers, real-device and real-GPU checks).

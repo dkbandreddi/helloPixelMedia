@@ -1,0 +1,2463 @@
+{
+"desktop:home": {
+"route": "/",
+"runs": 3,
+"median": {
+"fcp": 56,
+"lcp": 3056,
+"cls": 0,
+"tbt": 590,
+"longtasks": 6,
+"load": 79,
+"dom": 2756,
+"requests": 56,
+"encoded_body_bytes": 2877240
+},
+"spread_lcp": [
+3060,
+3012,
+3056
+],
+"bytes_by_ext": {
+"woff2": 94416,
+"css": 20859,
+"js": 474165,
+"webp": 1173842,
+"png": 227708,
+"svg": 7477,
+"jpg": 678749,
+"webm": 185473
+},
+"requests_list": [
+[
+"/fonts/instrument-sans-latin-400-normal.woff2",
+16860,
+"link"
+],
+[
+"/assets/AeroShards-51-7D8uK.css",
+154,
+"link"
+],
+[
+"/fonts/instrument-sans-latin-600-normal.woff2",
+17408,
+"link"
+],
+[
+"/fonts/cinzel-latin-wght-normal.woff2",
+25904,
+"link"
+],
+[
+"/assets/index-scdhUW2R.css",
+19983,
+"link"
+],
+[
+"/assets/index-BQD0oNqP.js",
+250975,
+"script"
+],
+[
+"/assets/LaserFlow-CsugpElN.css",
+166,
+"link"
+],
+[
+"/brand/open/hello.webp",
+11114,
+"img"
+],
+[
+"/brand/open/p.webp",
+7748,
+"img"
+],
+[
+"/assets/PixelCard-CIwDNGr2.css",
+556,
+"link"
+],
+[
+"/brand/open/cam.webp",
+2494,
+"img"
+],
+[
+"/brand/open/man.webp",
+5870,
+"img"
+],
+[
+"/brand/open/x.webp",
+13416,
+"img"
+],
+[
+"/brand/open/e.webp",
+7956,
+"img"
+],
+[
+"/brand/open/l.webp",
+4936,
+"img"
+],
+[
+"/brand/open/media.webp",
+14032,
+"img"
+],
+[
+"/images/services/social-media-marketing-480.webp",
+22452,
+"img"
+],
+[
+"/images/services/web-development.webp",
+72610,
+"img"
+],
+[
+"/images/services/seo.webp",
+81886,
+"img"
+],
+[
+"/images/services/google-ads.webp",
+104744,
+"img"
+],
+[
+"/images/services/meta-ads.webp",
+44828,
+"img"
+],
+[
+"/images/services/google-business-profile-480.webp",
+28062,
+"img"
+],
+[
+"/images/services/app-development.webp",
+65982,
+"img"
+],
+[
+"/images/services/videography.webp",
+47704,
+"img"
+],
+[
+"/images/services/tv-commercials-480.webp",
+29930,
+"img"
+],
+[
+"/images/blog/osj-lead-640.webp",
+26564,
+"img"
+],
+[
+"/images/blog/steel-lead-640.webp",
+17162,
+"img"
+],
+[
+"/images/blog/fk-lead-640.webp",
+59050,
+"img"
+],
+[
+"/images/blog/smm-lead-640.webp",
+45816,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/fonts/instrument-sans-latin-500-normal.woff2",
+17232,
+"css"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-700-normal.woff2",
+17012,
+"css"
+],
+[
+"/assets/AeroShards-CsHRg4fV.js",
+61988,
+"script"
+],
+[
+"/assets/createHeroScene-D4g_KitS.js",
+9687,
+"script"
+],
+[
+"/assets/three.module-BR51YtD3.js",
+132862,
+"script"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/brand/hpm-animated-logo-poster.png",
+48840,
+"video"
+],
+[
+"/images/services/social-media-marketing-768.webp",
+41702,
+"img"
+],
+[
+"/images/services/google-business-profile-768.webp",
+56124,
+"img"
+],
+[
+"/images/services/tv-commercials-768.webp",
+58758,
+"img"
+],
+[
+"/brand/hpm-lowpoly.svg",
+7477,
+"css"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"img"
+],
+[
+"/assets/createAboutParticleScene-CRFYtxDY.js",
+5191,
+"script"
+],
+[
+"/assets/LaserFlow-CNXkCpGj.js",
+9212,
+"script"
+],
+[
+"/assets/PixelCard-7GQUcPE6.js",
+4250,
+"script"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"css"
+],
+[
+"/earth/earth-day-2048.jpg",
+320769,
+"img"
+],
+[
+"/earth/earth-relief-1024.jpg",
+94006,
+"img"
+],
+[
+"/earth/earth-lights-2048.jpg",
+146287,
+"img"
+],
+[
+"/earth/earth-clouds-1024.jpg",
+117687,
+"img"
+],
+[
+"/brand/hpm-word-pixel.png",
+165977,
+"img"
+],
+[
+"/brand/hpm-word-hello.png",
+4125,
+"img"
+],
+[
+"/brand/hpm-word-media.png",
+8766,
+"img"
+],
+[
+"/brand/hpm-animated-logo-240.webm",
+185473,
+"video"
+]
+],
+"warm": {
+"requests": 63,
+"encoded_body_bytes": 3331264,
+"transfer": 204073
+}
+},
+"desktop:seo": {
+"route": "/services/seo",
+"runs": 3,
+"median": {
+"fcp": 108,
+"lcp": 556,
+"cls": 0.0,
+"tbt": 0,
+"longtasks": 0,
+"load": 73,
+"dom": 935,
+"requests": 43,
+"encoded_body_bytes": 980348
+},
+"spread_lcp": [
+556,
+536,
+556
+],
+"bytes_by_ext": {
+"woff2": 94416,
+"css": 31361,
+"js": 331328,
+"webp": 277002,
+"png": 48840,
+"webm": 185473
+},
+"requests_list": [
+[
+"/fonts/instrument-sans-latin-400-normal.woff2",
+16860,
+"link"
+],
+[
+"/fonts/instrument-sans-latin-600-normal.woff2",
+17408,
+"link"
+],
+[
+"/fonts/cinzel-latin-wght-normal.woff2",
+25904,
+"link"
+],
+[
+"/assets/index-scdhUW2R.css",
+19983,
+"link"
+],
+[
+"/assets/index-BQD0oNqP.js",
+250975,
+"script"
+],
+[
+"/assets/AeroShards-51-7D8uK.css",
+154,
+"link"
+],
+[
+"/assets/service-pages-C8hISq1w.css",
+2407,
+"link"
+],
+[
+"/assets/ServiceSection-DoD-oj4Q.css",
+632,
+"link"
+],
+[
+"/assets/seo-DlJuKI-d.css",
+2050,
+"link"
+],
+[
+"/assets/ReactorSection-BizzuYuJ.css",
+1646,
+"link"
+],
+[
+"/assets/benefits-C_W8YEcg.css",
+670,
+"link"
+],
+[
+"/assets/JourneySection-C0YjdI6k.css",
+1884,
+"link"
+],
+[
+"/assets/support-DHCsvS1k.css",
+1935,
+"link"
+],
+[
+"/brand/open/hello.webp",
+11114,
+"img"
+],
+[
+"/brand/open/p.webp",
+7748,
+"img"
+],
+[
+"/brand/open/cam.webp",
+2494,
+"img"
+],
+[
+"/brand/open/man.webp",
+5870,
+"img"
+],
+[
+"/brand/open/x.webp",
+13416,
+"img"
+],
+[
+"/brand/open/e.webp",
+7956,
+"img"
+],
+[
+"/brand/open/l.webp",
+4936,
+"img"
+],
+[
+"/brand/open/media.webp",
+14032,
+"img"
+],
+[
+"/fonts/instrument-sans-latin-500-normal.woff2",
+17232,
+"css"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-700-normal.woff2",
+17012,
+"css"
+],
+[
+"/assets/AeroShards-CsHRg4fV.js",
+61988,
+"script"
+],
+[
+"/assets/ServiceShell-Ck90zF3I.js",
+1291,
+"script"
+],
+[
+"/brand/hpm-animated-logo-poster.png",
+48840,
+"video"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"img"
+],
+[
+"/assets/ServiceDetail-CTSHMPiW.js",
+3145,
+"script"
+],
+[
+"/assets/ServiceSection-C8jiezC1.js",
+838,
+"script"
+],
+[
+"/assets/NotFound-DmU4E0cV.js",
+837,
+"script"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"css"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/assets/seo-Kp5aMwpq.js",
+3239,
+"script"
+],
+[
+"/assets/ReactorSection-DRx90_hW.js",
+1839,
+"script"
+],
+[
+"/assets/benefits-CIfbRmNd.js",
+497,
+"script"
+],
+[
+"/assets/BenefitsSection-CxR8bAPr.js",
+1481,
+"script"
+],
+[
+"/assets/JourneySection-_7EJyGir.js",
+2045,
+"script"
+],
+[
+"/assets/SupportSections-7S-LXll-.js",
+2278,
+"script"
+],
+[
+"/assets/FaqAccordion-CZvqSujp.js",
+663,
+"script"
+],
+[
+"/assets/useHashScroll-75UNSNdU.js",
+212,
+"script"
+],
+[
+"/brand/hpm-animated-logo-240.webm",
+185473,
+"video"
+]
+],
+"warm": {
+"requests": 43,
+"encoded_body_bytes": 980348,
+"transfer": 198073
+}
+},
+"desktop:social(media-heavy)": {
+"route": "/services/social-media-marketing",
+"runs": 3,
+"median": {
+"fcp": 92,
+"lcp": 448,
+"cls": 0,
+"tbt": 1051,
+"longtasks": 34,
+"load": 74,
+"dom": 1117,
+"requests": 45,
+"encoded_body_bytes": 3410622
+},
+"spread_lcp": [
+448,
+444,
+448
+],
+"bytes_by_ext": {
+"woff2": 94416,
+"css": 33646,
+"js": 485701,
+"webp": 1196604,
+"png": 48840,
+"webm": 185473,
+"json": 294,
+"mp4": 1350279
+},
+"requests_list": [
+[
+"/fonts/instrument-sans-latin-400-normal.woff2",
+16860,
+"link"
+],
+[
+"/assets/AeroShards-51-7D8uK.css",
+154,
+"link"
+],
+[
+"/fonts/instrument-sans-latin-600-normal.woff2",
+17408,
+"link"
+],
+[
+"/fonts/cinzel-latin-wght-normal.woff2",
+25904,
+"link"
+],
+[
+"/assets/index-scdhUW2R.css",
+19983,
+"link"
+],
+[
+"/assets/index-BQD0oNqP.js",
+250975,
+"script"
+],
+[
+"/assets/service-pages-C8hISq1w.css",
+2407,
+"link"
+],
+[
+"/assets/ServiceSection-DoD-oj4Q.css",
+632,
+"link"
+],
+[
+"/assets/SocialTunnel3D-8zlf5NUw.css",
+3054,
+"link"
+],
+[
+"/assets/SocialSections-AUZKeNYA.css",
+2685,
+"link"
+],
+[
+"/assets/support-DHCsvS1k.css",
+1935,
+"link"
+],
+[
+"/assets/activation-DW-Z6di2.css",
+751,
+"link"
+],
+[
+"/assets/solutions-CYDhHyDt.css",
+2045,
+"link"
+],
+[
+"/brand/open/hello.webp",
+11114,
+"img"
+],
+[
+"/brand/open/p.webp",
+7748,
+"img"
+],
+[
+"/brand/open/cam.webp",
+2494,
+"img"
+],
+[
+"/brand/open/man.webp",
+5870,
+"img"
+],
+[
+"/brand/open/x.webp",
+13416,
+"img"
+],
+[
+"/brand/open/e.webp",
+7956,
+"img"
+],
+[
+"/brand/open/l.webp",
+4936,
+"img"
+],
+[
+"/brand/open/media.webp",
+14032,
+"img"
+],
+[
+"/fonts/instrument-sans-latin-500-normal.woff2",
+17232,
+"css"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-700-normal.woff2",
+17012,
+"css"
+],
+[
+"/assets/AeroShards-CsHRg4fV.js",
+61988,
+"script"
+],
+[
+"/assets/ServiceShell-Ck90zF3I.js",
+1291,
+"script"
+],
+[
+"/brand/hpm-animated-logo-poster.png",
+48840,
+"video"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/assets/ServiceDetail-CTSHMPiW.js",
+3145,
+"script"
+],
+[
+"/assets/NotFound-DmU4E0cV.js",
+837,
+"script"
+],
+[
+"/assets/ServiceSection-C8jiezC1.js",
+838,
+"script"
+],
+[
+"/brand/hpm-animated-logo-240.webm",
+185473,
+"video"
+],
+[
+"/assets/SocialTunnel3D-B6HD5N63.js",
+28365,
+"script"
+],
+[
+"/assets/three.module-BR51YtD3.js",
+132862,
+"script"
+],
+[
+"/assets/SocialSections-87YryCXl.js",
+4254,
+"script"
+],
+[
+"/assets/useHashScroll-75UNSNdU.js",
+212,
+"script"
+],
+[
+"/assets/useDisclosure-V3yxBZ_u.js",
+271,
+"script"
+],
+[
+"/assets/FaqAccordion-CZvqSujp.js",
+663,
+"script"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"css"
+],
+[
+"/images/social-tunnel/atlas.json",
+294,
+"fetch"
+],
+[
+"/images/social-tunnel/atlas-blur.webp",
+24504,
+"img"
+],
+[
+"/images/social-tunnel/atlas.webp",
+895098,
+"img"
+],
+[
+"/videos/atlas/atlas-a.mp4",
+1350279,
+"video"
+]
+],
+"warm": {
+"requests": 45,
+"encoded_body_bytes": 3410622,
+"transfer": 1548952
+}
+},
+"desktop:about": {
+"route": "/about",
+"runs": 3,
+"median": {
+"fcp": 120,
+"lcp": 548,
+"cls": 0,
+"tbt": 0,
+"longtasks": 0,
+"load": 72,
+"dom": 709,
+"requests": 33,
+"encoded_body_bytes": 1159634
+},
+"spread_lcp": [
+532,
+560,
+548
+],
+"bytes_by_ext": {
+"woff2": 94416,
+"css": 26948,
+"js": 321144,
+"webp": 474942,
+"png": 48840,
+"webm": 185473
+},
+"requests_list": [
+[
+"/fonts/instrument-sans-latin-400-normal.woff2",
+16860,
+"link"
+],
+[
+"/assets/AeroShards-51-7D8uK.css",
+154,
+"link"
+],
+[
+"/fonts/instrument-sans-latin-600-normal.woff2",
+17408,
+"link"
+],
+[
+"/fonts/cinzel-latin-wght-normal.woff2",
+25904,
+"link"
+],
+[
+"/assets/ServiceSection-DoD-oj4Q.css",
+632,
+"link"
+],
+[
+"/assets/index-scdhUW2R.css",
+19983,
+"link"
+],
+[
+"/assets/index-BQD0oNqP.js",
+250975,
+"script"
+],
+[
+"/assets/About-D00cmB0T.css",
+3772,
+"link"
+],
+[
+"/brand/open/hello.webp",
+11114,
+"img"
+],
+[
+"/assets/service-pages-C8hISq1w.css",
+2407,
+"link"
+],
+[
+"/brand/open/cam.webp",
+2494,
+"img"
+],
+[
+"/brand/open/p.webp",
+7748,
+"img"
+],
+[
+"/brand/open/man.webp",
+5870,
+"img"
+],
+[
+"/brand/open/x.webp",
+13416,
+"img"
+],
+[
+"/brand/open/e.webp",
+7956,
+"img"
+],
+[
+"/brand/open/l.webp",
+4936,
+"img"
+],
+[
+"/brand/open/media.webp",
+14032,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/images/about/founder.webp",
+71482,
+"img"
+],
+[
+"/images/about/co-founder.webp",
+32992,
+"img"
+],
+[
+"/fonts/instrument-sans-latin-500-normal.woff2",
+17232,
+"css"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-700-normal.woff2",
+17012,
+"css"
+],
+[
+"/assets/AeroShards-CsHRg4fV.js",
+61988,
+"script"
+],
+[
+"/assets/About-CjLS8W8d.js",
+7131,
+"script"
+],
+[
+"/assets/useHashScroll-75UNSNdU.js",
+212,
+"script"
+],
+[
+"/assets/ServiceSection-C8jiezC1.js",
+838,
+"script"
+],
+[
+"/brand/hpm-animated-logo-poster.png",
+48840,
+"video"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"css"
+],
+[
+"/brand/hpm-animated-logo-240.webm",
+185473,
+"video"
+]
+],
+"warm": {
+"requests": 33,
+"encoded_body_bytes": 1159634,
+"transfer": 195073
+}
+},
+"desktop:blog": {
+"route": "/blog",
+"runs": 3,
+"median": {
+"fcp": 104,
+"lcp": 580,
+"cls": 0,
+"tbt": 0,
+"longtasks": 0,
+"load": 77,
+"dom": 472,
+"requests": 39,
+"encoded_body_bytes": 1412072
+},
+"spread_lcp": [
+572,
+580,
+588
+],
+"bytes_by_ext": {
+"woff2": 94416,
+"css": 27613,
+"webp": 708200,
+"js": 339569,
+"png": 48840,
+"webm": 185473
+},
+"requests_list": [
+[
+"/fonts/instrument-sans-latin-400-normal.woff2",
+16860,
+"link"
+],
+[
+"/fonts/instrument-sans-latin-600-normal.woff2",
+17408,
+"link"
+],
+[
+"/fonts/cinzel-latin-wght-normal.woff2",
+25904,
+"link"
+],
+[
+"/assets/AeroShards-51-7D8uK.css",
+154,
+"link"
+],
+[
+"/assets/blog-editorial-D3iG2f5y.css",
+5069,
+"link"
+],
+[
+"/brand/open/hello.webp",
+11114,
+"img"
+],
+[
+"/assets/service-pages-C8hISq1w.css",
+2407,
+"link"
+],
+[
+"/assets/index-scdhUW2R.css",
+19983,
+"link"
+],
+[
+"/brand/open/p.webp",
+7748,
+"img"
+],
+[
+"/assets/index-BQD0oNqP.js",
+250975,
+"script"
+],
+[
+"/brand/open/cam.webp",
+2494,
+"img"
+],
+[
+"/brand/open/man.webp",
+5870,
+"img"
+],
+[
+"/brand/open/x.webp",
+13416,
+"img"
+],
+[
+"/images/blog/osj-lead-640.webp",
+26564,
+"img"
+],
+[
+"/brand/open/e.webp",
+7956,
+"img"
+],
+[
+"/brand/open/l.webp",
+4936,
+"img"
+],
+[
+"/brand/open/media.webp",
+14032,
+"img"
+],
+[
+"/fonts/instrument-sans-latin-500-normal.woff2",
+17232,
+"css"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-700-normal.woff2",
+17012,
+"css"
+],
+[
+"/images/blog/osj-a-640.webp",
+55248,
+"img"
+],
+[
+"/images/blog/osj-b-640.webp",
+63868,
+"img"
+],
+[
+"/images/blog/steel-lead-1280.webp",
+37744,
+"img"
+],
+[
+"/images/blog/steel-a-640.webp",
+30906,
+"img"
+],
+[
+"/images/blog/steel-c-640.webp",
+10528,
+"img"
+],
+[
+"/images/blog/steel-b-640.webp",
+19458,
+"img"
+],
+[
+"/images/blog/fk-a-640.webp",
+8644,
+"img"
+],
+[
+"/images/blog/fk-lead-640.webp",
+59050,
+"img"
+],
+[
+"/images/blog/fk-b-640.webp",
+73372,
+"img"
+],
+[
+"/images/blog/smm-lead-640.webp",
+45816,
+"img"
+],
+[
+"/assets/AeroShards-CsHRg4fV.js",
+61988,
+"script"
+],
+[
+"/assets/Blog-CSIPs4Yh.js",
+1944,
+"script"
+],
+[
+"/assets/blog-editorial-DcZv0JnL.js",
+24662,
+"script"
+],
+[
+"/brand/hpm-animated-logo-poster.png",
+48840,
+"video"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/brand/hpm-animated-logo-240.webm",
+185473,
+"video"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"css"
+]
+],
+"warm": {
+"requests": 39,
+"encoded_body_bytes": 1412072,
+"transfer": 196873
+}
+},
+"mobile:home": {
+"route": "/",
+"runs": 3,
+"median": {
+"fcp": 60,
+"lcp": 184,
+"cls": 0,
+"tbt": 385,
+"longtasks": 4,
+"load": 84,
+"dom": 2763,
+"requests": 51,
+"encoded_body_bytes": 2453667
+},
+"spread_lcp": [
+184,
+168,
+192
+],
+"bytes_by_ext": {
+"woff2": 94416,
+"js": 460703,
+"css": 20859,
+"webp": 1093398,
+"png": 227708,
+"svg": 7477,
+"jpg": 349082,
+"webm": 185473
+},
+"requests_list": [
+[
+"/fonts/instrument-sans-latin-400-normal.woff2",
+16860,
+"link"
+],
+[
+"/fonts/instrument-sans-latin-600-normal.woff2",
+17408,
+"link"
+],
+[
+"/fonts/cinzel-latin-wght-normal.woff2",
+25904,
+"link"
+],
+[
+"/assets/index-BQD0oNqP.js",
+250975,
+"script"
+],
+[
+"/assets/AeroShards-51-7D8uK.css",
+154,
+"link"
+],
+[
+"/assets/LaserFlow-CsugpElN.css",
+166,
+"link"
+],
+[
+"/brand/open/hello.webp",
+11114,
+"img"
+],
+[
+"/assets/PixelCard-CIwDNGr2.css",
+556,
+"link"
+],
+[
+"/assets/index-scdhUW2R.css",
+19983,
+"link"
+],
+[
+"/brand/open/cam.webp",
+2494,
+"img"
+],
+[
+"/brand/open/p.webp",
+7748,
+"img"
+],
+[
+"/brand/open/man.webp",
+5870,
+"img"
+],
+[
+"/brand/open/x.webp",
+13416,
+"img"
+],
+[
+"/brand/open/e.webp",
+7956,
+"img"
+],
+[
+"/brand/open/l.webp",
+4936,
+"img"
+],
+[
+"/brand/open/media.webp",
+14032,
+"img"
+],
+[
+"/images/services/social-media-marketing-768.webp",
+41702,
+"img"
+],
+[
+"/images/services/web-development.webp",
+72610,
+"img"
+],
+[
+"/images/services/seo.webp",
+81886,
+"img"
+],
+[
+"/images/services/google-ads.webp",
+104744,
+"img"
+],
+[
+"/images/services/meta-ads.webp",
+44828,
+"img"
+],
+[
+"/images/services/google-business-profile-768.webp",
+56124,
+"img"
+],
+[
+"/images/services/videography.webp",
+47704,
+"img"
+],
+[
+"/images/services/tv-commercials-768.webp",
+58758,
+"img"
+],
+[
+"/images/services/app-development.webp",
+65982,
+"img"
+],
+[
+"/images/blog/osj-lead-640.webp",
+26564,
+"img"
+],
+[
+"/images/blog/fk-lead-640.webp",
+59050,
+"img"
+],
+[
+"/images/blog/steel-lead-640.webp",
+17162,
+"img"
+],
+[
+"/images/blog/smm-lead-640.webp",
+45816,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-500-normal.woff2",
+17232,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-700-normal.woff2",
+17012,
+"css"
+],
+[
+"/assets/AeroShards-CsHRg4fV.js",
+61988,
+"script"
+],
+[
+"/assets/createHeroScene-D4g_KitS.js",
+9687,
+"script"
+],
+[
+"/assets/three.module-BR51YtD3.js",
+132862,
+"script"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/brand/hpm-animated-logo-poster.png",
+48840,
+"video"
+],
+[
+"/brand/hpm-lowpoly.svg",
+7477,
+"css"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"img"
+],
+[
+"/assets/createAboutParticleScene-CRFYtxDY.js",
+5191,
+"script"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"css"
+],
+[
+"/earth/earth-day-1024.jpg",
+95182,
+"img"
+],
+[
+"/earth/earth-relief-1024.jpg",
+94006,
+"img"
+],
+[
+"/earth/earth-lights-1024.jpg",
+42207,
+"img"
+],
+[
+"/earth/earth-clouds-1024.jpg",
+117687,
+"img"
+],
+[
+"/brand/hpm-word-hello.png",
+4125,
+"img"
+],
+[
+"/brand/hpm-word-pixel.png",
+165977,
+"img"
+],
+[
+"/brand/hpm-word-media.png",
+8766,
+"img"
+],
+[
+"/brand/hpm-animated-logo-240.webm",
+185473,
+"video"
+]
+],
+"warm": {
+"requests": 51,
+"encoded_body_bytes": 2453667,
+"transfer": 200473
+}
+},
+"mobile:seo": {
+"route": "/services/seo",
+"runs": 3,
+"median": {
+"fcp": 88,
+"lcp": 540,
+"cls": 0,
+"tbt": 0,
+"longtasks": 0,
+"load": 76,
+"dom": 935,
+"requests": 43,
+"encoded_body_bytes": 980348
+},
+"spread_lcp": [
+556,
+540,
+532
+],
+"bytes_by_ext": {
+"woff2": 94416,
+"css": 31361,
+"js": 331328,
+"webp": 277002,
+"png": 48840,
+"webm": 185473
+},
+"requests_list": [
+[
+"/fonts/instrument-sans-latin-400-normal.woff2",
+16860,
+"link"
+],
+[
+"/assets/AeroShards-51-7D8uK.css",
+154,
+"link"
+],
+[
+"/fonts/instrument-sans-latin-600-normal.woff2",
+17408,
+"link"
+],
+[
+"/fonts/cinzel-latin-wght-normal.woff2",
+25904,
+"link"
+],
+[
+"/assets/service-pages-C8hISq1w.css",
+2407,
+"link"
+],
+[
+"/assets/index-scdhUW2R.css",
+19983,
+"link"
+],
+[
+"/assets/index-BQD0oNqP.js",
+250975,
+"script"
+],
+[
+"/assets/ServiceSection-DoD-oj4Q.css",
+632,
+"link"
+],
+[
+"/assets/ReactorSection-BizzuYuJ.css",
+1646,
+"link"
+],
+[
+"/assets/seo-DlJuKI-d.css",
+2050,
+"link"
+],
+[
+"/assets/benefits-C_W8YEcg.css",
+670,
+"link"
+],
+[
+"/brand/open/hello.webp",
+11114,
+"img"
+],
+[
+"/brand/open/p.webp",
+7748,
+"img"
+],
+[
+"/assets/JourneySection-C0YjdI6k.css",
+1884,
+"link"
+],
+[
+"/assets/support-DHCsvS1k.css",
+1935,
+"link"
+],
+[
+"/brand/open/cam.webp",
+2494,
+"img"
+],
+[
+"/brand/open/man.webp",
+5870,
+"img"
+],
+[
+"/brand/open/x.webp",
+13416,
+"img"
+],
+[
+"/brand/open/e.webp",
+7956,
+"img"
+],
+[
+"/brand/open/l.webp",
+4936,
+"img"
+],
+[
+"/brand/open/media.webp",
+14032,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-500-normal.woff2",
+17232,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-700-normal.woff2",
+17012,
+"css"
+],
+[
+"/assets/AeroShards-CsHRg4fV.js",
+61988,
+"script"
+],
+[
+"/assets/ServiceShell-Ck90zF3I.js",
+1291,
+"script"
+],
+[
+"/brand/hpm-animated-logo-poster.png",
+48840,
+"video"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/assets/ServiceDetail-CTSHMPiW.js",
+3145,
+"script"
+],
+[
+"/assets/NotFound-DmU4E0cV.js",
+837,
+"script"
+],
+[
+"/assets/ServiceSection-C8jiezC1.js",
+838,
+"script"
+],
+[
+"/assets/seo-Kp5aMwpq.js",
+3239,
+"script"
+],
+[
+"/assets/ReactorSection-DRx90_hW.js",
+1839,
+"script"
+],
+[
+"/assets/benefits-CIfbRmNd.js",
+497,
+"script"
+],
+[
+"/assets/BenefitsSection-CxR8bAPr.js",
+1481,
+"script"
+],
+[
+"/assets/JourneySection-_7EJyGir.js",
+2045,
+"script"
+],
+[
+"/assets/SupportSections-7S-LXll-.js",
+2278,
+"script"
+],
+[
+"/assets/FaqAccordion-CZvqSujp.js",
+663,
+"script"
+],
+[
+"/assets/useHashScroll-75UNSNdU.js",
+212,
+"script"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"css"
+],
+[
+"/brand/hpm-animated-logo-240.webm",
+185473,
+"video"
+]
+],
+"warm": {
+"requests": 43,
+"encoded_body_bytes": 980348,
+"transfer": 198073
+}
+},
+"mobile:social(media-heavy)": {
+"route": "/services/social-media-marketing",
+"runs": 3,
+"median": {
+"fcp": 84,
+"lcp": 448,
+"cls": 0,
+"tbt": 0,
+"longtasks": 0,
+"load": 81,
+"dom": 1129,
+"requests": 51,
+"encoded_body_bytes": 1650369
+},
+"spread_lcp": [
+432,
+448,
+452
+],
+"bytes_by_ext": {
+"woff2": 94416,
+"css": 33646,
+"js": 485701,
+"webp": 786924,
+"png": 48840,
+"webm": 185473
+},
+"requests_list": [
+[
+"/fonts/instrument-sans-latin-400-normal.woff2",
+16860,
+"link"
+],
+[
+"/fonts/cinzel-latin-wght-normal.woff2",
+25904,
+"link"
+],
+[
+"/fonts/instrument-sans-latin-600-normal.woff2",
+17408,
+"link"
+],
+[
+"/assets/index-scdhUW2R.css",
+19983,
+"link"
+],
+[
+"/assets/index-BQD0oNqP.js",
+250975,
+"script"
+],
+[
+"/assets/AeroShards-51-7D8uK.css",
+154,
+"link"
+],
+[
+"/assets/service-pages-C8hISq1w.css",
+2407,
+"link"
+],
+[
+"/assets/ServiceSection-DoD-oj4Q.css",
+632,
+"link"
+],
+[
+"/assets/support-DHCsvS1k.css",
+1935,
+"link"
+],
+[
+"/assets/SocialTunnel3D-8zlf5NUw.css",
+3054,
+"link"
+],
+[
+"/assets/SocialSections-AUZKeNYA.css",
+2685,
+"link"
+],
+[
+"/assets/solutions-CYDhHyDt.css",
+2045,
+"link"
+],
+[
+"/assets/activation-DW-Z6di2.css",
+751,
+"link"
+],
+[
+"/brand/open/hello.webp",
+11114,
+"img"
+],
+[
+"/brand/open/cam.webp",
+2494,
+"img"
+],
+[
+"/brand/open/p.webp",
+7748,
+"img"
+],
+[
+"/brand/open/man.webp",
+5870,
+"img"
+],
+[
+"/brand/open/x.webp",
+13416,
+"img"
+],
+[
+"/brand/open/e.webp",
+7956,
+"img"
+],
+[
+"/brand/open/l.webp",
+4936,
+"img"
+],
+[
+"/brand/open/media.webp",
+14032,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-500-normal.woff2",
+17232,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-700-normal.woff2",
+17012,
+"css"
+],
+[
+"/assets/AeroShards-CsHRg4fV.js",
+61988,
+"script"
+],
+[
+"/assets/ServiceShell-Ck90zF3I.js",
+1291,
+"script"
+],
+[
+"/brand/hpm-animated-logo-poster.png",
+48840,
+"video"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/assets/ServiceDetail-CTSHMPiW.js",
+3145,
+"script"
+],
+[
+"/assets/NotFound-DmU4E0cV.js",
+837,
+"script"
+],
+[
+"/assets/ServiceSection-C8jiezC1.js",
+838,
+"script"
+],
+[
+"/brand/hpm-animated-logo-240.webm",
+185473,
+"video"
+],
+[
+"/assets/SocialTunnel3D-B6HD5N63.js",
+28365,
+"script"
+],
+[
+"/assets/three.module-BR51YtD3.js",
+132862,
+"script"
+],
+[
+"/assets/SocialSections-87YryCXl.js",
+4254,
+"script"
+],
+[
+"/assets/useHashScroll-75UNSNdU.js",
+212,
+"script"
+],
+[
+"/assets/useDisclosure-V3yxBZ_u.js",
+271,
+"script"
+],
+[
+"/assets/FaqAccordion-CZvqSujp.js",
+663,
+"script"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"css"
+],
+[
+"/images/social-tunnel/static.webp",
+36824,
+"img"
+],
+[
+"/images/social-video/phone-1.webp",
+50724,
+"img"
+],
+[
+"/images/social-video/phone-2.webp",
+22328,
+"img"
+],
+[
+"/images/social-video/phone-3.webp",
+49914,
+"img"
+],
+[
+"/images/social-video/phone-4.webp",
+59070,
+"img"
+],
+[
+"/images/social-video/phone-6.webp",
+25072,
+"img"
+],
+[
+"/images/social-video/phone-5.webp",
+71178,
+"img"
+],
+[
+"/images/social-video/phone-8.webp",
+55968,
+"img"
+],
+[
+"/images/social-video/phone-7.webp",
+84792,
+"img"
+],
+[
+"/images/social-video/phone-9.webp",
+54052,
+"img"
+]
+],
+"warm": {
+"requests": 51,
+"encoded_body_bytes": 1650369,
+"transfer": 200473
+}
+},
+"mobile:about": {
+"route": "/about",
+"runs": 3,
+"median": {
+"fcp": 64,
+"lcp": 520,
+"cls": 0,
+"tbt": 0,
+"longtasks": 0,
+"load": 72,
+"dom": 709,
+"requests": 33,
+"encoded_body_bytes": 1159634
+},
+"spread_lcp": [
+512,
+520,
+528
+],
+"bytes_by_ext": {
+"woff2": 94416,
+"css": 26948,
+"js": 321144,
+"webp": 474942,
+"png": 48840,
+"webm": 185473
+},
+"requests_list": [
+[
+"/fonts/instrument-sans-latin-400-normal.woff2",
+16860,
+"link"
+],
+[
+"/fonts/instrument-sans-latin-600-normal.woff2",
+17408,
+"link"
+],
+[
+"/fonts/cinzel-latin-wght-normal.woff2",
+25904,
+"link"
+],
+[
+"/assets/AeroShards-51-7D8uK.css",
+154,
+"link"
+],
+[
+"/assets/index-scdhUW2R.css",
+19983,
+"link"
+],
+[
+"/assets/index-BQD0oNqP.js",
+250975,
+"script"
+],
+[
+"/assets/ServiceSection-DoD-oj4Q.css",
+632,
+"link"
+],
+[
+"/brand/open/hello.webp",
+11114,
+"img"
+],
+[
+"/assets/service-pages-C8hISq1w.css",
+2407,
+"link"
+],
+[
+"/assets/About-D00cmB0T.css",
+3772,
+"link"
+],
+[
+"/brand/open/p.webp",
+7748,
+"img"
+],
+[
+"/brand/open/cam.webp",
+2494,
+"img"
+],
+[
+"/brand/open/man.webp",
+5870,
+"img"
+],
+[
+"/brand/open/x.webp",
+13416,
+"img"
+],
+[
+"/brand/open/e.webp",
+7956,
+"img"
+],
+[
+"/brand/open/l.webp",
+4936,
+"img"
+],
+[
+"/brand/open/media.webp",
+14032,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/images/about/founder.webp",
+71482,
+"img"
+],
+[
+"/images/about/co-founder.webp",
+32992,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-500-normal.woff2",
+17232,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-700-normal.woff2",
+17012,
+"css"
+],
+[
+"/assets/AeroShards-CsHRg4fV.js",
+61988,
+"script"
+],
+[
+"/assets/useHashScroll-75UNSNdU.js",
+212,
+"script"
+],
+[
+"/assets/About-CjLS8W8d.js",
+7131,
+"script"
+],
+[
+"/assets/ServiceSection-C8jiezC1.js",
+838,
+"script"
+],
+[
+"/brand/hpm-animated-logo-poster.png",
+48840,
+"video"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"css"
+],
+[
+"/brand/hpm-animated-logo-240.webm",
+185473,
+"video"
+]
+],
+"warm": {
+"requests": 33,
+"encoded_body_bytes": 1159634,
+"transfer": 195073
+}
+},
+"mobile:blog": {
+"route": "/blog",
+"runs": 3,
+"median": {
+"fcp": 64,
+"lcp": 548,
+"cls": 0,
+"tbt": 0,
+"longtasks": 0,
+"load": 94,
+"dom": 472,
+"requests": 37,
+"encoded_body_bytes": 1395946
+},
+"spread_lcp": [
+548,
+524,
+552
+],
+"bytes_by_ext": {
+"woff2": 94416,
+"css": 27613,
+"js": 339569,
+"webp": 692074,
+"png": 48840,
+"webm": 185473
+},
+"requests_list": [
+[
+"/fonts/instrument-sans-latin-400-normal.woff2",
+16860,
+"link"
+],
+[
+"/fonts/instrument-sans-latin-600-normal.woff2",
+17408,
+"link"
+],
+[
+"/assets/AeroShards-51-7D8uK.css",
+154,
+"link"
+],
+[
+"/fonts/cinzel-latin-wght-normal.woff2",
+25904,
+"link"
+],
+[
+"/assets/index-scdhUW2R.css",
+19983,
+"link"
+],
+[
+"/assets/index-BQD0oNqP.js",
+250975,
+"script"
+],
+[
+"/assets/blog-editorial-D3iG2f5y.css",
+5069,
+"link"
+],
+[
+"/brand/open/hello.webp",
+11114,
+"img"
+],
+[
+"/assets/service-pages-C8hISq1w.css",
+2407,
+"link"
+],
+[
+"/brand/open/p.webp",
+7748,
+"img"
+],
+[
+"/brand/open/cam.webp",
+2494,
+"img"
+],
+[
+"/brand/open/man.webp",
+5870,
+"img"
+],
+[
+"/brand/open/x.webp",
+13416,
+"img"
+],
+[
+"/brand/open/e.webp",
+7956,
+"img"
+],
+[
+"/brand/open/l.webp",
+4936,
+"img"
+],
+[
+"/brand/open/media.webp",
+14032,
+"img"
+],
+[
+"/images/blog/osj-lead-1074.webp",
+50372,
+"img"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-500-normal.woff2",
+17232,
+"css"
+],
+[
+"/fonts/instrument-sans-latin-700-normal.woff2",
+17012,
+"css"
+],
+[
+"/images/blog/osj-a-640.webp",
+55248,
+"img"
+],
+[
+"/images/blog/steel-lead-1280.webp",
+37744,
+"img"
+],
+[
+"/images/blog/steel-a-640.webp",
+30906,
+"img"
+],
+[
+"/images/blog/steel-c-640.webp",
+10528,
+"img"
+],
+[
+"/images/blog/steel-b-640.webp",
+19458,
+"img"
+],
+[
+"/images/blog/fk-a-640.webp",
+8644,
+"img"
+],
+[
+"/images/blog/fk-lead-912.webp",
+104606,
+"img"
+],
+[
+"/images/blog/smm-lead-1280.webp",
+97566,
+"img"
+],
+[
+"/assets/AeroShards-CsHRg4fV.js",
+61988,
+"script"
+],
+[
+"/assets/Blog-CSIPs4Yh.js",
+1944,
+"script"
+],
+[
+"/assets/blog-editorial-DcZv0JnL.js",
+24662,
+"script"
+],
+[
+"/brand/hpm-animated-logo-poster.png",
+48840,
+"video"
+],
+[
+"/brand/hpm-logo.webp",
+93466,
+"img"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"img"
+],
+[
+"/brand/hpm-animated-logo-240.webm",
+185473,
+"video"
+],
+[
+"/brand/open/mask.webp",
+11252,
+"css"
+]
+],
+"warm": {
+"requests": 37,
+"encoded_body_bytes": 1395946,
+"transfer": 196273
+}
+}
+}

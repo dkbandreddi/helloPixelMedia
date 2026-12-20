@@ -1,0 +1,50 @@
+{
+"renderer": {
+"gl": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)",
+"webgpu": "apple/metal-3",
+"ua": "Chrome/159.0.0.0"
+},
+"hardware_verified": true,
+"home hero idle": {
+"fps": 60.0,
+"p95_ms": 17.5,
+"over33": 0,
+"longtasks": 0,
+"lt_total_ms": 0
+},
+"home mid-scroll": {
+"fps": 57.8,
+"p95_ms": 17.7,
+"over33": 4,
+"longtasks": 0,
+"lt_total_ms": 0
+},
+"social route": {
+"fps": 60.0,
+"p95_ms": 17.6,
+"over33": 0,
+"longtasks": 0,
+"lt_total_ms": 0
+},
+"social scrolling (static)": {
+"fps": 60.0,
+"p95_ms": 17.6,
+"over33": 0,
+"longtasks": 0,
+"lt_total_ms": 0
+},
+"route transition social to home (first 4s)": {
+"fps": 51.8,
+"p95_ms": 33.4,
+"over33": 12,
+"longtasks": 0,
+"lt_total_ms": 0
+},
+"review gallery open": {
+"fps": 60.0,
+"p95_ms": 17.6,
+"over33": 0,
+"longtasks": 0,
+"lt_total_ms": 0
+}
+}
