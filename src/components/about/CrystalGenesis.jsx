@@ -96,7 +96,7 @@ export default function CrystalGenesis() {
             <div key={i} className={`cg-pos${c.core ? ' cg-core' : ''}${c.veil ? ' cg-veil' : ''}`} style={{ '--ix': c.x, '--iy': c.y, '--iz': c.z }}>
               <div className="cg-hov"><div className="cg-in">
                 {(c.core ? FACES : SEEN).map((f) => <i key={f} className={`cg-f f-${f}`} />)}
-                {c.core && <><i className="cg-lum cg-bb" /><img className="cg-logo cg-bb" src="/brand/hpm-logo.png" alt="" width="1687" height="607" decoding="async" /></>}
+                {c.core && <><i className="cg-lum cg-bb" /><img className="cg-logo cg-bb" src="/brand/hpm-logo.webp" alt="" width="1687" height="607" decoding="async" /></>}
               </div></div>
             </div>
           ))}

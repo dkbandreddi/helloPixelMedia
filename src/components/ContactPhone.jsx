@@ -2,7 +2,7 @@ import { memo } from 'react';
 import { ICONS, IconPhone, IconBack, IconClose, IconSmile, IconClip, IconSend, IconDots, IconGrid } from './ContactIcons.jsx';
 import { handle, portfolio, site } from '../data/contact.js';
 
-const LOGO = '/brand/hpm-logo.png';
+const LOGO = '/brand/hpm-logo.webp';
 const APP_ORDER = ['call', 'whatsapp', 'email', 'instagram'];
 const slabs = Array.from({ length: 10 }, (_, i) => i);
 // Phone status bar (time left, signal / wifi / battery right), drawn small enough to sit either side of the camera island.

@@ -31,6 +31,7 @@ const sm = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a)));
 export const choreo = (p) => ({ hall: 0.3 + 0.7 * sm(0.24, 0.55, p), u: sm(0.46, 0.8, p), edge: sm(0.52, 0.72, p), lab: sm(0.575, 0.595, p) * (1 - sm(0.755, 0.775, p)), sweepT: sm(0.585, 0.755, p),
   cap1: sm(0.13, 0.2, p) * (1 - sm(0.43, 0.5, p)), cap2: sm(0.48, 0.52, p) * (1 - sm(0.545, 0.575, p)), copy: 1 - sm(0.02, 0.16, p),
   ring: sm(0.6, 0.78, p), rise: sm(0.79, 0.87, p), conv: sm(0.84, 0.95, p), sweep: sm(0.94, 0.99, p), fin: sm(0.93, 0.975, p), mot: 1 - sm(0.66, 0.8, p) });
+const LOAD_P = 0.12;   // scroll progress at which the Instagram phone stills start loading (the nine cards need them from p of about 0.33)
 // camera speed profile along p: constant corridor, easing to a slower gateway crossing, a long deceleration into the viewing position, then a short gentle approach to the phone
 const speed = (p) => (p < 0.26 ? 1 : p < 0.42 ? 1 - 0.58 * sm(0.26, 0.42, p) : p < 0.48 ? 0.42 : 0.42 * (1 - sm(0.48, 0.66, p))) + 0.045 * sm(0.6, 0.72, p) * (1 - sm(0.88, 0.97, p));
 const CUM = (() => { const n = 800, a = [0]; for (let i = 1; i <= n; i++) a.push(a[i - 1] + speed((i - 0.5) / n)); return a.map((v) => v / a[n]); })();
@@ -388,6 +389,7 @@ export function createSocialTunnelScene(canvasHost, { atlasUrl, blurUrl, metaUrl
     U.panels = panels; stats.treat = tc; stats.coverage = Object.fromEntries(Object.entries(ta).map(([k, v]) => [k, +(v / (ta.video + ta.word + ta.still)).toFixed(3)])); stats.clips = Object.keys(useC).length;
     phone = profile ? createInstagramPhone({ profile, parent: gFocal, cardParent: gHall, own, request, fogU: fogH }) : null;
     phone?.prepare(renderer, scene, camera);
+    if (sc.p > LOAD_P) phone?.startLoading();   // restored / anchored scroll: the stills are needed already
     ready = true; canvas.classList.add('is-ready'); onReady?.(); request(); start();
   }
 
@@ -462,6 +464,7 @@ export function createSocialTunnelScene(canvasHost, { atlasUrl, blurUrl, metaUrl
   function setProgress(p) {
     const hit = p > 0.004 && sc.p <= 0.004 && tl.isActive();
     if (Math.abs(p - sc.p) > 1e-5) lastScroll = performance.now();
+    if (p > LOAD_P) phone?.startLoading();   // the phone's nine stills are only fetched once the visitor has scrolled past the opening chapter
     sc.p = p; if (hit) gsap.to(tl, { timeScale: 1.35, duration: 0.7, ease: 'power1.out', overwrite: true });
     request();
   }

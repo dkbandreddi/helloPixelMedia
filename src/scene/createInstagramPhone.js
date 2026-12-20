@@ -92,8 +92,9 @@ export function createInstagramPhone({ profile, parent, cardParent, own, request
   let pending = 9 + (P.avatar ? 1 : 0), gone = false;
   const done = () => { if (!gone && --pending === 0) { state.ready = true; redraw(); } };
   const load = (src, cb) => { const im = new Image(); im.decoding = 'async'; im.onload = () => { cb(im); done(); }; im.onerror = done; im.src = src; };
-  P.grid.forEach((g, i) => load(g.src, (im) => { state.imgs[i] = im; }));
-  if (P.avatar) load(P.avatar, (im) => { state.avatarImg = im; });
+  // The nine stills and the avatar are fetched on first call (the scene calls it once the scroll has passed the first chapter), not at creation: they are not needed before then.
+  let started = false;
+  const startLoading = () => { if (started || gone) return; started = true; P.grid.forEach((g, i) => load(g.src, (im) => { state.imgs[i] = im; })); if (P.avatar) load(P.avatar, (im) => { state.avatarImg = im; }); };
   drawScreen(sx, { ...P, avatarImg: null }, K); drawGrid(gx, P, state.imgs); tScr.needsUpdate = true; tGrid.needsUpdate = true;
   document.fonts?.ready.then(() => { if (!gone) redraw(); });
 
@@ -246,5 +247,5 @@ export function createInstagramPhone({ profile, parent, cardParent, own, request
   }
   // compile every program and upload both textures once, up front, so nothing hitches when the phone first comes into view
   function prepare(renderer, scene, camera) { const v = [real, mirr, shadow, cards, cardsM], was = v.map((o) => o.visible); v.forEach((o) => { o.visible = true; }); renderer.initTexture(tScr); renderer.initTexture(tGrid); renderer.compile(scene, camera); v.forEach((o, i) => { o.visible = was[i]; }); }
-  return { update, prepare, get ready() { return state.ready; }, dispose() { gone = true; } };
+  return { update, prepare, startLoading, get ready() { return state.ready; }, dispose() { gone = true; } };
 }

@@ -23,7 +23,7 @@ export default function AboutParticleScene({ state, pointer, reduced, auto }) {
 
   return (
     <div className="about-sculpture" ref={host}>
-      {failed && <img className="about-logo-fallback" src="/brand/hpm-logo.png" alt="Hello Pixel Media logo" width="1687" height="607" />}
+      {failed && <img className="about-logo-fallback" src="/brand/hpm-logo.webp" alt="Hello Pixel Media logo" width="1687" height="607" />}
     </div>
   );
 }
