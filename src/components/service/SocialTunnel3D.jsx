@@ -1,4 +1,4 @@
-// Social Media Marketing hero, the DEFAULT hero of /services/social-media-marketing (Stage 1G; ?hero=three still works, ?hero=legacy loads the old CSS3D hero). Same section chrome as SocialHero (track, sticky stage,
+// Social Media Marketing hero, the DEFAULT hero of /services/social-media-marketing (Stage 1G; ?hero=three exposes the scene on window for development). Same section chrome as the retired CSS3D hero (track, sticky stage,
 // H1 panel, CTA, skip, editorial strip) so the two can be compared on one URL; the visual is a Three.js corridor (src/scene/createSocialTunnelScene.js).
 // Ownership: the scene owns the camera. One ScrollTrigger-scrubbed proxy feeds scene.setProgress(); this component writes only the copy panel's opacity.
 // Fallbacks (no 3D, no animation): phones, prefers-reduced-motion, no WebGL, context loss -> a static photographic composition + the same real content.
@@ -12,8 +12,8 @@ import { whenRevealed } from '../../lib/preloader.js';
 import { INSTAGRAM as IG } from '../../data/instagram-profile.js';
 import { UNIVERSE } from '../../data/social-universe.js';
 import { choreo, createSocialTunnelScene } from '../../scene/createSocialTunnelScene.js';
-import './social-hero.css';
 import './social-tunnel3d.css';
+import './social-hero.css'; // after the tunnel sheet on purpose: the shared rules must win the same ties they won before the legacy hero was removed
 
 gsap.registerPlugin(ScrollTrigger);
 const DIR = '/images/social-tunnel/', STATIC_ALT = 'Illustrative collage of temporary stock photography standing in for Hello Pixel Media social content.';

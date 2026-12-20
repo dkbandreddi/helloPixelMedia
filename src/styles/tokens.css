@@ -48,16 +48,16 @@
   --bg:#130a24; --band:#0d0719; --ink:#f3eeff; --muted:#b7a8dc; --accent:#a88cff;
   --line:color-mix(in srgb,var(--ink) 14%,transparent); --card:color-mix(in srgb,var(--offwhite) 4%,transparent);
   /* pale lavender clients band (logos are JPEGs on pure white, so their tiles must be white) */
-  --paper-1:#e9e2fa; --paper-2:#f1ecfb; --paper-ink:#1b1130; --paper-muted:#55477a; --paper-accent:#5a2fd6; --logo-tile:#ffffff;
+  --paper-1:#e9e2fa; --paper-2:#f1ecfb; --paper-ink:#1b1130; --paper-muted:#55477a; --paper-accent:#5a2fd6;
   --ease:cubic-bezier(.22,1,.36,1);
   --container:1320px; /* shared page container (the 1240px blog / .wrap measure is a different, narrower column) */
   --pad-x:max(5vw,20px); --section-y:clamp(80px,12vw,160px);
   /* Brand typography: Cinzel (display, headings only) + Instrument Sans (everything functional). Sizes are tuned for Cinzel's wide capitals. */
   --font-display:"Cinzel","Trajan Pro",Georgia,"Times New Roman",serif; --font-body:"Instrument Sans",system-ui,sans-serif;
-  --h-hero:clamp(34px,4.5vw,68px); --h-section:clamp(30px,4vw,58px); --h-card:clamp(16px,1.5vw,22px); --h-gallery:clamp(24px,2.9vw,40px);
+  --h-hero:clamp(34px,4.5vw,68px); --h-section:clamp(30px,4vw,58px); --h-gallery:clamp(24px,2.9vw,40px);
   --h-weight:600; --h-lh:1.1; --h-ls:.012em; --h-case:none; --h-ink:var(--offwhite);
   /* heading texture palette, sampled from the logo (#A180B9 to #DDB4D4) and brightened for the dark background; ramp dark to light */
-  --rx-shade:rgb(21 13 41/.95); --rx-glass:rgb(21 13 41/.62); --rx-glass-hi:rgb(89 45 160/.42); --rx-label:rgb(21 13 41/.72);
+  --rx-shade:rgb(21 13 41/.95); --rx-glass:rgb(21 13 41/.62); --rx-glass-hi:rgb(89 45 160/.42);
   --tx-1:#8F6CB2; --tx-2:#AD8CC2; --tx-3:#C4B5FD; --tx-4:#E2C9E8; --tx-5:#F5F2FA;
   --mh-scale:.5; --mh-cycle:16s; --mh-intensity:1; /* texture tile scale, one drift loop, texture opacity */
 }

@@ -19,7 +19,6 @@ const CampaignPipeline = lazy(() => import('../components/service/CampaignPipeli
 const GoogleAdsClosing = lazy(() => import('../components/service/GoogleAdsClosing.jsx')); // Google Ads Sections 05 (FAQ) and 06 (activation)
 const WebSections = lazy(() => import('../components/service/WebSections.jsx')); // Website Design & Development sections 2-5
 const SocialTunnel3D = lazy(() => import('../components/service/SocialTunnel3D.jsx')); // Social Media Marketing: the Three.js cinematic hero (default; its own static fallback covers phones, reduced motion and no WebGL)
-const SocialHero = lazy(() => import('../components/service/SocialHero.jsx')); // the original CSS3D hero, a development rollback only: /services/social-media-marketing?hero=legacy (never fetched otherwise)
 const SocialSections = lazy(() => import('../components/service/SocialSections.jsx')); // Social Media Marketing sections 2-6
 const MetaHero = lazy(() => import('../components/service/MetaHero.jsx')); // Meta Ads hero: CSS3D + SVG precision core (no canvas)
 const MetaSections = lazy(() => import('../components/service/MetaSections.jsx')); // Meta Ads sections 2-7
@@ -43,13 +42,13 @@ export default function ServiceDetail() {
 
 function Detail({ s }) {
   const jsonLd = useMemo(() => (s.published ? serviceLd(s) : null), [s]);
-  const { search } = useLocation(), legacy = !!s.hero?.social && new URLSearchParams(search).get('hero') === 'legacy';
+  const { search } = useLocation();
   useEffect(() => { if (!s.hero?.social || !search.includes('fps')) return undefined; let stop, dead = false; import('../lib/fpsMeter.js').then((m) => { if (!dead) stop = m.startFpsMeter(); }); return () => { dead = true; stop?.(); }; }, [s, search]);
   usePage({ title: s.seoTitle, description: s.metaDescription, path: s.canonicalPath, noindex: !s.published, jsonLd });
   return (
     <>
       {s.hero?.social ? (
-        <Suspense fallback={<SocialHold />}>{legacy ? <SocialHero /> : <SocialTunnel3D />}</Suspense>
+        <Suspense fallback={<SocialHold />}><SocialTunnel3D /></Suspense>
       ) : s.hero?.ma ? (
         <Suspense fallback={<MetaHold />}><MetaHero hero={s.hero} /></Suspense>
       ) : s.hero?.app ? (

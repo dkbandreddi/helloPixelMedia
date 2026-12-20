@@ -1,6 +1,6 @@
 /* TV Commercials & Digital Ads: the six-screen hero (TvHero.jsx), the fictional AURA artwork (tv-art.jsx) and the parts of sections 2-5 that cinema.css does not cover.
    Illustrative only: AURA, its bottle and all six screens are original concept art, not client work and not live placements. */
-.tvh,.tv-fmt,.tv-rights{--tv-gold:#d4b77a;--tv-gold-hi:#ecd9a8;--tv-lav:#c4b5fd;--tv-ink:#0c0815;--tv-ink2:#15101f;--tv-ink3:#21182f}
+.tvh,.tv-fmt,.tv-rights{--tv-gold:#d4b77a;--tv-gold-hi:#ecd9a8;--tv-lav:#c4b5fd}
 .tvh .sv-eyebrow{color:var(--tv-gold);letter-spacing:.2em;font-size:11.5px}
 .tvh-copy .sv-hero-text{max-width:54ch}
 .tv-defs{position:absolute;width:0;height:0;overflow:hidden}

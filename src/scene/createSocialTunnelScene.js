@@ -1,5 +1,5 @@
 // Social Media Marketing hero, Stage 1D.2 PROTOTYPE, "THE OBSIDIAN GALLERY": an enclosed media corridor behind a physical gateway, in Three.js.
-// The default hero of /services/social-media-marketing (Stage 1G). ?hero=legacy loads the old CSS3D hero as a development rollback.
+// The default hero of /services/social-media-marketing (Stage 1G). The earlier CSS3D hero was retired in Stage 3A.2 (archived outside the repository).
 //
 // One scene, one perspective camera, one WebGLRenderer (DPR 1 unless ?dpr=), no post-processing, no lights, no shadows, no real-time reflection pass.
 // Render on demand: request() draws one frame per state change (entrance tween, scroll tween, resize); there is no standing loop.
