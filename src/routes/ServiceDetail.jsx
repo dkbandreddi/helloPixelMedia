@@ -43,7 +43,8 @@ export default function ServiceDetail() {
 function Detail({ s }) {
   const jsonLd = useMemo(() => (s.published ? serviceLd(s) : null), [s]);
   const { search } = useLocation();
-  useEffect(() => { if (!s.hero?.social || !search.includes('fps')) return undefined; let stop, dead = false; import('../lib/fpsMeter.js').then((m) => { if (!dead) stop = m.startFpsMeter(); }); return () => { dead = true; stop?.(); }; }, [s, search]);
+  // ?fps is a dev-only measuring aid: Vite folds import.meta.env.DEV to false in production, so the branch and the fpsMeter chunk are dropped
+  useEffect(() => { if (!import.meta.env.DEV || !s.hero?.social || !search.includes('fps')) return undefined; let stop, dead = false; import('../lib/fpsMeter.js').then((m) => { if (!dead) stop = m.startFpsMeter(); }); return () => { dead = true; stop?.(); }; }, [s, search]);
   usePage({ title: s.seoTitle, description: s.metaDescription, path: s.canonicalPath, noindex: !s.published, jsonLd });
   return (
     <>
