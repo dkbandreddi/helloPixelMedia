@@ -20,7 +20,8 @@ const DIR = '/images/social-tunnel/', STATIC_ALT = 'Illustrative collage of temp
 const mqPhone = matchMedia('(max-width:767.98px)'), mqTab = matchMedia('(max-width:1023.98px)');
 const subM = (fn) => { mqPhone.addEventListener('change', fn); mqTab.addEventListener('change', fn); return () => { mqPhone.removeEventListener('change', fn); mqTab.removeEventListener('change', fn); }; };
 const tier = () => (mqPhone.matches ? 'phone' : mqTab.matches ? 'tablet' : 'desktop');
-const q = new URLSearchParams(location.search), DPR = Math.min(2, Math.max(0.75, parseFloat(q.get('dpr')) || 1));
+// Test hooks (?dpr ?living ?mips ?atlases ?hero=three) exist in development only: a production URL with these parameters shows the normal experience.
+const q = new URLSearchParams(import.meta.env.DEV ? location.search : ''), DPR = Math.min(2, Math.max(0.75, parseFloat(q.get('dpr')) || 1));
 
 export default function SocialTunnel3D() {
   const reduced = useReducedMotion(), size = useSyncExternalStore(subM, tier), [failed, setFailed] = useState(false);
@@ -49,7 +50,7 @@ export default function SocialTunnel3D() {
       onReady: () => el.classList.add('is-3d'), onFail: () => setFailed(true) });
     if (!scene) return undefined;
     sceneRef.current = scene; scene.setPaused(pausedRef.current);
-    if (location.search.includes('hero=three')) window.__smh3 = scene;
+    if (q.get('hero') === 'three') window.__smh3 = scene;
     const proxy = { p: 0 }, top = () => parseFloat(getComputedStyle(st).top) || 0;
     const ctx = gsap.context(() => {
       gsap.to(proxy, { p: 1, ease: 'none',

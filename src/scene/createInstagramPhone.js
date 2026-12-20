@@ -81,8 +81,9 @@ const SDF = `float sdr(vec2 p, vec2 b, float r){ vec2 q=abs(p)-b+r; return lengt
 export function createInstagramPhone({ profile, parent, cardParent, own, request, fogU }) {
   const P = profile, S = PHONE.S, T = BT;
   // ---- textures: a locally drawn screen (profile chrome) and a 3x3 grid atlas of the nine creatives. Both are canvases made from local files only.
-  const DBG = +new URLSearchParams(location.search).get('phoneyaw') || 0;   // test hook: extra yaw (radians) for side / three-quarter inspection
-  const TEXW = Math.max(560, Math.min(2048, +new URLSearchParams(location.search).get('scr') || 560)), K = TEXW / VW;   // screen texture width (hook: ?scr=560|1024)
+  const QS = new URLSearchParams(import.meta.env.DEV ? location.search : '');   // test hooks are development only
+  const DBG = +QS.get('phoneyaw') || 0;   // test hook: extra yaw (radians) for side / three-quarter inspection
+  const TEXW = Math.max(560, Math.min(2048, +QS.get('scr') || 560)), K = TEXW / VW;   // screen texture width (hook: ?scr=560|1024)
   const sc = document.createElement('canvas'); sc.width = TEXW; sc.height = Math.round(TEXW * VH / VW); const sx = sc.getContext('2d');
   const gc = document.createElement('canvas'); gc.width = 576; gc.height = 720; const gx = gc.getContext('2d');
   const tScr = own(new THREE.CanvasTexture(sc)), tGrid = own(new THREE.CanvasTexture(gc));
