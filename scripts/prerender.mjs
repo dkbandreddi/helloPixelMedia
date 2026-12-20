@@ -40,7 +40,7 @@ function page(html, { title, description, path, noindex, ld, root, css = [], ogT
   html = setTag(html, /<meta property="og:type"[^>]*>/, `<meta property="og:type" content="${ogType}">`);
   html = setTag(html, /<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(title)}">`);
   html = html.replace(/<script type="application\/ld\+json"[^>]*>.*?<\/script>\n?/s, '');
-  if (ld) html = html.replace('</head>', `<script type="application/ld+json" data-page-ld>${JSON.stringify(ld)}</script>\n</head>`); // data-page-ld: usePage adopts this block instead of appending a duplicate
+  if (ld) html = html.replace('</head>', `<script type="application/ld+json" data-page-ld>${JSON.stringify(ld).replace(/</g, '\\u003c')}</script>\n</head>`); // data-page-ld: usePage adopts this block instead of appending a duplicate
   // the route's own (lazy) stylesheets, so the markup is styled even before the script has loaded the chunks
   css.filter((h) => !html.includes(h)).forEach((h) => { html = html.replace('</head>', `<link rel="stylesheet" href="${h}">\n</head>`); });
   if (noindex) html = html.replace('</head>', '<meta name="robots" content="noindex">\n</head>');
