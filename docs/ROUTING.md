@@ -5,7 +5,7 @@
 | URL | Page | Chunk |
 |---|---|---|
 | `/` | `src/pages/HomePage.jsx` (all homepage sections, hero scene) | main bundle |
-| `/services` (layout route `ServiceShell`) | `src/routes/ServicesIndex.jsx` | lazy |
+| `/services` (layout route `ServiceShell`) | `src/routes/ServicesIndex.jsx` | lazy; prerendered, `noindex` |
 | `/services/:slug` (9 slugs from `src/data/services.js`) | `src/routes/ServiceDetail.jsx`, one template | lazy |
 | anything else, unknown service slug | `src/routes/NotFound.jsx` | lazy |
 | `/about` | temporary stand-in, outside the shared layout (as before) | main bundle |
@@ -35,25 +35,16 @@ Every non-file path must be answered with `index.html` (200) so refresh and dire
 - Apache: `FallbackResource /index.html`
 Static assets under `/assets`, `/images`, `/brand` must keep their own paths (the rewrite applies only when no file matches).
 
-## Real HTTP 404s (not possible with a pure client render)
-The app renders a "not found" page with `noindex`, but the HTTP status is whatever the host returns for the rewrite (200). Before launch use
-prerendering (below) and then:
-1. Generate a static file for every valid URL (11 routes) and a `404.html` (the NotFound page).
-2. Configure the host to serve real files first, `404.html` with status 404 for everything else, and no catch-all rewrite.
-   The URL list is `/`, `/services` and `/services/<slug>` for each slug in `src/data/services.js`.
+## Real HTTP 404s
+Superseded by the static build (see "Current delivery and publication policy" below): `npm run build:static` writes a file for every route plus `404.html`, and the generated `.htaccess` answers unknown paths with a real 404. The `FallbackResource` / catch-all rewrites above apply to `npm run dev`, `vite preview` and hosts that are not using the static output.
 
 ## SEO: what exists, what does not
 Per route: `document.title`, meta description, canonical, one `h1`, breadcrumb links, `noindex` on not-found (`lib/usePage.js`).
 Client-side metadata is not a guarantee of indexing: crawlers that do not run JavaScript see only the `index.html` shell. Search engines
 that render JavaScript may index it, but this is not something to rely on.
 
-## Proposed prerendering approach (final SEO phase)
-Build-time static generation with Vite, no framework change: a small Node script run after `vite build` that starts the preview server (or
-uses `react-dom/server` with `StaticRouter`) and writes `dist/<route>/index.html` for each URL above, with the route's title, description,
-canonical and the rendered markup injected into the built `index.html`; the client then hydrates (`hydrateRoot`) or simply replaces the
-shell. Add `sitemap.xml` and `robots.txt` generated from the same service list. The WebGL/WebGPU parts are client-only and mount after
-hydration, so the prerender must stub or skip them (homepage canvases, Aero Shards). Alternatives: `vite-ssg`-style tooling or a headless
-browser snapshot (Puppeteer is already a dev dependency).
+## Prerendering
+Implemented (Stage 7, extended in Stage 2C): see "Technical SEO and prerender" and "Current delivery and publication policy" below. The client replaces the prerendered markup with `createRoot` (no hydration).
 
 ## Phase 2: service navigation
 - `ServiceShell.jsx` is a layout route for `/services` and `/services/:slug`: the breadcrumb and `ServiceNav` stay mounted across service-to-service and index navigation. An unknown slug skips the shell (not-found page).
@@ -134,3 +125,25 @@ Reusable: registry (`services.js`, `published`), routing, `ServiceShell` + dock,
 
 ### Deferred (website-wide, after all service and blog pages)
 Media compression, animated-logo video, global asset delivery, final font loading, CDN/cache config, full-site performance tuning. Industries We Serve and SEO vs Paid Advertising stay deferred.
+
+
+## Current delivery and publication policy (Stage 2C, 2026-12-20)
+
+**Prerendered routes (17):** `/`, `/services`, `/about`, `/blog`, the nine `/services/<slug>` pages and the four `/blog/<slug>` articles, plus `404.html`. `npm run build:static` writes `dist/index.html` (homepage, written last), `dist/services.html`, `dist/<route>.html` and the rest. Nothing is served from a client-only shell any more: raw HTML for each route contains its own content, one H1, title, description and (where listed) JSON-LD.
+
+**`/services`** is prerendered as `services.html` (321 words, one H1). It is `noindex` (meta tag plus `X-Robots-Tag`), keeps its own canonical (`https://hellopixelmedia.com/services`; `usePage` option `keepCanonical`) and is not in the sitemap. The generated rule is `RewriteRule ^services/?$ /services.html [L,E=HPM_NOINDEX:1]`. It used to fall back to the homepage shell with a canonical pointing at `/`; that no longer happens.
+
+**Homepage:** `/` is prerendered into `dist/index.html`. The snapshot sits in `<div id="root" data-prerender>`, hidden (`visibility:hidden`) until `RouteReady` in `RootLayout` removes the flag after the first commit; a `<noscript>` rule shows it when JavaScript is off. The masked headline is snapshotted unmeasured so the no-JS view shows plain text.
+
+**Publication matrix** (`published` in `src/data/services.js`, `LIST_DRAFTS` in `src/data/articles/config.js`):
+| Route | Indexable | In sitemap | Header and meta |
+|---|---|---|---|
+| `/` | yes | yes | none |
+| `/services/seo` | yes | yes | none |
+| `/services`, `/about`, `/blog`, 4 articles, 8 other services | no | no | `noindex` meta + `X-Robots-Tag: noindex` |
+| unknown paths | no | no | real 404 (`404.html`, `noindex`) |
+Changing publication is a deliberate owner decision; this stage did not change it.
+
+**Apache note:** per-directory `RewriteRule ... E=HPM_NOINDEX:1` is exposed to `mod_headers` as `REDIRECT_HPM_NOINDEX`; the generated header rules test both names.
+
+**Not verified (deferred production-readiness items):** behaviour of the generated `.htaccess` on the real host (LiteSpeed; the live domain currently serves a WordPress placeholder), Googlebot's rendering of the pages, and testing on physical devices. Verified locally on Apache 2.4 only.

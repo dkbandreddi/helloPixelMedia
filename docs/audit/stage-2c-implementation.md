@@ -166,8 +166,8 @@ Final publication and indexability matrix (local Apache, generated `.htaccess`):
 - All tests are Chromium (software GL), one Firefox smoke pass and a WebKit smoke pass with reduced motion. No physical device, no real GPU, no Safari on iOS.
 - The production host is LiteSpeed and currently serves a WordPress placeholder; rewrite and header behaviour is verified on Apache only. Hostname and slash redirects, social images, schema enrichment, the deployment plan and the city-spelling decision remain open (section 1, "Not done").
 - Googlebot's actual rendering of the homepage was not tested (no Search Console, no live URL).
-- `docs/ROUTING.md` still describes the old `/services` shell fallback.
-- 32 words of service and blog card text appear in the prerender but not in the motion-mode DOM at sample time; cause not established.
+- The 32 words that appeared in the prerender but not in the sampled motion-mode DOM are explained (section 8): expected dynamic behaviour, not a content mismatch.
+- `docs/ROUTING.md` was updated in the housekeeping pass (section 8).
 
 ### 7.7 Decisions
 | Item | Decision |
@@ -183,3 +183,19 @@ Final publication and indexability matrix (local Apache, generated `.htaccess`):
 | LiteSpeed/production behaviour, Googlebot rendering, owner-dependent SEO items | DEFERRED |
 
 **Stage 2C is closed.**
+
+## 8. Housekeeping after closure (2026-12-20)
+
+**`docs/ROUTING.md`** now describes the prerendered `/services` route, the 17 prerendered routes, the homepage handover and the publication matrix, and marks the old SPA-fallback and "proposed prerendering" sections as superseded.
+
+**The 32 words (`stage-2d-evidence/missing_words.py`, `missing-words.json`).** Compared text nodes of the prerendered homepage with the live DOM (Chromium, software GL, 1440 and 390 px, motion and reduced motion). Cause by group:
+| Group | Cause | Verdict |
+|---|---|---|
+| Nine service-card blurbs ("Rank higher and earn relevant organic traffic.", "Story-driven commercials and digital ads." etc.) and the 28-card total (services + articles) | **Conditional rendering plus delayed content.** `CardShowcase` mounts the card stack only after its entrance fires (`onEnter -> setShown(true)`); in reduced motion it mounts immediately. At the top of the page the live DOM has 2 card bodies; after scrolling to `#services` it has 11, and the service blurbs are all present | Expected |
+| Counters such as "02 / 09" | **Markup split**: live markup is `<b>02</b> / 09`, the prerender text-node comparison split it differently | Artefact of my comparison |
+| "01, Social Media Marketing. ..." and "01, Case Study. ..." | **Carousel state**: an `sr-only aria-live` region that always describes the currently active card; live shows whichever card is active | Expected |
+| Five long review excerpts | **Not missing.** All 9 prerendered review texts are present exactly in the live DOM; motion mode just clones them for the marquee (36 nodes, 9 distinct). My first normalisation mismatched the typographic apostrophe and ellipsis | Artefact of my comparison |
+| "hello pixel" | `StaticLogo` fallback text in the prerender; live shows the animated logo video instead | Expected |
+Responsive behaviour did not change the outcome (identical groups at 390 px). No content mismatch and no defect, so no production change.
+
+**Deferred production-readiness items (recorded, not done):** Googlebot rendering check, physical-device testing, LiteSpeed verification of `.htaccess` behaviour.
