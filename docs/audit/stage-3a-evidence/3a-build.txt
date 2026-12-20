@@ -1,0 +1,134 @@
+
+> hello-pixel-orbit-hero@0.1.0 build:static
+> vite build && node scripts/prerender.mjs
+
+vite v8.4.2 building client environment for production...
+transforming...
+✓ 412 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                                     7.17 kB │ gzip:   2.51 kB
+dist/assets/AeroShards-51-7D8uK.css                 0.15 kB │ gzip:   0.12 kB
+dist/assets/LaserFlow-CsugpElN.css                  0.16 kB │ gzip:   0.12 kB
+dist/assets/ServiceSection-DoD-oj4Q.css             1.38 kB │ gzip:   0.63 kB
+dist/assets/PixelCard-CIwDNGr2.css                  1.45 kB │ gzip:   0.55 kB
+dist/assets/benefits-C_W8YEcg.css                   1.53 kB │ gzip:   0.67 kB
+dist/assets/activation-DW-Z6di2.css                 1.79 kB │ gzip:   0.74 kB
+dist/assets/CampaignPipeline-CXptRKN-.css           3.34 kB │ gzip:   1.10 kB
+dist/assets/google-ads-BMo-dysK.css                 4.35 kB │ gzip:   1.35 kB
+dist/assets/web-development-DKFsnJ7Z.css            4.70 kB │ gzip:   1.61 kB
+dist/assets/ReactorSection-BizzuYuJ.css             5.09 kB │ gzip:   1.65 kB
+dist/assets/gbp-DdwjX4-y.css                        5.60 kB │ gzip:   1.78 kB
+dist/assets/PerformanceAdvantage-CC7E2wh0.css       5.78 kB │ gzip:   1.50 kB
+dist/assets/JourneySection-C0YjdI6k.css             6.15 kB │ gzip:   1.88 kB
+dist/assets/support-DHCsvS1k.css                    6.18 kB │ gzip:   1.94 kB
+dist/assets/MetaHero-78gEDE3b.css                   6.31 kB │ gzip:   2.09 kB
+dist/assets/seo-DlJuKI-d.css                        6.51 kB │ gzip:   2.05 kB
+dist/assets/SocialTunnel3D-B439c6zS.css             6.71 kB │ gzip:   2.16 kB
+dist/assets/mobile-hero-BojFLYGp.css                7.42 kB │ gzip:   2.33 kB
+dist/assets/tv-BXbh2d-G.css                         7.86 kB │ gzip:   2.50 kB
+dist/assets/service-pages-C8hISq1w.css              7.91 kB │ gzip:   2.41 kB
+dist/assets/solutions-CYDhHyDt.css                  8.17 kB │ gzip:   2.04 kB
+dist/assets/mobile-sections-W0CiVOuP.css            8.43 kB │ gzip:   2.15 kB
+dist/assets/WebSections-CY44jW2Y.css                9.20 kB │ gzip:   2.24 kB
+dist/assets/MetaSections-D0y-bJsW.css               9.84 kB │ gzip:   2.32 kB
+dist/assets/SocialSections-AUZKeNYA.css            10.38 kB │ gzip:   2.69 kB
+dist/assets/social-hero-C8h8WSol.css               11.39 kB │ gzip:   3.30 kB
+dist/assets/About-D00cmB0T.css                     14.73 kB │ gzip:   3.80 kB
+dist/assets/cinema-DnOvk8Lq.css                    15.38 kB │ gzip:   3.70 kB
+dist/assets/blog-editorial-D3iG2f5y.css            22.21 kB │ gzip:   5.08 kB
+dist/assets/index-BGG0JQgt.css                     90.66 kB │ gzip:  20.24 kB
+dist/assets/useHashScroll-BM9YMdF6.js               0.21 kB │ gzip:   0.20 kB
+dist/assets/useDisclosure-d2qP6HLb.js               0.27 kB │ gzip:   0.21 kB
+dist/assets/benefits-BETxHKlx.js                    0.49 kB │ gzip:   0.29 kB
+dist/assets/NotFound-DXNHYyYv.js                    0.83 kB │ gzip:   0.46 kB
+dist/assets/ServicesIndex-AX78SzzL.js               0.90 kB │ gzip:   0.49 kB
+dist/assets/fpsMeter-BYNq87Xn.js                    1.07 kB │ gzip:   0.65 kB
+dist/assets/FaqAccordion-BnsHdPlP.js                1.36 kB │ gzip:   0.66 kB
+dist/assets/ServiceSection-CqXTOhww.js              1.52 kB │ gzip:   0.83 kB
+dist/assets/AdvertisingSolutions-REIY8td6.js        2.71 kB │ gzip:   1.07 kB
+dist/assets/EcoGallery-Cvamv97C.js                  2.76 kB │ gzip:   1.07 kB
+dist/assets/ServiceShell-aCQxOaK5.js                3.35 kB │ gzip:   1.29 kB
+dist/assets/BenefitsSection-D7IAd2bg.js             3.45 kB │ gzip:   1.48 kB
+dist/assets/mobile-hero-D1dRpi-v.js                 3.83 kB │ gzip:   1.18 kB
+dist/assets/gbp-BRutmgAN.js                         3.84 kB │ gzip:   1.48 kB
+dist/assets/MobileHero-ChXYCmK2.js                  3.95 kB │ gzip:   1.56 kB
+dist/assets/TvHero-DhPE43lm.js                      4.21 kB │ gzip:   1.65 kB
+dist/assets/CampaignPipeline-BSbERhwH.js            4.44 kB │ gzip:   1.39 kB
+dist/assets/ReactorSection-CXkwz7QL.js              4.54 kB │ gzip:   1.84 kB
+dist/assets/GoogleAdsClosing-BdZ4ByH0.js            4.76 kB │ gzip:   1.76 kB
+dist/assets/CinemaHero-tF4XoJob.js                  4.80 kB │ gzip:   1.93 kB
+dist/assets/JourneySection-CwaKy1yY.js              5.41 kB │ gzip:   2.05 kB
+dist/assets/Blog-Dm1BZjro.js                        6.18 kB │ gzip:   1.93 kB
+dist/assets/MetaHero-8E6fkhEM.js                    6.71 kB │ gzip:   2.37 kB
+dist/assets/GbpHero-wDW-zqI9.js                     6.86 kB │ gzip:   2.50 kB
+dist/assets/web-development-CBh5SgdD.js             7.18 kB │ gzip:   2.58 kB
+dist/assets/google-ads-DD_VzYBq.js                  7.21 kB │ gzip:   2.93 kB
+dist/assets/SupportSections-BULVKvjj.js             7.46 kB │ gzip:   2.29 kB
+dist/assets/seo-BGI4UsyR.js                         8.59 kB │ gzip:   3.25 kB
+dist/assets/seo-journey-DIbUN7kv.js                 9.41 kB │ gzip:   3.20 kB
+dist/assets/PerformanceAdvantage-DBF2jIXZ.js        9.78 kB │ gzip:   3.00 kB
+dist/assets/TvSections-CkfEttaI.js                  9.93 kB │ gzip:   2.67 kB
+dist/assets/CinemaSections-BswqrlNa.js             10.14 kB │ gzip:   2.82 kB
+dist/assets/PixelCard-C-fhw44u.js                  10.34 kB │ gzip:   4.28 kB
+dist/assets/ads-sculptures-C7x_Aet4.js             10.70 kB │ gzip:   2.75 kB
+dist/assets/createAboutParticleScene-B95ghEEX.js   11.20 kB │ gzip:   5.24 kB
+dist/assets/ServiceDetail-iv4H7M28.js              12.69 kB │ gzip:   3.31 kB
+dist/assets/tv-MzU7LSAQ.js                         13.41 kB │ gzip:   3.52 kB
+dist/assets/GbpSections-BePDc3JY.js                13.47 kB │ gzip:   3.42 kB
+dist/assets/MobileSections-BYbXWDi6.js             13.74 kB │ gzip:   3.41 kB
+dist/assets/createProcessDnaScene-hBZehVEV.js      14.41 kB │ gzip:   6.17 kB
+dist/assets/createSeoReactorScene-DG8Mu34u.js      15.22 kB │ gzip:   6.57 kB
+dist/assets/BlogArticle-DQGt7PDj.js                15.58 kB │ gzip:   5.31 kB
+dist/assets/seo-sculptures-8CxRObUp.js             17.84 kB │ gzip:   4.69 kB
+dist/assets/cinema-media-DIkM5MWt.js               17.92 kB │ gzip:   4.71 kB
+dist/assets/SocialSections-DIa26jQO.js             18.20 kB │ gzip:   4.28 kB
+dist/assets/WebSections-C3xnswcu.js                19.87 kB │ gzip:   5.43 kB
+dist/assets/SocialHero-C0LdgEuK.js                 20.15 kB │ gzip:   7.80 kB
+dist/assets/createHeroScene-Bg5UWnak.js            21.34 kB │ gzip:   9.88 kB
+dist/assets/About-Ha1wh3GD.js                      23.84 kB │ gzip:   7.17 kB
+dist/assets/MetaSections-D4nV91J6.js               24.03 kB │ gzip:   5.35 kB
+dist/assets/LaserFlow-DOZfbLrm.js                  25.29 kB │ gzip:   9.35 kB
+dist/assets/blog-editorial-yEyavByR.js             75.81 kB │ gzip:  24.84 kB
+dist/assets/SocialTunnel3D-DWV2LJpN.js             81.28 kB │ gzip:  28.63 kB
+dist/assets/AeroShards-DTDwfqcq.js                195.38 kB │ gzip:  62.69 kB
+dist/assets/three.module-BR51YtD3.js              532.90 kB │ gzip: 134.50 kB
+dist/assets/index-U2Db5Hoo.js                     772.49 kB │ gzip: 254.08 kB
+
+[plugin builtin:vite-reporter] 
+(!) Some chunks are larger than 500 kB after minification. Consider:
+- Using dynamic import() to code-split the application
+- Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+- Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+✓ built in 1m 1s
+[PLUGIN_TIMINGS] JavaScript callbacks ran for 61.0s of the 61.2s build (100%).
+
+  total  %build  calls   avg   max  callback
+   3.2s      5%      1  3.2s  3.2s  plugin vite:build-import-analysis · generateBundle
+      -       -     52     -     -  plugin vite:css · transform
+      -       -     52     -     -  plugin vite:css-post · transform
+      -       -      2     -     -  plugin vite:asset · load
+
+A "-" means calls of that hook overlapped, so their times include other work.
+To see how much CPU time that hook uses, run the build with `node --cpu-prof`.
+
+Learn more at https://rolldown.rs/reference/InputOptions.checks#bundlertimings
+
+/services/seo -> services/seo.html (46374 chars)
+/services/social-media-marketing -> services/social-media-marketing.html (62971 chars)
+/services/web-development -> services/web-development.html (71376 chars)
+/services/google-ads -> services/google-ads.html (91745 chars)
+/services/meta-ads -> services/meta-ads.html (73341 chars)
+/services/google-business-profile-management -> services/google-business-profile-management.html (65929 chars)
+/services/mobile-app-development -> services/mobile-app-development.html (65406 chars)
+/services/video-production -> services/video-production.html (75171 chars)
+/services/tv-commercials-digital-ads -> services/tv-commercials-digital-ads.html (108950 chars)
+/about -> about.html (33211 chars)
+/blog -> blog.html (29350 chars)
+/blog/osj-aesthetic-solutions-social-media-marketing -> blog/osj-aesthetic-solutions-social-media-marketing.html (39711 chars)
+/blog/steel-group-corporate-video-storytelling -> blog/steel-group-corporate-video-storytelling.html (37473 chars)
+/blog/future-kart-solutions-ecommerce-brand-storytelling -> blog/future-kart-solutions-ecommerce-brand-storytelling.html (37700 chars)
+/blog/why-social-media-marketing-is-important-2027 -> blog/why-social-media-marketing-is-important-2027.html (59346 chars)
+/services -> services.html (21626 chars)
+/ -> index.html (91222 chars)
+exit 0

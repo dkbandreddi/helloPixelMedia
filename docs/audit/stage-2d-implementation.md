@@ -47,7 +47,7 @@ Setup: Chromium (SwiftShader), DPR 1, viewports 1440x900 and 390x900, `prefers-r
 
 ## 4. Static build (`npm run build:static`)
 
-Exit 0, full output kept in `build-static.log`. Only warning: the existing chunk-size warning for `index` (772 kB), unchanged.
+Exit 0, full output kept in `build-static.txt`. Only warning: the existing chunk-size warning for `index` (772 kB), unchanged.
 
 - 17 routes prerendered (`/`, `/services`, 9 service pages, `/about`, `/blog`, 4 articles). All have meaningful content; word counts per route are **identical to the baseline build**.
 - One `<h1>` on every route.
