@@ -1,0 +1,211 @@
+{
+ "compared": 36259,
+ "changedElements": 0,
+ "perRoute": {
+  "/@1440": {
+   "elements": 1942,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/about@1440": {
+   "elements": 677,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services@1440": {
+   "elements": 394,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/blog@1440": {
+   "elements": 442,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/seo@1440": {
+   "elements": 888,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/social-media-marketing@1440": {
+   "elements": 1085,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/web-development@1440": {
+   "elements": 1283,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/google-ads@1440": {
+   "elements": 1637,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/meta-ads@1440": {
+   "elements": 1303,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/google-business-profile-management@1440": {
+   "elements": 1382,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/mobile-app-development@1440": {
+   "elements": 1345,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/video-production@1440": {
+   "elements": 1590,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/tv-commercials-digital-ads@1440": {
+   "elements": 1697,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/blog/osj-aesthetic-solutions-social-media-marketing@1440": {
+   "elements": 554,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/blog/steel-group-corporate-video-storytelling@1440": {
+   "elements": 521,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/blog/future-kart-solutions-ecommerce-brand-storytelling@1440": {
+   "elements": 522,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/blog/why-social-media-marketing-is-important-2027@1440": {
+   "elements": 860,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/@390": {
+   "elements": 1957,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/about@390": {
+   "elements": 677,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services@390": {
+   "elements": 394,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/blog@390": {
+   "elements": 442,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/seo@390": {
+   "elements": 888,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/social-media-marketing@390": {
+   "elements": 1085,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/web-development@390": {
+   "elements": 1283,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/google-ads@390": {
+   "elements": 1637,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/meta-ads@390": {
+   "elements": 1303,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/google-business-profile-management@390": {
+   "elements": 1382,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/mobile-app-development@390": {
+   "elements": 1345,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/video-production@390": {
+   "elements": 1590,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/services/tv-commercials-digital-ads@390": {
+   "elements": 1697,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/blog/osj-aesthetic-solutions-social-media-marketing@390": {
+   "elements": 554,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/blog/steel-group-corporate-video-storytelling@390": {
+   "elements": 521,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/blog/future-kart-solutions-ecommerce-brand-storytelling@390": {
+   "elements": 522,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  },
+  "/blog/why-social-media-marketing-is-important-2027@390": {
+   "elements": 860,
+   "missing": 0,
+   "added": 0,
+   "changed": 0
+  }
+ },
+ "examples": []
+}

@@ -1,0 +1,167 @@
+{
+ "about-1440.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "about-390.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "article-1440.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "article-390.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "blog-1440.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "blog-390.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "home-1440.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": [
+    724,
+    8929,
+    725,
+    8934
+   ]
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "home-390.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "meta-1440.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "meta-390.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "mobile-1440.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "mobile-390.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "seo-1440.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "seo-390.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "video-1440.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ },
+ "video-390.png": {
+  "noise": {
+   "pct": 0.0,
+   "bbox": null
+  },
+  "after": {
+   "pct": 0.0,
+   "bbox": null
+  }
+ }
+}

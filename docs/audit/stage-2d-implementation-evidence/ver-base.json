@@ -1,0 +1,172 @@
+{
+ "/": {
+  "h1": 1,
+  "words": 1686,
+  "title": "Hello Pixel Media | Creative Digital Marketing Agency, Mumbai and Beng",
+  "canon": "https://hellopixelmedia.com/",
+  "robots": null,
+  "jsonld": 1,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/services": {
+  "h1": 1,
+  "words": 331,
+  "title": "Services | Hello Pixel Media",
+  "canon": "https://hellopixelmedia.com/services",
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/services/seo": {
+  "h1": 1,
+  "words": 1447,
+  "title": "SEO Services | Search Engine Optimization Agency \u2013 Hello Pixel Media",
+  "canon": "https://hellopixelmedia.com/services/seo",
+  "robots": null,
+  "jsonld": 1,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/services/social-media-marketing": {
+  "h1": 1,
+  "words": 2592,
+  "title": "Social Media Marketing Agency | Social Media Management Services \u2013 HPM",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/services/web-development": {
+  "h1": 1,
+  "words": 2640,
+  "title": "Creative Website Design &amp; Development Agency | Hello Pixel Media",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/services/google-ads": {
+  "h1": 1,
+  "words": 2166,
+  "title": "Google Ads Agency | PPC &amp; Google Ads Management Services \u2013 HPM",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/services/meta-ads": {
+  "h1": 1,
+  "words": 3022,
+  "title": "Meta Ads Agency | Facebook &amp; Instagram Ads Management Services \u2013 H",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/services/google-business-profile-management": {
+  "h1": 1,
+  "words": 3515,
+  "title": "Google Business Profile Management in Mumbai &amp; Bangalore | HPM",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/services/mobile-app-development": {
+  "h1": 1,
+  "words": 3482,
+  "title": "Mobile App Development Company in Mumbai &amp; Bangalore | HPM",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/services/video-production": {
+  "h1": 1,
+  "words": 3648,
+  "title": "Cinematic Video Production Company in Mumbai &amp; Bangalore | HPM",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/services/tv-commercials-digital-ads": {
+  "h1": 1,
+  "words": 3906,
+  "title": "TV Commercial &amp; Digital Ad Production in Mumbai &amp; Bangalore | ",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/about": {
+  "h1": 1,
+  "words": 524,
+  "title": "About Hello Pixel Media | Creative Digital Agency",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/blog": {
+  "h1": 1,
+  "words": 674,
+  "title": "Blogs: Case Studies &amp; Marketing Insights | Hello Pixel Media",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 0,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/blog/osj-aesthetic-solutions-social-media-marketing": {
+  "h1": 1,
+  "words": 2169,
+  "title": "Social Media Marketing for Aesthetic Clinics: OSJ Case Study | HPM",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 1,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/blog/steel-group-corporate-video-storytelling": {
+  "h1": 1,
+  "words": 1854,
+  "title": "Corporate Video Editing: Steel Group India &amp; Kenya Case Study | HP",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 1,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/blog/future-kart-solutions-ecommerce-brand-storytelling": {
+  "h1": 1,
+  "words": 1960,
+  "title": "B2B Brand Storytelling: Future Kart Solutions Case Study | HPM",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 1,
+  "jsonld_dupe": false,
+  "missing": []
+ },
+ "/blog/why-social-media-marketing-is-important-2027": {
+  "h1": 1,
+  "words": 4140,
+  "title": "Why Social Media Marketing Is Important in 2027 | HPM",
+  "canon": null,
+  "robots": "noindex",
+  "jsonld": 1,
+  "jsonld_dupe": false,
+  "missing": []
+ }
+}

@@ -1,0 +1,38 @@
+{
+ "1440-reduce": {
+  "errors_amber": [],
+  "errors_gold": [],
+  "sections": [
+   "hero",
+   "reactor",
+   "benefits",
+   "journey",
+   "why",
+   "cta"
+  ]
+ },
+ "390-reduce": {
+  "errors_amber": [],
+  "errors_gold": [],
+  "sections": [
+   "hero",
+   "reactor",
+   "benefits",
+   "journey",
+   "why",
+   "cta"
+  ]
+ },
+ "1440-no-preference": {
+  "errors_amber": [],
+  "errors_gold": [],
+  "sections": [
+   "hero",
+   "reactor",
+   "benefits",
+   "journey",
+   "why",
+   "cta"
+  ]
+ }
+}

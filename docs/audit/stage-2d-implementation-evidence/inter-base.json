@@ -1,0 +1,1173 @@
+{
+ "reduce:google-ads": {
+  "buttons": 4,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Management Deliverables"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Management Deliverables"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Management Deliverables"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Management Deliverables"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Management Deliverables"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "reduce:mobile-app-development": {
+  "buttons": 8,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 259,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 259,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "reduce:video-production": {
+  "buttons": 8,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 291,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables (8)"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 291,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables (8)"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "reduce:meta-ads": {
+  "buttons": 8,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 343,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 343,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "reduce:social-media-marketing": {
+  "buttons": 7,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "reduce:tv-commercials-digital-ads": {
+  "buttons": 8,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 312,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables (8)"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 312,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables (8)"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "reduce:web-development": {
+  "buttons": 7,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "reduce:hover-home": {
+  "navLink": {
+   "rest": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   },
+   "focus": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   }
+  },
+  "navActive": {
+   "rest": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   },
+   "focus": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   }
+  },
+  "footerLink": {
+   "rest": {
+    "color": "rgb(180, 169, 200)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(180, 169, 200)",
+    "borderBottomColor": "rgb(180, 169, 200)",
+    "borderLeftColor": "rgb(180, 169, 200)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(180, 169, 200)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(180, 169, 200)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(245, 242, 250)",
+    "backgroundColor": "rgba(196, 181, 253, 0.1)",
+    "borderTopColor": "rgb(245, 242, 250)",
+    "borderBottomColor": "rgb(245, 242, 250)",
+    "borderLeftColor": "rgb(245, 242, 250)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(245, 242, 250)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(245, 242, 250)",
+    "opacity": "1"
+   },
+   "focus": {
+    "color": "rgb(245, 242, 250)",
+    "backgroundColor": "rgba(196, 181, 253, 0.1)",
+    "borderTopColor": "rgb(245, 242, 250)",
+    "borderBottomColor": "rgb(245, 242, 250)",
+    "borderLeftColor": "rgb(245, 242, 250)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(245, 242, 250)",
+    "opacity": "1"
+   }
+  },
+  "contactCard": {
+   "rest": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgba(196, 181, 253, 0.3)",
+    "borderBottomColor": "rgba(196, 181, 253, 0.3)",
+    "borderLeftColor": "rgba(196, 181, 253, 0.3)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(242, 238, 250)",
+    "boxShadow": "rgba(255, 255, 255, 0.34) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.1) 1px 0px 0px 0px inset, rgba(5, 2, 14, 0.55) 0px -1px 0px 0px inset, rgba(120, 90, 210, 0.14) 0px 0px 0px 1px inset, rgba(139, 92, 246, 0.35) 0px -14px 24px -16px inset, rgba(4, 2, 12, 0.95) 0px 26px 44px -26px, rgba(4, 2, 12, 0.7) 0px 8px 16px -10px",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgba(196, 181, 253, 0.3)",
+    "borderBottomColor": "rgba(196, 181, 253, 0.3)",
+    "borderLeftColor": "rgba(196, 181, 253, 0.3)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(242, 238, 250)",
+    "boxShadow": "rgba(255, 255, 255, 0.34) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.1) 1px 0px 0px 0px inset, rgba(5, 2, 14, 0.55) 0px -1px 0px 0px inset, rgba(120, 90, 210, 0.14) 0px 0px 0px 1px inset, rgba(139, 92, 246, 0.35) 0px -14px 24px -16px inset, rgba(4, 2, 12, 0.95) 0px 26px 44px -26px, rgba(4, 2, 12, 0.7) 0px 8px 16px -10px",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   },
+   "focus": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgba(221, 214, 254, 0.95)",
+    "borderBottomColor": "rgba(221, 214, 254, 0.95)",
+    "borderLeftColor": "rgba(221, 214, 254, 0.95)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "rgba(255, 255, 255, 0.34) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.1) 1px 0px 0px 0px inset, rgba(5, 2, 14, 0.55) 0px -1px 0px 0px inset, rgba(120, 90, 210, 0.14) 0px 0px 0px 1px inset, rgba(139, 92, 246, 0.35) 0px -14px 24px -16px inset, rgba(4, 2, 12, 0.95) 0px 26px 44px -26px, rgba(4, 2, 12, 0.7) 0px 8px 16px -10px",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   }
+  },
+  "contactGo": {
+   "rest": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(196, 181, 253, 0.2)",
+    "borderTopColor": "rgba(196, 181, 253, 0.45)",
+    "borderBottomColor": "rgba(196, 181, 253, 0.45)",
+    "borderLeftColor": "rgba(196, 181, 253, 0.45)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(242, 238, 250)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(196, 181, 253, 0.2)",
+    "borderTopColor": "rgba(196, 181, 253, 0.45)",
+    "borderBottomColor": "rgba(196, 181, 253, 0.45)",
+    "borderLeftColor": "rgba(196, 181, 253, 0.45)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(242, 238, 250)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   },
+   "focus": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(196, 181, 253, 0.2)",
+    "borderTopColor": "rgba(196, 181, 253, 0.45)",
+    "borderBottomColor": "rgba(196, 181, 253, 0.45)",
+    "borderLeftColor": "rgba(196, 181, 253, 0.45)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(242, 238, 250)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   }
+  }
+ },
+ "reduce:hover-seo": {
+  "svNavAll": {
+   "rest": {
+    "color": "rgb(196, 181, 253)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(196, 181, 253)",
+    "borderBottomColor": "rgb(196, 181, 253)",
+    "borderLeftColor": "rgb(196, 181, 253)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(196, 181, 253)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(196, 181, 253, 0.09)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   }
+  },
+  "svHeroCap": null
+ },
+ "_errors:reduce": [],
+ "no-preference:google-ads": {
+  "buttons": 4,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Management Deliverables"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Management Deliverables"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Management Deliverables"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Management Deliverables"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Management Deliverables"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "no-preference:mobile-app-development": {
+  "buttons": 8,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 259,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 259,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "no-preference:video-production": {
+  "buttons": 8,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 291,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables (8)"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 291,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables (8)"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "no-preference:meta-ads": {
+  "buttons": 8,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 343,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 343,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "no-preference:social-media-marketing": {
+  "buttons": 7,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "no-preference:tv-commercials-digital-ads": {
+  "buttons": 8,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 312,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables (8)"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 312,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables (8)"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables (8)"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "no-preference:web-development": {
+  "buttons": 7,
+  "closed": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterClick": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSecondClick": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "afterEnter": {
+   "exp": "true",
+   "cls": true,
+   "panelH": 282,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Hide Deliverables"
+  },
+  "afterSpace": {
+   "exp": "false",
+   "cls": false,
+   "panelH": 0,
+   "panelIsRegion": "region",
+   "labelledResolves": true,
+   "headingFound": true,
+   "label": "Explore Deliverables"
+  },
+  "focusKeptOnButton": true,
+  "secondCardStaysClosed": true
+ },
+ "no-preference:hover-home": {
+  "navLink": {
+   "rest": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   },
+   "focus": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   }
+  },
+  "navActive": {
+   "rest": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   },
+   "focus": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   }
+  },
+  "footerLink": {
+   "rest": {
+    "color": "rgb(180, 169, 200)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(180, 169, 200)",
+    "borderBottomColor": "rgb(180, 169, 200)",
+    "borderLeftColor": "rgb(180, 169, 200)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(180, 169, 200)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(180, 169, 200)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(245, 242, 250)",
+    "backgroundColor": "rgba(196, 181, 253, 0.1)",
+    "borderTopColor": "rgb(245, 242, 250)",
+    "borderBottomColor": "rgb(245, 242, 250)",
+    "borderLeftColor": "rgb(245, 242, 250)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(245, 242, 250)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(245, 242, 250)",
+    "opacity": "1"
+   },
+   "focus": {
+    "color": "rgb(245, 242, 250)",
+    "backgroundColor": "rgba(196, 181, 253, 0.1)",
+    "borderTopColor": "rgb(245, 242, 250)",
+    "borderBottomColor": "rgb(245, 242, 250)",
+    "borderLeftColor": "rgb(245, 242, 250)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(245, 242, 250)",
+    "opacity": "1"
+   }
+  },
+  "contactCard": {
+   "rest": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgba(196, 181, 253, 0.3)",
+    "borderBottomColor": "rgba(196, 181, 253, 0.3)",
+    "borderLeftColor": "rgba(196, 181, 253, 0.3)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(242, 238, 250)",
+    "boxShadow": "rgba(255, 255, 255, 0.34) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.1) 1px 0px 0px 0px inset, rgba(5, 2, 14, 0.55) 0px -1px 0px 0px inset, rgba(120, 90, 210, 0.14) 0px 0px 0px 1px inset, rgba(139, 92, 246, 0.35) 0px -14px 24px -16px inset, rgba(4, 2, 12, 0.95) 0px 26px 44px -26px, rgba(4, 2, 12, 0.7) 0px 8px 16px -10px",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgba(226, 218, 255, 0.9)",
+    "borderBottomColor": "rgba(226, 218, 255, 0.9)",
+    "borderLeftColor": "rgba(226, 218, 255, 0.9)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(242, 238, 250)",
+    "boxShadow": "rgba(255, 255, 255, 0.5) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.16) 1px 0px 0px 0px inset, rgba(5, 2, 14, 0.55) 0px -1px 0px 0px inset, rgba(196, 181, 253, 0.3) 0px 0px 0px 1px inset, rgba(167, 139, 250, 0.55) 0px -14px 26px -14px inset, rgba(167, 139, 250, 0.28) 0px 0px 0px 1px, rgba(139, 92, 246, 0.65) 0px 0px 34px -8px, rgba(4, 2, 12, 0.95) 0px 26px 44px -26px",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   },
+   "focus": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgba(221, 214, 254, 0.95)",
+    "borderBottomColor": "rgba(221, 214, 254, 0.95)",
+    "borderLeftColor": "rgba(221, 214, 254, 0.95)",
+    "outlineStyle": "solid",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "rgba(255, 255, 255, 0.5) 0px 1px 0px 0px inset, rgba(255, 255, 255, 0.16) 1px 0px 0px 0px inset, rgba(5, 2, 14, 0.55) 0px -1px 0px 0px inset, rgba(196, 181, 253, 0.3) 0px 0px 0px 1px inset, rgba(167, 139, 250, 0.55) 0px -14px 26px -14px inset, rgba(167, 139, 250, 0.28) 0px 0px 0px 1px, rgba(139, 92, 246, 0.65) 0px 0px 34px -8px, rgba(4, 2, 12, 0.95) 0px 26px 44px -26px",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   }
+  },
+  "contactGo": {
+   "rest": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(196, 181, 253, 0.2)",
+    "borderTopColor": "rgba(196, 181, 253, 0.45)",
+    "borderBottomColor": "rgba(196, 181, 253, 0.45)",
+    "borderLeftColor": "rgba(196, 181, 253, 0.45)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(242, 238, 250)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(196, 181, 253, 0.2)",
+    "borderTopColor": "rgba(196, 181, 253, 0.45)",
+    "borderBottomColor": "rgba(196, 181, 253, 0.45)",
+    "borderLeftColor": "rgba(196, 181, 253, 0.45)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(242, 238, 250)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   },
+   "focus": {
+    "color": "rgb(242, 238, 250)",
+    "backgroundColor": "rgba(196, 181, 253, 0.2)",
+    "borderTopColor": "rgba(196, 181, 253, 0.45)",
+    "borderBottomColor": "rgba(196, 181, 253, 0.45)",
+    "borderLeftColor": "rgba(196, 181, 253, 0.45)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(242, 238, 250)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(242, 238, 250)",
+    "opacity": "1"
+   }
+  }
+ },
+ "no-preference:hover-seo": {
+  "svNavAll": {
+   "rest": {
+    "color": "rgb(196, 181, 253)",
+    "backgroundColor": "rgba(0, 0, 0, 0)",
+    "borderTopColor": "rgb(196, 181, 253)",
+    "borderBottomColor": "rgb(196, 181, 253)",
+    "borderLeftColor": "rgb(196, 181, 253)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(196, 181, 253)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(196, 181, 253)",
+    "opacity": "1"
+   },
+   "hover": {
+    "color": "rgb(255, 255, 255)",
+    "backgroundColor": "rgba(196, 181, 253, 0.09)",
+    "borderTopColor": "rgb(255, 255, 255)",
+    "borderBottomColor": "rgb(255, 255, 255)",
+    "borderLeftColor": "rgb(255, 255, 255)",
+    "outlineStyle": "none",
+    "outlineColor": "rgb(255, 255, 255)",
+    "boxShadow": "none",
+    "textDecorationColor": "rgb(255, 255, 255)",
+    "opacity": "1"
+   }
+  },
+  "svHeroCap": null
+ },
+ "_errors:no-preference": [],
+ "mobile-menu": {
+  "links": {
+   "color": "rgb(242, 238, 250)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "borderTopColor": "rgba(196, 181, 253, 0.22)",
+   "borderBottomColor": "rgba(196, 181, 253, 0.22)",
+   "borderLeftColor": "rgba(196, 181, 253, 0.22)",
+   "outlineStyle": "none",
+   "outlineColor": "rgb(242, 238, 250)",
+   "boxShadow": "rgba(255, 255, 255, 0.18) 0px 1px 0px 0px inset, rgba(8, 4, 22, 0.8) 0px 24px 50px -20px",
+   "textDecorationColor": "rgb(242, 238, 250)",
+   "opacity": "1"
+  },
+  "mmAll": {
+   "color": "rgb(196, 181, 253)",
+   "backgroundColor": "rgba(0, 0, 0, 0)",
+   "borderTopColor": "rgba(196, 181, 253, 0.16)",
+   "borderBottomColor": "rgb(196, 181, 253)",
+   "borderLeftColor": "rgb(196, 181, 253)",
+   "outlineStyle": "none",
+   "outlineColor": "rgb(196, 181, 253)",
+   "boxShadow": "none",
+   "textDecorationColor": "rgb(196, 181, 253)",
+   "opacity": "1"
+  }
+ },
+ "_errors:mobile": []
+}

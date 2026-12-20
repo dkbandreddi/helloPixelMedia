@@ -1,0 +1,547 @@
+src/styles/contact.css
+  FAIL 2a :52 purple-to-pink gradient on .ct-card[data-id=instagram] .ct-ico | fix: One anchor hue; drop the gradient
+  FAIL 2a :112 purple-to-pink gradient on .ct-app--instagram
+  FAIL 2a :174 purple-to-pink gradient on .ig-av
+  FAIL 48 :15 colour literal rgb(10 5 24/.74) outside tokens (background on .ct-stage::before) | fix: Lift the value into the token block
+  FAIL 48 :15 colour literal rgb(10 5 24/.5) outside tokens (background on .ct-stage::before)
+  FAIL 48 :21 colour literal rgb(167 139 250/.16) outside tokens (stroke on .ct-fib-glow)
+  FAIL 48 :22 colour literal rgb(196 181 253/.55) outside tokens (stroke on .ct-fib)
+  FAIL 48 :24 colour literal rgb(139 92 246/.34) outside tokens (stroke on .ct-hot-glow)
+  FAIL 48 :25 colour literal rgb(233 226 255/.95) outside tokens (stroke on .ct-hot-core)
+  FAIL 48 :29 colour literal rgb(139 92 246/.5) outside tokens (stroke on .pl-halo)
+  FAIL 48 :30 colour literal rgb(167 139 250/.2) outside tokens (stroke on .pl-t3)
+  FAIL 48 :31 colour literal rgb(196 181 253/.32) outside tokens (stroke on .pl-t2)
+  FAIL 48 :32 colour literal rgb(221 214 254/.5) outside tokens (stroke on .pl-t1)
+  FAIL 48 :33 colour literal rgb(250 248 255) outside tokens (stroke on .pl-core)
+  FAIL 48 :40 colour literal rgb(167 139 250/.26) outside tokens (background on .ct-card)
+  FAIL 48 :40 colour literal rgb(89 45 160/.3) outside tokens (background on .ct-card)
+  FAIL 48 :40 colour literal rgb(52 30 98/.9) outside tokens (background on .ct-card)
+  FAIL 48 :40 colour literal rgb(30 17 62/.93) outside tokens (background on .ct-card)
+  FAIL 48 :40 colour literal rgb(17 9 38/.95) outside tokens (background on .ct-card)
+  FAIL 48 :42 colour literal rgb(255 255 255/.34) outside tokens (box-shadow on .ct-card)
+  FAIL 48 :42 colour literal rgb(255 255 255/.1) outside tokens (box-shadow on .ct-card)
+  FAIL 48 :42 colour literal rgb(5 2 14/.55) outside tokens (box-shadow on .ct-card)
+  FAIL 48 :42 colour literal rgb(120 90 210/.14) outside tokens (box-shadow on .ct-card)
+  FAIL 48 :42 colour literal rgb(139 92 246/.35) outside tokens (box-shadow on .ct-card)
+  FAIL 48 :42 colour literal rgb(4 2 12/.95) outside tokens (box-shadow on .ct-card)
+  FAIL 48 :42 colour literal rgb(4 2 12/.7) outside tokens (box-shadow on .ct-card)
+  FAIL 48 :45 colour literal rgb(226 218 255/.9) outside tokens (border-color on .ct-card.is-hot)
+  FAIL 48 :45 colour literal rgb(255 255 255/.5) outside tokens (box-shadow on .ct-card.is-hot)
+  FAIL 48 :45 colour literal rgb(255 255 255/.16) outside tokens (box-shadow on .ct-card.is-hot)
+  FAIL 48 :45 colour literal rgb(5 2 14/.55) outside tokens (box-shadow on .ct-card.is-hot)
+  FAIL 48 :45 colour literal rgb(196 181 253/.3) outside tokens (box-shadow on .ct-card.is-hot)
+  FAIL 48 :45 colour literal rgb(167 139 250/.55) outside tokens (box-shadow on .ct-card.is-hot)
+  FAIL 48 :45 colour literal rgb(167 139 250/.28) outside tokens (box-shadow on .ct-card.is-hot)
+  FAIL 48 :45 colour literal rgb(139 92 246/.65) outside tokens (box-shadow on .ct-card.is-hot)
+  FAIL 48 :45 colour literal rgb(4 2 12/.95) outside tokens (box-shadow on .ct-card.is-hot)
+  FAIL 48 :46 colour literal rgb(221 214 254/.95) outside tokens (border-color on .ct-card:focus-visible)
+  FAIL 48 :48 colour literal rgb(0 0 0/.16) outside tokens (-webkit-mask-image on .ct-card>.px-cv)
+  FAIL 48 :48 colour literal rgb(0 0 0/.22) outside tokens (-webkit-mask-image on .ct-card>.px-cv)
+  FAIL 48 :48 colour literal #000 outside tokens (-webkit-mask-image on .ct-card>.px-cv)
+  FAIL 48 :48 colour literal rgb(0 0 0/.16) outside tokens (mask-image on .ct-card>.px-cv)
+  FAIL 48 :48 colour literal rgb(0 0 0/.22) outside tokens (mask-image on .ct-card>.px-cv)
+  FAIL 48 :48 colour literal #000 outside tokens (mask-image on .ct-card>.px-cv)
+  FAIL 48 :49 colour literal rgb(255 255 255/.26) outside tokens (background on .ct-ico)
+  FAIL 48 :49 colour literal #8f72f0 outside tokens (background on .ct-ico)
+  FAIL 48 :49 colour literal #4c2b9e outside tokens (background on .ct-ico)
+  FAIL 48 :49 colour literal rgb(255 255 255/.26) outside tokens (border on .ct-ico)
+  FAIL 48 :49 colour literal rgb(255 255 255/.5) outside tokens (box-shadow on .ct-ico)
+  FAIL 48 :49 colour literal rgb(20 8 50/.4) outside tokens (box-shadow on .ct-ico)
+  FAIL 48 :49 colour literal rgb(4 2 12/.8) outside tokens (box-shadow on .ct-ico)
+  FAIL 48 :51 colour literal rgb(255 255 255/.3) outside tokens (background on .ct-card[data-id=whatsapp] .c…)
+  FAIL 48 :51 colour literal #3fb25f outside tokens (background on .ct-card[data-id=whatsapp] .c…)
+  FAIL 48 :51 colour literal #1d7138 outside tokens (background on .ct-card[data-id=whatsapp] .c…)
+  FAIL 48 :52 colour literal rgb(255 255 255/.3) outside tokens (background on .ct-card[data-id=instagram] .…)
+  FAIL 48 :52 colour literal #e9a44f outside tokens (background on .ct-card[data-id=instagram] .…)
+  FAIL 48 :52 colour literal #d9552e outside tokens (background on .ct-card[data-id=instagram] .…)
+  FAIL 48 :52 colour literal #c13584 outside tokens (background on .ct-card[data-id=instagram] .…)
+  FAIL 48 :52 colour literal #7b3fbf outside tokens (background on .ct-card[data-id=instagram] .…)
+  FAIL 48 :59 colour literal rgb(52 30 92/.97) outside tokens (background on .ct-nums)
+  FAIL 48 :59 colour literal rgb(28 16 52/.98) outside tokens (background on .ct-nums)
+  FAIL 48 :59 colour literal rgb(8 4 22/.9) outside tokens (box-shadow on .ct-nums)
+  FAIL 48 :73 colour literal rgb(255 255 255/.12) outside tokens (background on .ct-slab)
+  FAIL 48 :73 colour literal rgb(0 0 0/.4) outside tokens (background on .ct-slab)
+  FAIL 48 :73 colour literal #120b27 outside tokens (background on .ct-slab)
+  FAIL 48 :73 colour literal #6a55b4 outside tokens (background on .ct-slab)
+  FAIL 48 :73 colour literal #1d1340 outside tokens (background on .ct-slab)
+  FAIL 48 :73 colour literal #2f2162 outside tokens (background on .ct-slab)
+  FAIL 48 :73 colour literal #8f7cd6 outside tokens (background on .ct-slab)
+  FAIL 48 :73 colour literal #241852 outside tokens (background on .ct-slab)
+  FAIL 48 :73 colour literal #3b2a7a outside tokens (background on .ct-slab)
+  FAIL 48 :73 colour literal #a592e6 outside tokens (background on .ct-slab)
+  FAIL 48 :73 colour literal #1a1138 outside tokens (background on .ct-slab)
+  FAIL 48 :74 colour literal rgb(205 190 255/calc(.2 - var… outside tokens (box-shadow on .ct-slab)
+  FAIL 48 :76 colour literal #e4dcff outside tokens (background on .ct-front)
+  FAIL 48 :76 colour literal #8470d0 outside tokens (background on .ct-front)
+  FAIL 48 :76 colour literal #150d2e outside tokens (background on .ct-front)
+  FAIL 48 :76 colour literal #0d0820 outside tokens (background on .ct-front)
+  FAIL 48 :76 colour literal #6f5cc0 outside tokens (background on .ct-front)
+  FAIL 48 :76 colour literal #d8ccfb outside tokens (background on .ct-front)
+  FAIL 48 :76 colour literal #2a1c58 outside tokens (background on .ct-front)
+  FAIL 48 :76 colour literal #0e0924 outside tokens (background on .ct-front)
+  FAIL 48 :76 colour literal #4a3a96 outside tokens (background on .ct-front)
+  FAIL 48 :76 colour literal #c9bcf6 outside tokens (background on .ct-front)
+  FAIL 48 :76 colour literal #1c1240 outside tokens (background on .ct-front)
+  FAIL 48 :77 colour literal rgb(8 4 20/.7) outside tokens (box-shadow on .ct-front)
+  FAIL 48 :77 colour literal rgb(255 255 255/.45) outside tokens (box-shadow on .ct-front)
+  FAIL 48 :77 colour literal rgb(205 190 255/.55) outside tokens (box-shadow on .ct-front)
+  FAIL 48 :77 colour literal rgb(139 92 246/.32) outside tokens (box-shadow on .ct-front)
+  FAIL 48 :77 colour literal rgb(3 1 10/.9) outside tokens (box-shadow on .ct-front)
+  FAIL 48 :79 colour literal rgb(255 255 255/.7) outside tokens (background on .ct-front::before)
+  FAIL 48 :79 colour literal rgb(255 255 255/.06) outside tokens (background on .ct-front::before)
+  FAIL 48 :79 colour literal rgb(0 0 0/.4) outside tokens (background on .ct-front::before)
+  FAIL 48 :79 colour literal rgb(214 196 255/.55) outside tokens (background on .ct-front::before)
+  FAIL 48 :79 colour literal #000 outside tokens (-webkit-mask on .ct-front::before)
+  FAIL 48 :79 colour literal #000 outside tokens (mask on .ct-front::before)
+  FAIL 48 :80 colour literal #030208 outside tokens (background on .ct-bezel)
+  FAIL 48 :80 colour literal #000 outside tokens (box-shadow on .ct-bezel)
+  FAIL 48 :80 colour literal rgb(8 4 20/.8) outside tokens (box-shadow on .ct-bezel)
+  FAIL 48 :82 colour literal rgb(96 58 190/.55) outside tokens (background on .ct-display)
+  FAIL 48 :82 colour literal #0c0720 outside tokens (background on .ct-display)
+  FAIL 48 :82 colour literal #040209 outside tokens (background on .ct-display)
+  FAIL 48 :83 colour literal #010007 outside tokens (background on .ct-island)
+  FAIL 48 :83 colour literal rgb(255 255 255/.04) outside tokens (box-shadow on .ct-island)
+  FAIL 48 :84 colour literal #4c3a92 outside tokens (background on .ct-island b)
+  FAIL 48 :84 colour literal #120a2a outside tokens (background on .ct-island b)
+  FAIL 48 :84 colour literal #05030c outside tokens (background on .ct-island b)
+  FAIL 48 :87 colour literal #06030f outside tokens (background on .ct-hw--ant1,.ct-hw--ant2)
+  FAIL 48 :87 colour literal rgb(205 190 255/.25) outside tokens (box-shadow on .ct-hw--ant1,.ct-hw--ant2)
+  FAIL 48 :89 colour literal #9a86dc outside tokens (background on .ct-hw--vol1,.ct-hw--vol2,.ct…)
+  FAIL 48 :89 colour literal #3b2a6e outside tokens (background on .ct-hw--vol1,.ct-hw--vol2,.ct…)
+  FAIL 48 :89 colour literal #1d1238 outside tokens (background on .ct-hw--vol1,.ct-hw--vol2,.ct…)
+  FAIL 48 :89 colour literal rgb(255 255 255/.4) outside tokens (box-shadow on .ct-hw--vol1,.ct-hw--vol2,.ct…)
+  FAIL 48 :90 colour literal #9a86dc outside tokens (background on .ct-hw--pwr)
+  FAIL 48 :90 colour literal #3b2a6e outside tokens (background on .ct-hw--pwr)
+  FAIL 48 :90 colour literal #1d1238 outside tokens (background on .ct-hw--pwr)
+  FAIL 48 :93 colour literal rgb(255 255 255/.1) outside tokens (background on .ct-sheen)
+  FAIL 48 :93 colour literal rgb(255 255 255/.025) outside tokens (background on .ct-sheen)
+  FAIL 48 :93 colour literal rgb(167 139 250/.1) outside tokens (background on .ct-sheen)
+  FAIL 48 :93 colour literal rgb(255 255 255/.05) outside tokens (box-shadow on .ct-sheen)
+  FAIL 48 :93 colour literal rgb(0 0 0/.55) outside tokens (box-shadow on .ct-sheen)
+  FAIL 48 :95 colour literal rgb(255 255 255/.2) outside tokens (background on .ct-glare)
+  FAIL 48 :96 colour literal #020105 outside tokens (background on .scr-dark)
+  FAIL 48 :97 colour literal rgb(120 84 220/.2) outside tokens (background on .scr-home)
+  FAIL 48 :97 colour literal rgb(96 58 190/.26) outside tokens (background on .scr-home)
+  FAIL 48 :97 colour literal rgb(96 58 190/.55) outside tokens (background on .scr-home)
+  FAIL 48 :97 colour literal #0c0720 outside tokens (background on .scr-home)
+  FAIL 48 :97 colour literal #040209 outside tokens (background on .scr-home)
+  FAIL 48 :101 colour literal rgb(139 92 246/.35) outside tokens (filter on .hm-logo)
+  FAIL 48 :103 colour literal rgb(255 255 255/.07) outside tokens (background on .hm-apps)
+  FAIL 48 :103 colour literal rgb(255 255 255/.02) outside tokens (background on .hm-apps)
+  FAIL 48 :103 colour literal rgb(255 255 255/.14) outside tokens (box-shadow on .hm-apps)
+  FAIL 48 :103 colour literal rgb(196 181 253/.08) outside tokens (box-shadow on .hm-apps)
+  FAIL 48 :103 colour literal rgb(0 0 0/.9) outside tokens (box-shadow on .hm-apps)
+  FAIL 48 :105 colour literal rgb(255 255 255/.26) outside tokens (border on .ct-app)
+  FAIL 48 :106 colour literal #8a68ee outside tokens (background on .ct-app)
+  FAIL 48 :106 colour literal #43258f outside tokens (background on .ct-app)
+  FAIL 48 :107 colour literal rgb(255 255 255/.6) outside tokens (box-shadow on .ct-app)
+  FAIL 48 :107 colour literal rgb(10 4 30/.45) outside tokens (box-shadow on .ct-app)
+  FAIL 48 :107 colour literal rgb(255 255 255/.07) outside tokens (box-shadow on .ct-app)
+  FAIL 48 :107 colour literal rgb(0 0 0/.85) outside tokens (box-shadow on .ct-app)
+  FAIL 48 :109 colour literal rgb(255 255 255/.38) outside tokens (background on .ct-app::before)
+  FAIL 48 :109 colour literal rgb(255 255 255/.04) outside tokens (background on .ct-app::before)
+  FAIL 48 :110 colour literal rgb(0 0 0/.45) outside tokens (filter on .ct-app svg)
+  FAIL 48 :111 colour literal #41b862 outside tokens (--ab on .ct-app--whatsapp)
+  FAIL 48 :111 colour literal #176b33 outside tokens (--ab on .ct-app--whatsapp)
+  FAIL 48 :112 colour literal #e9a44f outside tokens (--ab on .ct-app--instagram)
+  FAIL 48 :112 colour literal #d9552e outside tokens (--ab on .ct-app--instagram)
+  FAIL 48 :112 colour literal #c13584 outside tokens (--ab on .ct-app--instagram)
+  FAIL 48 :112 colour literal #6f3bb8 outside tokens (--ab on .ct-app--instagram)
+  FAIL 48 :113 colour literal rgb(255 255 255/.7) outside tokens (box-shadow on .ct-app.is-on)
+  FAIL 48 :113 colour literal rgb(10 4 30/.35) outside tokens (box-shadow on .ct-app.is-on)
+  FAIL 48 :113 colour literal rgb(0 0 0/.85) outside tokens (box-shadow on .ct-app.is-on)
+  FAIL 48 :114 colour literal rgb(86 50 170/.5) outside tokens (background on .scr-app)
+  FAIL 48 :114 colour literal #0b0620 outside tokens (background on .scr-app)
+  FAIL 48 :114 colour literal #040209 outside tokens (background on .scr-app)
+  FAIL 48 :116 colour literal #030208 outside tokens (background on .scr-boot)
+  FAIL 48 :118 colour literal rgb(120 84 220/.2) outside tokens (background on .scr-lock)
+  FAIL 48 :118 colour literal rgb(96 58 190/.55) outside tokens (background on .scr-lock)
+  FAIL 48 :118 colour literal #0c0720 outside tokens (background on .scr-lock)
+  FAIL 48 :118 colour literal #040209 outside tokens (background on .scr-lock)
+  FAIL 48 :121 colour literal rgb(255 255 255/.7) outside tokens (background on .lk-bar)
+  FAIL 48 :123 colour literal rgb(110 70 220/.4) outside tokens (background on .scr-app[data-id=call])
+  FAIL 48 :123 colour literal #0b0620 outside tokens (background on .scr-app[data-id=call])
+  FAIL 48 :123 colour literal #040209 outside tokens (background on .scr-app[data-id=call])
+  FAIL 48 :125 colour literal rgb(196 181 253/.7) outside tokens (border on .cl-ring i)
+  FAIL 48 :125 colour literal rgb(139 92 246/.35) outside tokens (box-shadow on .cl-ring i)
+  FAIL 48 :125 colour literal rgb(139 92 246/.25) outside tokens (box-shadow on .cl-ring i)
+  FAIL 48 :126 colour literal rgb(255 255 255/.3) outside tokens (border on .cl-ico)
+  FAIL 48 :126 colour literal rgb(255 255 255/.42) outside tokens (background on .cl-ico)
+  FAIL 48 :126 colour literal #a384f7 outside tokens (background on .cl-ico)
+  FAIL 48 :126 colour literal #4f2aa8 outside tokens (background on .cl-ico)
+  FAIL 48 :126 colour literal rgb(255 255 255/.55) outside tokens (box-shadow on .cl-ico)
+  FAIL 48 :126 colour literal rgb(24 8 64/.6) outside tokens (box-shadow on .cl-ico)
+  FAIL 48 :126 colour literal rgb(4 2 14/.85) outside tokens (box-shadow on .cl-ico)
+  FAIL 48 :126 colour literal rgb(139 92 246/.55) outside tokens (box-shadow on .cl-ico)
+  FAIL 48 :127 colour literal rgb(30 10 80/.55) outside tokens (filter on .cl-ico svg)
+  FAIL 48 :128 colour literal rgb(221 214 254/.72) outside tokens (color on .cl-sub)
+  FAIL 48 :129 colour literal rgb(255 255 255/.14) outside tokens (background on .cl-num)
+  FAIL 48 :129 colour literal rgb(255 255 255/.05) outside tokens (background on .cl-num)
+  FAIL 48 :129 colour literal rgb(196 181 253/.28) outside tokens (border on .cl-num)
+  FAIL 48 :129 colour literal rgb(255 255 255/.22) outside tokens (box-shadow on .cl-num)
+  FAIL 48 :129 colour literal rgb(0 0 0/.8) outside tokens (box-shadow on .cl-num)
+  FAIL 48 :132 colour literal rgb(255 255 255/.92) outside tokens (color on .st-bar)
+  FAIL 48 :135 colour literal #0b141a outside tokens (background on .scr-app[data-id=whatsapp])
+  FAIL 48 :136 colour literal #1f2c34 outside tokens (background on .wa-head)
+  FAIL 48 :136 colour literal #e9edef outside tokens (color on .wa-head)
+  FAIL 48 :138 colour literal #1d1238 outside tokens (background on .wa-av)
+  FAIL 48 :138 colour literal rgb(255 255 255/.14) outside tokens (box-shadow on .wa-av)
+  FAIL 48 :140 colour literal rgb(255 255 255/.035) outside tokens (background on .wa-chat)
+  FAIL 48 :140 colour literal #0b141a outside tokens (background on .wa-chat)
+  FAIL 48 :141 colour literal #e9edef outside tokens (color on .wa-b)
+  FAIL 48 :141 colour literal rgb(0 0 0/.35) outside tokens (box-shadow on .wa-b)
+  FAIL 48 :142 colour literal #005c4b outside tokens (background on .wa-b--out)
+  FAIL 48 :143 colour literal #202c33 outside tokens (background on .wa-b--in)
+  FAIL 48 :144 colour literal rgb(233 237 239/.6) outside tokens (color on .wa-meta)
+  FAIL 48 :145 colour literal #53bdeb outside tokens (color on .wa-ticks)
+  FAIL 48 :147 colour literal #8696a0 outside tokens (background on .wa-typing i)
+  FAIL 48 :148 colour literal #0b141a outside tokens (background on .wa-input)
+  FAIL 48 :149 colour literal #1f2c34 outside tokens (background on .wa-field)
+  FAIL 48 :149 colour literal #8696a0 outside tokens (color on .wa-field)
+  FAIL 48 :151 colour literal #00a884 outside tokens (background on .wa-send)
+  FAIL 48 :151 colour literal #0b141a outside tokens (color on .wa-send)
+  FAIL 48 :153 colour literal #0d0a18 outside tokens (background on .scr-app[data-id=email])
+  FAIL 48 :156 colour literal #8d74e8 outside tokens (background on .env-back)
+  FAIL 48 :156 colour literal #4f30a6 outside tokens (background on .env-back)
+  FAIL 48 :156 colour literal rgb(8 4 22/.8) outside tokens (box-shadow on .env-back)
+  FAIL 48 :156 colour literal rgb(255 255 255/.28) outside tokens (box-shadow on .env-back)
+  FAIL 48 :156 colour literal rgb(255 255 255/.4) outside tokens (box-shadow on .env-back)
+  FAIL 48 :157 colour literal rgb(255 255 255/.3) outside tokens (background on .env-pocket)
+  FAIL 48 :157 colour literal #a08bf0 outside tokens (background on .env-pocket)
+  FAIL 48 :157 colour literal #6644c4 outside tokens (background on .env-pocket)
+  FAIL 48 :158 colour literal #b9a8fa outside tokens (background on .env-flap)
+  FAIL 48 :158 colour literal #8269dc outside tokens (background on .env-flap)
+  FAIL 48 :160 colour literal rgb(255 255 255/.94) outside tokens (background on .env-letter)
+  FAIL 48 :160 colour literal rgb(226 216 252/.92) outside tokens (background on .env-letter)
+  FAIL 48 :160 colour literal #1b1130 outside tokens (color on .env-letter)
+  FAIL 48 :160 colour literal rgb(8 4 22/.7) outside tokens (box-shadow on .env-letter)
+  FAIL 48 :162 colour literal #17122b outside tokens (background on .em-bar)
+  FAIL 48 :162 colour literal rgb(196 181 253/.14) outside tokens (border-bottom on .em-bar)
+  FAIL 48 :164 colour literal #c4b5fd outside tokens (color on .em-bar .em-send)
+  FAIL 48 :165 colour literal rgb(255 255 255/.08) outside tokens (border-bottom on .em-row)
+  FAIL 48 :165 colour literal #ece8fa outside tokens (color on .em-row)
+  FAIL 48 :166 colour literal rgb(221 214 254/.6) outside tokens (color on .em-row em)
+  FAIL 48 :167 colour literal rgb(139 92 246/.28) outside tokens (background on .em-chip)
+  FAIL 48 :167 colour literal rgb(196 181 253/.35) outside tokens (border on .em-chip)
+  FAIL 48 :168 colour literal #e6e1f7 outside tokens (color on .em-body)
+  FAIL 48 :170 colour literal #0b0a10 outside tokens (background on .scr-app[data-id=instagram])
+  FAIL 48 :174 colour literal #e9a44f outside tokens (background on .ig-av)
+  FAIL 48 :174 colour literal #c13584 outside tokens (background on .ig-av)
+  FAIL 48 :174 colour literal #6f3bb8 outside tokens (background on .ig-av)
+  FAIL 48 :175 colour literal #1d1238 outside tokens (background on .ig-av img)
+  FAIL 48 :176 colour literal rgb(255 255 255/.55) outside tokens (color on .ig-name em)
+  FAIL 48 :178 colour literal #262a31 outside tokens (background on .ig-acts span)
+  FAIL 48 :179 colour literal #4a5cf7 outside tokens (background on .ig-acts span:first-child)
+  FAIL 48 :180 colour literal rgb(255 255 255/.1) outside tokens (border-top on .ig-tabs)
+  FAIL 48 :180 colour literal rgb(255 255 255/.28) outside tokens (border-bottom on .ig-tabs)
+  FAIL 48 :184 colour literal rgb(245 243 255/.95) outside tokens (background on .ct-arrive)
+  FAIL 48 :184 colour literal rgb(167 139 250/.55) outside tokens (background on .ct-arrive)
+  FAIL 48 :191 colour literal rgb(139 92 246/.34) outside tokens (background on .ct-plat i:nth-child(1))
+  FAIL 48 :191 colour literal rgb(89 45 160/.16) outside tokens (background on .ct-plat i:nth-child(1))
+  FAIL 48 :192 colour literal rgb(196 181 253/.22) outside tokens (border on .ct-plat i:nth-child(2))
+  FAIL 48 :192 colour literal rgb(60 30 120/.35) outside tokens (background on .ct-plat i:nth-child(2))
+  FAIL 48 :193 colour literal rgb(196 181 253/.45) outside tokens (border on .ct-plat i:nth-child(3))
+  FAIL 48 :193 colour literal rgb(139 92 246/.45) outside tokens (box-shadow on .ct-plat i:nth-child(3))
+  FAIL 48 :193 colour literal rgb(139 92 246/.35) outside tokens (box-shadow on .ct-plat i:nth-child(3))
+  FAIL 48 :194 colour literal rgb(233 226 255/.8) outside tokens (border on .ct-plat i:nth-child(4))
+  FAIL 48 :194 colour literal rgb(196 181 253/.7) outside tokens (box-shadow on .ct-plat i:nth-child(4))
+  FAIL 48 :194 colour literal rgb(167 139 250/.5) outside tokens (box-shadow on .ct-plat i:nth-child(4))
+  FAIL 48 :194 colour literal rgb(139 92 246/.35) outside tokens (background on .ct-plat i:nth-child(4))
+  FAIL 48 :195 colour literal rgb(167 139 250/.28) outside tokens (background on .ct-plat::after)
+  FAIL 48 :195 colour literal #000 outside tokens (-webkit-mask on .ct-plat::after)
+  FAIL 48 :195 colour literal #000 outside tokens (mask on .ct-plat::after)
+  FAIL 48 :196 colour literal rgb(2 1 8/.62) outside tokens (background on .ct-plat b)
+  FAIL 48 :196 colour literal rgb(2 1 8/.28) outside tokens (background on .ct-plat b)
+  FAIL 62 :184 .ct-arrive is hidden at rest (opacity: 0) and depends on a script to appear | fix: Visible by default: scope the hidden state under a .js class the script adds, or animate from visible with @starting-style
+  WARN 41 :96 dark surface (L 8%) on .scr-dark sets no text colour | fix: Swap text to paper in the same rule
+  DISMISSED 29 :45 chromatic zero-offset glow (blur 34px) on .ct-card.is-hot
+  DISMISSED 29 :77 chromatic zero-offset glow (blur 40px) on .ct-front
+  DISMISSED 29 :126 chromatic zero-offset glow (blur 35px) on .cl-ico
+  DISMISSED 29 :193 chromatic zero-offset glow (blur 22px) on .ct-plat i:nth-child(3)
+  NOTE 24b :13 column-gap: clamp(56px,7vw,110px) (off the 4px scale) on .ct-stage | fix: Use the 4px spacing scale
+  NOTE 24b :13 padding-bottom: clamp(34px,4.2vw,60px) (off the 4px scale) on .ct-stage
+  NOTE 24b :16 gap: clamp(18px,2.4vw,34px) (off the 4px scale) on .ct-col
+  NOTE 24b :38 padding: 20px 22px (off the 4px scale) on .ct-card
+  NOTE 24b :201 margin-bottom: 38px (off the 4px scale) on .ct-phone
+  NOTE 24b :210 padding: 28px 14px 16px (off the 4px scale) on .ct-panel
+  NOTE 24b :219 padding: 14px (off the 4px scale) on .ct-card
+  NOTE 24b :220 padding: 18px (off the 4px scale) on .ct-card
+index.html
+  FAIL 7a :42 pure #fff: color: #fff (#preloader .pl-skip:hover) | fix: Tint the base toward the anchor hue
+  FAIL 20 :1 no Hallmark stamp on the first non-empty line of any CSS | fix: The stamp comment is line 1 of the CSS; only @charset may precede it
+  FAIL 34 :46 overflow-x: hidden on html.preloading (breaks sticky) | fix: Use overflow-x: clip on both html and body, never hidden
+  FAIL 48 :27 colour literal #E9E3F7 outside tokens (color on #preloader)
+  FAIL 48 :28 colour literal #050409 outside tokens (background on #preloader .pl-bg)
+  FAIL 48 :33 colour literal rgba(232,211,160,.6) outside tokens (background on #preloader .pl-fx)
+  FAIL 48 :35 colour literal rgba(255,243,214,.6) outside tokens (background on #preloader .pl-sheen i)
+  FAIL 48 :38 colour literal #2A1F47 outside tokens (background on #preloader .pl-bar)
+  FAIL 48 :39 colour literal #E8D3A0 outside tokens (background on #preloader .pl-run)
+  FAIL 48 :39 colour literal rgba(232,211,160,.5) outside tokens (box-shadow on #preloader .pl-run)
+  FAIL 48 :40 colour literal #B9AEDB outside tokens (color on #preloader .pl-txt)
+  FAIL 48 :41 colour literal rgba(196,181,253,.28) outside tokens (border on #preloader .pl-skip)
+  FAIL 48 :41 colour literal #C9BFEA outside tokens (color on #preloader .pl-skip)
+  FAIL 48 :42 colour literal rgba(196,181,253,.6) outside tokens (border-color on #preloader .pl-skip:hover)
+  FAIL 48 :42 colour literal #fff outside tokens (color on #preloader .pl-skip:hover)
+  FAIL 48 :43 colour literal #C4B5FD outside tokens (outline on #preloader .pl-skip:focus-vis…)
+  FAIL 67 :40 #preloader .pl-txt: uppercase tracked 0.18em at 11px in a label role | fix: Labels, captions, table heads, nav links and meta are the body face (or the theme's label face), a step smaller, sentence case, untracked
+  FAIL 67 :41 #preloader .pl-skip: uppercase tracked 0.14em in a label role
+  REFLEX 24b :41 padding: 10px 16px (off the 4px scale) on #preloader .pl-skip
+src/styles/nav.css
+  FAIL 7a :16 pure #fff: color: #fff (.links>li>a[aria-current=true])
+  FAIL 7a :67 pure #fff: color: #fff (.sv-nav-link[aria-current=page],.mm-link[aria-current=page])
+  FAIL 7a :71 pure #fff: color: #fff (.sv-nav-link[aria-current=page]:hover,.mm-link[aria-current=page]:hover)
+  FAIL 7a :95 pure #fff: color: #fff (.mm-all:hover)
+  FAIL 7a :96 pure #fff: color: #fff (.mm-all[aria-current=page])
+  FAIL 48 :16 colour literal #fff outside tokens (color on .links>li>a[aria-current=true])
+  FAIL 48 :21 colour literal rgb(255 255 255/.2) outside tokens (background on .links>li>a::before)
+  FAIL 48 :21 colour literal rgb(196 181 253/.1) outside tokens (background on .links>li>a::before)
+  FAIL 48 :22 colour literal rgb(255 255 255/.38) outside tokens (box-shadow on .links>li>a::before)
+  FAIL 48 :22 colour literal rgb(196 181 253/.3) outside tokens (box-shadow on .links>li>a::before)
+  FAIL 48 :22 colour literal rgb(8 4 22/.7) outside tokens (box-shadow on .links>li>a::before)
+  FAIL 48 :45 colour literal rgb(36 20 63/.94) outside tokens (background on .links)
+  FAIL 48 :45 colour literal rgb(21 13 41/.96) outside tokens (background on .links)
+  FAIL 48 :45 colour literal rgb(255 255 255/.18) outside tokens (box-shadow on .links)
+  FAIL 48 :45 colour literal rgb(8 4 22/.8) outside tokens (box-shadow on .links)
+  FAIL 48 :66 colour literal #fff outside tokens (background on .sv-nav-link::before,.mm-link…)
+  FAIL 48 :67 colour literal #fff outside tokens (color on .sv-nav-link[aria-current=pag…)
+  FAIL 48 :67 colour literal rgb(139 92 246/.26) outside tokens (background on .sv-nav-link[aria-current=pag…)
+  FAIL 48 :67 colour literal rgb(139 92 246/.1) outside tokens (background on .sv-nav-link[aria-current=pag…)
+  FAIL 48 :68 colour literal rgb(196 181 253/.34) outside tokens (box-shadow on .sv-nav-link[aria-current=pag…)
+  FAIL 48 :68 colour literal rgb(255 255 255/.14) outside tokens (box-shadow on .sv-nav-link[aria-current=pag…)
+  FAIL 48 :71 colour literal #fff outside tokens (color on .sv-nav-link[aria-current=pag…)
+  FAIL 48 :95 colour literal #fff outside tokens (color on .mm-all:hover)
+  FAIL 48 :96 colour literal #fff outside tokens (color on .mm-all[aria-current=page])
+  FAIL 48 :97 colour literal rgb(255 255 255/.9) outside tokens (background on .mm-edge)
+  FAIL 48 :97 colour literal rgb(196 181 253/.7) outside tokens (background on .mm-edge)
+  FAIL 48 :103 colour literal rgb(255 255 255/.16) outside tokens (box-shadow on .mm.lg)
+  FAIL 48 :103 colour literal rgb(196 181 253/.3) outside tokens (box-shadow on .mm.lg)
+  FAIL 48 :103 colour literal rgb(8 4 22/.85) outside tokens (box-shadow on .mm.lg)
+  FAIL 62 :103 .mm.lg is hidden at rest (opacity: 0) and depends on a script to appear
+  FAIL 67 :86 .mm-h: uppercase tracked 0.16em at 12px in a label role
+  DISMISSED 29 :103 chromatic zero-offset glow (blur 30px) on .mm.lg
+  NOTE 24b :4 padding: 10px 10px 10px 22px (off the 4px scale) on .nav
+  NOTE 24b :6 gap: 10px (off the 4px scale) on .logo
+  NOTE 24b :9 margin-block: -7px (off the 4px scale) on .logo-vid
+  NOTE 24b :14 padding: 9px 14px (off the 4px scale) on .links>li>a
+  NOTE 24b :35 padding-right: 22px (off the 4px scale) on .nav
+  NOTE 24b :41 padding: 8px 8px 8px 18px (off the 4px scale) on .nav
+  NOTE 24b :48 padding: 14px 16px (off the 4px scale) on .links>li>a
+  NOTE 24b :62 padding: 8px 14px 8px 18px (off the 4px scale) on .sv-nav-link,.mm-link
+  NOTE 24b :76 padding-right: 34px (off the 4px scale) on .links>li.has-menu>a
+  NOTE 24b :77 margin-left: -34px (off the 4px scale) on .sub-toggle
+  NOTE 24b :86 margin: 0 0 10px (off the 4px scale) on .mm-h
+  NOTE 24b :86 padding: 2px 18px 12px (off the 4px scale) on .mm-h
+  NOTE 24b :93 margin: 10px 4px 0 (off the 4px scale) on .mm-all
+  NOTE 24b :93 padding: 8px 14px (off the 4px scale) on .mm-all
+  NOTE 24b :107 column-gap: 6px (off the 4px scale) on .mm-list
+src/styles/service-pages.css
+  FAIL 7a :26 pure #fff: color: #fff (.sv-nav-all:hover)
+  FAIL 7a :27 pure #fff: color: #fff (.sv-nav-all[aria-current=page])
+  FAIL 48 :26 colour literal #fff outside tokens (color on .sv-nav-all:hover)
+  FAIL 48 :27 colour literal #fff outside tokens (color on .sv-nav-all[aria-current=page])
+  FAIL 48 :46 colour literal rgb(21 13 41/.95) outside tokens (text-shadow on .sv-hero-copy)
+  FAIL 48 :46 colour literal rgb(21 13 41/.55) outside tokens (text-shadow on .sv-hero-copy)
+  FAIL 48 :74 colour literal #000 outside tokens (mask-image on .sv-dock-rail)
+  FAIL 48 :98 colour literal rgb(36 20 63/.45) outside tokens (background on .sv-hero-caps li)
+  FAIL 67 :14 .sv-nav-toggle-l: uppercase tracked 0.16em at 12px in a label role
+  FAIL 67 :44 .sv-eyebrow: uppercase tracked 0.16em at 12px in a label role
+  NOTE 24b :22 margin: 6px 0 0 (off the 4px scale) on .sv-nav ul
+  NOTE 24b :25 padding: 8px 14px 8px 18px (off the 4px scale) on .sv-nav-all
+  NOTE 24b :42 gap: 14px (off the 4px scale) on .sv-hero-copy
+  NOTE 24b :50 margin-top: 6px (off the 4px scale) on .sv-hero .sv-cta
+  NOTE 24b :72 padding: 6px 8px (off the 4px scale) on .sv-nav-in
+  NOTE 24b :79 padding: 4px clamp(8px,1vw,14px) (off the 4px scale) on .sv-nav-link
+  NOTE 24b :83 margin-left: -11px (off the 4px scale) on .sv-dock .sv-nav-link::before
+  NOTE 24b :84 padding: 8px 14px (off the 4px scale) on .sv-nav-all
+  NOTE 24b :98 padding: 5px 12px (off the 4px scale) on .sv-hero-caps li
+src/components/ContactIcons.jsx
+  FAIL 33 :3 <svg> without aria-hidden or aria-label | fix: Add aria-hidden or an aria-label
+  FAIL 33 :4 <svg> without aria-hidden or aria-label
+  FAIL 33 :5 <svg> without aria-hidden or aria-label
+  FAIL 33 :6 <svg> without aria-hidden or aria-label
+  FAIL 33 :7 <svg> without aria-hidden or aria-label
+  FAIL 33 :9 <svg> without aria-hidden or aria-label
+  FAIL 33 :10 <svg> without aria-hidden or aria-label
+  FAIL 33 :11 <svg> without aria-hidden or aria-label
+  FAIL 33 :12 <svg> without aria-hidden or aria-label
+  FAIL 33 :13 <svg> without aria-hidden or aria-label
+  FAIL 33 :14 <svg> without aria-hidden or aria-label
+  FAIL 33 :15 <svg> without aria-hidden or aria-label
+src/components/ContactPhone.jsx
+  FAIL 33 :11 <svg> without aria-hidden or aria-label
+  FAIL 33 :12 <svg> without aria-hidden or aria-label
+  FAIL 33 :15 <svg> without aria-hidden or aria-label
+src/components/ShardsFallback.jsx
+  FAIL 33 :43 <canvas> without aria-hidden or aria-label
+src/styles/about-page.css
+  FAIL 48 :25 colour literal rgb(212 183 122/.34) outside tokens (background on .cg-halo)
+  FAIL 48 :25 colour literal rgb(212 183 122/.1) outside tokens (background on .cg-halo)
+  FAIL 48 :27 colour literal rgb(196 181 253/.22) outside tokens (background on .cg-scene::after)
+  FAIL 48 :34 colour literal rgb(228 220 255/.85) outside tokens (border on .cg-f)
+  FAIL 48 :35 colour literal rgb(170 150 255/.5) outside tokens (box-shadow on .cg-f)
+  FAIL 48 :35 colour literal rgb(170 150 255/.3) outside tokens (box-shadow on .cg-f)
+  FAIL 48 :36 colour literal rgb(240 236 255/.42) outside tokens (--fm on .f-t)
+  FAIL 48 :36 colour literal rgb(165 145 255/.24) outside tokens (--fm on .f-t)
+  FAIL 48 :37 colour literal rgb(215 205 255/.3) outside tokens (--fm on .f-f)
+  FAIL 48 :37 colour literal rgb(140 120 250/.22) outside tokens (--fm on .f-f)
+  FAIL 48 :38 colour literal rgb(125 105 240/.26) outside tokens (--fm on .f-r)
+  FAIL 48 :38 colour literal rgb(215 205 255/.34) outside tokens (--fm on .f-r)
+  FAIL 48 :43 colour literal rgb(255 232 180/.8) outside tokens (border-color on .cg-core .cg-f)
+  FAIL 48 :43 colour literal rgb(212 183 122/.65) outside tokens (box-shadow on .cg-core .cg-f)
+  FAIL 48 :43 colour literal rgb(255 214 120/.5) outside tokens (--fm on .cg-core .cg-f)
+  FAIL 48 :43 colour literal rgb(200 130 40/.5) outside tokens (--fm on .cg-core .cg-f)
+  FAIL 48 :51 colour literal rgb(60 30 8/.5) outside tokens (background on .cg-lum)
+  FAIL 48 :51 colour literal rgb(255 196 100/.62) outside tokens (background on .cg-lum)
+  FAIL 48 :54 colour literal rgb(255 200 110/.9) outside tokens (filter on .cg-logo)
+  FAIL 48 :56 colour literal #000 outside tokens (-webkit-mask on .cg-sweep)
+  FAIL 48 :56 colour literal #000 outside tokens (mask on .cg-sweep)
+  FAIL 48 :57 colour literal rgb(255 255 255/.4) outside tokens (background on .cg-sw)
+  FAIL 48 :71 colour literal rgb(255 255 255/.05) outside tokens (background on .vr-chamber)
+  FAIL 48 :72 colour literal rgb(255 255 255/.1) outside tokens (box-shadow on .vr-chamber)
+  FAIL 48 :72 colour literal rgb(0 0 0/.85) outside tokens (box-shadow on .vr-chamber)
+  FAIL 48 :95 colour literal rgb(255 255 255/.12) outside tokens (box-shadow on .vr-frame)
+  FAIL 48 :95 colour literal rgb(0 0 0/.7) outside tokens (box-shadow on .vr-frame)
+  FAIL 48 :119 colour literal rgb(255 255 255/.16) outside tokens (background on .vr-glass)
+  FAIL 48 :119 colour literal rgb(255 255 255/.03) outside tokens (background on .vr-glass)
+  FAIL 48 :120 colour literal rgb(255 255 255/.2) outside tokens (box-shadow on .vr-glass)
+  FAIL 48 :121 colour literal rgb(255 255 255/.5) outside tokens (background on .vr-shine)
+  FAIL 48 :124 colour literal #000 outside tokens (-webkit-mask on .vr-glass::after)
+  FAIL 48 :124 colour literal #000 outside tokens (mask on .vr-glass::after)
+  FAIL 48 :126 colour literal rgb(255 255 255/.34) outside tokens (box-shadow on .vr.is-done .vr-stage:hover .…)
+  FAIL 67 :3 .ab-eyebrow: uppercase tracked 0.16em at 12px in a label role
+  FAIL 67 :76 .vr-chap: letter-spaced tracked 0.16em at 12px in a label role
+  FAIL 67 :134 .vr-des: uppercase tracked 0.16em at 12px in a label role
+  WAIVER 67 :1 answer on 67 REJECTED (only Finish findings are answered; Reflex is wai… | fix: Two · -separated fields: /* Hallmark · answered <check> · <reason> */
+  WAIVER waive :1 malformed waiver, ignored: /* Hallmark · Blog (src/components/blog/blog… | fix: Three · -separated fields: /* Hallmark · waive <gate> · <guard evidence> · <reason> */
+  WARN F7 :59 the pill radius on 5 non-control selectors (.cg-caps li, .ft-top, .links>li>a, .reviews-all) | fix: Pills are for controls; boxes and media take the card radius
+  WARN F24 :72 a hairline border under a wide soft shadow on .vr-chamber | fix: Commit to one: a defined edge, or elevation by shadow
+  DISMISSED F15 :1 6 different column gaps across multi-column sections (clamp(56px,7vw,110px), 1.5em, .9em, .5em, .18em, clamp(24px,4vw,7…
+  NOTE 24b :59 padding: 6px 14px (off the 4px scale) on .cg-caps li
+  NOTE 24b :66 gap: 10px (off the 4px scale) on .vis-head
+  NOTE 24b :68 padding: clamp(18px,2.6vw,32px) clam… (off the 4px scale) on .vr
+  NOTE 24b :94 margin: 14px (off the 4px scale) on .vr-stage
+  NOTE 24b :144 gap: 10px (off the 4px scale) on .ab-story-head
+  NOTE 24b :146 gap: 18px (off the 4px scale) on .ab-parts
+  NOTE 24b :148 padding-top: 14px (off the 4px scale) on .ab-part
+  NOTE 24b :149 margin: 0 0 6px (off the 4px scale) on .ab-part h3
+  NOTE 24b :158 gap: 10px (off the 4px scale) on .ab-dna-head
+  NOTE 24b :160 gap: 18px (off the 4px scale) on .ab-card
+  NOTE 24b :174 gap: 14px (off the 4px scale) on .ab-close-copy
+  NOTE waive :1 4 reflex gates waived (7b, 71, 81, 26b): that is a house style, not a s… | fix: Lock it into a design.md so later pages inherit it instead of re-arguing it
+src/styles/about.css
+  FAIL 48 :12 colour literal rgb(255 255 255/calc(var(--lg… outside tokens (box-shadow on .about-panel)
+  FAIL 48 :12 colour literal rgb(8 4 22/calc(.35*var(--rev… outside tokens (box-shadow on .about-panel)
+  FAIL 48 :12 colour literal rgb(196 181 253/calc(var(--lg… outside tokens (box-shadow on .about-panel)
+  FAIL 48 :12 colour literal rgb(8 4 22/calc(var(--reveal) outside tokens (box-shadow on .about-panel)
+  FAIL 48 :25 colour literal #000 outside tokens (-webkit-mask on .about-panel::after)
+  FAIL 48 :26 colour literal #000 outside tokens (mask on .about-panel::after)
+  FAIL 67 :39 .about-actions .where: uppercase tracked 0.12em at 14px in a label role
+  DISMISSED 29 :12 chromatic zero-offset glow (blur 30px) on .about-panel
+  NOTE 24b :42 gap: 10px (off the 4px scale) on .about-cta
+src/styles/footer.css
+  FAIL 48 :10 colour literal rgb(139 92 246/.2) outside tokens (background on .ft-ambient)
+  FAIL 48 :14 colour literal rgb(196 181 253/.7) outside tokens (background on .ft-sweep)
+  FAIL 48 :14 colour literal rgb(245 242 250) outside tokens (background on .ft-sweep)
+  FAIL 48 :23 colour literal rgb(196 181 253/.55) outside tokens (background on .ft-logo::after)
+  FAIL 48 :23 colour literal rgb(255 255 255/.95) outside tokens (background on .ft-logo::after)
+  FAIL 48 :23 colour literal rgb(221 214 254/.6) outside tokens (background on .ft-logo::after)
+  FAIL 48 :32 colour literal #f0a6d4 outside tokens (color on .ft-ico--instagram)
+  FAIL 48 :33 colour literal #8fe0b0 outside tokens (color on .ft-ico--whatsapp)
+  FAIL 48 :36 colour literal rgb(255 255 255/.06) outside tokens (background on .ft-panel)
+  FAIL 48 :38 colour literal rgb(167 139 250/.2) outside tokens (background on .ft-panel .lg-spot)
+  FAIL 48 :42 colour literal rgb(0 0 0/.05) outside tokens (-webkit-mask-image on .ft-panel>.px-cv)
+  FAIL 48 :42 colour literal rgb(0 0 0/.1) outside tokens (-webkit-mask-image on .ft-panel>.px-cv)
+  FAIL 48 :42 colour literal #000 outside tokens (-webkit-mask-image on .ft-panel>.px-cv)
+  FAIL 48 :42 colour literal rgb(0 0 0/.05) outside tokens (mask-image on .ft-panel>.px-cv)
+  FAIL 48 :42 colour literal rgb(0 0 0/.1) outside tokens (mask-image on .ft-panel>.px-cv)
+  FAIL 48 :42 colour literal #000 outside tokens (mask-image on .ft-panel>.px-cv)
+  FAIL 48 :70 colour literal rgb(167 139 250/.16) outside tokens (stroke on .ft-fib-glow)
+  FAIL 48 :71 colour literal rgb(196 181 253/.6) outside tokens (stroke on .ft-fib)
+  FAIL 48 :73 colour literal rgb(167 139 250/.2) outside tokens (stroke on .ft-pl-t3)
+  FAIL 48 :74 colour literal rgb(196 181 253/.32) outside tokens (stroke on .ft-pl-t2)
+  FAIL 48 :75 colour literal rgb(221 214 254/.5) outside tokens (stroke on .ft-pl-t1)
+  FAIL 48 :76 colour literal rgb(139 92 246/.45) outside tokens (stroke on .ft-pl-halo)
+  FAIL 48 :77 colour literal rgb(250 248 255) outside tokens (stroke on .ft-pl-core)
+  FAIL 48 :78 colour literal #ddd6fe outside tokens (fill on .ft-nd-core)
+  FAIL 48 :90 colour literal rgb(255 255 255/.22) outside tokens (background on .ft-top:hover .ft-top-btn,.ft…)
+  FAIL 48 :90 colour literal rgb(196 181 253/.12) outside tokens (background on .ft-top:hover .ft-top-btn,.ft…)
+  FAIL 48 :116 colour literal rgb(196 181 253/.1) outside tokens (background on .ft-panel:hover)
+  FAIL 67 :65 .ft-loc-t: uppercase tracked 0.14em at 13px in a label role
+  NOTE 24b :11 padding: clamp(18px,2.6vw,36px) (off the 4px scale) on .ft-shell
+  NOTE 24b :11 gap: clamp(14px,1.8vw,22px) (off the 4px scale) on .ft-shell
+  NOTE 24b :83 padding-top: clamp(12px,1.4vw,18px) (off the 4px scale) on .ft-bar
+  NOTE 24b :102 gap: 10px (off the 4px scale) on .ft-loc
+src/styles/glass.css
+  FAIL 48 :31 colour literal rgb(255 255 255/calc(var(--lg… outside tokens (background on .lg,.lg-fill)
+  FAIL 48 :31 colour literal rgb(89 45 160/calc(var(--lg-a… outside tokens (background on .lg,.lg-fill)
+  FAIL 48 :40 colour literal rgb(255 255 255/var(--lg-inne… outside tokens (box-shadow on .lg,.lg-rim)
+  FAIL 48 :40 colour literal rgb(8 4 22/.35) outside tokens (box-shadow on .lg,.lg-rim)
+  FAIL 48 :40 colour literal rgb(8 4 22/var(--lg-shadow) outside tokens (box-shadow on .lg,.lg-rim)
+  FAIL 48 :49 colour literal rgb(255 255 255/calc(var(--lg… outside tokens (background on .lg::before,.lg-rim::before)
+  FAIL 48 :50 colour literal #000 outside tokens (-webkit-mask on .lg::before,.lg-rim::before)
+  FAIL 48 :51 colour literal #000 outside tokens (mask on .lg::before,.lg-rim::before)
+  FAIL 48 :55 colour literal rgb(139 92 246/calc(var(--lg-… outside tokens (background on .lg-spot)
+  FAIL 48 :60 colour literal rgb(255 255 255/calc(var(--lg… outside tokens (background on .lg-control,.svc-controls>but…)
+  FAIL 48 :60 colour literal rgb(255 255 255/.04) outside tokens (background on .lg-control,.svc-controls>but…)
+  FAIL 48 :62 colour literal rgb(255 255 255/calc(var(--lg… outside tokens (box-shadow on .lg-control,.svc-controls>but…)
+  FAIL 48 :62 colour literal rgb(8 4 22/.7) outside tokens (box-shadow on .lg-control,.svc-controls>but…)
+  FAIL 48 :65 colour literal rgb(255 255 255/.22) outside tokens (background on .lg-control:hover,.svc-contro…)
+  DISMISSED 29 :40 chromatic zero-offset glow (blur 30px) on .lg,.lg-rim
+src/styles/hero.css
+  FAIL 48 :34 colour literal #5b4a9a outside tokens (background on body.nogl .hero::after)
+  FAIL 48 :34 colour literal #2a1d55 outside tokens (background on body.nogl .hero::after)
+  FAIL 48 :34 colour literal #120a2a outside tokens (background on body.nogl .hero::after)
+  FAIL 48 :34 colour literal rgba(8,4,22,.6) outside tokens (box-shadow on body.nogl .hero::after)
+  FAIL 67 :16 .statement: uppercase tracked 0.14em at 14px in a label role
+src/styles/obsidian.css
+  FAIL 48 :24 colour literal rgb(255 255 255/.04) outside tokens (background on :root .ft-panel)
+src/styles/services.css
+  FAIL 48 :43 colour literal #C4B5FD outside tokens (--swap-tile-edge on .svc-stack)
+  FAIL 48 :57 colour literal #C4B5FD outside tokens (--swap-tile-edge on .svc-stack .card-swap-slot[da…)
+  FAIL 48 :58 colour literal #C4B5FD outside tokens (--swap-tile-edge on .svc-stack .card-swap-slot.is…)
+  FAIL 48 :59 colour literal #C4B5FD outside tokens (box-shadow on .svc-stack .card-swap-slot.is…)
+  FAIL 48 :83 colour literal rgba(8,4,22,.7) outside tokens (box-shadow on .svc-pop-card)
+  FAIL 48 :84 colour literal rgba(8,4,22,.95) outside tokens (box-shadow on .svc-pop-shadow)
+  FAIL 48 :84 colour literal rgba(139,92,246,.8) outside tokens (box-shadow on .svc-pop-shadow)
+  FAIL 48 :122 colour literal #000 outside tokens (--pixel-card-surface on .svc-gal .svc-side-pc)
+  FAIL 48 :122 colour literal rgba(8,4,22,.8) outside tokens (--pixel-card-shadow on .svc-gal .svc-side-pc)
+  FAIL 48 :150 colour literal #fff outside tokens (stroke on .svc-perim-core)
+  FAIL 48 :151 colour literal #fff outside tokens (stroke on .svc-perim-pulse)
+  FAIL 67 :21 .svc-info-meta: uppercase tracked 0.2em at 13px in a label role
+  FAIL 67 :68 .svc-card-top: uppercase tracked 0.14em in a label role
+  FAIL 67 :103 .svc-pop-count: letter-spaced tracked 0.08em at 15px in a label role
+  FAIL 67 :129 .svc-side-dir: uppercase tracked 0.14em in a label role
+  FAIL 67 :132 .svc-side-cat: uppercase tracked 0.1em in a label role
+  DISMISSED 29 :84 chromatic zero-offset glow (blur 70px) on .svc-pop-shadow
+  NOTE 24b :23 margin: 10px 0 0 (off the 4px scale) on .svc-info p:last-child
+src/components/CardShowcase.jsx
+  FAIL 54 :209 eyebrow "·" before <h3> | fix: Cut it; the heading already says this (craft.md § 7 has twelve other openings)
+src/components/ServicesMenu.jsx
+  FAIL 63 :58 arrow glued to the label "→" (<NavLink>) | fix: A verb as the label; the link already says it goes somewhere
+  FAIL 63 :64 arrow glued to the label "View all services →" (<NavLink>)
+src/styles/process.css
+  FAIL 67 :37 .stage-no: letter-spaced tracked 0.2em at 13px in a label role
+  DISMISSED 29 :48 chromatic zero-offset glow (blur 22px) on .stage[data-on] .stage-node
+src/styles/sections.css
+  FAIL 67 :9 .eyebrow: uppercase tracked 0.2em at 13px in a label role
+  FAIL 67 :13 .chip: uppercase tracked 0.06em at 12px in a label role
+src/components/AboutParticleScene.jsx
+  WAIVER 67 :1 answer on 67 REJECTED (only Finish findings are answered; Reflex is wai…
+  WAIVER waive :1 malformed waiver, ignored: /* Hallmark · Blog (src/components/blog/blog…
+  NOTE waive :1 4 reflex gates waived (7b, 71, 81, 26b): that is a house style, not a s…
+src/components/ClientsSection.jsx
+  DISMISSED 28a :18 lazy-loaded first image (likely LCP)
+  DISMISSED 54 :57 section labelled by <maskedheading> with no heading element
+src/components/Footer.jsx
+  DISMISSED 28a :148 lazy-loaded first image (likely LCP)
+src/components/ReviewParts.jsx
+  DISMISSED 28a :12 lazy-loaded first image (likely LCP)
+src/components/AboutSection.jsx
+  DISMISSED 54 :147 section labelled by <maskedheading> with no heading element
+src/components/ContactHub.jsx
+  DISMISSED 54 :74 section labelled by <maskedheading> with no heading element
+src/components/ReviewsSection.jsx
+  DISMISSED 54 :90 section labelled by <maskedheading> with no heading element
+src/styles/tokens.css
+  DISMISSED 74 :45 default Tailwind palette #8B5CF6 on --violet
+sloplint: 443 FAIL, 1 REFLEX, 3 WARN, 4 REJECTED, 18 DISMISSED, 51 NOTE across 44 file(s).

@@ -1,0 +1,70 @@
+{
+ "/": {
+  "h1": 1,
+  "errors": []
+ },
+ "/services": {
+  "h1": 1,
+  "errors": []
+ },
+ "/services/seo": {
+  "h1": 1,
+  "errors": []
+ },
+ "/services/social-media-marketing": {
+  "h1": 1,
+  "errors": []
+ },
+ "/services/web-development": {
+  "h1": 1,
+  "errors": []
+ },
+ "/services/google-ads": {
+  "h1": 1,
+  "errors": []
+ },
+ "/services/meta-ads": {
+  "h1": 1,
+  "errors": []
+ },
+ "/services/google-business-profile-management": {
+  "h1": 1,
+  "errors": []
+ },
+ "/services/mobile-app-development": {
+  "h1": 1,
+  "errors": []
+ },
+ "/services/video-production": {
+  "h1": 1,
+  "errors": []
+ },
+ "/services/tv-commercials-digital-ads": {
+  "h1": 1,
+  "errors": []
+ },
+ "/about": {
+  "h1": 1,
+  "errors": []
+ },
+ "/blog": {
+  "h1": 1,
+  "errors": []
+ },
+ "/blog/osj-aesthetic-solutions-social-media-marketing": {
+  "h1": 1,
+  "errors": []
+ },
+ "/blog/steel-group-corporate-video-storytelling": {
+  "h1": 1,
+  "errors": []
+ },
+ "/blog/future-kart-solutions-ecommerce-brand-storytelling": {
+  "h1": 1,
+  "errors": []
+ },
+ "/blog/why-social-media-marketing-is-important-2027": {
+  "h1": 1,
+  "errors": []
+ }
+}
