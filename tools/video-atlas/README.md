@@ -36,3 +36,7 @@ Atlas size/fps/crf live in `atlases[]`; 1080p (1920x1080) is the default, 1440p 
 `python3 tools/video-atlas/ingest_supplied.py` reads `video references/` (never modified), writes `INVENTORY.json/.md`, the stills in `assets/video-src/frames/`, the phone-grid frames in
 `public/images/social-video/` and rewrites the clip list; then `python3 tools/video-atlas/build_video_atlas.py` and `python3 tools/build_tunnel_atlas.py assets/video-src/frames`.
 Clips flagged `keep` (readable text/branding) are never mirrored or zoomed. All supplied footage is permission-UNCONFIRMED (see INVENTORY.md).
+
+## Archived inputs (Stage 3A.2)
+
+`video references/`, `assets/video-src/raw/` and `assets/video-src/frames/` are no longer in the repository. They are in `~/Documents/Hello-Pixel-Media-Archive/02-video-references/` (checksums in `docs/audit/stage-3a2-evidence/SHA256SUMS.txt`). To rebuild: copy that folder back into the repository root (`cp -Rn`), then run the commands above. Verified on a scratch copy: `ingest_supplied.py` reproduces the 42 stills, the phone stills and `video-assets.json` byte for byte.

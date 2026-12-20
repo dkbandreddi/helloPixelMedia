@@ -8,7 +8,7 @@ Not to be confused with `../phase-1-optimization-report.md`, an earlier, separat
 - `roadmap.md`: what shipped, what is deferred, remaining recommendations, testing limits.
 - `scripts/`: the Playwright measurement and regression scripts (see "Running the scripts").
 - `results/`: raw JSON from the before/after runs (`before.json`, `after.json`).
-- `screenshots/`: before/after crops and hero (`visual-*`, `hero-*`).
+- `screenshots/`: before/after crops and hero (`visual-*`, `hero-*`). Moved to the external archive in Stage 3A.2 (`~/Documents/Hello-Pixel-Media-Archive/06-historical-screenshots/`, manifest in `docs/audit/stage-3a2-evidence/`).
 
 ## Phase 1 (shipped): Aero Shards render density 1.5 → 1.0
 - **Change:** `src/components/AeroBackground.jsx`, `dpr={LOW ? 1 : 1.5}` → `dpr={1}`. Only the shards renderer; count (1000 / 500 low-power), geometry, colour, speed, lighting and fallback are untouched.
