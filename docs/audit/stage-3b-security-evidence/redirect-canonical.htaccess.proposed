@@ -1,0 +1,10 @@
+# SEC-06 PROPOSED replacement for the "# HTTPS" block of the generated .htaccess. NOT applied: it needs two owner/host confirmations (see stage-3b-security-remediation.md).
+#   1. the canonical hostname is https://hellopixelmedia.com (apex). If www is canonical instead, change the literal below.
+#   2. whether the host terminates TLS in a trusted reverse proxy. Without a proxy delete the X-Forwarded-Proto line (the variant that is safe by default);
+#      with a proxy that always sets/overwrites that header, keep it, otherwise the site would redirect forever.
+# The destination is a fixed string: the Host header is only compared, never copied into the Location.
+RewriteCond %{HTTPS} !=on
+RewriteCond %{HTTP:X-Forwarded-Proto} !^https$
+RewriteRule ^ https://hellopixelmedia.com%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} !^hellopixelmedia\.com(:443)?$ [NC]
+RewriteRule ^ https://hellopixelmedia.com%{REQUEST_URI} [L,R=301]

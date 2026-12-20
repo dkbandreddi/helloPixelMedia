@@ -1,0 +1,16 @@
+HTTP apex /services/seo                                    HTTP/1.1 301 Moved Permanently Location: https://hellopixelmedia.com/services/seo 
+HTTP apex + query                                          HTTP/1.1 301 Moved Permanently Location: https://hellopixelmedia.com/services/seo?a=1&b=two 
+HTTP apex unknown route                                    HTTP/1.1 301 Moved Permanently Location: https://hellopixelmedia.com/nope 
+HTTP www                                                   HTTP/1.1 301 Moved Permanently Location: https://hellopixelmedia.com/about 
+HTTP unexpected host (evil.example)                        HTTP/1.1 301 Moved Permanently Location: https://hellopixelmedia.com/services/seo 
+proxy-HTTPS apex (must be 200, no loop)                    HTTP/1.1 200 OK 
+proxy-HTTPS apex + query (200)                             HTTP/1.1 200 OK 
+proxy-HTTPS apex unknown route (404, no loop)              HTTP/1.1 404 Not Found 
+proxy-HTTPS apex home (200)                                HTTP/1.1 200 OK 
+proxy-HTTPS www -> apex                                    HTTP/1.1 301 Moved Permanently Location: https://hellopixelmedia.com/blog?z=1 
+proxy-HTTPS unexpected host -> fixed apex                  HTTP/1.1 301 Moved Permanently Location: https://hellopixelmedia.com/services/seo 
+proxy-HTTPS host with port 443 (200)                       HTTP/1.1 200 OK 
+proxy-HTTPS lookalike host                                 HTTP/1.1 301 Moved Permanently Location: https://hellopixelmedia.com/about 
+spoofed X-Forwarded-Proto: http                            HTTP/1.1 301 Moved Permanently Location: https://hellopixelmedia.com/about 
+CRLF/odd path                                              HTTP/1.1 301 Moved Permanently Location: https://hellopixelmedia.com/%0d%0aSet-Cookie:x=1 
+apache stopped

@@ -1,0 +1,323 @@
+{
+ "policy": "default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4KNkWhldld3N1YcHSWlofB4/lfSUbZQo=' 'sha256-6CAo/X8WDQa3A/4czyr67Y49li36VJY4nGScGQP9FhE=' 'sha256-Ubj6W5M5uAuunVopu7siBRhYS01a4gXkkB+PXSEAvXY=' 'sha256-IMOx6P1rQw2fh1GKVDxwC8ZrkAXH73MO6m6nQhkGi90='; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+ "runs": 150,
+ "incomplete_steps": [
+  "chromium gallery|desktop",
+  "chromium gallery|mobile",
+  "firefox gallery|desktop",
+  "firefox gallery|mobile",
+  "webkit gallery|desktop",
+  "webkit gallery|mobile"
+ ],
+ "notes": [
+  "chromium gallery desktop: step failed: ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    2 \u00d7 waiting",
+  "chromium gallery mobile: step failed: ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    2 \u00d7 waiting",
+  "firefox gallery desktop: step failed: ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    2 \u00d7 waiting",
+  "firefox gallery mobile: step failed: ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    2 \u00d7 waiting",
+  "webkit gallery desktop: step failed: ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    2 \u00d7 waiting",
+  "webkit gallery mobile: step failed: ElementHandle.click: Timeout 30000ms exceeded.\nCall log:\n  - attempting click action\n    2 \u00d7 waiting"
+ ],
+ "violations": {},
+ "console_errors": {
+  "webkit direct /|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/seo|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/social-media-marketing|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/web-development|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/google-ads|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/meta-ads|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/google-business-profile-management|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/mobile-app-development|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/video-production|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/tv-commercials-digital-ads|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /about|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /blog|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /blog/osj-aesthetic-solutions-social-media-marketing|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /blog/steel-group-corporate-video-storytelling|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /blog/future-kart-solutions-ecommerce-brand-storytelling|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /blog/why-social-media-marketing-is-important-2027|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /nope|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit preloader-first-visit|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit gallery|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit services-interaction|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit client-side-navigation|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit social-hero|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit reduced-motion home|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit reduced-motion social|desktop": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/seo|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/social-media-marketing|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/web-development|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/google-ads|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/meta-ads|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/google-business-profile-management|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/mobile-app-development|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/video-production|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /services/tv-commercials-digital-ads|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /about|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /blog|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /blog/osj-aesthetic-solutions-social-media-marketing|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /blog/steel-group-corporate-video-storytelling|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /blog/future-kart-solutions-ecommerce-brand-storytelling|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /blog/why-social-media-marketing-is-important-2027|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit direct /nope|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit preloader-first-visit|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit gallery|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit services-interaction|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit client-side-navigation|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit social-hero|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit reduced-motion home|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ],
+  "webkit reduced-motion social|mobile": [
+   [
+    "error",
+    "The Content Security Policy 'default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4K"
+   ]
+  ]
+ }
+}

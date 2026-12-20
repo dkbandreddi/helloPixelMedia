@@ -1,0 +1,199 @@
+{
+ "policy": "default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAasC6loIxMJpF/pRZ82+PDCdcpVdYROg='; style-src 'self' 'sha256-q5YJDEp80RZ4KNkWhldld3N1YcHSWlofB4/lfSUbZQo=' 'sha256-6CAo/X8WDQa3A/4czyr67Y49li36VJY4nGScGQP9FhE=' 'sha256-Ubj6W5M5uAuunVopu7siBRhYS01a4gXkkB+PXSEAvXY=' 'sha256-IMOx6P1rQw2fh1GKVDxwC8ZrkAXH73MO6m6nQhkGi90='; style-src-attr 'unsafe-inline'; img-src 'self' data:; font-src 'self'; media-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
+ "runs": 150,
+ "incomplete_steps": [],
+ "notes": [
+  "gallery opened=True",
+  "gallery opened=True",
+  "gallery opened=True",
+  "gallery opened=True",
+  "gallery opened=True",
+  "gallery opened=True"
+ ],
+ "violations": {},
+ "mode": "ENFORCED (test harness only)",
+ "no_h1_runs": [],
+ "rendered": {
+  "chromium direct /|desktop": {
+   "h1": true,
+   "canvas": 13,
+   "videos": 1
+  },
+  "chromium direct /services/social-media-marketing|desktop": {
+   "h1": true,
+   "canvas": 3,
+   "videos": 1
+  },
+  "chromium direct /blog/osj-aesthetic-solutions-social-media-marketing|desktop": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "chromium direct /blog/why-social-media-marketing-is-important-2027|desktop": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "chromium social-hero|desktop": {
+   "h1": true,
+   "canvas": 3,
+   "videos": 1
+  },
+  "chromium reduced-motion social|desktop": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 0
+  },
+  "chromium direct /|mobile": {
+   "h1": true,
+   "canvas": 5,
+   "videos": 1
+  },
+  "chromium direct /services/social-media-marketing|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "chromium direct /blog/osj-aesthetic-solutions-social-media-marketing|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "chromium direct /blog/why-social-media-marketing-is-important-2027|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "chromium social-hero|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "chromium reduced-motion social|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 0
+  },
+  "firefox direct /|desktop": {
+   "h1": true,
+   "canvas": 13,
+   "videos": 1
+  },
+  "firefox direct /services/social-media-marketing|desktop": {
+   "h1": true,
+   "canvas": 3,
+   "videos": 1
+  },
+  "firefox direct /blog/osj-aesthetic-solutions-social-media-marketing|desktop": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "firefox direct /blog/why-social-media-marketing-is-important-2027|desktop": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "firefox social-hero|desktop": {
+   "h1": true,
+   "canvas": 3,
+   "videos": 1
+  },
+  "firefox reduced-motion social|desktop": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 0
+  },
+  "firefox direct /|mobile": {
+   "h1": true,
+   "canvas": 5,
+   "videos": 1
+  },
+  "firefox direct /services/social-media-marketing|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "firefox direct /blog/osj-aesthetic-solutions-social-media-marketing|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "firefox direct /blog/why-social-media-marketing-is-important-2027|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "firefox social-hero|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "firefox reduced-motion social|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 0
+  },
+  "webkit direct /|desktop": {
+   "h1": true,
+   "canvas": 13,
+   "videos": 1
+  },
+  "webkit direct /services/social-media-marketing|desktop": {
+   "h1": true,
+   "canvas": 3,
+   "videos": 1
+  },
+  "webkit direct /blog/osj-aesthetic-solutions-social-media-marketing|desktop": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "webkit direct /blog/why-social-media-marketing-is-important-2027|desktop": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "webkit social-hero|desktop": {
+   "h1": true,
+   "canvas": 3,
+   "videos": 1
+  },
+  "webkit reduced-motion social|desktop": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 0
+  },
+  "webkit direct /|mobile": {
+   "h1": true,
+   "canvas": 5,
+   "videos": 1
+  },
+  "webkit direct /services/social-media-marketing|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "webkit direct /blog/osj-aesthetic-solutions-social-media-marketing|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "webkit direct /blog/why-social-media-marketing-is-important-2027|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "webkit social-hero|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 1
+  },
+  "webkit reduced-motion social|mobile": {
+   "h1": true,
+   "canvas": 2,
+   "videos": 0
+  }
+ },
+ "console_errors": {}
+}

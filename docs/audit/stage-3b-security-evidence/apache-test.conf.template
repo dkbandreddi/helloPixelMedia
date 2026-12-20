@@ -1,0 +1,26 @@
+# Local test config (Apache 2.4, private port). __DIST__ and __RUN__ are substituted by headers_apache_test.sh.
+ServerRoot "/usr"
+Listen 127.0.0.1:8089
+PidFile "__RUN__/httpd.pid"
+ErrorLog "__RUN__/error.log"
+LoadModule mpm_prefork_module libexec/apache2/mod_mpm_prefork.so
+LoadModule authz_core_module libexec/apache2/mod_authz_core.so
+LoadModule mime_module libexec/apache2/mod_mime.so
+LoadModule dir_module libexec/apache2/mod_dir.so
+LoadModule autoindex_module libexec/apache2/mod_autoindex.so
+LoadModule alias_module libexec/apache2/mod_alias.so
+LoadModule rewrite_module libexec/apache2/mod_rewrite.so
+LoadModule headers_module libexec/apache2/mod_headers.so
+LoadModule env_module libexec/apache2/mod_env.so
+LoadModule unixd_module libexec/apache2/mod_unixd.so
+LoadModule log_config_module libexec/apache2/mod_log_config.so
+LoadModule setenvif_module libexec/apache2/mod_setenvif.so
+TypesConfig "/private/etc/apache2/mime.types"
+ServerName localhost
+DocumentRoot "__DIST__"
+DirectoryIndex index.html
+<Directory "__DIST__">
+  AllowOverride All
+  Require all granted
+  Options Indexes FollowSymLinks
+</Directory>

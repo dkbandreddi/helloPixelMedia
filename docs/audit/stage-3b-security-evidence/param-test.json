@@ -1,0 +1,116 @@
+{
+ "chromium": {
+  "prod_plain": {
+   "canvas": [
+    1440,
+    793
+   ],
+   "smh3": "undefined",
+   "is3d": true,
+   "errors": []
+  },
+  "prod_params": {
+   "canvas": [
+    1440,
+    793
+   ],
+   "smh3": "undefined",
+   "is3d": true,
+   "errors": []
+  },
+  "dev_plain": {
+   "canvas": [
+    1440,
+    793
+   ],
+   "smh3": "undefined",
+   "is3d": true,
+   "errors": []
+  },
+  "dev_params": {
+   "canvas": [
+    2880,
+    1586
+   ],
+   "smh3": "object",
+   "is3d": true,
+   "errors": []
+  }
+ },
+ "firefox": {
+  "prod_plain": {
+   "canvas": [
+    1440,
+    793
+   ],
+   "smh3": "undefined",
+   "is3d": true,
+   "errors": []
+  },
+  "prod_params": {
+   "canvas": [
+    1440,
+    793
+   ],
+   "smh3": "undefined",
+   "is3d": true,
+   "errors": []
+  },
+  "dev_plain": {
+   "canvas": [
+    1440,
+    793
+   ],
+   "smh3": "undefined",
+   "is3d": true,
+   "errors": []
+  },
+  "dev_params": {
+   "canvas": [
+    2880,
+    1586
+   ],
+   "smh3": "object",
+   "is3d": true,
+   "errors": []
+  }
+ },
+ "webkit": {
+  "prod_plain": {
+   "canvas": [
+    1440,
+    793
+   ],
+   "smh3": "undefined",
+   "is3d": true,
+   "errors": []
+  },
+  "prod_params": {
+   "canvas": [
+    1440,
+    793
+   ],
+   "smh3": "undefined",
+   "is3d": true,
+   "errors": []
+  },
+  "dev_plain": {
+   "canvas": [
+    1440,
+    793
+   ],
+   "smh3": "undefined",
+   "is3d": true,
+   "errors": []
+  },
+  "dev_params": {
+   "canvas": [
+    2880,
+    1586
+   ],
+   "smh3": "object",
+   "is3d": true,
+   "errors": []
+  }
+ }
+}

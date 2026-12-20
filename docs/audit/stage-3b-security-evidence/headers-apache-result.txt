@@ -1,0 +1,147 @@
+
+## GET /
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Security-Policy-Report-Only: default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAas…
+Content-Type: text/html
+
+## GET /services/seo
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Security-Policy-Report-Only: default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAas…
+Content-Type: text/html
+
+## GET /services/google-ads
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Security-Policy-Report-Only: default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAas…
+X-Robots-Tag: noindex
+Content-Type: text/html
+
+## GET /about
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Security-Policy-Report-Only: default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAas…
+X-Robots-Tag: noindex
+Content-Type: text/html
+
+## GET /blog/osj-aesthetic-solutions-social-media-marketing
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Security-Policy-Report-Only: default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAas…
+X-Robots-Tag: noindex
+Content-Type: text/html
+
+## GET /assets/
+HTTP/1.1 403 Forbidden
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Type: text/html; charset=iso-8859-1
+
+## GET /images/
+HTTP/1.1 403 Forbidden
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Type: text/html; charset=iso-8859-1
+
+## GET /services/
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Security-Policy-Report-Only: default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAas…
+X-Robots-Tag: noindex
+Content-Type: text/html
+
+## GET /nope
+HTTP/1.1 404 Not Found
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Security-Policy-Report-Only: default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAas…
+Content-Type: text/html
+
+## GET /nope/deep/path
+HTTP/1.1 404 Not Found
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Security-Policy-Report-Only: default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAas…
+Content-Type: text/html
+
+## GET /brand/hpm-logo.webp
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Type: image/webp
+
+## GET /videos/atlas/atlas-a.mp4
+HTTP/1.1 206 Partial Content
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Type: video/mp4
+
+## GET /sitemap.xml
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Type: application/xml
+
+## GET /robots.txt
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Type: text/plain
+
+## GET /404.html
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+X-Frame-Options: DENY
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()
+Content-Security-Policy-Report-Only: default-src 'none'; script-src 'self' 'sha256-7HR5aNdNaypAas…
+Content-Type: text/html
+
+## duplicate-header check (count of each security header on /services/seo)
+   1 Content-Security-Policy-Report-Only
+   1 Permissions-Policy
+   1 Referrer-Policy
+   1 X-Content-Type-Options
+   1 X-Frame-Options
+## redirect (plain HTTP, no X-Forwarded-Proto: current rule redirects to https on the request Host)
+/services/seo -> HTTP/1.1 301 Moved Permanently Location: https://127.0.0.1:8089/services/seo 
+/services/seo?a=1&b=2 -> HTTP/1.1 301 Moved Permanently Location: https://127.0.0.1:8089/services/seo?a=1&b=2 
+/nope -> HTTP/1.1 301 Moved Permanently Location: https://127.0.0.1:8089/nope 
+Host: evil.example ->
+Location: https://evil.example/services/seo
+apache stopped
