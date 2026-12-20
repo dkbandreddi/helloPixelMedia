@@ -1,0 +1,318 @@
+{
+ "after-first-d": {
+  "timeline": {
+   "t0.4": {
+    "pl": true,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 3,
+    "logoT": 0,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "t1.5": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 8,
+    "logoT": 1.18,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "t4.0": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 8,
+    "logoT": 1.98,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "settled": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 8,
+    "logoT": 5.19,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "logoT2": 7.37
+  },
+  "preloader_gone_s": 10.0,
+  "nav": {
+   "about": {
+    "url": "/about",
+    "pl": false,
+    "h1": "Beyond the Pixel. Behind Every Extraordi",
+    "h1Opacity": 1,
+    "canvases": 2,
+    "logoT": 13.05,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 0
+   },
+   "back": {
+    "url": "/",
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 8,
+    "logoT": 20.07,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   }
+  },
+  "errors": [],
+  "failed": [],
+  "elapsed": 58
+ },
+ "after-first-m": {
+  "timeline": {
+   "t0.4": {
+    "pl": true,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 3,
+    "logoT": 0,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "t1.5": {
+    "pl": true,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 4,
+    "logoT": 0.54,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "t4.0": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 4,
+    "logoT": 3.04,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "settled": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 4,
+    "logoT": 5.92,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "logoT2": 7.65
+  },
+  "preloader_gone_s": 4.4,
+  "nav": {
+   "about": {
+    "url": "/about",
+    "pl": false,
+    "h1": "Beyond the Pixel. Behind Every Extraordi",
+    "h1Opacity": 1,
+    "canvases": 2,
+    "logoT": 24.73,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 0
+   },
+   "back": {
+    "url": "/",
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 4,
+    "logoT": 1.99,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   }
+  },
+  "errors": [],
+  "failed": [],
+  "elapsed": 33
+ },
+ "after-returning-d": {
+  "timeline": {
+   "t0.4": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 3,
+    "logoT": 0,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "t1.5": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 8,
+    "logoT": 0.6,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "t4.0": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 8,
+    "logoT": 2.27,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "settled": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 8,
+    "logoT": 5.51,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "logoT2": 7.79
+  },
+  "preloader_gone_s": 4.7,
+  "nav": {
+   "about": {
+    "url": "/about",
+    "pl": false,
+    "h1": "Beyond the Pixel. Behind Every Extraordi",
+    "h1Opacity": 1,
+    "canvases": 2,
+    "logoT": 9.64,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 0
+   },
+   "back": {
+    "url": "/",
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 8,
+    "logoT": 16.65,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   }
+  },
+  "errors": [],
+  "failed": [],
+  "elapsed": 49
+ },
+ "after-returning-m": {
+  "timeline": {
+   "t0.4": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 3,
+    "logoT": 0,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "t1.5": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 4,
+    "logoT": 0.42,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "t4.0": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 4,
+    "logoT": 2.92,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "settled": {
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 4,
+    "logoT": 5.7,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   },
+   "logoT2": 7.44
+  },
+  "preloader_gone_s": 4.3,
+  "nav": {
+   "about": {
+    "url": "/about",
+    "pl": false,
+    "h1": "Beyond the Pixel. Behind Every Extraordi",
+    "h1Opacity": 1,
+    "canvases": 2,
+    "logoT": 23.7,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 0
+   },
+   "back": {
+    "url": "/",
+    "pl": false,
+    "h1": "Where dreams become brands.",
+    "h1Opacity": 1,
+    "canvases": 4,
+    "logoT": 0.95,
+    "prerenderFlag": false,
+    "rootKids": 5,
+    "h1Count": 1,
+    "ld": 1
+   }
+  },
+  "errors": [],
+  "failed": [],
+  "elapsed": 32
+ }
+}
