@@ -1,0 +1,564 @@
+{
+"exact": [],
+"perceptual": [
+[
+{
+"path": "assets/blog-photos/fk-a.png",
+"dims": "1080x1350",
+"bytes": 186542
+},
+{
+"path": "public/images/blog/fk-a-1080.webp",
+"dims": "1080x1350",
+"bytes": 14870
+},
+{
+"path": "public/images/blog/fk-a-640.webp",
+"dims": "640x800",
+"bytes": 8644
+},
+{
+"path": "resources/future kart.png",
+"dims": "1080x1350",
+"bytes": 283536
+}
+],
+[
+{
+"path": "assets/blog-photos/fk-b.png",
+"dims": "608x608",
+"bytes": 585367
+},
+{
+"path": "public/images/blog/fk-b-640.webp",
+"dims": "608x608",
+"bytes": 73372
+}
+],
+[
+{
+"path": "assets/blog-photos/fk-lead.png",
+"dims": "912x608",
+"bytes": 814778
+},
+{
+"path": "public/images/blog/fk-lead-640.webp",
+"dims": "640x427",
+"bytes": 59050
+},
+{
+"path": "public/images/blog/fk-lead-912.webp",
+"dims": "912x608",
+"bytes": 104606
+}
+],
+[
+{
+"path": "assets/blog-photos/osj-a.png",
+"dims": "843x562",
+"bytes": 808687
+},
+{
+"path": "public/images/blog/osj-a-640.webp",
+"dims": "640x427",
+"bytes": 55248
+},
+{
+"path": "public/images/blog/osj-a-843.webp",
+"dims": "843x562",
+"bytes": 88664
+}
+],
+[
+{
+"path": "assets/blog-photos/osj-b.png",
+"dims": "562x562",
+"bytes": 566799
+},
+{
+"path": "public/images/blog/osj-b-640.webp",
+"dims": "562x562",
+"bytes": 63868
+}
+],
+[
+{
+"path": "assets/blog-photos/osj-lead.png",
+"dims": "1074x1289",
+"bytes": 981151
+},
+{
+"path": "public/images/blog/osj-lead-1074.webp",
+"dims": "1074x1289",
+"bytes": 50372
+},
+{
+"path": "public/images/blog/osj-lead-640.webp",
+"dims": "640x768",
+"bytes": 26564
+}
+],
+[
+{
+"path": "assets/blog-photos/smm-lead.png",
+"dims": "1372x1372",
+"bytes": 1879951
+},
+{
+"path": "public/images/blog/smm-lead-1280.webp",
+"dims": "1280x1280",
+"bytes": 97566
+},
+{
+"path": "public/images/blog/smm-lead-640.webp",
+"dims": "640x640",
+"bytes": 45816
+}
+],
+[
+{
+"path": "assets/blog-photos/steel-a.png",
+"dims": "1320x739",
+"bytes": 1083281
+},
+{
+"path": "public/images/blog/steel-a-1280.webp",
+"dims": "1280x717",
+"bytes": 76610
+},
+{
+"path": "public/images/blog/steel-a-640.webp",
+"dims": "640x358",
+"bytes": 30906
+},
+{
+"path": "resources/Steel group 2.PNG",
+"dims": "1320x739",
+"bytes": 222360
+}
+],
+[
+{
+"path": "assets/blog-photos/steel-b.png",
+"dims": "1320x880",
+"bytes": 842729
+},
+{
+"path": "public/images/blog/steel-b-1280.webp",
+"dims": "1280x853",
+"bytes": 39226
+},
+{
+"path": "public/images/blog/steel-b-640.webp",
+"dims": "640x427",
+"bytes": 19458
+}
+],
+[
+{
+"path": "assets/blog-photos/steel-c.png",
+"dims": "725x725",
+"bytes": 293475
+},
+{
+"path": "public/images/blog/steel-c-640.webp",
+"dims": "640x640",
+"bytes": 10528
+},
+{
+"path": "public/images/blog/steel-c-725.webp",
+"dims": "725x725",
+"bytes": 12468
+}
+],
+[
+{
+"path": "assets/blog-photos/steel-lead.png",
+"dims": "2340x1003",
+"bytes": 1529971
+},
+{
+"path": "public/images/blog/steel-lead-1280.webp",
+"dims": "1280x549",
+"bytes": 37744
+},
+{
+"path": "public/images/blog/steel-lead-1920.webp",
+"dims": "1920x823",
+"bytes": 50790
+},
+{
+"path": "public/images/blog/steel-lead-640.webp",
+"dims": "640x274",
+"bytes": 17162
+}
+],
+[
+{
+"path": "assets/retired-public-assets/images/services/meta-ads-alt.webp",
+"dims": "736x1104",
+"bytes": 62046
+},
+{
+"path": "resources/IMG_6928.JPG.jpeg",
+"dims": "736x1104",
+"bytes": 149755
+}
+],
+[
+{
+"path": "docs/audit/stage-2a1-evidence/chromium-404-390.png",
+"dims": "390x844",
+"bytes": 218335
+},
+{
+"path": "docs/audit/stage-2a1-evidence/firefox-404-390.png",
+"dims": "390x844",
+"bytes": 151289
+}
+],
+[
+{
+"path": "docs/audit/stage-2a1-evidence/chromium-seo-1440.png",
+"dims": "1440x900",
+"bytes": 1119892
+},
+{
+"path": "docs/audit/stage-2a1-evidence/firefox-seo-1440.png",
+"dims": "1440x900",
+"bytes": 778233
+}
+],
+[
+{
+"path": "docs/audit/stage-2c-evidence/screenshots/after-first-desktop-settled.png",
+"dims": "1440x900",
+"bytes": 1112410
+},
+{
+"path": "docs/audit/stage-2c-evidence/screenshots/before-first-desktop-settled.png",
+"dims": "1440x900",
+"bytes": 1111189
+}
+],
+[
+{
+"path": "docs/audit/stage-2c-evidence/screenshots/after-first-mobile-settled.png",
+"dims": "390x844",
+"bytes": 368849
+},
+{
+"path": "docs/audit/stage-2c-evidence/screenshots/before-first-mobile-settled.png",
+"dims": "390x844",
+"bytes": 369389
+}
+],
+[
+{
+"path": "docs/contact-hub/screenshots/v3-idle.png",
+"dims": "1200x560",
+"bytes": 640479
+},
+{
+"path": "docs/contact-hub/v3-before/b3-v3-idle.png",
+"dims": "1200x560",
+"bytes": 645543
+}
+],
+[
+{
+"path": "docs/performance/screenshots/hero-after.png",
+"dims": "2880x1800",
+"bytes": 4036013
+},
+{
+"path": "docs/performance/screenshots/hero-before.png",
+"dims": "2880x1800",
+"bytes": 4022166
+}
+],
+[
+{
+"path": "docs/phase-1-screenshots/after_gallery.png",
+"dims": "1440x900",
+"bytes": 1007281
+},
+{
+"path": "docs/phase-1-screenshots/base_gallery.png",
+"dims": "1440x900",
+"bytes": 1007730
+}
+],
+[
+{
+"path": "public/earth/earth-day-1024.jpg",
+"dims": "1024x512",
+"bytes": 95182
+},
+{
+"path": "public/earth/earth-day-2048.jpg",
+"dims": "2048x1024",
+"bytes": 320769
+}
+],
+[
+{
+"path": "public/earth/earth-lights-1024.jpg",
+"dims": "1024x512",
+"bytes": 42207
+},
+{
+"path": "public/earth/earth-lights-2048.jpg",
+"dims": "2048x1024",
+"bytes": 146287
+}
+],
+[
+{
+"path": "public/images/cinema/aerial-sm.webp",
+"dims": "640x360",
+"bytes": 10982
+},
+{
+"path": "public/images/cinema/aerial.webp",
+"dims": "1280x720",
+"bytes": 56820
+}
+],
+[
+{
+"path": "public/images/cinema/architecture-sm.webp",
+"dims": "640x360",
+"bytes": 33616
+},
+{
+"path": "public/images/cinema/architecture.webp",
+"dims": "1280x720",
+"bytes": 106284
+}
+],
+[
+{
+"path": "public/images/cinema/corporate-sm.webp",
+"dims": "640x360",
+"bytes": 10904
+},
+{
+"path": "public/images/cinema/corporate.webp",
+"dims": "1280x720",
+"bytes": 31064
+}
+],
+[
+{
+"path": "public/images/cinema/documentary-sm.webp",
+"dims": "640x360",
+"bytes": 9808
+},
+{
+"path": "public/images/cinema/documentary.webp",
+"dims": "1280x720",
+"bytes": 27148
+}
+],
+[
+{
+"path": "public/images/cinema/event-sm.webp",
+"dims": "640x360",
+"bytes": 11184
+},
+{
+"path": "public/images/cinema/event.webp",
+"dims": "1280x720",
+"bytes": 34330
+}
+],
+[
+{
+"path": "public/images/cinema/human-sm.webp",
+"dims": "640x360",
+"bytes": 11840
+},
+{
+"path": "public/images/cinema/human.webp",
+"dims": "1280x720",
+"bytes": 48454
+}
+],
+[
+{
+"path": "public/images/cinema/product-sm.webp",
+"dims": "640x360",
+"bytes": 23620
+},
+{
+"path": "public/images/cinema/product.webp",
+"dims": "1280x720",
+"bytes": 79870
+}
+],
+[
+{
+"path": "public/images/services/app-development.webp",
+"dims": "740x740",
+"bytes": 65982
+},
+{
+"path": "resources/IMG_6935.JPG.jpeg",
+"dims": "740x740",
+"bytes": 129953
+}
+],
+[
+{
+"path": "public/images/services/google-ads.webp",
+"dims": "960x960",
+"bytes": 104744
+},
+{
+"path": "resources/IMG_6936.JPG.jpeg",
+"dims": "1200x1200",
+"bytes": 297251
+}
+],
+[
+{
+"path": "public/images/services/google-business-profile-1280.webp",
+"dims": "1280x720",
+"bytes": 129908
+},
+{
+"path": "public/images/services/google-business-profile-480.webp",
+"dims": "480x270",
+"bytes": 28062
+},
+{
+"path": "public/images/services/google-business-profile-768.webp",
+"dims": "768x432",
+"bytes": 56124
+},
+{
+"path": "resources/Cinematic Storefront Location Analytics Dashboard-1.png",
+"dims": "1672x941",
+"bytes": 2028081
+}
+],
+[
+{
+"path": "public/images/services/graphic-design.webp",
+"dims": "736x920",
+"bytes": 56264
+},
+{
+"path": "resources/IMG_6932.JPG.jpeg",
+"dims": "736x920",
+"bytes": 120421
+}
+],
+[
+{
+"path": "public/images/services/meta-ads.webp",
+"dims": "960x1280",
+"bytes": 44828
+},
+{
+"path": "resources/IMG_6933.JPG.jpeg",
+"dims": "1200x1600",
+"bytes": 162960
+}
+],
+[
+{
+"path": "public/images/services/seo.webp",
+"dims": "688x1024",
+"bytes": 81886
+},
+{
+"path": "resources/IMG_6930.JPG.jpeg",
+"dims": "688x1024",
+"bytes": 152776
+}
+],
+[
+{
+"path": "public/images/services/social-media-marketing-1280.webp",
+"dims": "1280x720",
+"bytes": 90048
+},
+{
+"path": "public/images/services/social-media-marketing-480.webp",
+"dims": "480x270",
+"bytes": 22452
+},
+{
+"path": "public/images/services/social-media-marketing-768.webp",
+"dims": "768x432",
+"bytes": 41702
+},
+{
+"path": "resources/Neon Content Creation Studio-3.png",
+"dims": "1672x941",
+"bytes": 1842879
+}
+],
+[
+{
+"path": "public/images/services/tv-commercials-1280.webp",
+"dims": "1280x720",
+"bytes": 129454
+},
+{
+"path": "public/images/services/tv-commercials-480.webp",
+"dims": "480x270",
+"bytes": 29930
+},
+{
+"path": "public/images/services/tv-commercials-768.webp",
+"dims": "768x432",
+"bytes": 58758
+},
+{
+"path": "resources/Cinematic Perfume Commercial Studio-2.png",
+"dims": "1672x941",
+"bytes": 2010225
+}
+],
+[
+{
+"path": "public/images/services/videography.webp",
+"dims": "960x1440",
+"bytes": 47704
+},
+{
+"path": "resources/IMG_6931.JPG.jpeg",
+"dims": "1200x1800",
+"bytes": 156411
+}
+],
+[
+{
+"path": "public/images/services/web-development.webp",
+"dims": "736x736",
+"bytes": 72610
+},
+{
+"path": "resources/IMG_6929.JPG.jpeg",
+"dims": "736x736",
+"bytes": 142444
+}
+],
+[
+{
+"path": "public/images/social-tunnel/atlas-blur.webp",
+"dims": "1024x512",
+"bytes": 24504
+},
+{
+"path": "public/images/social-tunnel/atlas.webp",
+"dims": "4096x2048",
+"bytes": 895098
+}
+]
+],
+"analysed": 333
+}

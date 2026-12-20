@@ -1,0 +1,61 @@
+{
+ "commit": "3bb872c",
+ "branch": "main",
+ "tracked_files": 831,
+ "dist_bytes": 12225031,
+ "dist_files": 252,
+ "html_files": 18,
+ "js_bytes": 2125425,
+ "css_bytes": 290903,
+ "js_gz": 653536,
+ "css_gz": 76502,
+ "by_type_bytes": {
+  "webp": 4855680,
+  "js": 2125425,
+  "mp4": 1350279,
+  "html": 1145033,
+  "jpg": 1123424,
+  "png": 670246,
+  "mov": 350640,
+  "css": 290903,
+  "webm": 185473,
+  "woff2": 94416,
+  "svg": 27844,
+  "htaccess": 2758,
+  "json": 2609,
+  "xml": 228,
+  "txt": 73
+ },
+ "by_type_count": {
+  "webp": 100,
+  "js": 56,
+  "css": 30,
+  "jpg": 27,
+  "html": 18,
+  "png": 7,
+  "woff2": 5,
+  "svg": 2,
+  "xml": 1,
+  "txt": 1,
+  "htaccess": 1,
+  "json": 1,
+  "mov": 1,
+  "webm": 1,
+  "mp4": 1
+ },
+ "category_bytes": {
+  "image": 6677194,
+  "video": 1886392,
+  "font": 94416,
+  "3d": 0
+ },
+ "src_files": 233,
+ "src_code_files": 226,
+ "public_files": 149,
+ "public_bytes": 8665779,
+ "prod_deps": 6,
+ "dev_deps": 4,
+ "overrides": {
+  "@modelcontextprotocol/server": "2.5.0"
+ }
+}

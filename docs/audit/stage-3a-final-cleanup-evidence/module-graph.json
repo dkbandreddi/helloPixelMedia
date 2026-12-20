@@ -1,0 +1,22 @@
+{
+"unreachable": [
+"src/data/articles/governance.js",
+"src/data/video-assets.json",
+"src/service-animations/google-ads.css",
+"src/service-animations/google-ads.jsx",
+"src/service-animations/seo-journey.jsx",
+"src/service-animations/seo-sculptures.jsx",
+"src/service-animations/seo.css",
+"src/service-animations/seo.jsx",
+"src/service-animations/web-development.css",
+"src/service-animations/web-development.jsx"
+],
+"entries": [
+"src/main.jsx",
+"src/data/services.js",
+"src/data/site.js",
+"src/data/articles.js",
+"src/data/social-tiles.js",
+"src/data/social-tiles.js"
+]
+}

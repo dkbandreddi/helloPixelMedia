@@ -1,0 +1,4676 @@
+{
+ "chromium-desktop": {
+  "urls": {
+   "/": [
+    200,
+    0
+   ],
+   "/fonts/instrument-sans-latin-400-normal.woff2": [
+    200,
+    16860
+   ],
+   "/assets/AeroShards-51-7D8uK.css": [
+    200,
+    154
+   ],
+   "/fonts/instrument-sans-latin-600-normal.woff2": [
+    200,
+    17408
+   ],
+   "/fonts/cinzel-latin-wght-normal.woff2": [
+    200,
+    25904
+   ],
+   "/assets/index-BGG0JQgt.css": [
+    200,
+    0
+   ],
+   "/assets/LaserFlow-CsugpElN.css": [
+    200,
+    166
+   ],
+   "/brand/open/hello.webp": [
+    200,
+    11114
+   ],
+   "/assets/PixelCard-CIwDNGr2.css": [
+    200,
+    0
+   ],
+   "/brand/open/p.webp": [
+    200,
+    7748
+   ],
+   "/brand/open/cam.webp": [
+    200,
+    2494
+   ],
+   "/brand/open/man.webp": [
+    200,
+    5870
+   ],
+   "/brand/open/x.webp": [
+    200,
+    13416
+   ],
+   "/brand/open/e.webp": [
+    200,
+    7956
+   ],
+   "/brand/open/l.webp": [
+    200,
+    4936
+   ],
+   "/brand/open/media.webp": [
+    200,
+    14032
+   ],
+   "/images/services/social-media-marketing-480.webp": [
+    200,
+    22452
+   ],
+   "/images/services/web-development.webp": [
+    200,
+    72610
+   ],
+   "/images/services/seo.webp": [
+    200,
+    81886
+   ],
+   "/images/services/google-ads.webp": [
+    200,
+    104744
+   ],
+   "/images/services/meta-ads.webp": [
+    200,
+    44828
+   ],
+   "/images/services/google-business-profile-480.webp": [
+    200,
+    28062
+   ],
+   "/images/services/app-development.webp": [
+    200,
+    65982
+   ],
+   "/images/services/videography.webp": [
+    200,
+    47704
+   ],
+   "/images/blog/osj-lead-640.webp": [
+    200,
+    26564
+   ],
+   "/images/blog/steel-lead-640.webp": [
+    200,
+    17162
+   ],
+   "/images/services/tv-commercials-480.webp": [
+    200,
+    29930
+   ],
+   "/images/blog/fk-lead-640.webp": [
+    200,
+    59050
+   ],
+   "/images/blog/smm-lead-640.webp": [
+    200,
+    45816
+   ],
+   "/brand/hpm-logo.png": [
+    200,
+    189614
+   ],
+   "/assets/index-AEVGJcRr.js": [
+    200,
+    0
+   ],
+   "/fonts/instrument-sans-latin-500-normal.woff2": [
+    200,
+    17232
+   ],
+   "/fonts/instrument-sans-latin-700-normal.woff2": [
+    200,
+    17012
+   ],
+   "/brand/hpm-animated-logo-poster.png": [
+    200,
+    48840
+   ],
+   "/images/services/social-media-marketing-768.webp": [
+    200,
+    41702
+   ],
+   "/images/services/google-business-profile-768.webp": [
+    200,
+    56124
+   ],
+   "/images/services/tv-commercials-768.webp": [
+    200,
+    58758
+   ],
+   "/brand/hpm-lowpoly.svg": [
+    200,
+    0
+   ],
+   "/brand/open/mask.webp": [
+    200,
+    11252
+   ],
+   "/assets/AeroShards-Ca1BSpSW.js": [
+    200,
+    0
+   ],
+   "/assets/createHeroScene-BELPR8Tz.js": [
+    200,
+    0
+   ],
+   "/assets/three.module-BR51YtD3.js": [
+    200,
+    0
+   ],
+   "/earth/earth-day-2048.jpg": [
+    200,
+    320769
+   ],
+   "/earth/earth-lights-2048.jpg": [
+    200,
+    146287
+   ],
+   "/earth/earth-relief-1024.jpg": [
+    200,
+    94006
+   ],
+   "/earth/earth-clouds-1024.jpg": [
+    200,
+    117687
+   ],
+   "/assets/createAboutParticleScene-wooUD4h8.js": [
+    200,
+    0
+   ],
+   "/assets/LaserFlow-B-SH0Gu5.js": [
+    200,
+    0
+   ],
+   "/assets/PixelCard-1t9xvaan.js": [
+    200,
+    0
+   ],
+   "/brand/hpm-word-media.png": [
+    200,
+    8766
+   ],
+   "/brand/hpm-word-hello.png": [
+    200,
+    4125
+   ],
+   "/brand/hpm-word-pixel.png": [
+    200,
+    165977
+   ],
+   "/brand/hpm-animated-logo-240.webm": [
+    206,
+    185473
+   ],
+   "/clients/annapoorani.jpg": [
+    200,
+    15011
+   ],
+   "/clients/osj-aesthetic-solution.jpg": [
+    200,
+    12433
+   ],
+   "/clients/midtown.jpg": [
+    200,
+    6647
+   ],
+   "/clients/vicks.jpg": [
+    200,
+    11054
+   ],
+   "/clients/rise-and-shine.jpg": [
+    200,
+    19893
+   ],
+   "/clients/philips.jpg": [
+    200,
+    4562
+   ],
+   "/clients/future-kart-solution.jpg": [
+    200,
+    9711
+   ],
+   "/clients/rua-salon.jpg": [
+    200,
+    11603
+   ],
+   "/clients/jbl.jpg": [
+    200,
+    8557
+   ],
+   "/clients/easycare.jpg": [
+    200,
+    21026
+   ],
+   "/clients/sunfeast-yippee.jpg": [
+    200,
+    16599
+   ],
+   "/clients/makk-pictures.jpg": [
+    200,
+    18763
+   ],
+   "/clients/ceat.svg": [
+    200,
+    0
+   ],
+   "/clients/gcc-hotel-and-club.jpg": [
+    200,
+    6997
+   ],
+   "/assets/createProcessDnaScene-BWqOTux0.js": [
+    200,
+    0
+   ],
+   "/images/services/graphic-design.webp": [
+    200,
+    56264
+   ],
+   "/services": [
+    200,
+    0
+   ],
+   "/assets/service-pages-C8hISq1w.css": [
+    200,
+    0
+   ],
+   "/assets/ServiceShell-B6R-NQoU.js": [
+    200,
+    0
+   ],
+   "/assets/ServicesIndex-BQg0HK11.js": [
+    200,
+    902
+   ],
+   "/services/seo": [
+    200,
+    0
+   ],
+   "/assets/ServiceSection-DoD-oj4Q.css": [
+    200,
+    0
+   ],
+   "/assets/seo-DlJuKI-d.css": [
+    200,
+    0
+   ],
+   "/assets/ReactorSection-BizzuYuJ.css": [
+    200,
+    0
+   ],
+   "/assets/benefits-C_W8YEcg.css": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-C0YjdI6k.css": [
+    200,
+    0
+   ],
+   "/assets/support-DHCsvS1k.css": [
+    200,
+    0
+   ],
+   "/assets/NotFound-BmQGDkdD.js": [
+    200,
+    837
+   ],
+   "/assets/ServiceSection-CMucDTPB.js": [
+    200,
+    0
+   ],
+   "/assets/ServiceDetail-DefB4PiX.js": [
+    200,
+    0
+   ],
+   "/assets/benefits-B6HocYgv.js": [
+    200,
+    497
+   ],
+   "/assets/ReactorSection-CPz3Xc6x.js": [
+    200,
+    0
+   ],
+   "/assets/seo--8FclzdP.js": [
+    200,
+    0
+   ],
+   "/assets/BenefitsSection-CZQlT4CE.js": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-D5gAorzr.js": [
+    200,
+    0
+   ],
+   "/assets/SupportSections-8wxdjABW.js": [
+    200,
+    0
+   ],
+   "/assets/useHashScroll-CoKvBxRE.js": [
+    200,
+    212
+   ],
+   "/assets/FaqAccordion-CJF7BcAd.js": [
+    200,
+    0
+   ],
+   "/assets/createSeoReactorScene-C0cVk97w.js": [
+    200,
+    0
+   ],
+   "/assets/seo-sculptures-DuOCLmxO.js": [
+    200,
+    0
+   ],
+   "/assets/seo-journey-_-bivIy9.js": [
+    200,
+    0
+   ],
+   "/services/social-media-marketing": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-B439c6zS.css": [
+    200,
+    0
+   ],
+   "/assets/social-hero-C8h8WSol.css": [
+    200,
+    0
+   ],
+   "/assets/SocialSections-AUZKeNYA.css": [
+    200,
+    0
+   ],
+   "/assets/solutions-CYDhHyDt.css": [
+    200,
+    0
+   ],
+   "/assets/activation-DW-Z6di2.css": [
+    200,
+    0
+   ],
+   "/assets/useDisclosure-D1YlPsYu.js": [
+    200,
+    271
+   ],
+   "/assets/SocialSections-sIKCO0fl.js": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-BRaKc30h.js": [
+    200,
+    0
+   ],
+   "/images/social-tunnel/atlas.webp": [
+    200,
+    895098
+   ],
+   "/images/social-tunnel/atlas-blur.webp": [
+    200,
+    24504
+   ],
+   "/images/social-tunnel/atlas.json": [
+    200,
+    0
+   ],
+   "/images/social-video/phone-3.webp": [
+    200,
+    49914
+   ],
+   "/images/social-video/phone-4.webp": [
+    200,
+    59070
+   ],
+   "/images/social-video/phone-2.webp": [
+    200,
+    22328
+   ],
+   "/images/social-video/phone-1.webp": [
+    200,
+    50724
+   ],
+   "/images/social-video/phone-5.webp": [
+    200,
+    71178
+   ],
+   "/images/social-video/phone-6.webp": [
+    200,
+    25072
+   ],
+   "/images/social-video/phone-7.webp": [
+    200,
+    84792
+   ],
+   "/images/social-video/phone-8.webp": [
+    200,
+    55968
+   ],
+   "/images/social-video/phone-9.webp": [
+    200,
+    54052
+   ],
+   "/videos/atlas/atlas-a.mp4": [
+    206,
+    1350279
+   ],
+   "/services/web-development": [
+    200,
+    0
+   ],
+   "/assets/web-development-DKFsnJ7Z.css": [
+    200,
+    0
+   ],
+   "/assets/WebSections-CY44jW2Y.css": [
+    200,
+    0
+   ],
+   "/assets/web-development-BfzVrVA8.js": [
+    200,
+    0
+   ],
+   "/assets/WebSections-5uL3A72b.js": [
+    200,
+    0
+   ],
+   "/images/web-development/cinematic-landscape.webp": [
+    200,
+    130920
+   ],
+   "/services/google-ads": [
+    200,
+    0
+   ],
+   "/assets/google-ads-BMo-dysK.css": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-CC7E2wh0.css": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-CXptRKN-.css": [
+    200,
+    0
+   ],
+   "/assets/google-ads-zjnQSfCa.js": [
+    200,
+    0
+   ],
+   "/assets/AdvertisingSolutions-BJLwO7-A.js": [
+    200,
+    0
+   ],
+   "/assets/ads-sculptures-Du6oETNh.js": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-BFqcb1sA.js": [
+    200,
+    0
+   ],
+   "/assets/GoogleAdsClosing-CiYIIrqS.js": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-DVUBez_A.js": [
+    200,
+    0
+   ],
+   "/services/meta-ads": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-78gEDE3b.css": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D0y-bJsW.css": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-CpI_J-6e.js": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D9a3QkBE.js": [
+    200,
+    0
+   ],
+   "/services/google-business-profile-management": [
+    200,
+    0
+   ],
+   "/assets/gbp-DdwjX4-y.css": [
+    200,
+    0
+   ],
+   "/assets/mobile-sections-W0CiVOuP.css": [
+    200,
+    0
+   ],
+   "/assets/gbp-CUJC05SP.js": [
+    200,
+    0
+   ],
+   "/assets/GbpHero-B1IaOQYo.js": [
+    200,
+    0
+   ],
+   "/assets/EcoGallery-CpBUCiWv.js": [
+    200,
+    0
+   ],
+   "/assets/GbpSections-BFsa1-91.js": [
+    200,
+    0
+   ],
+   "/services/mobile-app-development": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-BojFLYGp.css": [
+    200,
+    0
+   ],
+   "/assets/MobileHero-xhnxIAgX.js": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-DWiueZZ8.js": [
+    200,
+    0
+   ],
+   "/assets/MobileSections-DOnzzlTL.js": [
+    200,
+    0
+   ],
+   "/services/video-production": [
+    200,
+    0
+   ],
+   "/assets/cinema-DnOvk8Lq.css": [
+    200,
+    0
+   ],
+   "/images/cinema/human-sm.webp": [
+    200,
+    11840
+   ],
+   "/images/cinema/architecture-sm.webp": [
+    200,
+    33616
+   ],
+   "/images/cinema/product-sm.webp": [
+    200,
+    23620
+   ],
+   "/images/cinema/event-sm.webp": [
+    200,
+    11184
+   ],
+   "/images/cinema/documentary-sm.webp": [
+    200,
+    9808
+   ],
+   "/images/cinema/corporate-sm.webp": [
+    200,
+    10904
+   ],
+   "/assets/CinemaHero-B0ITXEon.js": [
+    200,
+    0
+   ],
+   "/assets/CinemaSections-Cw-pveV2.js": [
+    200,
+    0
+   ],
+   "/assets/cinema-media-BSK45yWK.js": [
+    200,
+    0
+   ],
+   "/images/cinema/aerial-sm.webp": [
+    200,
+    10982
+   ],
+   "/services/tv-commercials-digital-ads": [
+    200,
+    0
+   ],
+   "/assets/tv-BXbh2d-G.css": [
+    200,
+    0
+   ],
+   "/assets/TvHero-DDJPyt3M.js": [
+    200,
+    0
+   ],
+   "/assets/TvSections-Dj4eT6Hz.js": [
+    200,
+    0
+   ],
+   "/assets/tv-_55599y6.js": [
+    200,
+    0
+   ],
+   "/about": [
+    200,
+    0
+   ],
+   "/assets/About-D00cmB0T.css": [
+    200,
+    0
+   ],
+   "/images/about/founder.webp": [
+    200,
+    71482
+   ],
+   "/images/about/co-founder.webp": [
+    200,
+    32992
+   ],
+   "/assets/About-CNQ4k7qk.js": [
+    200,
+    0
+   ],
+   "/blog": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-D3iG2f5y.css": [
+    200,
+    0
+   ],
+   "/images/blog/osj-a-640.webp": [
+    200,
+    55248
+   ],
+   "/images/blog/steel-c-640.webp": [
+    200,
+    10528
+   ],
+   "/images/blog/osj-b-640.webp": [
+    200,
+    63868
+   ],
+   "/images/blog/steel-lead-1280.webp": [
+    200,
+    37744
+   ],
+   "/images/blog/steel-a-640.webp": [
+    200,
+    30906
+   ],
+   "/images/blog/steel-b-640.webp": [
+    200,
+    19458
+   ],
+   "/images/blog/fk-a-640.webp": [
+    200,
+    8644
+   ],
+   "/images/blog/fk-b-640.webp": [
+    200,
+    73372
+   ],
+   "/assets/Blog-x6MTZ5HW.js": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-CLW6xaEr.js": [
+    200,
+    0
+   ],
+   "/blog/osj-aesthetic-solutions-social-media-marketing": [
+    200,
+    0
+   ],
+   "/images/blog/osj-lead-1074.webp": [
+    200,
+    50372
+   ],
+   "/assets/BlogArticle-orQrSEAf.js": [
+    200,
+    0
+   ],
+   "/images/blog/osj-a-843.webp": [
+    200,
+    88664
+   ],
+   "/blog/steel-group-corporate-video-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/steel-b-1280.webp": [
+    200,
+    39226
+   ],
+   "/images/blog/steel-a-1280.webp": [
+    200,
+    76610
+   ],
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/fk-lead-912.webp": [
+    200,
+    104606
+   ],
+   "/images/blog/fk-a-1080.webp": [
+    200,
+    14870
+   ],
+   "/blog/why-social-media-marketing-is-important-2027": [
+    200,
+    0
+   ],
+   "/images/blog/smm-lead-1280.webp": [
+    200,
+    97566
+   ],
+   "/nope": [
+    200,
+    0
+   ]
+  },
+  "external": []
+ },
+ "chromium-mobile": {
+  "urls": {
+   "/": [
+    200,
+    0
+   ],
+   "/fonts/instrument-sans-latin-400-normal.woff2": [
+    200,
+    16860
+   ],
+   "/assets/AeroShards-51-7D8uK.css": [
+    200,
+    154
+   ],
+   "/assets/LaserFlow-CsugpElN.css": [
+    200,
+    166
+   ],
+   "/fonts/cinzel-latin-wght-normal.woff2": [
+    200,
+    25904
+   ],
+   "/fonts/instrument-sans-latin-600-normal.woff2": [
+    200,
+    17408
+   ],
+   "/assets/index-BGG0JQgt.css": [
+    200,
+    0
+   ],
+   "/assets/PixelCard-CIwDNGr2.css": [
+    200,
+    0
+   ],
+   "/brand/open/hello.webp": [
+    200,
+    11114
+   ],
+   "/brand/open/cam.webp": [
+    200,
+    2494
+   ],
+   "/brand/open/p.webp": [
+    200,
+    7748
+   ],
+   "/brand/open/man.webp": [
+    200,
+    5870
+   ],
+   "/brand/open/x.webp": [
+    200,
+    13416
+   ],
+   "/brand/open/e.webp": [
+    200,
+    7956
+   ],
+   "/brand/open/l.webp": [
+    200,
+    4936
+   ],
+   "/brand/open/media.webp": [
+    200,
+    14032
+   ],
+   "/images/services/social-media-marketing-1280.webp": [
+    200,
+    90048
+   ],
+   "/images/services/web-development.webp": [
+    200,
+    72610
+   ],
+   "/images/services/google-ads.webp": [
+    200,
+    104744
+   ],
+   "/images/services/seo.webp": [
+    200,
+    81886
+   ],
+   "/images/services/meta-ads.webp": [
+    200,
+    44828
+   ],
+   "/images/services/google-business-profile-1280.webp": [
+    200,
+    129908
+   ],
+   "/images/services/app-development.webp": [
+    200,
+    65982
+   ],
+   "/images/services/videography.webp": [
+    200,
+    47704
+   ],
+   "/images/services/tv-commercials-1280.webp": [
+    200,
+    129454
+   ],
+   "/images/blog/osj-lead-1074.webp": [
+    200,
+    50372
+   ],
+   "/images/blog/steel-lead-1280.webp": [
+    200,
+    37744
+   ],
+   "/images/blog/fk-lead-912.webp": [
+    200,
+    104606
+   ],
+   "/images/blog/smm-lead-1280.webp": [
+    200,
+    97566
+   ],
+   "/brand/hpm-logo.png": [
+    200,
+    189614
+   ],
+   "/assets/index-AEVGJcRr.js": [
+    200,
+    0
+   ],
+   "/fonts/instrument-sans-latin-500-normal.woff2": [
+    200,
+    17232
+   ],
+   "/fonts/instrument-sans-latin-700-normal.woff2": [
+    200,
+    17012
+   ],
+   "/images/services/social-media-marketing-768.webp": [
+    200,
+    41702
+   ],
+   "/brand/hpm-animated-logo-poster.png": [
+    200,
+    48840
+   ],
+   "/images/services/google-business-profile-768.webp": [
+    200,
+    56124
+   ],
+   "/images/services/tv-commercials-768.webp": [
+    200,
+    58758
+   ],
+   "/images/blog/osj-lead-640.webp": [
+    200,
+    26564
+   ],
+   "/images/blog/steel-lead-640.webp": [
+    200,
+    17162
+   ],
+   "/brand/hpm-lowpoly.svg": [
+    200,
+    0
+   ],
+   "/images/blog/fk-lead-640.webp": [
+    200,
+    59050
+   ],
+   "/images/blog/smm-lead-640.webp": [
+    200,
+    45816
+   ],
+   "/brand/open/mask.webp": [
+    200,
+    11252
+   ],
+   "/assets/AeroShards-Ca1BSpSW.js": [
+    200,
+    0
+   ],
+   "/assets/createHeroScene-BELPR8Tz.js": [
+    200,
+    0
+   ],
+   "/assets/three.module-BR51YtD3.js": [
+    200,
+    0
+   ],
+   "/earth/earth-lights-1024.jpg": [
+    200,
+    42207
+   ],
+   "/earth/earth-day-1024.jpg": [
+    200,
+    95182
+   ],
+   "/earth/earth-relief-1024.jpg": [
+    200,
+    94006
+   ],
+   "/earth/earth-clouds-1024.jpg": [
+    200,
+    117687
+   ],
+   "/assets/createAboutParticleScene-wooUD4h8.js": [
+    200,
+    0
+   ],
+   "/brand/hpm-word-hello.png": [
+    200,
+    4125
+   ],
+   "/brand/hpm-word-media.png": [
+    200,
+    8766
+   ],
+   "/brand/hpm-word-pixel.png": [
+    200,
+    165977
+   ],
+   "/brand/hpm-animated-logo-240.webm": [
+    206,
+    185473
+   ],
+   "/assets/PixelCard-1t9xvaan.js": [
+    200,
+    0
+   ],
+   "/assets/LaserFlow-B-SH0Gu5.js": [
+    200,
+    0
+   ],
+   "/clients/midtown.jpg": [
+    200,
+    6647
+   ],
+   "/clients/osj-aesthetic-solution.jpg": [
+    200,
+    12433
+   ],
+   "/clients/vicks.jpg": [
+    200,
+    11054
+   ],
+   "/clients/rua-salon.jpg": [
+    200,
+    11603
+   ],
+   "/clients/jbl.jpg": [
+    200,
+    8557
+   ],
+   "/clients/easycare.jpg": [
+    200,
+    21026
+   ],
+   "/assets/createProcessDnaScene-BWqOTux0.js": [
+    200,
+    0
+   ],
+   "/images/services/graphic-design.webp": [
+    200,
+    56264
+   ],
+   "/services": [
+    200,
+    0
+   ],
+   "/assets/service-pages-C8hISq1w.css": [
+    200,
+    0
+   ],
+   "/assets/ServiceShell-B6R-NQoU.js": [
+    200,
+    0
+   ],
+   "/assets/ServicesIndex-BQg0HK11.js": [
+    200,
+    902
+   ],
+   "/services/seo": [
+    200,
+    0
+   ],
+   "/assets/ReactorSection-BizzuYuJ.css": [
+    200,
+    0
+   ],
+   "/assets/seo-DlJuKI-d.css": [
+    200,
+    0
+   ],
+   "/assets/benefits-C_W8YEcg.css": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-C0YjdI6k.css": [
+    200,
+    0
+   ],
+   "/assets/ServiceSection-DoD-oj4Q.css": [
+    200,
+    0
+   ],
+   "/assets/support-DHCsvS1k.css": [
+    200,
+    0
+   ],
+   "/assets/NotFound-BmQGDkdD.js": [
+    200,
+    837
+   ],
+   "/assets/ServiceSection-CMucDTPB.js": [
+    200,
+    0
+   ],
+   "/assets/ServiceDetail-DefB4PiX.js": [
+    200,
+    0
+   ],
+   "/assets/benefits-B6HocYgv.js": [
+    200,
+    497
+   ],
+   "/assets/BenefitsSection-CZQlT4CE.js": [
+    200,
+    0
+   ],
+   "/assets/ReactorSection-CPz3Xc6x.js": [
+    200,
+    0
+   ],
+   "/assets/seo--8FclzdP.js": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-D5gAorzr.js": [
+    200,
+    0
+   ],
+   "/assets/SupportSections-8wxdjABW.js": [
+    200,
+    0
+   ],
+   "/assets/useHashScroll-CoKvBxRE.js": [
+    200,
+    212
+   ],
+   "/assets/FaqAccordion-CJF7BcAd.js": [
+    200,
+    0
+   ],
+   "/assets/createSeoReactorScene-C0cVk97w.js": [
+    200,
+    0
+   ],
+   "/assets/seo-sculptures-DuOCLmxO.js": [
+    200,
+    0
+   ],
+   "/assets/seo-journey-_-bivIy9.js": [
+    200,
+    0
+   ],
+   "/services/social-media-marketing": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-B439c6zS.css": [
+    200,
+    0
+   ],
+   "/assets/SocialSections-AUZKeNYA.css": [
+    200,
+    0
+   ],
+   "/assets/social-hero-C8h8WSol.css": [
+    200,
+    0
+   ],
+   "/assets/solutions-CYDhHyDt.css": [
+    200,
+    0
+   ],
+   "/assets/activation-DW-Z6di2.css": [
+    200,
+    0
+   ],
+   "/assets/useDisclosure-D1YlPsYu.js": [
+    200,
+    271
+   ],
+   "/assets/SocialSections-sIKCO0fl.js": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-BRaKc30h.js": [
+    200,
+    0
+   ],
+   "/images/social-tunnel/static.webp": [
+    200,
+    36824
+   ],
+   "/images/social-video/phone-1.webp": [
+    200,
+    50724
+   ],
+   "/images/social-video/phone-4.webp": [
+    200,
+    59070
+   ],
+   "/images/social-video/phone-2.webp": [
+    200,
+    22328
+   ],
+   "/images/social-video/phone-3.webp": [
+    200,
+    49914
+   ],
+   "/images/social-video/phone-5.webp": [
+    200,
+    71178
+   ],
+   "/images/social-video/phone-6.webp": [
+    200,
+    25072
+   ],
+   "/images/social-video/phone-9.webp": [
+    200,
+    54052
+   ],
+   "/images/social-video/phone-8.webp": [
+    200,
+    55968
+   ],
+   "/images/social-video/phone-7.webp": [
+    200,
+    84792
+   ],
+   "/services/web-development": [
+    200,
+    0
+   ],
+   "/assets/web-development-DKFsnJ7Z.css": [
+    200,
+    0
+   ],
+   "/assets/WebSections-CY44jW2Y.css": [
+    200,
+    0
+   ],
+   "/assets/web-development-BfzVrVA8.js": [
+    200,
+    0
+   ],
+   "/assets/WebSections-5uL3A72b.js": [
+    200,
+    0
+   ],
+   "/images/web-development/cinematic-landscape.webp": [
+    200,
+    130920
+   ],
+   "/services/google-ads": [
+    200,
+    0
+   ],
+   "/assets/google-ads-BMo-dysK.css": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-CC7E2wh0.css": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-CXptRKN-.css": [
+    200,
+    0
+   ],
+   "/assets/AdvertisingSolutions-BJLwO7-A.js": [
+    200,
+    0
+   ],
+   "/assets/google-ads-zjnQSfCa.js": [
+    200,
+    0
+   ],
+   "/assets/GoogleAdsClosing-CiYIIrqS.js": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-BFqcb1sA.js": [
+    200,
+    0
+   ],
+   "/assets/ads-sculptures-Du6oETNh.js": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-DVUBez_A.js": [
+    200,
+    0
+   ],
+   "/services/meta-ads": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-78gEDE3b.css": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D0y-bJsW.css": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-CpI_J-6e.js": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D9a3QkBE.js": [
+    200,
+    0
+   ],
+   "/services/google-business-profile-management": [
+    200,
+    0
+   ],
+   "/assets/gbp-DdwjX4-y.css": [
+    200,
+    0
+   ],
+   "/assets/mobile-sections-W0CiVOuP.css": [
+    200,
+    0
+   ],
+   "/assets/gbp-CUJC05SP.js": [
+    200,
+    0
+   ],
+   "/assets/GbpHero-B1IaOQYo.js": [
+    200,
+    0
+   ],
+   "/assets/GbpSections-BFsa1-91.js": [
+    200,
+    0
+   ],
+   "/assets/EcoGallery-CpBUCiWv.js": [
+    200,
+    0
+   ],
+   "/services/mobile-app-development": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-BojFLYGp.css": [
+    200,
+    0
+   ],
+   "/assets/MobileHero-xhnxIAgX.js": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-DWiueZZ8.js": [
+    200,
+    0
+   ],
+   "/assets/MobileSections-DOnzzlTL.js": [
+    200,
+    0
+   ],
+   "/services/video-production": [
+    200,
+    0
+   ],
+   "/assets/cinema-DnOvk8Lq.css": [
+    200,
+    0
+   ],
+   "/images/cinema/product-sm.webp": [
+    200,
+    23620
+   ],
+   "/images/cinema/human-sm.webp": [
+    200,
+    11840
+   ],
+   "/images/cinema/architecture-sm.webp": [
+    200,
+    33616
+   ],
+   "/images/cinema/product.webp": [
+    200,
+    79870
+   ],
+   "/images/cinema/human.webp": [
+    200,
+    48454
+   ],
+   "/images/cinema/architecture.webp": [
+    200,
+    106284
+   ],
+   "/images/cinema/corporate.webp": [
+    200,
+    31064
+   ],
+   "/images/cinema/documentary.webp": [
+    200,
+    27148
+   ],
+   "/assets/CinemaHero-B0ITXEon.js": [
+    200,
+    0
+   ],
+   "/assets/cinema-media-BSK45yWK.js": [
+    200,
+    0
+   ],
+   "/assets/CinemaSections-Cw-pveV2.js": [
+    200,
+    0
+   ],
+   "/images/cinema/event.webp": [
+    200,
+    34330
+   ],
+   "/images/cinema/aerial.webp": [
+    200,
+    56820
+   ],
+   "/services/tv-commercials-digital-ads": [
+    200,
+    0
+   ],
+   "/assets/tv-BXbh2d-G.css": [
+    200,
+    0
+   ],
+   "/assets/TvHero-DDJPyt3M.js": [
+    200,
+    0
+   ],
+   "/assets/tv-_55599y6.js": [
+    200,
+    0
+   ],
+   "/assets/TvSections-Dj4eT6Hz.js": [
+    200,
+    0
+   ],
+   "/about": [
+    200,
+    0
+   ],
+   "/assets/About-D00cmB0T.css": [
+    200,
+    0
+   ],
+   "/images/about/co-founder.webp": [
+    200,
+    32992
+   ],
+   "/images/about/founder.webp": [
+    200,
+    71482
+   ],
+   "/assets/About-CNQ4k7qk.js": [
+    200,
+    0
+   ],
+   "/blog": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-D3iG2f5y.css": [
+    200,
+    0
+   ],
+   "/images/blog/steel-a-640.webp": [
+    200,
+    30906
+   ],
+   "/images/blog/steel-c-640.webp": [
+    200,
+    10528
+   ],
+   "/images/blog/osj-a-640.webp": [
+    200,
+    55248
+   ],
+   "/images/blog/fk-a-640.webp": [
+    200,
+    8644
+   ],
+   "/images/blog/steel-b-640.webp": [
+    200,
+    19458
+   ],
+   "/assets/Blog-x6MTZ5HW.js": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-CLW6xaEr.js": [
+    200,
+    0
+   ],
+   "/blog/osj-aesthetic-solutions-social-media-marketing": [
+    200,
+    0
+   ],
+   "/assets/BlogArticle-orQrSEAf.js": [
+    200,
+    0
+   ],
+   "/images/blog/osj-a-843.webp": [
+    200,
+    88664
+   ],
+   "/images/blog/osj-b-640.webp": [
+    200,
+    63868
+   ],
+   "/blog/steel-group-corporate-video-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/steel-b-1280.webp": [
+    200,
+    39226
+   ],
+   "/images/blog/steel-a-1280.webp": [
+    200,
+    76610
+   ],
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/fk-a-1080.webp": [
+    200,
+    14870
+   ],
+   "/blog/why-social-media-marketing-is-important-2027": [
+    200,
+    0
+   ],
+   "/nope": [
+    200,
+    0
+   ]
+  },
+  "external": []
+ },
+ "chromium-reduced": {
+  "urls": {
+   "/": [
+    200,
+    0
+   ],
+   "/fonts/instrument-sans-latin-400-normal.woff2": [
+    200,
+    16860
+   ],
+   "/fonts/instrument-sans-latin-600-normal.woff2": [
+    200,
+    17408
+   ],
+   "/assets/AeroShards-51-7D8uK.css": [
+    200,
+    154
+   ],
+   "/fonts/cinzel-latin-wght-normal.woff2": [
+    200,
+    25904
+   ],
+   "/assets/LaserFlow-CsugpElN.css": [
+    200,
+    166
+   ],
+   "/assets/index-BGG0JQgt.css": [
+    200,
+    0
+   ],
+   "/brand/open/hello.webp": [
+    200,
+    11114
+   ],
+   "/brand/open/p.webp": [
+    200,
+    7748
+   ],
+   "/brand/open/cam.webp": [
+    200,
+    2494
+   ],
+   "/assets/PixelCard-CIwDNGr2.css": [
+    200,
+    0
+   ],
+   "/brand/open/man.webp": [
+    200,
+    5870
+   ],
+   "/brand/open/x.webp": [
+    200,
+    13416
+   ],
+   "/brand/open/e.webp": [
+    200,
+    7956
+   ],
+   "/brand/open/l.webp": [
+    200,
+    4936
+   ],
+   "/brand/open/media.webp": [
+    200,
+    14032
+   ],
+   "/images/services/social-media-marketing-480.webp": [
+    200,
+    22452
+   ],
+   "/images/services/seo.webp": [
+    200,
+    81886
+   ],
+   "/images/services/web-development.webp": [
+    200,
+    72610
+   ],
+   "/images/services/google-ads.webp": [
+    200,
+    104744
+   ],
+   "/images/services/meta-ads.webp": [
+    200,
+    44828
+   ],
+   "/images/services/google-business-profile-480.webp": [
+    200,
+    28062
+   ],
+   "/images/services/app-development.webp": [
+    200,
+    65982
+   ],
+   "/images/services/videography.webp": [
+    200,
+    47704
+   ],
+   "/images/services/tv-commercials-480.webp": [
+    200,
+    29930
+   ],
+   "/images/blog/osj-lead-640.webp": [
+    200,
+    26564
+   ],
+   "/images/blog/steel-lead-640.webp": [
+    200,
+    17162
+   ],
+   "/images/blog/fk-lead-640.webp": [
+    200,
+    59050
+   ],
+   "/images/blog/smm-lead-640.webp": [
+    200,
+    45816
+   ],
+   "/brand/hpm-logo.png": [
+    200,
+    189614
+   ],
+   "/assets/index-AEVGJcRr.js": [
+    200,
+    0
+   ],
+   "/fonts/instrument-sans-latin-500-normal.woff2": [
+    200,
+    17232
+   ],
+   "/fonts/instrument-sans-latin-700-normal.woff2": [
+    200,
+    17012
+   ],
+   "/brand/hpm-lowpoly.svg": [
+    200,
+    0
+   ],
+   "/assets/AeroShards-Ca1BSpSW.js": [
+    200,
+    0
+   ],
+   "/images/services/social-media-marketing-768.webp": [
+    200,
+    41702
+   ],
+   "/images/services/google-business-profile-768.webp": [
+    200,
+    56124
+   ],
+   "/images/services/tv-commercials-768.webp": [
+    200,
+    58758
+   ],
+   "/assets/createHeroScene-BELPR8Tz.js": [
+    200,
+    0
+   ],
+   "/assets/PixelCard-1t9xvaan.js": [
+    200,
+    0
+   ],
+   "/assets/LaserFlow-B-SH0Gu5.js": [
+    200,
+    0
+   ],
+   "/assets/createAboutParticleScene-wooUD4h8.js": [
+    200,
+    0
+   ],
+   "/assets/three.module-BR51YtD3.js": [
+    200,
+    0
+   ],
+   "/brand/hpm-word-hello.png": [
+    200,
+    4125
+   ],
+   "/brand/hpm-word-media.png": [
+    200,
+    8766
+   ],
+   "/brand/hpm-word-pixel.png": [
+    200,
+    165977
+   ],
+   "/earth/earth-day-2048.jpg": [
+    200,
+    320769
+   ],
+   "/earth/earth-relief-1024.jpg": [
+    200,
+    94006
+   ],
+   "/earth/earth-lights-2048.jpg": [
+    200,
+    146287
+   ],
+   "/earth/earth-clouds-1024.jpg": [
+    200,
+    117687
+   ],
+   "/clients/midtown.jpg": [
+    200,
+    6647
+   ],
+   "/clients/rua-salon.jpg": [
+    200,
+    11603
+   ],
+   "/clients/osj-aesthetic-solution.jpg": [
+    200,
+    12433
+   ],
+   "/clients/easycare.jpg": [
+    200,
+    21026
+   ],
+   "/clients/vicks.jpg": [
+    200,
+    11054
+   ],
+   "/clients/jbl.jpg": [
+    200,
+    8557
+   ],
+   "/clients/annapoorani.jpg": [
+    200,
+    15011
+   ],
+   "/clients/rise-and-shine.jpg": [
+    200,
+    19893
+   ],
+   "/clients/makk-pictures.jpg": [
+    200,
+    18763
+   ],
+   "/clients/sunfeast-yippee.jpg": [
+    200,
+    16599
+   ],
+   "/clients/philips.jpg": [
+    200,
+    4562
+   ],
+   "/clients/ceat.svg": [
+    200,
+    0
+   ],
+   "/clients/gcc-hotel-and-club.jpg": [
+    200,
+    6997
+   ],
+   "/clients/future-kart-solution.jpg": [
+    200,
+    9711
+   ],
+   "/clients/moms-cuisine.jpg": [
+    200,
+    10612
+   ],
+   "/clients/payafta.jpg": [
+    200,
+    7018
+   ],
+   "/clients/steel-group.jpg": [
+    200,
+    26873
+   ],
+   "/clients/caviure.jpg": [
+    200,
+    17729
+   ],
+   "/clients/shree-shyam.png": [
+    200,
+    38712
+   ],
+   "/clients/gold-s-emblem.jpg": [
+    200,
+    15387
+   ],
+   "/clients/me-and-my.jpg": [
+    200,
+    15279
+   ],
+   "/clients/joshi-bandhu.jpg": [
+    200,
+    23908
+   ],
+   "/clients/shagun.jpg": [
+    200,
+    27624
+   ],
+   "/clients/niharika-glam-studio.png": [
+    200,
+    214212
+   ],
+   "/assets/createProcessDnaScene-BWqOTux0.js": [
+    200,
+    0
+   ],
+   "/images/services/graphic-design.webp": [
+    200,
+    56264
+   ],
+   "/services": [
+    200,
+    0
+   ],
+   "/assets/service-pages-C8hISq1w.css": [
+    200,
+    0
+   ],
+   "/assets/ServiceShell-B6R-NQoU.js": [
+    200,
+    0
+   ],
+   "/assets/ServicesIndex-BQg0HK11.js": [
+    200,
+    902
+   ],
+   "/services/seo": [
+    200,
+    0
+   ],
+   "/assets/seo-DlJuKI-d.css": [
+    200,
+    0
+   ],
+   "/assets/ServiceSection-DoD-oj4Q.css": [
+    200,
+    0
+   ],
+   "/assets/ReactorSection-BizzuYuJ.css": [
+    200,
+    0
+   ],
+   "/assets/benefits-C_W8YEcg.css": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-C0YjdI6k.css": [
+    200,
+    0
+   ],
+   "/assets/support-DHCsvS1k.css": [
+    200,
+    0
+   ],
+   "/assets/NotFound-BmQGDkdD.js": [
+    200,
+    837
+   ],
+   "/assets/ServiceSection-CMucDTPB.js": [
+    200,
+    0
+   ],
+   "/assets/ServiceDetail-DefB4PiX.js": [
+    200,
+    0
+   ],
+   "/assets/benefits-B6HocYgv.js": [
+    200,
+    497
+   ],
+   "/assets/ReactorSection-CPz3Xc6x.js": [
+    200,
+    0
+   ],
+   "/assets/seo--8FclzdP.js": [
+    200,
+    0
+   ],
+   "/assets/BenefitsSection-CZQlT4CE.js": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-D5gAorzr.js": [
+    200,
+    0
+   ],
+   "/assets/SupportSections-8wxdjABW.js": [
+    200,
+    0
+   ],
+   "/assets/useHashScroll-CoKvBxRE.js": [
+    200,
+    212
+   ],
+   "/assets/FaqAccordion-CJF7BcAd.js": [
+    200,
+    0
+   ],
+   "/assets/createSeoReactorScene-C0cVk97w.js": [
+    200,
+    0
+   ],
+   "/assets/seo-sculptures-DuOCLmxO.js": [
+    200,
+    0
+   ],
+   "/assets/seo-journey-_-bivIy9.js": [
+    200,
+    0
+   ],
+   "/services/social-media-marketing": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-B439c6zS.css": [
+    200,
+    0
+   ],
+   "/assets/SocialSections-AUZKeNYA.css": [
+    200,
+    0
+   ],
+   "/assets/social-hero-C8h8WSol.css": [
+    200,
+    0
+   ],
+   "/assets/activation-DW-Z6di2.css": [
+    200,
+    0
+   ],
+   "/assets/solutions-CYDhHyDt.css": [
+    200,
+    0
+   ],
+   "/assets/useDisclosure-D1YlPsYu.js": [
+    200,
+    271
+   ],
+   "/assets/SocialSections-sIKCO0fl.js": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-BRaKc30h.js": [
+    200,
+    0
+   ],
+   "/images/social-tunnel/static.webp": [
+    200,
+    36824
+   ],
+   "/images/social-video/phone-1.webp": [
+    200,
+    50724
+   ],
+   "/images/social-video/phone-3.webp": [
+    200,
+    49914
+   ],
+   "/images/social-video/phone-4.webp": [
+    200,
+    59070
+   ],
+   "/images/social-video/phone-2.webp": [
+    200,
+    22328
+   ],
+   "/images/social-video/phone-6.webp": [
+    200,
+    25072
+   ],
+   "/images/social-video/phone-5.webp": [
+    200,
+    71178
+   ],
+   "/images/social-video/phone-7.webp": [
+    200,
+    84792
+   ],
+   "/images/social-video/phone-8.webp": [
+    200,
+    55968
+   ],
+   "/images/social-video/phone-9.webp": [
+    200,
+    54052
+   ],
+   "/services/web-development": [
+    200,
+    0
+   ],
+   "/assets/web-development-DKFsnJ7Z.css": [
+    200,
+    0
+   ],
+   "/assets/WebSections-CY44jW2Y.css": [
+    200,
+    0
+   ],
+   "/assets/web-development-BfzVrVA8.js": [
+    200,
+    0
+   ],
+   "/assets/WebSections-5uL3A72b.js": [
+    200,
+    0
+   ],
+   "/images/web-development/cinematic-landscape.webp": [
+    200,
+    130920
+   ],
+   "/services/google-ads": [
+    200,
+    0
+   ],
+   "/assets/google-ads-BMo-dysK.css": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-CXptRKN-.css": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-CC7E2wh0.css": [
+    200,
+    0
+   ],
+   "/assets/AdvertisingSolutions-BJLwO7-A.js": [
+    200,
+    0
+   ],
+   "/assets/google-ads-zjnQSfCa.js": [
+    200,
+    0
+   ],
+   "/assets/GoogleAdsClosing-CiYIIrqS.js": [
+    200,
+    0
+   ],
+   "/assets/ads-sculptures-Du6oETNh.js": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-BFqcb1sA.js": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-DVUBez_A.js": [
+    200,
+    0
+   ],
+   "/services/meta-ads": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-78gEDE3b.css": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D0y-bJsW.css": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-CpI_J-6e.js": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D9a3QkBE.js": [
+    200,
+    0
+   ],
+   "/services/google-business-profile-management": [
+    200,
+    0
+   ],
+   "/assets/gbp-DdwjX4-y.css": [
+    200,
+    0
+   ],
+   "/assets/mobile-sections-W0CiVOuP.css": [
+    200,
+    0
+   ],
+   "/assets/gbp-CUJC05SP.js": [
+    200,
+    0
+   ],
+   "/assets/EcoGallery-CpBUCiWv.js": [
+    200,
+    0
+   ],
+   "/assets/GbpHero-B1IaOQYo.js": [
+    200,
+    0
+   ],
+   "/assets/GbpSections-BFsa1-91.js": [
+    200,
+    0
+   ],
+   "/services/mobile-app-development": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-BojFLYGp.css": [
+    200,
+    0
+   ],
+   "/assets/MobileHero-xhnxIAgX.js": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-DWiueZZ8.js": [
+    200,
+    0
+   ],
+   "/assets/MobileSections-DOnzzlTL.js": [
+    200,
+    0
+   ],
+   "/services/video-production": [
+    200,
+    0
+   ],
+   "/assets/cinema-DnOvk8Lq.css": [
+    200,
+    0
+   ],
+   "/images/cinema/product-sm.webp": [
+    200,
+    23620
+   ],
+   "/images/cinema/human-sm.webp": [
+    200,
+    11840
+   ],
+   "/images/cinema/architecture-sm.webp": [
+    200,
+    33616
+   ],
+   "/images/cinema/corporate-sm.webp": [
+    200,
+    10904
+   ],
+   "/images/cinema/documentary-sm.webp": [
+    200,
+    9808
+   ],
+   "/images/cinema/event-sm.webp": [
+    200,
+    11184
+   ],
+   "/assets/CinemaHero-B0ITXEon.js": [
+    200,
+    0
+   ],
+   "/assets/CinemaSections-Cw-pveV2.js": [
+    200,
+    0
+   ],
+   "/assets/cinema-media-BSK45yWK.js": [
+    200,
+    0
+   ],
+   "/images/cinema/aerial-sm.webp": [
+    200,
+    10982
+   ],
+   "/services/tv-commercials-digital-ads": [
+    200,
+    0
+   ],
+   "/assets/tv-BXbh2d-G.css": [
+    200,
+    0
+   ],
+   "/assets/TvHero-DDJPyt3M.js": [
+    200,
+    0
+   ],
+   "/assets/TvSections-Dj4eT6Hz.js": [
+    200,
+    0
+   ],
+   "/assets/tv-_55599y6.js": [
+    200,
+    0
+   ],
+   "/about": [
+    200,
+    0
+   ],
+   "/assets/About-D00cmB0T.css": [
+    200,
+    0
+   ],
+   "/images/about/founder.webp": [
+    200,
+    71482
+   ],
+   "/images/about/co-founder.webp": [
+    200,
+    32992
+   ],
+   "/assets/About-CNQ4k7qk.js": [
+    200,
+    0
+   ],
+   "/blog": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-D3iG2f5y.css": [
+    200,
+    0
+   ],
+   "/images/blog/osj-b-640.webp": [
+    200,
+    63868
+   ],
+   "/images/blog/steel-lead-1280.webp": [
+    200,
+    37744
+   ],
+   "/images/blog/osj-a-640.webp": [
+    200,
+    55248
+   ],
+   "/images/blog/steel-a-640.webp": [
+    200,
+    30906
+   ],
+   "/images/blog/steel-b-640.webp": [
+    200,
+    19458
+   ],
+   "/images/blog/steel-c-640.webp": [
+    200,
+    10528
+   ],
+   "/images/blog/fk-a-640.webp": [
+    200,
+    8644
+   ],
+   "/images/blog/fk-b-640.webp": [
+    200,
+    73372
+   ],
+   "/assets/Blog-x6MTZ5HW.js": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-CLW6xaEr.js": [
+    200,
+    0
+   ],
+   "/blog/osj-aesthetic-solutions-social-media-marketing": [
+    200,
+    0
+   ],
+   "/images/blog/osj-lead-1074.webp": [
+    200,
+    50372
+   ],
+   "/assets/BlogArticle-orQrSEAf.js": [
+    200,
+    0
+   ],
+   "/images/blog/osj-a-843.webp": [
+    200,
+    88664
+   ],
+   "/blog/steel-group-corporate-video-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/steel-b-1280.webp": [
+    200,
+    39226
+   ],
+   "/images/blog/steel-a-1280.webp": [
+    200,
+    76610
+   ],
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/fk-lead-912.webp": [
+    200,
+    104606
+   ],
+   "/images/blog/fk-a-1080.webp": [
+    200,
+    14870
+   ],
+   "/blog/why-social-media-marketing-is-important-2027": [
+    200,
+    0
+   ],
+   "/images/blog/smm-lead-1280.webp": [
+    200,
+    97566
+   ],
+   "/nope": [
+    200,
+    0
+   ]
+  },
+  "external": []
+ },
+ "chromium-nowebgl": {
+  "urls": {
+   "/": [
+    200,
+    0
+   ],
+   "/fonts/instrument-sans-latin-400-normal.woff2": [
+    200,
+    16860
+   ],
+   "/assets/AeroShards-51-7D8uK.css": [
+    200,
+    154
+   ],
+   "/fonts/instrument-sans-latin-600-normal.woff2": [
+    200,
+    17408
+   ],
+   "/fonts/cinzel-latin-wght-normal.woff2": [
+    200,
+    25904
+   ],
+   "/assets/LaserFlow-CsugpElN.css": [
+    200,
+    166
+   ],
+   "/assets/index-BGG0JQgt.css": [
+    200,
+    0
+   ],
+   "/assets/PixelCard-CIwDNGr2.css": [
+    200,
+    0
+   ],
+   "/brand/open/hello.webp": [
+    200,
+    11114
+   ],
+   "/brand/open/cam.webp": [
+    200,
+    2494
+   ],
+   "/brand/open/man.webp": [
+    200,
+    5870
+   ],
+   "/brand/open/p.webp": [
+    200,
+    7748
+   ],
+   "/brand/open/e.webp": [
+    200,
+    7956
+   ],
+   "/brand/open/x.webp": [
+    200,
+    13416
+   ],
+   "/brand/open/l.webp": [
+    200,
+    4936
+   ],
+   "/brand/open/media.webp": [
+    200,
+    14032
+   ],
+   "/images/services/social-media-marketing-480.webp": [
+    200,
+    22452
+   ],
+   "/images/services/web-development.webp": [
+    200,
+    72610
+   ],
+   "/images/services/seo.webp": [
+    200,
+    81886
+   ],
+   "/images/services/meta-ads.webp": [
+    200,
+    44828
+   ],
+   "/images/services/google-ads.webp": [
+    200,
+    104744
+   ],
+   "/images/services/google-business-profile-480.webp": [
+    200,
+    28062
+   ],
+   "/images/services/app-development.webp": [
+    200,
+    65982
+   ],
+   "/images/services/videography.webp": [
+    200,
+    47704
+   ],
+   "/images/services/tv-commercials-480.webp": [
+    200,
+    29930
+   ],
+   "/images/blog/osj-lead-640.webp": [
+    200,
+    26564
+   ],
+   "/images/blog/steel-lead-640.webp": [
+    200,
+    17162
+   ],
+   "/images/blog/smm-lead-640.webp": [
+    200,
+    45816
+   ],
+   "/images/blog/fk-lead-640.webp": [
+    200,
+    59050
+   ],
+   "/brand/hpm-logo.png": [
+    200,
+    189614
+   ],
+   "/fonts/instrument-sans-latin-700-normal.woff2": [
+    200,
+    17012
+   ],
+   "/fonts/instrument-sans-latin-500-normal.woff2": [
+    200,
+    17232
+   ],
+   "/assets/index-AEVGJcRr.js": [
+    200,
+    0
+   ],
+   "/brand/hpm-animated-logo-poster.png": [
+    200,
+    48840
+   ],
+   "/images/services/social-media-marketing-768.webp": [
+    200,
+    41702
+   ],
+   "/images/services/google-business-profile-768.webp": [
+    200,
+    56124
+   ],
+   "/images/services/tv-commercials-768.webp": [
+    200,
+    58758
+   ],
+   "/brand/hpm-lowpoly.svg": [
+    200,
+    0
+   ],
+   "/brand/open/mask.webp": [
+    200,
+    11252
+   ],
+   "/assets/AeroShards-Ca1BSpSW.js": [
+    200,
+    0
+   ],
+   "/assets/createHeroScene-BELPR8Tz.js": [
+    200,
+    0
+   ],
+   "/assets/three.module-BR51YtD3.js": [
+    200,
+    0
+   ],
+   "/assets/PixelCard-1t9xvaan.js": [
+    200,
+    0
+   ],
+   "/assets/createAboutParticleScene-wooUD4h8.js": [
+    200,
+    0
+   ],
+   "/assets/LaserFlow-B-SH0Gu5.js": [
+    200,
+    0
+   ],
+   "/brand/hpm-animated-logo-240.webm": [
+    206,
+    185473
+   ],
+   "/clients/vicks.jpg": [
+    200,
+    11054
+   ],
+   "/clients/annapoorani.jpg": [
+    200,
+    15011
+   ],
+   "/clients/osj-aesthetic-solution.jpg": [
+    200,
+    12433
+   ],
+   "/clients/midtown.jpg": [
+    200,
+    6647
+   ],
+   "/clients/philips.jpg": [
+    200,
+    4562
+   ],
+   "/clients/rise-and-shine.jpg": [
+    200,
+    19893
+   ],
+   "/clients/future-kart-solution.jpg": [
+    200,
+    9711
+   ],
+   "/clients/easycare.jpg": [
+    200,
+    21026
+   ],
+   "/clients/jbl.jpg": [
+    200,
+    8557
+   ],
+   "/clients/makk-pictures.jpg": [
+    200,
+    18763
+   ],
+   "/clients/sunfeast-yippee.jpg": [
+    200,
+    16599
+   ],
+   "/clients/rua-salon.jpg": [
+    200,
+    11603
+   ],
+   "/clients/ceat.svg": [
+    200,
+    0
+   ],
+   "/clients/gcc-hotel-and-club.jpg": [
+    200,
+    6997
+   ],
+   "/assets/createProcessDnaScene-BWqOTux0.js": [
+    200,
+    0
+   ],
+   "/images/services/graphic-design.webp": [
+    200,
+    56264
+   ],
+   "/services": [
+    200,
+    0
+   ],
+   "/assets/service-pages-C8hISq1w.css": [
+    200,
+    0
+   ],
+   "/assets/ServiceShell-B6R-NQoU.js": [
+    200,
+    0
+   ],
+   "/assets/ServicesIndex-BQg0HK11.js": [
+    200,
+    902
+   ],
+   "/services/seo": [
+    200,
+    0
+   ],
+   "/assets/ReactorSection-BizzuYuJ.css": [
+    200,
+    0
+   ],
+   "/assets/ServiceSection-DoD-oj4Q.css": [
+    200,
+    0
+   ],
+   "/assets/seo-DlJuKI-d.css": [
+    200,
+    0
+   ],
+   "/assets/benefits-C_W8YEcg.css": [
+    200,
+    0
+   ],
+   "/assets/support-DHCsvS1k.css": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-C0YjdI6k.css": [
+    200,
+    0
+   ],
+   "/assets/NotFound-BmQGDkdD.js": [
+    200,
+    837
+   ],
+   "/assets/ServiceSection-CMucDTPB.js": [
+    200,
+    0
+   ],
+   "/assets/ServiceDetail-DefB4PiX.js": [
+    200,
+    0
+   ],
+   "/assets/benefits-B6HocYgv.js": [
+    200,
+    497
+   ],
+   "/assets/BenefitsSection-CZQlT4CE.js": [
+    200,
+    0
+   ],
+   "/assets/ReactorSection-CPz3Xc6x.js": [
+    200,
+    0
+   ],
+   "/assets/seo--8FclzdP.js": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-D5gAorzr.js": [
+    200,
+    0
+   ],
+   "/assets/SupportSections-8wxdjABW.js": [
+    200,
+    0
+   ],
+   "/assets/useHashScroll-CoKvBxRE.js": [
+    200,
+    212
+   ],
+   "/assets/FaqAccordion-CJF7BcAd.js": [
+    200,
+    0
+   ],
+   "/assets/createSeoReactorScene-C0cVk97w.js": [
+    200,
+    0
+   ],
+   "/assets/seo-sculptures-DuOCLmxO.js": [
+    200,
+    0
+   ],
+   "/assets/seo-journey-_-bivIy9.js": [
+    200,
+    0
+   ],
+   "/services/social-media-marketing": [
+    200,
+    0
+   ],
+   "/assets/social-hero-C8h8WSol.css": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-B439c6zS.css": [
+    200,
+    0
+   ],
+   "/assets/SocialSections-AUZKeNYA.css": [
+    200,
+    0
+   ],
+   "/assets/activation-DW-Z6di2.css": [
+    200,
+    0
+   ],
+   "/assets/solutions-CYDhHyDt.css": [
+    200,
+    0
+   ],
+   "/assets/useDisclosure-D1YlPsYu.js": [
+    200,
+    271
+   ],
+   "/assets/SocialSections-sIKCO0fl.js": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-BRaKc30h.js": [
+    200,
+    0
+   ],
+   "/images/social-tunnel/static.webp": [
+    200,
+    36824
+   ],
+   "/images/social-video/phone-1.webp": [
+    200,
+    50724
+   ],
+   "/images/social-video/phone-3.webp": [
+    200,
+    49914
+   ],
+   "/images/social-video/phone-2.webp": [
+    200,
+    22328
+   ],
+   "/images/social-video/phone-5.webp": [
+    200,
+    71178
+   ],
+   "/images/social-video/phone-4.webp": [
+    200,
+    59070
+   ],
+   "/images/social-video/phone-6.webp": [
+    200,
+    25072
+   ],
+   "/images/social-video/phone-7.webp": [
+    200,
+    84792
+   ],
+   "/images/social-video/phone-9.webp": [
+    200,
+    54052
+   ],
+   "/images/social-video/phone-8.webp": [
+    200,
+    55968
+   ],
+   "/services/web-development": [
+    200,
+    0
+   ],
+   "/assets/web-development-DKFsnJ7Z.css": [
+    200,
+    0
+   ],
+   "/assets/WebSections-CY44jW2Y.css": [
+    200,
+    0
+   ],
+   "/assets/web-development-BfzVrVA8.js": [
+    200,
+    0
+   ],
+   "/assets/WebSections-5uL3A72b.js": [
+    200,
+    0
+   ],
+   "/images/web-development/cinematic-landscape.webp": [
+    200,
+    130920
+   ],
+   "/services/google-ads": [
+    200,
+    0
+   ],
+   "/assets/google-ads-BMo-dysK.css": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-CC7E2wh0.css": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-CXptRKN-.css": [
+    200,
+    0
+   ],
+   "/assets/AdvertisingSolutions-BJLwO7-A.js": [
+    200,
+    0
+   ],
+   "/assets/google-ads-zjnQSfCa.js": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-BFqcb1sA.js": [
+    200,
+    0
+   ],
+   "/assets/ads-sculptures-Du6oETNh.js": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-DVUBez_A.js": [
+    200,
+    0
+   ],
+   "/assets/GoogleAdsClosing-CiYIIrqS.js": [
+    200,
+    0
+   ],
+   "/services/meta-ads": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-78gEDE3b.css": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D0y-bJsW.css": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-CpI_J-6e.js": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D9a3QkBE.js": [
+    200,
+    0
+   ],
+   "/services/google-business-profile-management": [
+    200,
+    0
+   ],
+   "/assets/gbp-DdwjX4-y.css": [
+    200,
+    0
+   ],
+   "/assets/mobile-sections-W0CiVOuP.css": [
+    200,
+    0
+   ],
+   "/assets/EcoGallery-CpBUCiWv.js": [
+    200,
+    0
+   ],
+   "/assets/GbpHero-B1IaOQYo.js": [
+    200,
+    0
+   ],
+   "/assets/gbp-CUJC05SP.js": [
+    200,
+    0
+   ],
+   "/assets/GbpSections-BFsa1-91.js": [
+    200,
+    0
+   ],
+   "/services/mobile-app-development": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-BojFLYGp.css": [
+    200,
+    0
+   ],
+   "/assets/MobileHero-xhnxIAgX.js": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-DWiueZZ8.js": [
+    200,
+    0
+   ],
+   "/assets/MobileSections-DOnzzlTL.js": [
+    200,
+    0
+   ],
+   "/services/video-production": [
+    200,
+    0
+   ],
+   "/assets/cinema-DnOvk8Lq.css": [
+    200,
+    0
+   ],
+   "/images/cinema/product-sm.webp": [
+    200,
+    23620
+   ],
+   "/images/cinema/human-sm.webp": [
+    200,
+    11840
+   ],
+   "/images/cinema/architecture-sm.webp": [
+    200,
+    33616
+   ],
+   "/images/cinema/documentary-sm.webp": [
+    200,
+    9808
+   ],
+   "/images/cinema/event-sm.webp": [
+    200,
+    11184
+   ],
+   "/images/cinema/corporate-sm.webp": [
+    200,
+    10904
+   ],
+   "/assets/CinemaHero-B0ITXEon.js": [
+    200,
+    0
+   ],
+   "/assets/CinemaSections-Cw-pveV2.js": [
+    200,
+    0
+   ],
+   "/assets/cinema-media-BSK45yWK.js": [
+    200,
+    0
+   ],
+   "/images/cinema/aerial-sm.webp": [
+    200,
+    10982
+   ],
+   "/services/tv-commercials-digital-ads": [
+    200,
+    0
+   ],
+   "/assets/tv-BXbh2d-G.css": [
+    200,
+    0
+   ],
+   "/assets/TvHero-DDJPyt3M.js": [
+    200,
+    0
+   ],
+   "/assets/TvSections-Dj4eT6Hz.js": [
+    200,
+    0
+   ],
+   "/assets/tv-_55599y6.js": [
+    200,
+    0
+   ],
+   "/about": [
+    200,
+    0
+   ],
+   "/assets/About-D00cmB0T.css": [
+    200,
+    0
+   ],
+   "/images/about/co-founder.webp": [
+    200,
+    32992
+   ],
+   "/images/about/founder.webp": [
+    200,
+    71482
+   ],
+   "/assets/About-CNQ4k7qk.js": [
+    200,
+    0
+   ],
+   "/blog": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-D3iG2f5y.css": [
+    200,
+    0
+   ],
+   "/images/blog/osj-a-640.webp": [
+    200,
+    55248
+   ],
+   "/images/blog/steel-lead-1280.webp": [
+    200,
+    37744
+   ],
+   "/images/blog/osj-b-640.webp": [
+    200,
+    63868
+   ],
+   "/images/blog/steel-c-640.webp": [
+    200,
+    10528
+   ],
+   "/images/blog/steel-a-640.webp": [
+    200,
+    30906
+   ],
+   "/images/blog/steel-b-640.webp": [
+    200,
+    19458
+   ],
+   "/images/blog/fk-a-640.webp": [
+    200,
+    8644
+   ],
+   "/images/blog/fk-b-640.webp": [
+    200,
+    73372
+   ],
+   "/assets/Blog-x6MTZ5HW.js": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-CLW6xaEr.js": [
+    200,
+    0
+   ],
+   "/blog/osj-aesthetic-solutions-social-media-marketing": [
+    200,
+    0
+   ],
+   "/images/blog/osj-lead-1074.webp": [
+    200,
+    50372
+   ],
+   "/assets/BlogArticle-orQrSEAf.js": [
+    200,
+    0
+   ],
+   "/images/blog/osj-a-843.webp": [
+    200,
+    88664
+   ],
+   "/blog/steel-group-corporate-video-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/steel-b-1280.webp": [
+    200,
+    39226
+   ],
+   "/images/blog/steel-a-1280.webp": [
+    200,
+    76610
+   ],
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/fk-lead-912.webp": [
+    200,
+    104606
+   ],
+   "/images/blog/fk-a-1080.webp": [
+    200,
+    14870
+   ],
+   "/blog/why-social-media-marketing-is-important-2027": [
+    200,
+    0
+   ],
+   "/images/blog/smm-lead-1280.webp": [
+    200,
+    97566
+   ],
+   "/nope": [
+    200,
+    0
+   ]
+  },
+  "external": []
+ },
+ "webkit-desktop": {
+  "urls": {
+   "/": [
+    200,
+    0
+   ],
+   "/fonts/instrument-sans-latin-400-normal.woff2": [
+    200,
+    16860
+   ],
+   "/fonts/instrument-sans-latin-600-normal.woff2": [
+    200,
+    17408
+   ],
+   "/fonts/cinzel-latin-wght-normal.woff2": [
+    200,
+    25904
+   ],
+   "/assets/index-BGG0JQgt.css": [
+    200,
+    0
+   ],
+   "/assets/index-AEVGJcRr.js": [
+    200,
+    0
+   ],
+   "/assets/AeroShards-51-7D8uK.css": [
+    200,
+    154
+   ],
+   "/assets/LaserFlow-CsugpElN.css": [
+    200,
+    166
+   ],
+   "/assets/PixelCard-CIwDNGr2.css": [
+    200,
+    0
+   ],
+   "/brand/open/hello.webp": [
+    200,
+    11114
+   ],
+   "/brand/open/p.webp": [
+    200,
+    7748
+   ],
+   "/brand/open/cam.webp": [
+    200,
+    2494
+   ],
+   "/brand/open/man.webp": [
+    200,
+    5870
+   ],
+   "/brand/open/x.webp": [
+    200,
+    13416
+   ],
+   "/brand/open/e.webp": [
+    200,
+    7956
+   ],
+   "/brand/open/l.webp": [
+    200,
+    4936
+   ],
+   "/brand/open/media.webp": [
+    200,
+    14032
+   ],
+   "/images/services/social-media-marketing-480.webp": [
+    200,
+    22452
+   ],
+   "/images/services/web-development.webp": [
+    200,
+    72610
+   ],
+   "/images/services/seo.webp": [
+    200,
+    81886
+   ],
+   "/images/services/google-ads.webp": [
+    200,
+    104744
+   ],
+   "/images/services/meta-ads.webp": [
+    200,
+    44828
+   ],
+   "/images/services/google-business-profile-480.webp": [
+    200,
+    28062
+   ],
+   "/images/services/app-development.webp": [
+    200,
+    65982
+   ],
+   "/images/services/videography.webp": [
+    200,
+    47704
+   ],
+   "/images/services/tv-commercials-480.webp": [
+    200,
+    29930
+   ],
+   "/images/blog/osj-lead-640.webp": [
+    200,
+    26564
+   ],
+   "/images/blog/steel-lead-640.webp": [
+    200,
+    17162
+   ],
+   "/images/blog/fk-lead-640.webp": [
+    200,
+    59050
+   ],
+   "/images/blog/smm-lead-640.webp": [
+    200,
+    45816
+   ],
+   "/brand/hpm-logo.png": [
+    200,
+    189614
+   ],
+   "/fonts/instrument-sans-latin-500-normal.woff2": [
+    200,
+    17232
+   ],
+   "/fonts/instrument-sans-latin-700-normal.woff2": [
+    200,
+    17012
+   ],
+   "/brand/open/mask.webp": [
+    200,
+    11252
+   ],
+   "/assets/AeroShards-Ca1BSpSW.js": [
+    200,
+    0
+   ],
+   "/brand/hpm-animated-logo-poster.png": [
+    200,
+    48840
+   ],
+   "/images/services/social-media-marketing-768.webp": [
+    200,
+    41702
+   ],
+   "/images/services/tv-commercials-768.webp": [
+    200,
+    58758
+   ],
+   "/images/services/google-business-profile-768.webp": [
+    200,
+    56124
+   ],
+   "/assets/createHeroScene-BELPR8Tz.js": [
+    200,
+    0
+   ],
+   "/assets/three.module-BR51YtD3.js": [
+    200,
+    0
+   ],
+   "/brand/hpm-lowpoly.svg": [
+    200,
+    0
+   ],
+   "/assets/createAboutParticleScene-wooUD4h8.js": [
+    200,
+    0
+   ],
+   "/assets/PixelCard-1t9xvaan.js": [
+    200,
+    0
+   ],
+   "/assets/LaserFlow-B-SH0Gu5.js": [
+    200,
+    0
+   ],
+   "/earth/earth-day-2048.jpg": [
+    200,
+    320769
+   ],
+   "/earth/earth-lights-2048.jpg": [
+    200,
+    146287
+   ],
+   "/earth/earth-relief-1024.jpg": [
+    200,
+    94006
+   ],
+   "/earth/earth-clouds-1024.jpg": [
+    200,
+    117687
+   ],
+   "/brand/hpm-word-hello.png": [
+    200,
+    4125
+   ],
+   "/brand/hpm-word-pixel.png": [
+    200,
+    165977
+   ],
+   "/brand/hpm-word-media.png": [
+    200,
+    8766
+   ],
+   "/brand/hpm-animated-logo.mov": [
+    206,
+    350640
+   ],
+   "/assets/createProcessDnaScene-BWqOTux0.js": [
+    200,
+    0
+   ],
+   "/clients/midtown.jpg": [
+    200,
+    6647
+   ],
+   "/clients/vicks.jpg": [
+    200,
+    11054
+   ],
+   "/clients/osj-aesthetic-solution.jpg": [
+    200,
+    12433
+   ],
+   "/clients/annapoorani.jpg": [
+    200,
+    15011
+   ],
+   "/clients/future-kart-solution.jpg": [
+    200,
+    9711
+   ],
+   "/clients/rise-and-shine.jpg": [
+    200,
+    19893
+   ],
+   "/clients/philips.jpg": [
+    200,
+    4562
+   ],
+   "/clients/rua-salon.jpg": [
+    200,
+    11603
+   ],
+   "/clients/easycare.jpg": [
+    200,
+    21026
+   ],
+   "/clients/jbl.jpg": [
+    200,
+    8557
+   ],
+   "/clients/makk-pictures.jpg": [
+    200,
+    18763
+   ],
+   "/clients/sunfeast-yippee.jpg": [
+    200,
+    16599
+   ],
+   "/clients/ceat.svg": [
+    200,
+    0
+   ],
+   "/clients/gcc-hotel-and-club.jpg": [
+    200,
+    6997
+   ],
+   "/images/services/graphic-design.webp": [
+    200,
+    56264
+   ],
+   "/services": [
+    200,
+    0
+   ],
+   "/assets/service-pages-C8hISq1w.css": [
+    200,
+    0
+   ],
+   "/assets/ServiceShell-B6R-NQoU.js": [
+    200,
+    0
+   ],
+   "/assets/ServicesIndex-BQg0HK11.js": [
+    200,
+    902
+   ],
+   "/services/seo": [
+    200,
+    0
+   ],
+   "/assets/ServiceSection-DoD-oj4Q.css": [
+    200,
+    0
+   ],
+   "/assets/seo-DlJuKI-d.css": [
+    200,
+    0
+   ],
+   "/assets/ReactorSection-BizzuYuJ.css": [
+    200,
+    0
+   ],
+   "/assets/benefits-C_W8YEcg.css": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-C0YjdI6k.css": [
+    200,
+    0
+   ],
+   "/assets/support-DHCsvS1k.css": [
+    200,
+    0
+   ],
+   "/assets/ServiceSection-CMucDTPB.js": [
+    200,
+    0
+   ],
+   "/assets/NotFound-BmQGDkdD.js": [
+    200,
+    837
+   ],
+   "/assets/ServiceDetail-DefB4PiX.js": [
+    200,
+    0
+   ],
+   "/assets/seo--8FclzdP.js": [
+    200,
+    0
+   ],
+   "/assets/benefits-B6HocYgv.js": [
+    200,
+    497
+   ],
+   "/assets/ReactorSection-CPz3Xc6x.js": [
+    200,
+    0
+   ],
+   "/assets/BenefitsSection-CZQlT4CE.js": [
+    200,
+    0
+   ],
+   "/assets/SupportSections-8wxdjABW.js": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-D5gAorzr.js": [
+    200,
+    0
+   ],
+   "/assets/FaqAccordion-CJF7BcAd.js": [
+    200,
+    0
+   ],
+   "/assets/useHashScroll-CoKvBxRE.js": [
+    200,
+    212
+   ],
+   "/assets/createSeoReactorScene-C0cVk97w.js": [
+    200,
+    0
+   ],
+   "/assets/seo-sculptures-DuOCLmxO.js": [
+    200,
+    0
+   ],
+   "/assets/seo-journey-_-bivIy9.js": [
+    200,
+    0
+   ],
+   "/services/social-media-marketing": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-B439c6zS.css": [
+    200,
+    0
+   ],
+   "/assets/social-hero-C8h8WSol.css": [
+    200,
+    0
+   ],
+   "/assets/SocialSections-AUZKeNYA.css": [
+    200,
+    0
+   ],
+   "/assets/activation-DW-Z6di2.css": [
+    200,
+    0
+   ],
+   "/assets/solutions-CYDhHyDt.css": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-BRaKc30h.js": [
+    200,
+    0
+   ],
+   "/assets/SocialSections-sIKCO0fl.js": [
+    200,
+    0
+   ],
+   "/assets/useDisclosure-D1YlPsYu.js": [
+    200,
+    271
+   ],
+   "/images/social-tunnel/atlas.webp": [
+    200,
+    895098
+   ],
+   "/images/social-tunnel/atlas-blur.webp": [
+    200,
+    24504
+   ],
+   "/images/social-tunnel/atlas.json": [
+    200,
+    0
+   ],
+   "/images/social-video/phone-1.webp": [
+    200,
+    50724
+   ],
+   "/images/social-video/phone-2.webp": [
+    200,
+    22328
+   ],
+   "/images/social-video/phone-3.webp": [
+    200,
+    49914
+   ],
+   "/images/social-video/phone-4.webp": [
+    200,
+    59070
+   ],
+   "/images/social-video/phone-5.webp": [
+    200,
+    71178
+   ],
+   "/images/social-video/phone-6.webp": [
+    200,
+    25072
+   ],
+   "/images/social-video/phone-7.webp": [
+    200,
+    84792
+   ],
+   "/images/social-video/phone-8.webp": [
+    200,
+    55968
+   ],
+   "/images/social-video/phone-9.webp": [
+    200,
+    54052
+   ],
+   "/videos/atlas/atlas-a.mp4": [
+    206,
+    1350279
+   ],
+   "/services/web-development": [
+    200,
+    0
+   ],
+   "/assets/web-development-DKFsnJ7Z.css": [
+    200,
+    0
+   ],
+   "/assets/WebSections-CY44jW2Y.css": [
+    200,
+    0
+   ],
+   "/assets/web-development-BfzVrVA8.js": [
+    200,
+    0
+   ],
+   "/assets/WebSections-5uL3A72b.js": [
+    200,
+    0
+   ],
+   "/images/web-development/cinematic-landscape.webp": [
+    200,
+    130920
+   ],
+   "/services/google-ads": [
+    200,
+    0
+   ],
+   "/assets/google-ads-BMo-dysK.css": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-CC7E2wh0.css": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-CXptRKN-.css": [
+    200,
+    0
+   ],
+   "/assets/google-ads-zjnQSfCa.js": [
+    200,
+    0
+   ],
+   "/assets/AdvertisingSolutions-BJLwO7-A.js": [
+    200,
+    0
+   ],
+   "/assets/ads-sculptures-Du6oETNh.js": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-DVUBez_A.js": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-BFqcb1sA.js": [
+    200,
+    0
+   ],
+   "/assets/GoogleAdsClosing-CiYIIrqS.js": [
+    200,
+    0
+   ],
+   "/services/meta-ads": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-78gEDE3b.css": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D0y-bJsW.css": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-CpI_J-6e.js": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D9a3QkBE.js": [
+    200,
+    0
+   ],
+   "/services/google-business-profile-management": [
+    200,
+    0
+   ],
+   "/assets/gbp-DdwjX4-y.css": [
+    200,
+    0
+   ],
+   "/assets/mobile-sections-W0CiVOuP.css": [
+    200,
+    0
+   ],
+   "/assets/GbpHero-B1IaOQYo.js": [
+    200,
+    0
+   ],
+   "/assets/gbp-CUJC05SP.js": [
+    200,
+    0
+   ],
+   "/assets/GbpSections-BFsa1-91.js": [
+    200,
+    0
+   ],
+   "/assets/EcoGallery-CpBUCiWv.js": [
+    200,
+    0
+   ],
+   "/services/mobile-app-development": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-BojFLYGp.css": [
+    200,
+    0
+   ],
+   "/assets/MobileHero-xhnxIAgX.js": [
+    200,
+    0
+   ],
+   "/assets/MobileSections-DOnzzlTL.js": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-DWiueZZ8.js": [
+    200,
+    0
+   ],
+   "/services/video-production": [
+    200,
+    0
+   ],
+   "/assets/cinema-DnOvk8Lq.css": [
+    200,
+    0
+   ],
+   "/images/cinema/product-sm.webp": [
+    200,
+    23620
+   ],
+   "/images/cinema/architecture-sm.webp": [
+    200,
+    33616
+   ],
+   "/images/cinema/human-sm.webp": [
+    200,
+    11840
+   ],
+   "/assets/CinemaHero-B0ITXEon.js": [
+    200,
+    0
+   ],
+   "/assets/CinemaSections-Cw-pveV2.js": [
+    200,
+    0
+   ],
+   "/assets/cinema-media-BSK45yWK.js": [
+    200,
+    0
+   ],
+   "/images/cinema/corporate-sm.webp": [
+    200,
+    10904
+   ],
+   "/images/cinema/documentary-sm.webp": [
+    200,
+    9808
+   ],
+   "/images/cinema/event-sm.webp": [
+    200,
+    11184
+   ],
+   "/images/cinema/aerial-sm.webp": [
+    200,
+    10982
+   ],
+   "/services/tv-commercials-digital-ads": [
+    200,
+    0
+   ],
+   "/assets/tv-BXbh2d-G.css": [
+    200,
+    0
+   ],
+   "/assets/TvHero-DDJPyt3M.js": [
+    200,
+    0
+   ],
+   "/assets/TvSections-Dj4eT6Hz.js": [
+    200,
+    0
+   ],
+   "/assets/tv-_55599y6.js": [
+    200,
+    0
+   ],
+   "/about": [
+    200,
+    0
+   ],
+   "/assets/About-D00cmB0T.css": [
+    200,
+    0
+   ],
+   "/images/about/founder.webp": [
+    200,
+    71482
+   ],
+   "/images/about/co-founder.webp": [
+    200,
+    32992
+   ],
+   "/assets/About-CNQ4k7qk.js": [
+    200,
+    0
+   ],
+   "/blog": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-D3iG2f5y.css": [
+    200,
+    0
+   ],
+   "/images/blog/osj-a-640.webp": [
+    200,
+    55248
+   ],
+   "/images/blog/osj-b-640.webp": [
+    200,
+    63868
+   ],
+   "/images/blog/steel-lead-1280.webp": [
+    200,
+    37744
+   ],
+   "/images/blog/steel-a-640.webp": [
+    200,
+    30906
+   ],
+   "/assets/Blog-x6MTZ5HW.js": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-CLW6xaEr.js": [
+    200,
+    0
+   ],
+   "/images/blog/steel-b-640.webp": [
+    200,
+    19458
+   ],
+   "/images/blog/steel-c-640.webp": [
+    200,
+    10528
+   ],
+   "/images/blog/fk-b-640.webp": [
+    200,
+    73372
+   ],
+   "/images/blog/fk-a-640.webp": [
+    200,
+    8644
+   ],
+   "/blog/osj-aesthetic-solutions-social-media-marketing": [
+    200,
+    0
+   ],
+   "/images/blog/osj-lead-1074.webp": [
+    200,
+    50372
+   ],
+   "/assets/BlogArticle-orQrSEAf.js": [
+    200,
+    0
+   ],
+   "/images/blog/osj-a-843.webp": [
+    200,
+    88664
+   ],
+   "/blog/steel-group-corporate-video-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/steel-b-1280.webp": [
+    200,
+    39226
+   ],
+   "/images/blog/steel-a-1280.webp": [
+    200,
+    76610
+   ],
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/fk-lead-912.webp": [
+    200,
+    104606
+   ],
+   "/images/blog/fk-a-1080.webp": [
+    200,
+    14870
+   ],
+   "/blog/why-social-media-marketing-is-important-2027": [
+    200,
+    0
+   ],
+   "/images/blog/smm-lead-1280.webp": [
+    200,
+    97566
+   ],
+   "/nope": [
+    200,
+    0
+   ]
+  },
+  "external": []
+ },
+ "firefox-desktop": {
+  "urls": {
+   "/": [
+    200,
+    0
+   ],
+   "/fonts/instrument-sans-latin-400-normal.woff2": [
+    304,
+    0
+   ],
+   "/fonts/instrument-sans-latin-600-normal.woff2": [
+    304,
+    0
+   ],
+   "/fonts/cinzel-latin-wght-normal.woff2": [
+    304,
+    0
+   ],
+   "/assets/LaserFlow-CsugpElN.css": [
+    304,
+    0
+   ],
+   "/assets/AeroShards-51-7D8uK.css": [
+    304,
+    0
+   ],
+   "/assets/PixelCard-CIwDNGr2.css": [
+    304,
+    0
+   ],
+   "/assets/index-BGG0JQgt.css": [
+    304,
+    0
+   ],
+   "/assets/index-AEVGJcRr.js": [
+    304,
+    0
+   ],
+   "/brand/open/hello.webp": [
+    304,
+    0
+   ],
+   "/brand/open/cam.webp": [
+    304,
+    0
+   ],
+   "/brand/open/p.webp": [
+    304,
+    0
+   ],
+   "/brand/open/x.webp": [
+    304,
+    0
+   ],
+   "/brand/open/e.webp": [
+    304,
+    0
+   ],
+   "/brand/open/man.webp": [
+    304,
+    0
+   ],
+   "/images/services/social-media-marketing-480.webp": [
+    304,
+    0
+   ],
+   "/brand/open/l.webp": [
+    304,
+    0
+   ],
+   "/brand/open/media.webp": [
+    304,
+    0
+   ],
+   "/images/services/web-development.webp": [
+    304,
+    0
+   ],
+   "/images/services/seo.webp": [
+    304,
+    0
+   ],
+   "/images/services/google-ads.webp": [
+    304,
+    0
+   ],
+   "/images/services/google-business-profile-480.webp": [
+    304,
+    0
+   ],
+   "/images/services/meta-ads.webp": [
+    304,
+    0
+   ],
+   "/images/services/app-development.webp": [
+    304,
+    0
+   ],
+   "/images/services/tv-commercials-480.webp": [
+    304,
+    0
+   ],
+   "/images/services/videography.webp": [
+    304,
+    0
+   ],
+   "/images/blog/steel-lead-640.webp": [
+    304,
+    0
+   ],
+   "/images/blog/osj-lead-640.webp": [
+    304,
+    0
+   ],
+   "/images/blog/fk-lead-640.webp": [
+    304,
+    0
+   ],
+   "/images/blog/smm-lead-640.webp": [
+    304,
+    0
+   ],
+   "/brand/hpm-logo.png": [
+    304,
+    0
+   ],
+   "/fonts/instrument-sans-latin-500-normal.woff2": [
+    304,
+    0
+   ],
+   "/fonts/instrument-sans-latin-700-normal.woff2": [
+    304,
+    0
+   ],
+   "/brand/open/mask.webp": [
+    304,
+    0
+   ],
+   "/assets/AeroShards-Ca1BSpSW.js": [
+    304,
+    0
+   ],
+   "/assets/createHeroScene-BELPR8Tz.js": [
+    200,
+    0
+   ],
+   "/assets/three.module-BR51YtD3.js": [
+    304,
+    0
+   ],
+   "/brand/hpm-animated-logo-poster.png": [
+    304,
+    0
+   ],
+   "/images/services/social-media-marketing-768.webp": [
+    200,
+    41702
+   ],
+   "/images/services/google-business-profile-768.webp": [
+    304,
+    0
+   ],
+   "/images/services/tv-commercials-768.webp": [
+    200,
+    58758
+   ],
+   "/brand/hpm-lowpoly.svg": [
+    200,
+    0
+   ],
+   "/assets/createAboutParticleScene-wooUD4h8.js": [
+    200,
+    0
+   ],
+   "/assets/PixelCard-1t9xvaan.js": [
+    200,
+    0
+   ],
+   "/assets/LaserFlow-B-SH0Gu5.js": [
+    200,
+    0
+   ],
+   "/earth/earth-day-2048.jpg": [
+    200,
+    320769
+   ],
+   "/earth/earth-relief-1024.jpg": [
+    200,
+    94006
+   ],
+   "/earth/earth-clouds-1024.jpg": [
+    200,
+    117687
+   ],
+   "/earth/earth-lights-2048.jpg": [
+    200,
+    146287
+   ],
+   "/brand/hpm-word-hello.png": [
+    200,
+    4125
+   ],
+   "/brand/hpm-word-media.png": [
+    200,
+    8766
+   ],
+   "/brand/hpm-word-pixel.png": [
+    200,
+    165977
+   ],
+   "/brand/hpm-animated-logo-240.webm": [
+    304,
+    0
+   ],
+   "/assets/createProcessDnaScene-BWqOTux0.js": [
+    200,
+    0
+   ],
+   "/clients/midtown.jpg": [
+    200,
+    6647
+   ],
+   "/clients/vicks.jpg": [
+    200,
+    11054
+   ],
+   "/clients/osj-aesthetic-solution.jpg": [
+    200,
+    12433
+   ],
+   "/clients/annapoorani.jpg": [
+    200,
+    15011
+   ],
+   "/clients/future-kart-solution.jpg": [
+    200,
+    9711
+   ],
+   "/clients/rise-and-shine.jpg": [
+    200,
+    19893
+   ],
+   "/clients/philips.jpg": [
+    200,
+    4562
+   ],
+   "/clients/rua-salon.jpg": [
+    200,
+    11603
+   ],
+   "/clients/jbl.jpg": [
+    200,
+    8557
+   ],
+   "/clients/easycare.jpg": [
+    200,
+    21026
+   ],
+   "/clients/makk-pictures.jpg": [
+    200,
+    18763
+   ],
+   "/clients/sunfeast-yippee.jpg": [
+    200,
+    16599
+   ],
+   "/clients/gcc-hotel-and-club.jpg": [
+    200,
+    6997
+   ],
+   "/clients/ceat.svg": [
+    200,
+    0
+   ],
+   "/images/services/graphic-design.webp": [
+    200,
+    56264
+   ],
+   "/services": [
+    200,
+    0
+   ],
+   "/assets/service-pages-C8hISq1w.css": [
+    304,
+    0
+   ],
+   "/assets/ServiceShell-B6R-NQoU.js": [
+    304,
+    0
+   ],
+   "/assets/ServicesIndex-BQg0HK11.js": [
+    200,
+    902
+   ],
+   "/services/seo": [
+    200,
+    0
+   ],
+   "/assets/benefits-C_W8YEcg.css": [
+    304,
+    0
+   ],
+   "/assets/ServiceSection-DoD-oj4Q.css": [
+    304,
+    0
+   ],
+   "/assets/ReactorSection-BizzuYuJ.css": [
+    200,
+    0
+   ],
+   "/assets/seo-DlJuKI-d.css": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-C0YjdI6k.css": [
+    200,
+    0
+   ],
+   "/assets/support-DHCsvS1k.css": [
+    304,
+    0
+   ],
+   "/assets/NotFound-BmQGDkdD.js": [
+    304,
+    0
+   ],
+   "/assets/ServiceDetail-DefB4PiX.js": [
+    304,
+    0
+   ],
+   "/assets/ServiceSection-CMucDTPB.js": [
+    304,
+    0
+   ],
+   "/assets/seo--8FclzdP.js": [
+    200,
+    0
+   ],
+   "/assets/ReactorSection-CPz3Xc6x.js": [
+    200,
+    0
+   ],
+   "/assets/benefits-B6HocYgv.js": [
+    304,
+    0
+   ],
+   "/assets/BenefitsSection-CZQlT4CE.js": [
+    200,
+    0
+   ],
+   "/assets/SupportSections-8wxdjABW.js": [
+    200,
+    0
+   ],
+   "/assets/JourneySection-D5gAorzr.js": [
+    200,
+    0
+   ],
+   "/assets/FaqAccordion-CJF7BcAd.js": [
+    304,
+    0
+   ],
+   "/assets/useHashScroll-CoKvBxRE.js": [
+    304,
+    0
+   ],
+   "/assets/createSeoReactorScene-C0cVk97w.js": [
+    200,
+    0
+   ],
+   "/assets/seo-sculptures-DuOCLmxO.js": [
+    200,
+    0
+   ],
+   "/assets/seo-journey-_-bivIy9.js": [
+    200,
+    0
+   ],
+   "/services/social-media-marketing": [
+    200,
+    0
+   ],
+   "/assets/SocialTunnel3D-B439c6zS.css": [
+    200,
+    0
+   ],
+   "/assets/SocialSections-AUZKeNYA.css": [
+    200,
+    0
+   ],
+   "/assets/solutions-CYDhHyDt.css": [
+    304,
+    0
+   ],
+   "/assets/social-hero-C8h8WSol.css": [
+    200,
+    0
+   ],
+   "/assets/activation-DW-Z6di2.css": [
+    304,
+    0
+   ],
+   "/assets/useDisclosure-D1YlPsYu.js": [
+    304,
+    0
+   ],
+   "/assets/SocialTunnel3D-BRaKc30h.js": [
+    200,
+    0
+   ],
+   "/assets/SocialSections-sIKCO0fl.js": [
+    200,
+    0
+   ],
+   "/images/social-tunnel/atlas.json": [
+    200,
+    0
+   ],
+   "/images/social-tunnel/atlas.webp": [
+    200,
+    895098
+   ],
+   "/images/social-tunnel/atlas-blur.webp": [
+    200,
+    24504
+   ],
+   "/images/social-video/phone-4.webp": [
+    200,
+    59070
+   ],
+   "/images/social-video/phone-1.webp": [
+    200,
+    50724
+   ],
+   "/images/social-video/phone-2.webp": [
+    200,
+    22328
+   ],
+   "/images/social-video/phone-3.webp": [
+    200,
+    49914
+   ],
+   "/images/social-video/phone-5.webp": [
+    200,
+    71178
+   ],
+   "/images/social-video/phone-6.webp": [
+    200,
+    25072
+   ],
+   "/images/social-video/phone-7.webp": [
+    200,
+    84792
+   ],
+   "/images/social-video/phone-8.webp": [
+    200,
+    55968
+   ],
+   "/images/social-video/phone-9.webp": [
+    200,
+    54052
+   ],
+   "/videos/atlas/atlas-a.mp4": [
+    206,
+    1350279
+   ],
+   "/services/web-development": [
+    200,
+    0
+   ],
+   "/assets/web-development-DKFsnJ7Z.css": [
+    200,
+    0
+   ],
+   "/assets/WebSections-CY44jW2Y.css": [
+    200,
+    0
+   ],
+   "/assets/web-development-BfzVrVA8.js": [
+    200,
+    0
+   ],
+   "/assets/WebSections-5uL3A72b.js": [
+    200,
+    0
+   ],
+   "/images/web-development/cinematic-landscape.webp": [
+    200,
+    130920
+   ],
+   "/services/google-ads": [
+    200,
+    0
+   ],
+   "/assets/google-ads-BMo-dysK.css": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-CC7E2wh0.css": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-CXptRKN-.css": [
+    200,
+    0
+   ],
+   "/assets/PerformanceAdvantage-DVUBez_A.js": [
+    200,
+    0
+   ],
+   "/assets/AdvertisingSolutions-BJLwO7-A.js": [
+    200,
+    0
+   ],
+   "/assets/google-ads-zjnQSfCa.js": [
+    200,
+    0
+   ],
+   "/assets/ads-sculptures-Du6oETNh.js": [
+    200,
+    0
+   ],
+   "/assets/CampaignPipeline-BFqcb1sA.js": [
+    200,
+    0
+   ],
+   "/assets/GoogleAdsClosing-CiYIIrqS.js": [
+    200,
+    0
+   ],
+   "/services/meta-ads": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-78gEDE3b.css": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D0y-bJsW.css": [
+    200,
+    0
+   ],
+   "/assets/MetaHero-CpI_J-6e.js": [
+    200,
+    0
+   ],
+   "/assets/MetaSections-D9a3QkBE.js": [
+    200,
+    0
+   ],
+   "/services/google-business-profile-management": [
+    200,
+    0
+   ],
+   "/assets/gbp-DdwjX4-y.css": [
+    200,
+    0
+   ],
+   "/assets/mobile-sections-W0CiVOuP.css": [
+    304,
+    0
+   ],
+   "/assets/GbpHero-B1IaOQYo.js": [
+    200,
+    0
+   ],
+   "/assets/gbp-CUJC05SP.js": [
+    200,
+    0
+   ],
+   "/assets/GbpSections-BFsa1-91.js": [
+    200,
+    0
+   ],
+   "/assets/EcoGallery-CpBUCiWv.js": [
+    304,
+    0
+   ],
+   "/services/mobile-app-development": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-BojFLYGp.css": [
+    200,
+    0
+   ],
+   "/assets/MobileHero-xhnxIAgX.js": [
+    200,
+    0
+   ],
+   "/assets/mobile-hero-DWiueZZ8.js": [
+    200,
+    0
+   ],
+   "/assets/MobileSections-DOnzzlTL.js": [
+    200,
+    0
+   ],
+   "/services/video-production": [
+    200,
+    0
+   ],
+   "/assets/cinema-DnOvk8Lq.css": [
+    304,
+    0
+   ],
+   "/images/cinema/product-sm.webp": [
+    200,
+    23620
+   ],
+   "/images/cinema/architecture-sm.webp": [
+    200,
+    33616
+   ],
+   "/images/cinema/human-sm.webp": [
+    200,
+    11840
+   ],
+   "/assets/CinemaHero-B0ITXEon.js": [
+    200,
+    0
+   ],
+   "/assets/cinema-media-BSK45yWK.js": [
+    200,
+    0
+   ],
+   "/assets/CinemaSections-Cw-pveV2.js": [
+    200,
+    0
+   ],
+   "/images/cinema/corporate-sm.webp": [
+    200,
+    10904
+   ],
+   "/images/cinema/aerial-sm.webp": [
+    200,
+    10982
+   ],
+   "/images/cinema/documentary-sm.webp": [
+    200,
+    9808
+   ],
+   "/images/cinema/event-sm.webp": [
+    200,
+    11184
+   ],
+   "/services/tv-commercials-digital-ads": [
+    200,
+    0
+   ],
+   "/assets/tv-BXbh2d-G.css": [
+    200,
+    0
+   ],
+   "/assets/TvHero-DDJPyt3M.js": [
+    200,
+    0
+   ],
+   "/assets/tv-_55599y6.js": [
+    200,
+    0
+   ],
+   "/assets/TvSections-Dj4eT6Hz.js": [
+    200,
+    0
+   ],
+   "/about": [
+    200,
+    0
+   ],
+   "/assets/About-D00cmB0T.css": [
+    200,
+    0
+   ],
+   "/images/about/founder.webp": [
+    200,
+    71482
+   ],
+   "/images/about/co-founder.webp": [
+    200,
+    32992
+   ],
+   "/assets/About-CNQ4k7qk.js": [
+    200,
+    0
+   ],
+   "/blog": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-D3iG2f5y.css": [
+    304,
+    0
+   ],
+   "/images/blog/osj-a-640.webp": [
+    200,
+    55248
+   ],
+   "/images/blog/osj-b-640.webp": [
+    304,
+    0
+   ],
+   "/images/blog/steel-lead-1280.webp": [
+    304,
+    0
+   ],
+   "/assets/Blog-x6MTZ5HW.js": [
+    200,
+    0
+   ],
+   "/assets/blog-editorial-CLW6xaEr.js": [
+    304,
+    0
+   ],
+   "/images/blog/steel-a-640.webp": [
+    200,
+    30906
+   ],
+   "/images/blog/steel-b-640.webp": [
+    200,
+    19458
+   ],
+   "/images/blog/steel-c-640.webp": [
+    200,
+    10528
+   ],
+   "/images/blog/fk-a-640.webp": [
+    200,
+    8644
+   ],
+   "/images/blog/fk-b-640.webp": [
+    200,
+    73372
+   ],
+   "/blog/osj-aesthetic-solutions-social-media-marketing": [
+    200,
+    0
+   ],
+   "/images/blog/osj-lead-1074.webp": [
+    200,
+    50372
+   ],
+   "/assets/BlogArticle-orQrSEAf.js": [
+    304,
+    0
+   ],
+   "/images/blog/osj-a-843.webp": [
+    200,
+    88664
+   ],
+   "/blog/steel-group-corporate-video-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/steel-b-1280.webp": [
+    200,
+    39226
+   ],
+   "/images/blog/steel-a-1280.webp": [
+    200,
+    76610
+   ],
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": [
+    200,
+    0
+   ],
+   "/images/blog/fk-lead-912.webp": [
+    200,
+    104606
+   ],
+   "/images/blog/fk-a-1080.webp": [
+    200,
+    14870
+   ],
+   "/blog/why-social-media-marketing-is-important-2027": [
+    200,
+    0
+   ],
+   "/images/blog/smm-lead-1280.webp": [
+    200,
+    97566
+   ],
+   "/nope": [
+    200,
+    0
+   ]
+  },
+  "external": []
+ }
+}

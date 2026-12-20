@@ -1,0 +1,1176 @@
+{
+ "byPackage": [
+  [
+   "pkg:three",
+   397988
+  ],
+  [
+   "pkg:react-dom",
+   206821
+  ],
+  [
+   "pkg:gsap",
+   117371
+  ],
+  [
+   "pkg:vgpu",
+   86274
+  ],
+  [
+   "pkg:@vgpu/wgsl",
+   42923
+  ],
+  [
+   "pkg:react-router",
+   37716
+  ],
+  [
+   "(generated)",
+   29922
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/tv-ads-content.js",
+   29676
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/articles/smm-2027.js",
+   29146
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/cinema-content.js",
+   27020
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/scene/createSocialTunnelScene.js",
+   25842
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/reactbits/AeroShards.jsx",
+   25712
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/gbp-content.js",
+   24779
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/meta-ads-content.js",
+   24323
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/mobile-app-content.js",
+   23836
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/MetaSections.jsx",
+   23466
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/web-development-content.js",
+   21828
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/reactbits/LogoLoop.jsx",
+   18758
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/social-media-sections.js",
+   18350
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/service-animations/seo-sculptures.jsx",
+   17731
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/SocialSections.jsx",
+   17701
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/google-ads-content.js",
+   16647
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/ServicePreview.jsx",
+   16604
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/cine-art.jsx",
+   16036
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/scene/createInstagramPhone.js",
+   14580
+  ]
+ ],
+ "topModules": [
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/node_modules/three/build/three.module.js",
+   396252
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/node_modules/react-dom/cjs/react-dom-client.production.js",
+   202850
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/node_modules/gsap/gsap-core.js",
+   51741
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/node_modules/gsap/ScrollTrigger.js",
+   34285
+  ],
+  [
+   "(generated)",
+   29922
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/tv-ads-content.js",
+   29676
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/articles/smm-2027.js",
+   29146
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/cinema-content.js",
+   27020
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/scene/createSocialTunnelScene.js",
+   25842
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/reactbits/AeroShards.jsx",
+   25712
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/gbp-content.js",
+   24779
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/meta-ads-content.js",
+   24323
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/mobile-app-content.js",
+   23836
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/MetaSections.jsx",
+   23466
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/web-development-content.js",
+   21828
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/node_modules/vgpu/dist/draw.js",
+   21334
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/reactbits/LogoLoop.jsx",
+   18758
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/node_modules/gsap/CSSPlugin.js",
+   18750
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/social-media-sections.js",
+   18350
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/service-animations/seo-sculptures.jsx",
+   17731
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/SocialSections.jsx",
+   17701
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/google-ads-content.js",
+   16647
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/ServicePreview.jsx",
+   16604
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/cine-art.jsx",
+   16036
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/node_modules/vgpu/dist/errors.js",
+   14842
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/scene/createInstagramPhone.js",
+   14580
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/articles/osj.js",
+   13666
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/tv-art.jsx",
+   13301
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/MobileSections.jsx",
+   13170
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/seo-content.js",
+   13065
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/reactbits/CardSwap.jsx",
+   12925
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/articles/future-kart.js",
+   12923
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/GbpSections.jsx",
+   12893
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/scene/createHeroScene.js",
+   12433
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/scene/createSeoReactorScene.js",
+   11825
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/data/articles/steel-group.js",
+   11699
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/web-art.jsx",
+   11196
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/service/ads-sculptures.jsx",
+   10498
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/reactbits/LaserFlow.jsx",
+   10253
+  ],
+  [
+   "Users/dinu/Desktop/Hello Pixel Media/src/components/reactbits/PixelCard.jsx",
+   10242
+  ]
+ ],
+ "perChunk": {
+  "About.js": {
+   "bytes": 23892,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/about/Visionaries.jsx",
+     5557
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/about/AboutSections.jsx",
+     4979
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/about/CrystalGenesis.jsx",
+     4185
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/about/about-art.jsx",
+     4081
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/about-content.js",
+     3700
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/about/useArrival.js",
+     652
+    ]
+   ]
+  },
+  "AdvertisingSolutions.js": {
+   "bytes": 2769,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/AdvertisingSolutions.jsx",
+     2299
+    ],
+    [
+     "(generated)",
+     412
+    ]
+   ]
+  },
+  "AeroShards.js": {
+   "bytes": 195426,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/reactbits/AeroShards.jsx",
+     25712
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/node_modules/vgpu/dist/draw.js",
+     21334
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/node_modules/vgpu/dist/errors.js",
+     14842
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/node_modules/vgpu/dist/frame.js",
+     10118
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/node_modules/@vgpu/wgsl/dist/runtime/scope-walker.js",
+     10038
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/node_modules/vgpu/dist/pipeline-store.js",
+     6462
+    ]
+   ]
+  },
+  "BenefitsSection.js": {
+   "bytes": 3507,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/BenefitsSection.jsx",
+     3053
+    ],
+    [
+     "(generated)",
+     23
+    ]
+   ]
+  },
+  "Blog.js": {
+   "bytes": 6224,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/routes/Blog.jsx",
+     5865
+    ],
+    [
+     "(generated)",
+     317
+    ]
+   ]
+  },
+  "BlogArticle.js": {
+   "bytes": 15635,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/blog/Diagrams.jsx",
+     4753
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/routes/BlogArticle.jsx",
+     4431
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/blog/ArticleBody.jsx",
+     2333
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/blog/ShareBar.jsx",
+     1581
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/blog/Toc.jsx",
+     1032
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/blog/ReadingProgress.jsx",
+     620
+    ]
+   ]
+  },
+  "CampaignPipeline.js": {
+   "bytes": 4501,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/pipeline-art.jsx",
+     2588
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/CampaignPipeline.jsx",
+     1540
+    ],
+    [
+     "(generated)",
+     319
+    ]
+   ]
+  },
+  "CinemaHero.js": {
+   "bytes": 4851,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/CinemaHero.jsx",
+     4530
+    ],
+    [
+     "(generated)",
+     273
+    ]
+   ]
+  },
+  "CinemaSections.js": {
+   "bytes": 10194,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/CinemaSections.jsx",
+     9500
+    ],
+    [
+     "(generated)",
+     642
+    ]
+   ]
+  },
+  "EcoGallery.js": {
+   "bytes": 2808,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/EcoGallery.jsx",
+     2369
+    ],
+    [
+     "(generated)",
+     391
+    ]
+   ]
+  },
+  "FaqAccordion.js": {
+   "bytes": 1417,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/FaqAccordion.jsx",
+     1146
+    ],
+    [
+     "(generated)",
+     221
+    ]
+   ]
+  },
+  "GbpHero.js": {
+   "bytes": 6907,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/GbpHero.jsx",
+     6571
+    ],
+    [
+     "(generated)",
+     291
+    ]
+   ]
+  },
+  "GbpSections.js": {
+   "bytes": 13523,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/GbpSections.jsx",
+     12893
+    ],
+    [
+     "(generated)",
+     581
+    ]
+   ]
+  },
+  "GoogleAdsClosing.js": {
+   "bytes": 4815,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/activation-art.jsx",
+     1652
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/CampaignActivation.jsx",
+     1639
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/FaqComparison.jsx",
+     826
+    ],
+    [
+     "(generated)",
+     445
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/GoogleAdsClosing.jsx",
+     199
+    ]
+   ]
+  },
+  "JourneySection.js": {
+   "bytes": 5463,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/JourneySection.jsx",
+     5033
+    ],
+    [
+     "(generated)",
+     39
+    ]
+   ]
+  },
+  "LaserFlow.js": {
+   "bytes": 25341,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/reactbits/LaserFlow.jsx",
+     10253
+    ],
+    [
+     "(generated)",
+     111
+    ]
+   ]
+  },
+  "MetaHero.js": {
+   "bytes": 6763,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/MetaHero.jsx",
+     6514
+    ],
+    [
+     "(generated)",
+     203
+    ]
+   ]
+  },
+  "MetaSections.js": {
+   "bytes": 24080,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/MetaSections.jsx",
+     23466
+    ],
+    [
+     "(generated)",
+     564
+    ]
+   ]
+  },
+  "MobileHero.js": {
+   "bytes": 4006,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/MobileHero.jsx",
+     3722
+    ],
+    [
+     "(generated)",
+     236
+    ]
+   ]
+  },
+  "MobileSections.js": {
+   "bytes": 13798,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/MobileSections.jsx",
+     13170
+    ],
+    [
+     "(generated)",
+     576
+    ]
+   ]
+  },
+  "NotFound.js": {
+   "bytes": 883,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/routes/NotFound.jsx",
+     705
+    ],
+    [
+     "(generated)",
+     132
+    ]
+   ]
+  },
+  "PerformanceAdvantage.js": {
+   "bytes": 9845,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/advantage-art.jsx",
+     5030
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/PerformanceAdvantage.jsx",
+     2785
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/advantage-icons.jsx",
+     1592
+    ],
+    [
+     "(generated)",
+     380
+    ]
+   ]
+  },
+  "PixelCard.js": {
+   "bytes": 10387,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/reactbits/PixelCard.jsx",
+     10242
+    ],
+    [
+     "(generated)",
+     98
+    ]
+   ]
+  },
+  "ReactorSection.js": {
+   "bytes": 4592,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/ReactorSection.jsx",
+     4144
+    ],
+    [
+     "(generated)",
+     41
+    ]
+   ]
+  },
+  "ServiceDetail.js": {
+   "bytes": 12744,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/routes/ServiceDetail.jsx",
+     7647
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/ServiceVisual.jsx",
+     1618
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/SocialHold.jsx",
+     473
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/MetaHold.jsx",
+     464
+    ],
+    [
+     "(generated)",
+     34
+    ]
+   ]
+  },
+  "ServiceSection.js": {
+   "bytes": 1581,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/ServiceSection.jsx",
+     1395
+    ],
+    [
+     "(generated)",
+     134
+    ]
+   ]
+  },
+  "ServiceShell.js": {
+   "bytes": 3402,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/ServiceNav.jsx",
+     2356
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/routes/ServiceShell.jsx",
+     809
+    ],
+    [
+     "(generated)",
+     187
+    ]
+   ]
+  },
+  "ServicesIndex.js": {
+   "bytes": 953,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/routes/ServicesIndex.jsx",
+     810
+    ],
+    [
+     "(generated)",
+     92
+    ]
+   ]
+  },
+  "SocialHero.js": {
+   "bytes": 20196,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/SocialHero.jsx",
+     9499
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/service-animations/infiniteScroll.js",
+     6779
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/social-tiles.js",
+     2950
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/social-mosaic.js",
+     695
+    ],
+    [
+     "(generated)",
+     225
+    ]
+   ]
+  },
+  "SocialSections.js": {
+   "bytes": 18250,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/SocialSections.jsx",
+     17701
+    ],
+    [
+     "(generated)",
+     497
+    ]
+   ]
+  },
+  "SocialTunnel3D.js": {
+   "bytes": 81331,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/scene/createSocialTunnelScene.js",
+     25842
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/scene/createInstagramPhone.js",
+     14580
+    ],
+    [
+     "(generated)",
+     9203
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/SocialTunnel3D.jsx",
+     6454
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/scene/createPavilionDecor.js",
+     6388
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/scene/createLivingGallery.js",
+     1870
+    ]
+   ]
+  },
+  "SupportSections.js": {
+   "bytes": 7522,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/WhyCards.jsx",
+     3197
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/ContactCta.jsx",
+     2575
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/RelatedServices.jsx",
+     1184
+    ],
+    [
+     "(generated)",
+     302
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/SupportSections.jsx",
+     211
+    ]
+   ]
+  },
+  "TvHero.js": {
+   "bytes": 4254,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/TvHero.jsx",
+     3980
+    ],
+    [
+     "(generated)",
+     230
+    ]
+   ]
+  },
+  "TvSections.js": {
+   "bytes": 9979,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/TvSections.jsx",
+     9302
+    ],
+    [
+     "(generated)",
+     629
+    ]
+   ]
+  },
+  "WebSections.js": {
+   "bytes": 19925,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/web-art.jsx",
+     11196
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/WebSections.jsx",
+     8182
+    ],
+    [
+     "(generated)",
+     498
+    ]
+   ]
+  },
+  "ads-sculptures.js": {
+   "bytes": 10754,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/ads-sculptures.jsx",
+     10498
+    ],
+    [
+     "(generated)",
+     204
+    ]
+   ]
+  },
+  "benefits.js": {
+   "bytes": 543,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/BenefitCard.jsx",
+     398
+    ],
+    [
+     "(generated)",
+     99
+    ]
+   ]
+  },
+  "blog-editorial.js": {
+   "bytes": 75723,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/articles/smm-2027.js",
+     29146
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/articles/osj.js",
+     13666
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/articles/future-kart.js",
+     12923
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/articles/steel-group.js",
+     11699
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/blog/blog-art.jsx",
+     3289
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/articles.js",
+     2153
+    ]
+   ]
+  },
+  "cinema-media.js": {
+   "bytes": 17972,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/cine-art.jsx",
+     16036
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/cinema-media.js",
+     1721
+    ],
+    [
+     "(generated)",
+     165
+    ]
+   ]
+  },
+  "createAboutParticleScene.js": {
+   "bytes": 11271,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/scene/createAboutParticleScene.js",
+     6256
+    ],
+    [
+     "(generated)",
+     38
+    ]
+   ]
+  },
+  "createHeroScene.js": {
+   "bytes": 21401,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/scene/createHeroScene.js",
+     12433
+    ],
+    [
+     "(generated)",
+     4721
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/scene/heroEarthConfig.js",
+     890
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/scene/earthShaders.js",
+     16
+    ]
+   ]
+  },
+  "createProcessDnaScene.js": {
+   "bytes": 14474,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/scene/createProcessDnaScene.js",
+     9654
+    ],
+    [
+     "(generated)",
+     214
+    ]
+   ]
+  },
+  "createSeoReactorScene.js": {
+   "bytes": 15283,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/scene/createSeoReactorScene.js",
+     11825
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/node_modules/three/examples/jsm/environments/RoomEnvironment.js",
+     1736
+    ],
+    [
+     "(generated)",
+     297
+    ]
+   ]
+  },
+  "fpsMeter.js": {
+   "bytes": 1118,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/lib/fpsMeter.js",
+     1045
+    ],
+    [
+     "(generated)",
+     27
+    ]
+   ]
+  },
+  "gbp.js": {
+   "bytes": 3881,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/gbp-art.jsx",
+     3722
+    ],
+    [
+     "(generated)",
+     118
+    ]
+   ]
+  },
+  "google-ads.js": {
+   "bytes": 7263,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/service-animations/google-ads.jsx",
+     7092
+    ],
+    [
+     "(generated)",
+     123
+    ]
+   ]
+  },
+  "index.js": {
+   "bytes": 772293,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/node_modules/react-dom/cjs/react-dom-client.production.js",
+     202850
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/node_modules/gsap/gsap-core.js",
+     51741
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/node_modules/gsap/ScrollTrigger.js",
+     34285
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/tv-ads-content.js",
+     29676
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/cinema-content.js",
+     27020
+    ],
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/data/gbp-content.js",
+     24779
+    ]
+   ]
+  },
+  "mobile-hero.js": {
+   "bytes": 3886,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/aura-ui.jsx",
+     3734
+    ],
+    [
+     "(generated)",
+     103
+    ]
+   ]
+  },
+  "seo.js": {
+   "bytes": 8637,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/service-animations/seo.jsx",
+     8457
+    ],
+    [
+     "(generated)",
+     139
+    ]
+   ]
+  },
+  "seo-journey.js": {
+   "bytes": 9467,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/service-animations/seo-journey.jsx",
+     9292
+    ],
+    [
+     "(generated)",
+     126
+    ]
+   ]
+  },
+  "seo-sculptures.js": {
+   "bytes": 17897,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/service-animations/seo-sculptures.jsx",
+     17731
+    ],
+    [
+     "(generated)",
+     114
+    ]
+   ]
+  },
+  "three.module.js": {
+   "bytes": 532954,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/node_modules/three/build/three.module.js",
+     396252
+    ],
+    [
+     "(generated)",
+     455
+    ]
+   ]
+  },
+  "tv.js": {
+   "bytes": 13452,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/service/tv-art.jsx",
+     13301
+    ],
+    [
+     "(generated)",
+     111
+    ]
+   ]
+  },
+  "useDisclosure.js": {
+   "bytes": 322,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/components/useDisclosure.js",
+     187
+    ],
+    [
+     "(generated)",
+     84
+    ]
+   ]
+  },
+  "useHashScroll.js": {
+   "bytes": 263,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/lib/useHashScroll.js",
+     128
+    ],
+    [
+     "(generated)",
+     84
+    ]
+   ]
+  },
+  "web-development.js": {
+   "bytes": 7232,
+   "top": [
+    [
+     "Users/dinu/Desktop/Hello Pixel Media/src/service-animations/web-development.jsx",
+     7030
+    ],
+    [
+     "(generated)",
+     149
+    ]
+   ]
+  }
+ }
+}

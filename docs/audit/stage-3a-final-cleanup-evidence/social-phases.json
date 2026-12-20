@@ -1,0 +1,1642 @@
+{
+"desktop-cold": [
+{
+"phase": "load",
+"url": "/services/social-media-marketing",
+"bytes": 0,
+"type": "document",
+"status": 200,
+"start": 0
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-600-normal.woff2",
+"bytes": 17408,
+"type": "font",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/fonts/cinzel-latin-wght-normal.woff2",
+"bytes": 25904,
+"type": "font",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-400-normal.woff2",
+"bytes": 16860,
+"type": "font",
+"status": 200,
+"start": 28
+},
+{
+"phase": "load",
+"url": "/assets/AeroShards-51-7D8uK.css",
+"bytes": 154,
+"type": "stylesheet",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/assets/service-pages-C8hISq1w.css",
+"bytes": 2407,
+"type": "stylesheet",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/assets/index-BGG0JQgt.css",
+"bytes": 20044,
+"type": "stylesheet",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/assets/ServiceSection-DoD-oj4Q.css",
+"bytes": 632,
+"type": "stylesheet",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/assets/SocialTunnel3D-B439c6zS.css",
+"bytes": 2147,
+"type": "stylesheet",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/assets/social-hero-C8h8WSol.css",
+"bytes": 3277,
+"type": "stylesheet",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/assets/SocialSections-AUZKeNYA.css",
+"bytes": 2685,
+"type": "stylesheet",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/assets/support-DHCsvS1k.css",
+"bytes": 1935,
+"type": "stylesheet",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/brand/open/hello.webp",
+"bytes": 11114,
+"type": "image",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/assets/activation-DW-Z6di2.css",
+"bytes": 751,
+"type": "stylesheet",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/assets/solutions-CYDhHyDt.css",
+"bytes": 2045,
+"type": "stylesheet",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/brand/open/p.webp",
+"bytes": 7748,
+"type": "image",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/brand/open/cam.webp",
+"bytes": 2494,
+"type": "image",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/brand/open/man.webp",
+"bytes": 5870,
+"type": "image",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/brand/open/x.webp",
+"bytes": 13416,
+"type": "image",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/brand/open/l.webp",
+"bytes": 4936,
+"type": "image",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/brand/open/e.webp",
+"bytes": 7956,
+"type": "image",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/brand/open/media.webp",
+"bytes": 14032,
+"type": "image",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/brand/hpm-logo.png",
+"bytes": 189614,
+"type": "image",
+"status": 200,
+"start": 216
+},
+{
+"phase": "load",
+"url": "/assets/index-AEVGJcRr.js",
+"bytes": 250970,
+"type": "script",
+"status": 200,
+"start": 29
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-500-normal.woff2",
+"bytes": 17232,
+"type": "font",
+"status": 200,
+"start": 81
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-700-normal.woff2",
+"bytes": 17012,
+"type": "font",
+"status": 200,
+"start": 88
+},
+{
+"phase": "idle",
+"url": "/brand/hpm-animated-logo-poster.png",
+"bytes": 48840,
+"type": "image",
+"status": 200,
+"start": 210
+},
+{
+"phase": "idle",
+"url": "/brand/open/mask.webp",
+"bytes": 11252,
+"type": "image",
+"status": 200,
+"start": 228
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceShell-B6R-NQoU.js",
+"bytes": 1291,
+"type": "script",
+"status": 200,
+"start": 188
+},
+{
+"phase": "idle",
+"url": "/assets/AeroShards-Ca1BSpSW.js",
+"bytes": 61987,
+"type": "script",
+"status": 200,
+"start": 182
+},
+{
+"phase": "idle",
+"url": "/assets/NotFound-BmQGDkdD.js",
+"bytes": 837,
+"type": "script",
+"status": 200,
+"start": 224
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceSection-CMucDTPB.js",
+"bytes": 837,
+"type": "script",
+"status": 200,
+"start": 224
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceDetail-DefB4PiX.js",
+"bytes": 3317,
+"type": "script",
+"status": 200,
+"start": 224
+},
+{
+"phase": "idle",
+"url": "/brand/hpm-animated-logo-240.webm",
+"bytes": 185473,
+"type": "media",
+"status": 206,
+"start": 237
+},
+{
+"phase": "idle",
+"url": "/assets/useHashScroll-CoKvBxRE.js",
+"bytes": 212,
+"type": "script",
+"status": 200,
+"start": 240
+},
+{
+"phase": "idle",
+"url": "/assets/useDisclosure-D1YlPsYu.js",
+"bytes": 271,
+"type": "script",
+"status": 200,
+"start": 240
+},
+{
+"phase": "idle",
+"url": "/assets/FaqAccordion-CJF7BcAd.js",
+"bytes": 662,
+"type": "script",
+"status": 200,
+"start": 240
+},
+{
+"phase": "idle",
+"url": "/assets/SocialSections-sIKCO0fl.js",
+"bytes": 4254,
+"type": "script",
+"status": 200,
+"start": 240
+},
+{
+"phase": "idle",
+"url": "/assets/SocialTunnel3D-BRaKc30h.js",
+"bytes": 28312,
+"type": "script",
+"status": 200,
+"start": 239
+},
+{
+"phase": "idle",
+"url": "/assets/three.module-BR51YtD3.js",
+"bytes": 132862,
+"type": "script",
+"status": 200,
+"start": 239
+},
+{
+"phase": "idle",
+"url": "/images/social-tunnel/atlas-blur.webp",
+"bytes": 24504,
+"type": "image",
+"status": 200,
+"start": 546
+},
+{
+"phase": "idle",
+"url": "/images/social-tunnel/atlas.webp",
+"bytes": 895098,
+"type": "image",
+"status": 200,
+"start": 546
+},
+{
+"phase": "idle",
+"url": "/images/social-tunnel/atlas.json",
+"bytes": 294,
+"type": "fetch",
+"status": 200,
+"start": 534
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-1.webp",
+"bytes": 50724,
+"type": "image",
+"status": 200,
+"start": 615
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-3.webp",
+"bytes": 49914,
+"type": "image",
+"status": 200,
+"start": 615
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-4.webp",
+"bytes": 59070,
+"type": "image",
+"status": 200,
+"start": 615
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-2.webp",
+"bytes": 22328,
+"type": "image",
+"status": 200,
+"start": 615
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-5.webp",
+"bytes": 71178,
+"type": "image",
+"status": 200,
+"start": 615
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-6.webp",
+"bytes": 25072,
+"type": "image",
+"status": 200,
+"start": 615
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-7.webp",
+"bytes": 84792,
+"type": "image",
+"status": 200,
+"start": 615
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-8.webp",
+"bytes": 55968,
+"type": "image",
+"status": 200,
+"start": 615
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-9.webp",
+"bytes": 54052,
+"type": "image",
+"status": 200,
+"start": 615
+},
+{
+"phase": "idle",
+"url": "/videos/atlas/atlas-a.mp4",
+"bytes": 1350279,
+"type": "media",
+"status": 206,
+"start": 4122
+}
+],
+"desktop-warm": [
+{
+"phase": "load",
+"url": "/services/social-media-marketing",
+"bytes": 0,
+"type": "document",
+"status": 200,
+"start": 0
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-400-normal.woff2",
+"bytes": 0,
+"type": "font",
+"status": 304,
+"start": 18
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-600-normal.woff2",
+"bytes": 0,
+"type": "font",
+"status": 304,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/fonts/cinzel-latin-wght-normal.woff2",
+"bytes": 0,
+"type": "font",
+"status": 304,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/assets/index-BGG0JQgt.css",
+"bytes": 20044,
+"type": "stylesheet",
+"status": 200,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/assets/AeroShards-51-7D8uK.css",
+"bytes": 154,
+"type": "stylesheet",
+"status": 200,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/assets/ServiceSection-DoD-oj4Q.css",
+"bytes": 632,
+"type": "stylesheet",
+"status": 200,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/assets/SocialTunnel3D-B439c6zS.css",
+"bytes": 2147,
+"type": "stylesheet",
+"status": 200,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/assets/social-hero-C8h8WSol.css",
+"bytes": 3277,
+"type": "stylesheet",
+"status": 200,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/assets/service-pages-C8hISq1w.css",
+"bytes": 2407,
+"type": "stylesheet",
+"status": 200,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/assets/SocialSections-AUZKeNYA.css",
+"bytes": 2685,
+"type": "stylesheet",
+"status": 200,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/assets/support-DHCsvS1k.css",
+"bytes": 1935,
+"type": "stylesheet",
+"status": 200,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/assets/solutions-CYDhHyDt.css",
+"bytes": 2045,
+"type": "stylesheet",
+"status": 200,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/assets/activation-DW-Z6di2.css",
+"bytes": 751,
+"type": "stylesheet",
+"status": 200,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/brand/open/cam.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/brand/open/x.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/brand/open/hello.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/brand/open/p.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/brand/open/man.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/brand/open/l.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/brand/open/media.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-500-normal.woff2",
+"bytes": 0,
+"type": "font",
+"status": 304,
+"start": 31
+},
+{
+"phase": "load",
+"url": "/brand/hpm-logo.png",
+"bytes": 189614,
+"type": "image",
+"status": 304,
+"start": 83
+},
+{
+"phase": "load",
+"url": "/brand/open/e.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 19
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-700-normal.woff2",
+"bytes": 0,
+"type": "font",
+"status": 304,
+"start": 33
+},
+{
+"phase": "load",
+"url": "/assets/index-AEVGJcRr.js",
+"bytes": 250970,
+"type": "script",
+"status": 200,
+"start": 19
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceShell-B6R-NQoU.js",
+"bytes": 1291,
+"type": "script",
+"status": 200,
+"start": 53
+},
+{
+"phase": "idle",
+"url": "/assets/AeroShards-Ca1BSpSW.js",
+"bytes": 61987,
+"type": "script",
+"status": 200,
+"start": 52
+},
+{
+"phase": "idle",
+"url": "/brand/hpm-animated-logo-poster.png",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 60
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceDetail-DefB4PiX.js",
+"bytes": 3317,
+"type": "script",
+"status": 200,
+"start": 62
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceSection-CMucDTPB.js",
+"bytes": 837,
+"type": "script",
+"status": 200,
+"start": 62
+},
+{
+"phase": "idle",
+"url": "/assets/NotFound-BmQGDkdD.js",
+"bytes": 837,
+"type": "script",
+"status": 200,
+"start": 62
+},
+{
+"phase": "idle",
+"url": "/assets/SocialTunnel3D-BRaKc30h.js",
+"bytes": 28312,
+"type": "script",
+"status": 200,
+"start": 66
+},
+{
+"phase": "idle",
+"url": "/assets/FaqAccordion-CJF7BcAd.js",
+"bytes": 662,
+"type": "script",
+"status": 200,
+"start": 66
+},
+{
+"phase": "idle",
+"url": "/assets/useHashScroll-CoKvBxRE.js",
+"bytes": 212,
+"type": "script",
+"status": 200,
+"start": 66
+},
+{
+"phase": "idle",
+"url": "/assets/useDisclosure-D1YlPsYu.js",
+"bytes": 271,
+"type": "script",
+"status": 200,
+"start": 66
+},
+{
+"phase": "idle",
+"url": "/assets/SocialSections-sIKCO0fl.js",
+"bytes": 4254,
+"type": "script",
+"status": 200,
+"start": 66
+},
+{
+"phase": "idle",
+"url": "/assets/three.module-BR51YtD3.js",
+"bytes": 132862,
+"type": "script",
+"status": 200,
+"start": 66
+},
+{
+"phase": "idle",
+"url": "/brand/hpm-animated-logo-240.webm",
+"bytes": 185473,
+"type": "media",
+"status": 206,
+"start": 83
+},
+{
+"phase": "idle",
+"url": "/images/social-tunnel/atlas.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 378
+},
+{
+"phase": "idle",
+"url": "/images/social-tunnel/atlas-blur.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 378
+},
+{
+"phase": "idle",
+"url": "/images/social-tunnel/atlas.json",
+"bytes": 294,
+"type": "fetch",
+"status": 200,
+"start": 378
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-1.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 418
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-2.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 418
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-7.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 419
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-3.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 418
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-4.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 418
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-5.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 419
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-6.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 419
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-9.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 419
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-8.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 419
+},
+{
+"phase": "idle",
+"url": "/videos/atlas/atlas-a.mp4",
+"bytes": 1350279,
+"type": "media",
+"status": 206,
+"start": 2289
+}
+],
+"mobile-cold": [
+{
+"phase": "load",
+"url": "/services/social-media-marketing",
+"bytes": 0,
+"type": "document",
+"status": 200,
+"start": 0
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-400-normal.woff2",
+"bytes": 16860,
+"type": "font",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/assets/AeroShards-51-7D8uK.css",
+"bytes": 154,
+"type": "stylesheet",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/fonts/cinzel-latin-wght-normal.woff2",
+"bytes": 25904,
+"type": "font",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-600-normal.woff2",
+"bytes": 17408,
+"type": "font",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/assets/index-BGG0JQgt.css",
+"bytes": 20044,
+"type": "stylesheet",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/assets/service-pages-C8hISq1w.css",
+"bytes": 2407,
+"type": "stylesheet",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/assets/ServiceSection-DoD-oj4Q.css",
+"bytes": 632,
+"type": "stylesheet",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/assets/SocialSections-AUZKeNYA.css",
+"bytes": 2685,
+"type": "stylesheet",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/assets/SocialTunnel3D-B439c6zS.css",
+"bytes": 2147,
+"type": "stylesheet",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/assets/social-hero-C8h8WSol.css",
+"bytes": 3277,
+"type": "stylesheet",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/assets/support-DHCsvS1k.css",
+"bytes": 1935,
+"type": "stylesheet",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/assets/solutions-CYDhHyDt.css",
+"bytes": 2045,
+"type": "stylesheet",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/assets/activation-DW-Z6di2.css",
+"bytes": 751,
+"type": "stylesheet",
+"status": 200,
+"start": 9
+},
+{
+"phase": "load",
+"url": "/brand/open/hello.webp",
+"bytes": 11114,
+"type": "image",
+"status": 200,
+"start": 9
+},
+{
+"phase": "load",
+"url": "/brand/open/p.webp",
+"bytes": 7748,
+"type": "image",
+"status": 200,
+"start": 9
+},
+{
+"phase": "load",
+"url": "/brand/open/cam.webp",
+"bytes": 2494,
+"type": "image",
+"status": 200,
+"start": 9
+},
+{
+"phase": "load",
+"url": "/brand/open/man.webp",
+"bytes": 5870,
+"type": "image",
+"status": 200,
+"start": 9
+},
+{
+"phase": "load",
+"url": "/brand/open/x.webp",
+"bytes": 13416,
+"type": "image",
+"status": 200,
+"start": 9
+},
+{
+"phase": "load",
+"url": "/brand/open/e.webp",
+"bytes": 7956,
+"type": "image",
+"status": 200,
+"start": 9
+},
+{
+"phase": "load",
+"url": "/brand/open/l.webp",
+"bytes": 4936,
+"type": "image",
+"status": 200,
+"start": 9
+},
+{
+"phase": "load",
+"url": "/brand/open/media.webp",
+"bytes": 14032,
+"type": "image",
+"status": 200,
+"start": 9
+},
+{
+"phase": "load",
+"url": "/brand/hpm-logo.png",
+"bytes": 189614,
+"type": "image",
+"status": 200,
+"start": 98
+},
+{
+"phase": "load",
+"url": "/assets/index-AEVGJcRr.js",
+"bytes": 250970,
+"type": "script",
+"status": 200,
+"start": 8
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-500-normal.woff2",
+"bytes": 17232,
+"type": "font",
+"status": 200,
+"start": 26
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-700-normal.woff2",
+"bytes": 17012,
+"type": "font",
+"status": 200,
+"start": 26
+},
+{
+"phase": "idle",
+"url": "/brand/hpm-animated-logo-poster.png",
+"bytes": 48840,
+"type": "image",
+"status": 200,
+"start": 97
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceShell-B6R-NQoU.js",
+"bytes": 1291,
+"type": "script",
+"status": 200,
+"start": 85
+},
+{
+"phase": "idle",
+"url": "/assets/AeroShards-Ca1BSpSW.js",
+"bytes": 61987,
+"type": "script",
+"status": 200,
+"start": 82
+},
+{
+"phase": "idle",
+"url": "/brand/open/mask.webp",
+"bytes": 11252,
+"type": "image",
+"status": 200,
+"start": 107
+},
+{
+"phase": "idle",
+"url": "/assets/NotFound-BmQGDkdD.js",
+"bytes": 837,
+"type": "script",
+"status": 200,
+"start": 104
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceSection-CMucDTPB.js",
+"bytes": 837,
+"type": "script",
+"status": 200,
+"start": 104
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceDetail-DefB4PiX.js",
+"bytes": 3317,
+"type": "script",
+"status": 200,
+"start": 104
+},
+{
+"phase": "idle",
+"url": "/brand/hpm-animated-logo-240.webm",
+"bytes": 185473,
+"type": "media",
+"status": 206,
+"start": 108
+},
+{
+"phase": "idle",
+"url": "/assets/useHashScroll-CoKvBxRE.js",
+"bytes": 212,
+"type": "script",
+"status": 200,
+"start": 112
+},
+{
+"phase": "idle",
+"url": "/assets/useDisclosure-D1YlPsYu.js",
+"bytes": 271,
+"type": "script",
+"status": 200,
+"start": 112
+},
+{
+"phase": "idle",
+"url": "/assets/FaqAccordion-CJF7BcAd.js",
+"bytes": 662,
+"type": "script",
+"status": 200,
+"start": 112
+},
+{
+"phase": "idle",
+"url": "/assets/SocialSections-sIKCO0fl.js",
+"bytes": 4254,
+"type": "script",
+"status": 200,
+"start": 112
+},
+{
+"phase": "idle",
+"url": "/assets/SocialTunnel3D-BRaKc30h.js",
+"bytes": 28312,
+"type": "script",
+"status": 200,
+"start": 111
+},
+{
+"phase": "idle",
+"url": "/assets/three.module-BR51YtD3.js",
+"bytes": 132862,
+"type": "script",
+"status": 200,
+"start": 111
+},
+{
+"phase": "idle",
+"url": "/images/social-tunnel/static.webp",
+"bytes": 36824,
+"type": "image",
+"status": 200,
+"start": 138
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-2.webp",
+"bytes": 22328,
+"type": "image",
+"status": 200,
+"start": 428
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-4.webp",
+"bytes": 59070,
+"type": "image",
+"status": 200,
+"start": 428
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-1.webp",
+"bytes": 50724,
+"type": "image",
+"status": 200,
+"start": 427
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-3.webp",
+"bytes": 49914,
+"type": "image",
+"status": 200,
+"start": 428
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-5.webp",
+"bytes": 71178,
+"type": "image",
+"status": 200,
+"start": 428
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-6.webp",
+"bytes": 25072,
+"type": "image",
+"status": 200,
+"start": 428
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-8.webp",
+"bytes": 55968,
+"type": "image",
+"status": 200,
+"start": 428
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-9.webp",
+"bytes": 54052,
+"type": "image",
+"status": 200,
+"start": 428
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-7.webp",
+"bytes": 84792,
+"type": "image",
+"status": 200,
+"start": 428
+}
+],
+"mobile-warm": [
+{
+"phase": "load",
+"url": "/services/social-media-marketing",
+"bytes": 0,
+"type": "document",
+"status": 200,
+"start": 0
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-400-normal.woff2",
+"bytes": 0,
+"type": "font",
+"status": 304,
+"start": 31
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-600-normal.woff2",
+"bytes": 0,
+"type": "font",
+"status": 304,
+"start": 31
+},
+{
+"phase": "load",
+"url": "/fonts/cinzel-latin-wght-normal.woff2",
+"bytes": 0,
+"type": "font",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/index-AEVGJcRr.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/service-pages-C8hISq1w.css",
+"bytes": 0,
+"type": "stylesheet",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/SocialTunnel3D-B439c6zS.css",
+"bytes": 0,
+"type": "stylesheet",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/index-BGG0JQgt.css",
+"bytes": 0,
+"type": "stylesheet",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/AeroShards-51-7D8uK.css",
+"bytes": 0,
+"type": "stylesheet",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/ServiceSection-DoD-oj4Q.css",
+"bytes": 0,
+"type": "stylesheet",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/SocialSections-AUZKeNYA.css",
+"bytes": 0,
+"type": "stylesheet",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/support-DHCsvS1k.css",
+"bytes": 0,
+"type": "stylesheet",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/solutions-CYDhHyDt.css",
+"bytes": 0,
+"type": "stylesheet",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/activation-DW-Z6di2.css",
+"bytes": 0,
+"type": "stylesheet",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/assets/social-hero-C8h8WSol.css",
+"bytes": 0,
+"type": "stylesheet",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/brand/open/p.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/brand/open/cam.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/brand/open/man.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/brand/open/x.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/brand/open/hello.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/brand/open/l.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/brand/open/media.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/brand/hpm-logo.png",
+"bytes": 189614,
+"type": "image",
+"status": 304,
+"start": 79
+},
+{
+"phase": "load",
+"url": "/brand/open/e.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 32
+},
+{
+"phase": "load",
+"url": "/fonts/instrument-sans-latin-700-normal.woff2",
+"bytes": 0,
+"type": "font",
+"status": 304,
+"start": 46
+},
+{
+"phase": "load",
+"url": "/assets/AeroShards-Ca1BSpSW.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 70
+},
+{
+"phase": "load",
+"url": "/brand/hpm-animated-logo-poster.png",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 78
+},
+{
+"phase": "load",
+"url": "/assets/ServiceShell-B6R-NQoU.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 71
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceDetail-DefB4PiX.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 82
+},
+{
+"phase": "idle",
+"url": "/assets/ServiceSection-CMucDTPB.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 82
+},
+{
+"phase": "idle",
+"url": "/assets/NotFound-BmQGDkdD.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 82
+},
+{
+"phase": "idle",
+"url": "/assets/SocialTunnel3D-BRaKc30h.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 85
+},
+{
+"phase": "idle",
+"url": "/assets/three.module-BR51YtD3.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 86
+},
+{
+"phase": "idle",
+"url": "/assets/SocialSections-sIKCO0fl.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 86
+},
+{
+"phase": "idle",
+"url": "/assets/FaqAccordion-CJF7BcAd.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 86
+},
+{
+"phase": "idle",
+"url": "/assets/useHashScroll-CoKvBxRE.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 86
+},
+{
+"phase": "idle",
+"url": "/assets/useDisclosure-D1YlPsYu.js",
+"bytes": 0,
+"type": "script",
+"status": 304,
+"start": 86
+},
+{
+"phase": "idle",
+"url": "/images/social-tunnel/static.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 92
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-1.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 93
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-2.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 93
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-3.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 93
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-4.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 93
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-5.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 93
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-7.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 93
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-8.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 93
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-9.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 93
+},
+{
+"phase": "idle",
+"url": "/images/social-video/phone-6.webp",
+"bytes": 0,
+"type": "image",
+"status": 304,
+"start": 93
+},
+{
+"phase": "idle",
+"url": "/brand/hpm-animated-logo-240.webm",
+"bytes": 185473,
+"type": "media",
+"status": 206,
+"start": 97
+},
+{
+"phase": "interaction",
+"url": "/fonts/instrument-sans-latin-500-normal.woff2",
+"bytes": 0,
+"type": "font",
+"status": 304,
+"start": 37896
+}
+]
+}

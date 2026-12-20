@@ -1,0 +1,63 @@
+# 30 largest git-tracked files
+  35,984,161 video references/Haircut 1.mp4
+  33,714,267 video references/Haircut4.mp4
+  32,965,101 video references/haircut 2.mp4
+  29,113,479 video references/clothing 2.mp4
+  28,132,952 video references/cake2.mp4
+  27,605,830 resources/hello-pixel-media-animated.webm
+  16,270,861 video references/clothing .mp4
+   9,253,002 video references/New2.mp4
+   8,283,224 video references/New.mp4
+   6,925,164 video references/OSJ.mp4
+   6,411,411 assets/video-src/raw/mixkit-52039.mp4
+   6,344,113 assets/video-src/raw/mixkit-51177.mp4
+   5,903,905 assets/video-src/raw/mixkit-51283.mp4
+   5,870,095 assets/blog-photos-replaced/steel-lead.png
+   5,782,673 assets/video-src/raw/mixkit-43941.mp4
+   5,755,523 assets/video-src/raw/mixkit-4196.mp4
+   5,501,940 assets/video-src/raw/mixkit-4800.mp4
+   5,383,737 assets/video-src/raw/mixkit-50641.mp4
+   5,293,103 video references/Cake.mp4
+   5,135,994 assets/video-src/raw/mixkit-50639.mp4
+   5,006,262 assets/video-src/raw/mixkit-49878.mp4
+   4,605,738 assets/video-src/raw/mixkit-805.mp4
+   4,479,256 assets/video-src/raw/mixkit-42467.mp4
+   4,206,548 assets/video-src/raw/mixkit-4125.mp4
+   4,135,348 assets/video-src/raw/mixkit-4678.mp4
+   4,036,013 docs/performance/screenshots/hero-after.png
+   4,022,166 docs/performance/screenshots/hero-before.png
+   3,919,969 assets/video-src/raw/mixkit-3613.mp4
+   3,836,581 assets/video-src/raw/mixkit-4010.mp4
+   3,271,429 assets/video-src/raw/mixkit-42664.mp4
+
+# 30 largest files in dist/
+   1,350,279 dist/videos/atlas/atlas-a.mp4
+     895,098 dist/images/social-tunnel/atlas.webp
+     772,424 dist/assets/index-AEVGJcRr.js
+     532,904 dist/assets/three.module-BR51YtD3.js
+     350,640 dist/brand/hpm-animated-logo.mov
+     320,769 dist/earth/earth-day-2048.jpg
+     214,212 dist/clients/niharika-glam-studio.png
+     195,388 dist/assets/AeroShards-Ca1BSpSW.js
+     191,634 dist/images/social/mosaic-ceiling.webp
+     189,614 dist/brand/hpm-logo.png
+     185,473 dist/brand/hpm-animated-logo-240.webm
+     165,977 dist/brand/hpm-word-pixel.png
+     146,287 dist/earth/earth-lights-2048.jpg
+     130,920 dist/images/web-development/cinematic-landscape.webp
+     129,908 dist/images/services/google-business-profile-1280.webp
+     129,454 dist/images/services/tv-commercials-1280.webp
+     122,776 dist/images/social/mosaic-right.webp
+     117,918 dist/images/social/mosaic-left.webp
+     117,687 dist/earth/earth-clouds-1024.jpg
+     116,197 dist/services/tv-commercials-digital-ads.html
+     106,284 dist/images/cinema/architecture.webp
+     104,744 dist/images/services/google-ads.webp
+     104,606 dist/images/blog/fk-lead-912.webp
+      98,988 dist/services/google-ads.html
+      97,566 dist/images/blog/smm-lead-1280.webp
+      97,515 dist/index.html
+      95,182 dist/earth/earth-day-1024.jpg
+      94,006 dist/earth/earth-relief-1024.jpg
+      90,663 dist/assets/index-BGG0JQgt.css
+      90,048 dist/images/services/social-media-marketing-1280.webp

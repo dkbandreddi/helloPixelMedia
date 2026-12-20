@@ -1,0 +1,310 @@
+{
+ "stage": "3A.1",
+ "baseline_commit": "3bb872c",
+ "note": "Proposal only. Nothing has been deleted or changed. Benefit codes: A runtime, B network, C dist size, D build time, E repo storage, F maintainability, G none. 'git history keeps old blobs, so repo storage (E) only shrinks the working tree and future clones of the tip, not .git (465 MB) unless history is rewritten, which is NOT proposed.'",
+ "confirmed_safe": [],
+ "housekeeping_fixes_not_deletions": [
+  {
+   "path": "reference.png",
+   "action": "decide: restore or commit the deletion (currently ' D' in working tree, not made by this stage)",
+   "confidence": "USER DECISION",
+   "benefits": [
+    "E"
+   ]
+  }
+ ],
+ "probably_unused": [
+  {
+   "path": "src/data/articles/governance.js",
+   "bytes": 2050,
+   "reason": "no importer (graph + rg); exports APPROVALS, claimsToConfirm, mediaInventory; documented in stage-2c report as the blog approvals register",
+   "risk": "loses editorial register",
+   "confidence": "UNCERTAIN (keep unless owner says the register is obsolete)",
+   "benefits": [
+    "F"
+   ]
+  },
+  {
+   "path": "src/service-animations/infiniteScroll.js export FIN_SLOTS",
+   "bytes": 60,
+   "reason": "exported, never imported",
+   "confidence": "PROBABLY UNUSED",
+   "benefits": [
+    "F"
+   ]
+  },
+  {
+   "path": "src/data/social-tiles.js export gridTiles",
+   "bytes": 120,
+   "reason": "exported, never imported",
+   "confidence": "PROBABLY UNUSED",
+   "benefits": [
+    "F"
+   ]
+  },
+  {
+   "path": "src/data/clients.js export excludedClients",
+   "bytes": 60,
+   "reason": "exported, never imported",
+   "confidence": "PROBABLY UNUSED",
+   "benefits": [
+    "F"
+   ]
+  },
+  {
+   "path": "src/lib/motionPref.js setPaused/hpm-motion write path",
+   "reason": "setPaused exported, never called; read path is live (Footer, HeaderLogo). Removing it would also close the door on the pause control the F8/F9 findings ask for, so KEEP",
+   "confidence": "REQUIRED (keep)",
+   "benefits": [
+    "G"
+   ]
+  },
+  {
+   "path": "public/images/blog/steel-c-725.webp, steel-lead-1920.webp",
+   "bytes": 63258,
+   "reason": "responsive srcset widths never selected in the 6 crawl modes (1x/2x widths chosen); still listed in srcset so valid on other screens",
+   "confidence": "UNCERTAIN (keep)",
+   "benefits": [
+    "C"
+   ]
+  },
+  {
+   "path": "public/images/social/* (22 tile webps, ~140 KB) and mosaic-{left,right,ceiling}.webp (432 KB)",
+   "reason": "only requested by the legacy ?hero=legacy CSS3D hero (SocialHero.jsx, mosaics via social-hero.css) and by tools; default hero uses atlas.webp/static.webp",
+   "confidence": "UNCERTAIN (dev rollback path, remove only if rollback is retired)",
+   "benefits": [
+    "C",
+    "E"
+   ]
+  },
+  {
+   "path": "src/components/service/SocialHero.jsx + social-hero.css legacy branch and src/lib/fpsMeter.js",
+   "bytes": 21226,
+   "reason": "lazy chunks for ?hero=legacy and ?fps dev tools; never fetched in normal use",
+   "confidence": "UNCERTAIN (dev rollback / measurement tool)",
+   "benefits": [
+    "C",
+    "F"
+   ]
+  }
+ ],
+ "css_candidates": {
+  "file": "docs/audit/stage-3a-final-cleanup-evidence/css-scan.json",
+  "summary": "86 class names in 15 stylesheets have no literal match in JS/JSX/JSON/HTML. Sampled checks show most are built dynamically (sx-c${i}, ct-app--${id}, bl-sec--${layout}, tv-f--${shape}). Truly dead ones need per-selector confirmation in 3A.2; none is CONFIRMED SAFE now.",
+  "likely_dead_to_verify": [
+   "cv-s01..08 (cinema.css, tv.css)",
+   "tv-billboard/tv-cinema/tv-ctv/tv-mobile/tv-video",
+   "f-b/f-f/f-k/f-l/f-r/f-t (about-page.css)",
+   ".chip (sections.css)"
+  ],
+  "unused_custom_properties": [
+   "--brand",
+   "--grade",
+   "--h-card",
+   "--logo-tile",
+   "--long",
+   "--paper-1",
+   "--paper-2",
+   "--paper-accent",
+   "--paper-ink",
+   "--paper-muted",
+   "--rx-label",
+   "--tv-ink",
+   "--tv-ink2",
+   "--tv-ink3",
+   "--tx-1",
+   "--tx-5"
+  ],
+  "confidence": "PROBABLY UNUSED",
+  "benefits": [
+   "F"
+  ]
+ },
+ "repo_storage_candidates_original_masters_keep_by_default": [
+  {
+   "path": "video references/ (11 mp4, 206 MB)",
+   "reason": "source clips listed in tools/video-atlas/INVENTORY.json; not served; permission status unconfirmed",
+   "confidence": "ORIGINAL MASTER (owner decision: keep, or move outside the repo)",
+   "benefits": [
+    "E"
+   ]
+  },
+  {
+   "path": "assets/video-src/ (60 files, 154 MB: raw Mixkit clips + frames)",
+   "reason": "regenerable by tools/video-atlas/fetch_sources.py (raw) and build_video_atlas.py (frames)",
+   "confidence": "PROBABLY REGENERABLE (owner decision)",
+   "benefits": [
+    "E"
+   ]
+  },
+  {
+   "path": "resources/hello-pixel-media-animated.webm (27.6 MB) and other resources/",
+   "reason": "original logo master and client-supplied images",
+   "confidence": "ORIGINAL MASTER (keep)",
+   "benefits": [
+    "G"
+   ]
+  },
+  {
+   "path": "assets/blog-photos-replaced/ (16 MB), assets/blog-photos (9.6 MB)",
+   "reason": "originals of blog photos and their replacements; credits kept",
+   "confidence": "HISTORICAL EVIDENCE (keep)",
+   "benefits": [
+    "G"
+   ]
+  },
+  {
+   "path": "docs/performance/screenshots, docs/phase-1-screenshots, docs/contact-hub screenshots (~40 MB)",
+   "reason": "historical evidence PNGs; could be moved to an archive or recompressed",
+   "confidence": "HISTORICAL EVIDENCE (owner decision)",
+   "benefits": [
+    "E"
+   ]
+  }
+ ],
+ "optional_optimisations_not_deletions": [
+  {
+   "item": "Convert 7 PNG (brand logo, word marks, poster, 2 client logos) to lossless WebP",
+   "saving_bytes": 252624,
+   "risk": "requires <picture>/format changes, client logos must stay original per CLAUDE.md, brand logo PNG is used in JSON-LD and OG",
+   "confidence": "UNCERTAIN",
+   "benefits": [
+    "B",
+    "C"
+   ]
+  }
+ ],
+ "dependencies": {
+  "remove": [],
+  "review": [
+   {
+    "name": "shadcn (devDependency ^4.24.1)",
+    "reason": "no source imports; used only through .mcp.json (npx shadcn@latest mcp) and components.json. Keep: the project's React Bits workflow depends on it",
+    "confidence": "REQUIRED (keep)"
+   }
+  ],
+  "keep_override": "@modelcontextprotocol/server 2.5.0"
+ },
+ "review_round": {
+  "applied_housekeeping": [
+   {
+    "path": "docs/audit/stage-2d-implementation-evidence/inter-base.json",
+    "action": "deleted",
+    "bytes": 32572
+   },
+   {
+    "path": "Google reviews/",
+    "action": "removed (empty, untracked)"
+   },
+   {
+    "path": "build-static.log, 3a-build.log, 3a-fix-build.log",
+    "action": "renamed to .txt, references updated"
+   }
+  ],
+  "confirmed_safe_pending_approval": [
+   {
+    "path": "src/styles/sections.css:13 .chip",
+    "bytes": 270,
+    "confidence": "CONFIRMED",
+    "benefits": [
+     "C",
+     "F"
+    ]
+   },
+   {
+    "path": "src/styles/tokens.css:51,57,60 and src/components/service/tv.css:3: --h-card --logo-tile --rx-label --tv-ink --tv-ink2 --tv-ink3",
+    "bytes": 250,
+    "confidence": "CONFIRMED",
+    "benefits": [
+     "C",
+     "F"
+    ]
+   },
+   {
+    "path": "src/routes/ServiceDetail.jsx:47 guard ?fps with import.meta.env.DEV (chunk src/lib/fpsMeter.js leaves production)",
+    "bytes": 1072,
+    "confidence": "CONFIRMED (scratch build verified)",
+    "benefits": [
+     "C",
+     "F"
+    ]
+   },
+   {
+    "path": "src/components/ReviewsGallery.jsx:197 move calc() width/height from attributes to style",
+    "bytes": 0,
+    "confidence": "CONFIRMED cause",
+    "benefits": [
+     "F"
+    ]
+   }
+  ],
+  "legacy_social_hero_pending_approval": [
+   {
+    "path": "src/components/service/SocialHero.jsx",
+    "bytes": 12071
+   },
+   {
+    "path": "src/service-animations/infiniteScroll.js",
+    "bytes": 14314
+   },
+   {
+    "path": "src/data/social-tiles.js",
+    "bytes": 4028
+   },
+   {
+    "path": "src/components/service/social-hero.css (71 legacy rules, keep 37 shared)",
+    "bytes": 7227
+   },
+   {
+    "path": "src/routes/ServiceDetail.jsx lines 22, 46, 52 (lazy import, query switch, branch)",
+    "bytes": 0
+   },
+   {
+    "path": "public/images/social/ (25 files: 22 tiles + 3 mosaics)",
+    "bytes": 573216
+   },
+   {
+    "path": "tools/gen-social-art.mjs, social-art-lib.mjs, social-art-params.mjs, build-social-mosaics.mjs (archive)",
+    "bytes": 23134
+   }
+  ],
+  "legacy_measured_dist_delta_bytes": {
+   "js": -21661,
+   "css": -7227,
+   "webp": -572032,
+   "total": -608876,
+   "initial_network": 0
+  },
+  "performance_pending_approval": [
+   {
+    "item": "footer mask hpm-logo.png to WebP (PNG kept for OG/JSON-LD)",
+    "initial_network_saved_per_route": 95952,
+    "confidence": "high"
+   },
+   {
+    "item": "defer social-video/phone-1..9.webp until scroll nears the phone",
+    "initial_network_saved_social_route": 462000,
+    "confidence": "medium"
+   },
+   {
+    "item": "header poster PNG to WebP",
+    "initial_network_saved_per_route": 16544,
+    "confidence": "medium (optional)"
+   }
+  ],
+  "keep_decisions": [
+   "steel-c-725.webp and steel-lead-1920.webp (legitimate srcset widths)",
+   "excludedClients export (documented API)",
+   "--paper-*, --tx-1, --tx-5 tokens (documented palette, owner decision)",
+   "governance.js",
+   "reference.png (owner decision; recoverable from 5c750fc)"
+  ],
+  "archive_proposal_nothing_moved": [
+   "video references/ 206.5 MB",
+   "assets/video-src/ 153.8 MB (raw 84 MB regenerable, frames 66 MB derived)",
+   "resources/ 36.4 MB",
+   "assets/blog-photos-replaced 16 MB",
+   "docs/performance/screenshots, docs/phase-1-screenshots, docs/contact-hub 41.6 MB"
+  ]
+ }
+}
