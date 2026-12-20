@@ -12,7 +12,7 @@ Last updated 2026-12-20. This is the stage roadmap. The performance-only plan st
 | 2C | Technical SEO and static prerendering | Complete | `audit/stage-2c-implementation.md` |
 | 2D | Design system and code quality | Complete (committed locally, not pushed) | `audit/stage-2d-implementation.md` |
 | 2E | Legal, privacy and data governance | Complete: 2E.1 investigation done; 2E.2 implementation skipped by project decision (2026-12-20) | `audit/stage-2e-legal-privacy-investigation.md` |
-| 3A | Production readiness and final QA | In progress | `audit/stage-3a-acceptance.md` |
+| 3A | Production readiness and final QA | Complete (acceptance passed; D1 accessible-name defect fixed and verified) | `audit/stage-3a-acceptance.md` |
 | 3B | Hosting, migration and deployment | Pending | n/a |
 | 3C | Post-launch verification | Pending | n/a |
 
@@ -24,8 +24,10 @@ Stage 2B: F8 and F9 accessibility findings recorded as unresolved (`audit/stage-
 
 Stage 2C (owner decisions): hostname canonicalisation (www or not) and slash/`.html` redirects; social images; schema enrichment; WordPress replace-or-coexist plan and where the generated `.htaccess` goes; M5 city spelling; Low items in the 2C.1 report. Rewrite and header behaviour is verified on Apache only; the live host is LiteSpeed.
 
-Stage 2D, to Stage 3A: separate preloader opening verification; targeted check of Space-key activation on expandable card buttons (test-script issue or real defect). Not approved: SEO amber to brand gold; blog `!important` clean-up.
+Stage 2D items sent to Stage 3A are closed: preloader verified (PASS) and Space-key activation verified (PASS; the earlier failure was a test-script artifact). Not approved: SEO amber to brand gold; blog `!important` clean-up.
 
 Content and rights: on 2026-12-20 the owner approved public accessibility of all existing media (atlas video, social-tunnel images, blog photos, client logos, founder photos and bios, reviews, portfolio media). No access control, filtering or permission register is planned. The existing `SOURCES.md` and `CREDITS.md` records stay as written; the approval is not verification of third-party rights. Still open as technical records: Earth texture source check, brand icon source, draft pages and articles hold claims to confirm, the WhatsApp number is not verified as a WhatsApp Business number.
 
 Stage 2E (closed): 2E.2 was skipped by project decision. No privacy policy, terms, cookie policy, banner, consent tool or analytics was created, and the questionnaire was not pursued. The unresolved legal and business points remain documented limitations in the 2E.1 report, not a compliance claim. `footerLegal` in `src/data/footer.js` stays empty.
+
+Stage 3A (closed): open accessibility findings F8 and F9 stay acknowledged; optional minor item: ReviewsGallery SVG `calc()` attributes invalid in WebKit. Stage 3B needs the hosting requirements H1 to H8 in `audit/stage-3a-acceptance.md` (WordPress plan, LiteSpeed rewrite and header verification with `STAGING=1`, hostname, security and caching headers, real-device and real-GPU checks).

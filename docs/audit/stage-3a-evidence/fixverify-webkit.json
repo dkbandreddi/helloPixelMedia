@@ -1,0 +1,38 @@
+{
+ "axe1440": [],
+ "keys1440": {
+  "review_dialog_open_enter": true,
+  "review_focus_back": true,
+  "review_dialog_open_space": true,
+  "service_preview_open_enter": true,
+  "call_expanded_space": "true",
+  "call_collapsed_esc": "false",
+  "call_focus_back": true,
+  "email_href": "mailto:marketing.hellopixelmedia@gmail.com",
+  "wa_target": "_blank",
+  "ig_href": "https://www.instagram.com/hellopixelmedia/"
+ },
+ "errors1440": [
+  "c:Error: Invalid value for <rect> attribute width=\"calc(100% - 1px)\"",
+  "c:Error: Invalid value for <rect> attribute height=\"calc(100% - 1px)\"",
+  "c:Error: Invalid value for <rect> attribute width=\"calc(100% - 1px)\""
+ ],
+ "axe390": [],
+ "keys390": {
+  "review_dialog_open_enter": true,
+  "review_focus_back": true,
+  "review_dialog_open_space": true,
+  "service_preview_open_enter": true,
+  "call_expanded_space": "true",
+  "call_collapsed_esc": "false",
+  "call_focus_back": true,
+  "email_href": "mailto:marketing.hellopixelmedia@gmail.com",
+  "wa_target": "_blank",
+  "ig_href": "https://www.instagram.com/hellopixelmedia/"
+ },
+ "errors390": [
+  "c:Error: Invalid value for <rect> attribute width=\"calc(100% - 1px)\"",
+  "c:Error: Invalid value for <rect> attribute height=\"calc(100% - 1px)\"",
+  "c:Error: Invalid value for <rect> attribute width=\"calc(100% - 1px)\""
+ ]
+}

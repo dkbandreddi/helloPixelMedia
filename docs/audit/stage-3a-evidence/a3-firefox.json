@@ -1,0 +1,330 @@
+{
+ "preloader_first": {
+  "shown": true,
+  "removed_after_s": 4.0,
+  "seen": "1",
+  "cls": "",
+  "scroll": true,
+  "hdr": true,
+  "errors": []
+ },
+ "preloader_reload_same_tab": {
+  "present": false,
+  "cls": ""
+ },
+ "preloader_reduced_motion": {
+  "present": false,
+  "cls": ""
+ },
+ "no_js": {
+  "h1": 1,
+  "preloader_visible": false,
+  "words": 1246
+ },
+ "cards": {
+  "/services/google-ads": {
+   "cards": 4,
+   "space": [
+    "false",
+    "true",
+    "false"
+   ],
+   "enter": [
+    "false",
+    "true",
+    "false"
+   ],
+   "space_ok": true,
+   "enter_ok": true,
+   "focus_kept": true,
+   "panel_aria_hidden_or_inert_closed": {
+    "vis": "hidden",
+    "h": 0,
+    "inert": false,
+    "ah": null
+   },
+   "errors": []
+  },
+  "/services/web-development": {
+   "cards": 7,
+   "space": [
+    "false",
+    "true",
+    "false"
+   ],
+   "enter": [
+    "false",
+    "true",
+    "false"
+   ],
+   "space_ok": true,
+   "enter_ok": true,
+   "focus_kept": true,
+   "panel_aria_hidden_or_inert_closed": {
+    "vis": "hidden",
+    "h": 0,
+    "inert": false,
+    "ah": null
+   },
+   "errors": []
+  },
+  "/services/meta-ads": {
+   "cards": 8,
+   "space": [
+    "false",
+    "true",
+    "false"
+   ],
+   "enter": [
+    "false",
+    "true",
+    "false"
+   ],
+   "space_ok": true,
+   "enter_ok": true,
+   "focus_kept": true,
+   "panel_aria_hidden_or_inert_closed": {
+    "vis": "hidden",
+    "h": 0,
+    "inert": false,
+    "ah": null
+   },
+   "errors": []
+  },
+  "/services/social-media-marketing": {
+   "cards": 7,
+   "space": [
+    "false",
+    "true",
+    "false"
+   ],
+   "enter": [
+    "false",
+    "true",
+    "false"
+   ],
+   "space_ok": true,
+   "enter_ok": true,
+   "focus_kept": true,
+   "panel_aria_hidden_or_inert_closed": {
+    "vis": "hidden",
+    "h": 0,
+    "inert": false,
+    "ah": null
+   },
+   "errors": []
+  },
+  "/services/video-production": {
+   "cards": 8,
+   "space": [
+    "false",
+    "true",
+    "false"
+   ],
+   "enter": [
+    "false",
+    "true",
+    "false"
+   ],
+   "space_ok": true,
+   "enter_ok": true,
+   "focus_kept": true,
+   "panel_aria_hidden_or_inert_closed": {
+    "vis": "hidden",
+    "h": 0,
+    "inert": false,
+    "ah": null
+   },
+   "errors": []
+  },
+  "/services/tv-commercials-digital-ads": {
+   "cards": 8,
+   "space": [
+    "false",
+    "true",
+    "false"
+   ],
+   "enter": [
+    "false",
+    "true",
+    "false"
+   ],
+   "space_ok": true,
+   "enter_ok": true,
+   "focus_kept": true,
+   "panel_aria_hidden_or_inert_closed": {
+    "vis": "hidden",
+    "h": 0,
+    "inert": false,
+    "ah": null
+   },
+   "errors": []
+  },
+  "/services/mobile-app-development": {
+   "cards": 8,
+   "space": [
+    "false",
+    "true",
+    "false"
+   ],
+   "enter": [
+    "false",
+    "true",
+    "false"
+   ],
+   "space_ok": true,
+   "enter_ok": true,
+   "focus_kept": true,
+   "panel_aria_hidden_or_inert_closed": {
+    "vis": "hidden",
+    "h": 0,
+    "inert": false,
+    "ah": null
+   },
+   "errors": []
+  },
+  "/services/google-business-profile-management": {
+   "cards": 8,
+   "space": [
+    "false",
+    "true",
+    "false"
+   ],
+   "enter": [
+    "false",
+    "true",
+    "false"
+   ],
+   "space_ok": true,
+   "enter_ok": true,
+   "focus_kept": true,
+   "panel_aria_hidden_or_inert_closed": {
+    "vis": "hidden",
+    "h": 0,
+    "inert": false,
+    "ah": null
+   },
+   "errors": []
+  }
+ },
+ "home_anchor_tops_px": {
+  "Home": {
+   "href": "#hero",
+   "url": "/#hero",
+   "top": 0
+  },
+  "About": {
+   "href": "/about",
+   "url": "/about",
+   "top": null
+  },
+  "Services": {
+   "href": "#services",
+   "url": "/#services",
+   "top": -36
+  },
+  "Process": {
+   "href": "#process",
+   "url": "/#process",
+   "top": -36
+  },
+  "Clients": {
+   "href": "#clients",
+   "url": "/#clients",
+   "top": -36
+  },
+  "Reviews": {
+   "href": "#reviews",
+   "url": "/#reviews",
+   "top": -36
+  },
+  "Blogs": {
+   "href": "/blog",
+   "url": "/blog",
+   "top": null
+  },
+  "Contact": {
+   "href": "#contact",
+   "url": "/#contact",
+   "top": -36
+  },
+  "/about": {
+   "h1": "Beyond the Pixel. Behind Every Extraordi",
+   "title": "About Hello Pixel Media | Creative Digital Agency"
+  },
+  "/blog": {
+   "h1": "Stories Behind the Strategy",
+   "title": "Blogs: Case Studies & Marketing Insights | Hello P"
+  },
+  "/services/seo": {
+   "h1": "Search Engine Optimization",
+   "title": "SEO Services | Search Engine Optimization Agency \u2013"
+  },
+  "/this-does-not-exist": {
+   "h1": "We could not find that page.",
+   "title": "Page not found | Hello Pixel Media"
+  },
+  "back": "/services/seo",
+  "forward": "/about"
+ },
+ "routes": {
+  "Home": {
+   "href": "#hero",
+   "url": "/#hero",
+   "top": 0
+  },
+  "About": {
+   "href": "/about",
+   "url": "/about",
+   "top": null
+  },
+  "Services": {
+   "href": "#services",
+   "url": "/#services",
+   "top": -36
+  },
+  "Process": {
+   "href": "#process",
+   "url": "/#process",
+   "top": -36
+  },
+  "Clients": {
+   "href": "#clients",
+   "url": "/#clients",
+   "top": -36
+  },
+  "Reviews": {
+   "href": "#reviews",
+   "url": "/#reviews",
+   "top": -36
+  },
+  "Blogs": {
+   "href": "/blog",
+   "url": "/blog",
+   "top": null
+  },
+  "Contact": {
+   "href": "#contact",
+   "url": "/#contact",
+   "top": -36
+  },
+  "/about": {
+   "h1": "Beyond the Pixel. Behind Every Extraordi",
+   "title": "About Hello Pixel Media | Creative Digital Agency"
+  },
+  "/blog": {
+   "h1": "Stories Behind the Strategy",
+   "title": "Blogs: Case Studies & Marketing Insights | Hello P"
+  },
+  "/services/seo": {
+   "h1": "Search Engine Optimization",
+   "title": "SEO Services | Search Engine Optimization Agency \u2013"
+  },
+  "/this-does-not-exist": {
+   "h1": "We could not find that page.",
+   "title": "Page not found | Hello Pixel Media"
+  },
+  "back": "/services/seo",
+  "forward": "/about"
+ }
+}
