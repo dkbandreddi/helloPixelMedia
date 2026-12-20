@@ -1,0 +1,1324 @@
+{
+ "/@1440": {
+  "h1": {
+   "cls": "masked-heading is-still is-live",
+   "size": "64.8px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "71.28px",
+   "ls": "0.7776px",
+   "radius": "0px",
+   "pad": "7.776px 5.184px 10.368px",
+   "tt": "none",
+   "h": 161
+  },
+  "h2": {
+   "cls": "masked-heading about-title",
+   "size": "46.08px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "50.688px",
+   "ls": "0.55296px",
+   "radius": "0px",
+   "pad": "5.5296px 3.6864px 7.3728px",
+   "tt": "none",
+   "h": 165
+  },
+  "btnPri": [],
+  "btnGhost": [
+   {
+    "cls": "btn ghost",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": {
+   "cls": "eyebrow about-label",
+   "size": "13px",
+   "weight": "600",
+   "family": "Instrument Sans",
+   "lh": "20.15px",
+   "ls": "2.6px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "uppercase",
+   "h": 22
+  },
+  "overflow": 0
+ },
+ "/about@1440": {
+  "h1": {
+   "cls": "",
+   "size": "46px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "51.52px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 206
+  },
+  "h2": {
+   "cls": "",
+   "size": "44px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "49.28px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 49
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [
+   {
+    "cls": "btn ghost",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": null,
+  "overflow": 0
+ },
+ "/blog@1440": {
+  "h1": {
+   "cls": "",
+   "size": "56px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "58.8px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 118
+  },
+  "h2": {
+   "cls": "",
+   "size": "51.84px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "55.9872px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 112
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri bl-ed-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri bl-ed-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": null,
+  "overflow": 0
+ },
+ "/services/seo@1440": {
+  "h1": {
+   "cls": "",
+   "size": "46px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "50.6px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 101
+  },
+  "h2": {
+   "cls": "",
+   "size": "40px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "46.4px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 93
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri cx-btn",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [
+   {
+    "cls": "btn ghost sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": {
+   "cls": "sv-eyebrow",
+   "size": "12px",
+   "weight": "600",
+   "family": "Instrument Sans",
+   "lh": "18.6px",
+   "ls": "1.92px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "uppercase",
+   "h": 19
+  },
+  "overflow": 0
+ },
+ "/services/meta-ads@1440": {
+  "h1": {
+   "cls": "",
+   "size": "42px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "46.2px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 185
+  },
+  "h2": {
+   "cls": "",
+   "size": "40px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "46.4px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 139
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri ca-btn",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [
+   {
+    "cls": "btn ghost sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": {
+   "cls": "sv-eyebrow",
+   "size": "11.5px",
+   "weight": "600",
+   "family": "Instrument Sans",
+   "lh": "17.825px",
+   "ls": "2.3px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "uppercase",
+   "h": 18
+  },
+  "overflow": 0
+ },
+ "/services/video-production@1440": {
+  "h1": {
+   "cls": "",
+   "size": "42px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "46.2px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 139
+  },
+  "h2": {
+   "cls": "",
+   "size": "40px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "46.4px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 93
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri ca-btn",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [
+   {
+    "cls": "btn ghost sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": {
+   "cls": "sv-eyebrow",
+   "size": "11.5px",
+   "weight": "600",
+   "family": "Instrument Sans",
+   "lh": "17.825px",
+   "ls": "2.3px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "uppercase",
+   "h": 18
+  },
+  "overflow": 0
+ },
+ "/services/mobile-app-development@1440": {
+  "h1": {
+   "cls": "",
+   "size": "42px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "46.2px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 139
+  },
+  "h2": {
+   "cls": "",
+   "size": "40px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "46.4px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 93
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri ca-btn",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [
+   {
+    "cls": "btn ghost sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": {
+   "cls": "sv-eyebrow",
+   "size": "11.5px",
+   "weight": "600",
+   "family": "Instrument Sans",
+   "lh": "17.825px",
+   "ls": "2.3px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "uppercase",
+   "h": 18
+  },
+  "overflow": 0
+ },
+ "/@390": {
+  "h1": {
+   "cls": "masked-heading is-still is-live",
+   "size": "34px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "37.4px",
+   "ls": "0.408px",
+   "radius": "0px",
+   "pad": "4.08px 2.72px 5.44px",
+   "tt": "none",
+   "h": 84
+  },
+  "h2": {
+   "cls": "masked-heading about-title",
+   "size": "31.2px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "34.32px",
+   "ls": "0.3744px",
+   "radius": "0px",
+   "pad": "3.744px 2.496px 4.992px",
+   "tt": "none",
+   "h": 180
+  },
+  "btnPri": [],
+  "btnGhost": [
+   {
+    "cls": "btn ghost",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": {
+   "cls": "eyebrow about-label",
+   "size": "13px",
+   "weight": "600",
+   "family": "Instrument Sans",
+   "lh": "20.15px",
+   "ls": "2.6px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "uppercase",
+   "h": 22
+  },
+  "overflow": 0
+ },
+ "/about@390": {
+  "h1": {
+   "cls": "",
+   "size": "28px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "31.36px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 125
+  },
+  "h2": {
+   "cls": "",
+   "size": "26px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "29.12px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [
+   {
+    "cls": "btn ghost",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": null,
+  "overflow": 0
+ },
+ "/blog@390": {
+  "h1": {
+   "cls": "",
+   "size": "34px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "35.7px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 71
+  },
+  "h2": {
+   "cls": "",
+   "size": "30px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "32.4px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 65
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri bl-ed-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri bl-ed-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": null,
+  "overflow": 0
+ },
+ "/services/seo@390": {
+  "h1": {
+   "cls": "",
+   "size": "30px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "33px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 66
+  },
+  "h2": {
+   "cls": "",
+   "size": "28px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "32.48px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 97
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri cx-btn",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [
+   {
+    "cls": "btn ghost sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": {
+   "cls": "sv-eyebrow",
+   "size": "12px",
+   "weight": "600",
+   "family": "Instrument Sans",
+   "lh": "18.6px",
+   "ls": "1.92px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "uppercase",
+   "h": 37
+  },
+  "overflow": 0
+ },
+ "/services/meta-ads@390": {
+  "h1": {
+   "cls": "",
+   "size": "30px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "33px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 231
+  },
+  "h2": {
+   "cls": "",
+   "size": "28px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "32.48px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 162
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri ca-btn",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [
+   {
+    "cls": "btn ghost sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": {
+   "cls": "sv-eyebrow",
+   "size": "11.5px",
+   "weight": "600",
+   "family": "Instrument Sans",
+   "lh": "17.825px",
+   "ls": "2.3px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "uppercase",
+   "h": 36
+  },
+  "overflow": 0
+ },
+ "/services/video-production@390": {
+  "h1": {
+   "cls": "",
+   "size": "30px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "33px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 165
+  },
+  "h2": {
+   "cls": "",
+   "size": "28px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "32.48px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 130
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri ca-btn",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [
+   {
+    "cls": "btn ghost sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": {
+   "cls": "sv-eyebrow",
+   "size": "11.5px",
+   "weight": "600",
+   "family": "Instrument Sans",
+   "lh": "17.825px",
+   "ls": "2.3px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "uppercase",
+   "h": 18
+  },
+  "overflow": 0
+ },
+ "/services/mobile-app-development@390": {
+  "h1": {
+   "cls": "",
+   "size": "30px",
+   "weight": "600",
+   "family": "Cinzel",
+   "lh": "33px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 132
+  },
+  "h2": {
+   "cls": "",
+   "size": "28px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "32.48px",
+   "ls": "normal",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 97
+  },
+  "btnPri": [
+   {
+    "cls": "btn pri sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   },
+   {
+    "cls": "btn pri ca-btn",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 48
+   }
+  ],
+  "btnGhost": [
+   {
+    "cls": "btn ghost sv-cta",
+    "size": "15px",
+    "weight": "600",
+    "family": "Instrument Sans",
+    "lh": "23.25px",
+    "ls": "normal",
+    "radius": "999px",
+    "pad": "0px 24px",
+    "tt": "none",
+    "h": 49
+   }
+  ],
+  "navLink": {
+   "cls": "logo",
+   "size": "19px",
+   "weight": "700",
+   "family": "Instrument Sans",
+   "lh": "29.45px",
+   "ls": "-0.38px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 29
+  },
+  "footLink": {
+   "cls": "ft-ico lg-control ft-ico--instagram",
+   "size": "15px",
+   "weight": "400",
+   "family": "Instrument Sans",
+   "lh": "23.25px",
+   "ls": "normal",
+   "radius": "14px",
+   "pad": "0px",
+   "tt": "none",
+   "h": 44
+  },
+  "eyebrow": {
+   "cls": "sv-eyebrow",
+   "size": "11.5px",
+   "weight": "600",
+   "family": "Instrument Sans",
+   "lh": "17.825px",
+   "ls": "2.3px",
+   "radius": "0px",
+   "pad": "0px",
+   "tt": "uppercase",
+   "h": 18
+  },
+  "overflow": 0
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "literalPxDeclarations": 707,
+ "withOffGridValue": 257,
+ "byProperty": {
+  "gap": 94,
+  "margin-side": 40,
+  "margin": 20,
+  "padding-side": 10,
+  "padding": 90,
+  "column-gap": 3
+ },
+ "byKind": {
+  "blog": 29,
+  "other": 4,
+  "service pages": 191,
+  "homepage/shared": 33
+ },
+ "repeatedVerbatim": [
+  [
+   "gap:10px",
+   30
+  ],
+  [
+   "gap:14px",
+   22
+  ],
+  [
+   "margin-top:6px",
+   16
+  ],
+  [
+   "gap:6px",
+   16
+  ],
+  [
+   "padding:14px 16px",
+   9
+  ],
+  [
+   "margin-top:18px",
+   5
+  ]
+ ]
+}

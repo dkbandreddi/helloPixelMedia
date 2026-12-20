@@ -1,0 +1,110 @@
+{
+ "unusedImports": [
+  [
+   "components/ClientsSection.jsx",
+   "useLayoutEffect"
+  ],
+  [
+   "components/ReviewsSection.jsx",
+   "useLayoutEffect"
+  ],
+  [
+   "components/ServicesMenu.jsx",
+   "Link"
+  ],
+  [
+   "components/service/GbpSections.jsx",
+   "Platform"
+  ],
+  [
+   "components/service/SocialSections.jsx",
+   "S"
+  ],
+  [
+   "data/articles/steel-group.js",
+   "fig"
+  ]
+ ],
+ "consoleCalls": [],
+ "todos": [],
+ "commentedOutCode": [],
+ "repeatedConstants": [
+  [
+   "lerp = (a, b, t) => a + (b - a) * t",
+   [
+    "components/ReviewsGallery.jsx",
+    "components/ServicePreview.jsx",
+    "service-animations/infiniteScroll.js"
+   ]
+  ],
+  [
+   "pad = (n) => String(n).padStart(2, '0')",
+   [
+    "components/ServicesMenu.jsx",
+    "components/service/ServiceNav.jsx"
+   ]
+  ],
+  [
+   "clamp = (value, min, max) => Math.min(max, Math.max(min, value))",
+   [
+    "components/reactbits/AeroShards.jsx",
+    "components/reactbits/CardSwap.jsx",
+    "components/reactbits/LaserFlow.jsx",
+    "components/reactbits/LogoLoop.jsx"
+   ]
+  ],
+  [
+   "LAV = '#C4B5FD', GOLD = '#F4B740', PLAT = '#EDE8F7'",
+   [
+    "components/service/WhyCards.jsx",
+    "service-animations/seo-journey.jsx"
+   ]
+  ]
+ ],
+ "helperFunctionsDefinedInSeveralFiles": [
+  [
+   "lerp",
+   [
+    "components/ReviewsGallery.jsx",
+    "components/ServicePreview.jsx",
+    "service-animations/infiniteScroll.js"
+   ]
+  ],
+  [
+   "pad",
+   [
+    "components/ReviewsGallery.jsx",
+    "components/ServiceCardFace.jsx",
+    "components/ServicesMenu.jsx",
+    "components/service/ServiceNav.jsx"
+   ]
+  ],
+  [
+   "clamp",
+   [
+    "components/reactbits/AeroShards.jsx",
+    "components/reactbits/CardSwap.jsx",
+    "components/reactbits/LaserFlow.jsx",
+    "components/reactbits/LogoLoop.jsx",
+    "components/reactbits/PixelCard.jsx",
+    "scene/createHeroScene.js",
+    "service-animations/infiniteScroll.js"
+   ]
+  ],
+  [
+   "easeOut",
+   [
+    "components/reactbits/LaserFlow.jsx",
+    "components/reactbits/LogoLoop.jsx",
+    "scene/createSeoReactorScene.js"
+   ]
+  ],
+  [
+   "mix",
+   [
+    "lib/haze.js",
+    "service-animations/infiniteScroll.js"
+   ]
+  ]
+ ]
+}

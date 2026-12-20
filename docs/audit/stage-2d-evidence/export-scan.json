@@ -1,0 +1,262 @@
+{
+ "filesOver250Lines": [
+  [
+   "src/components/reactbits/AeroShards.jsx",
+   2234
+  ],
+  [
+   "src/components/reactbits/LogoLoop.jsx",
+   1099
+  ],
+  [
+   "src/components/reactbits/LaserFlow.jsx",
+   934
+  ],
+  [
+   "src/components/reactbits/CardSwap.jsx",
+   783
+  ],
+  [
+   "src/components/reactbits/PixelCard.jsx",
+   607
+  ],
+  [
+   "src/data/web-development-content.js",
+   576
+  ],
+  [
+   "src/components/ServicePreview.jsx",
+   493
+  ],
+  [
+   "src/scene/createSocialTunnelScene.js",
+   493
+  ],
+  [
+   "src/scene/createProcessDnaScene.js",
+   392
+  ],
+  [
+   "src/data/google-ads-content.js",
+   380
+  ],
+  [
+   "src/scene/createHeroScene.js",
+   373
+  ],
+  [
+   "src/components/service/MetaSections.jsx",
+   318
+  ],
+  [
+   "src/components/CardShowcase.jsx",
+   307
+  ],
+  [
+   "src/service-animations/seo-sculptures.jsx",
+   290
+  ],
+  [
+   "src/scene/createSeoReactorScene.js",
+   288
+  ],
+  [
+   "src/scene/createAboutParticleScene.js",
+   283
+  ],
+  [
+   "src/data/tv-ads-content.js",
+   279
+  ],
+  [
+   "src/components/service/SocialSections.jsx",
+   278
+  ],
+  [
+   "src/scene/createInstagramPhone.js",
+   251
+  ]
+ ],
+ "exportsNotImportedElsewhere": [
+  [
+   "components/ReviewParts.jsx",
+   "initials",
+   "used inside its own file"
+  ],
+  [
+   "components/ReviewParts.jsx",
+   "Avatar",
+   "used inside its own file"
+  ],
+  [
+   "components/blog/blog-art.jsx",
+   "ArticleArt",
+   "used inside its own file"
+  ],
+  [
+   "components/service/ads-sculptures.jsx",
+   "SearchSculpture",
+   "used inside its own file"
+  ],
+  [
+   "components/service/ads-sculptures.jsx",
+   "DisplaySculpture",
+   "used inside its own file"
+  ],
+  [
+   "components/service/ads-sculptures.jsx",
+   "ShoppingSculpture",
+   "used inside its own file"
+  ],
+  [
+   "components/service/ads-sculptures.jsx",
+   "VideoSculpture",
+   "used inside its own file"
+  ],
+  [
+   "components/service/aura-ui.jsx",
+   "AuraScreen",
+   "used inside its own file"
+  ],
+  [
+   "components/service/aura-ui.jsx",
+   "AuraNav",
+   "used inside its own file"
+  ],
+  [
+   "components/service/aura-ui.jsx",
+   "AuraLogic",
+   "used inside its own file"
+  ],
+  [
+   "components/service/aura-ui.jsx",
+   "AuraApi",
+   "used inside its own file"
+  ],
+  [
+   "components/service/aura-ui.jsx",
+   "AuraData",
+   "used inside its own file"
+  ],
+  [
+   "components/service/aura-ui.jsx",
+   "AuraSec",
+   "used inside its own file"
+  ],
+  [
+   "components/service/cine-art.jsx",
+   "OX",
+   "used inside its own file"
+  ],
+  [
+   "components/service/cine-art.jsx",
+   "UNITS",
+   "used inside its own file"
+  ],
+  [
+   "data/articles/governance.js",
+   "APPROVALS",
+   "unreferenced"
+  ],
+  [
+   "data/articles/governance.js",
+   "claimsToConfirm",
+   "unreferenced"
+  ],
+  [
+   "data/articles/governance.js",
+   "mediaInventory",
+   "unreferenced"
+  ],
+  [
+   "data/articles.js",
+   "articleText",
+   "used inside its own file"
+  ],
+  [
+   "data/articles.js",
+   "wordCount",
+   "used inside its own file"
+  ],
+  [
+   "data/clients.js",
+   "excludedClients",
+   "unreferenced"
+  ],
+  [
+   "data/jsonld.js",
+   "organizationLd",
+   "used inside its own file"
+  ],
+  [
+   "data/social-tiles.js",
+   "gridTiles",
+   "unreferenced"
+  ],
+  [
+   "lib/contactFx.js",
+   "layoutPaths",
+   "used inside its own file"
+  ],
+  [
+   "lib/pixelTrace.js",
+   "CONFIG",
+   "used inside its own file"
+  ],
+  [
+   "lib/reveal.js",
+   "FAIL_OPEN",
+   "used inside its own file"
+  ],
+  [
+   "scene/createInstagramPhone.js",
+   "PHONE",
+   "used inside its own file"
+  ],
+  [
+   "scene/createSocialTunnelScene.js",
+   "DIMS",
+   "used inside its own file"
+  ],
+  [
+   "scene/createSocialTunnelScene.js",
+   "HALL",
+   "used inside its own file"
+  ],
+  [
+   "scene/createSocialTunnelScene.js",
+   "travel01",
+   "used inside its own file"
+  ],
+  [
+   "scene/heroEarthConfig.js",
+   "EARTH_DEFAULTS",
+   "used inside its own file"
+  ],
+  [
+   "service-animations/infiniteScroll.js",
+   "CHAPTER_RANGES",
+   "used inside its own file"
+  ],
+  [
+   "service-animations/infiniteScroll.js",
+   "surfacePose",
+   "used inside its own file"
+  ],
+  [
+   "service-animations/infiniteScroll.js",
+   "tf",
+   "used inside its own file"
+  ],
+  [
+   "service-animations/infiniteScroll.js",
+   "FIN_SLOTS",
+   "unreferenced"
+  ],
+  [
+   "service-animations/seo-journey.jsx",
+   "LAYOUTS",
+   "used inside its own file"
+  ]
+ ]
+}

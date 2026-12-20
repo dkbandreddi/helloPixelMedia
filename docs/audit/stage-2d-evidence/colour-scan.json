@@ -1,0 +1,708 @@
+{
+ "total": 1431,
+ "distinct": 681,
+ "byCat": {
+  "C component-specific visual": 817,
+  "D artwork/illustration": 214,
+  "B shared interface": 164,
+  "E webgl/canvas/shader": 150,
+  "F animation": 86
+ },
+ "topFiles": [
+  [
+   "src/styles/contact.css",
+   265
+  ],
+  [
+   "src/components/service/tv-art.jsx",
+   103
+  ],
+  [
+   "src/service-animations/seo.css",
+   71
+  ],
+  [
+   "src/components/service/meta-hero.css",
+   62
+  ],
+  [
+   "src/components/service/social-hero.css",
+   62
+  ],
+  [
+   "src/components/service/cine-art.jsx",
+   53
+  ],
+  [
+   "src/components/service/cinema.css",
+   52
+  ],
+  [
+   "src/components/service/social-tunnel3d.css",
+   48
+  ],
+  [
+   "src/components/service/gbp.css",
+   47
+  ],
+  [
+   "src/components/service/aura.css",
+   46
+  ],
+  [
+   "src/service-animations/seo-sculptures.jsx",
+   46
+  ],
+  [
+   "src/scene/createInstagramPhone.js",
+   45
+  ],
+  [
+   "src/components/service/tv.css",
+   38
+  ],
+  [
+   "src/styles/about-page.css",
+   36
+  ],
+  [
+   "src/components/reactbits/PixelCard.jsx",
+   33
+  ]
+ ],
+ "repeatedAcrossFiles": [
+  {
+   "v": "#d4b77a",
+   "n": 64,
+   "files": 15,
+   "cats": [
+    "D artwork/illustration",
+    "B shared interface",
+    "C component-specific visual",
+    "E webgl/canvas/shader"
+   ]
+  },
+  {
+   "v": "#c4b5fd",
+   "n": 59,
+   "files": 30,
+   "cats": [
+    "C component-specific visual",
+    "D artwork/illustration",
+    "B shared interface",
+    "E webgl/canvas/shader",
+    "F animation"
+   ]
+  },
+  {
+   "v": "#fff",
+   "n": 53,
+   "files": 22,
+   "cats": [
+    "E webgl/canvas/shader",
+    "C component-specific visual",
+    "D artwork/illustration",
+    "B shared interface",
+    "F animation"
+   ]
+  },
+  {
+   "v": "#000",
+   "n": 46,
+   "files": 16,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual",
+    "E webgl/canvas/shader",
+    "F animation",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#15101f",
+   "n": 17,
+   "files": 11,
+   "cats": [
+    "B shared interface",
+    "C component-specific visual",
+    "D artwork/illustration",
+    "E webgl/canvas/shader"
+   ]
+  },
+  {
+   "v": "#8b5cf6",
+   "n": 16,
+   "files": 14,
+   "cats": [
+    "C component-specific visual",
+    "E webgl/canvas/shader",
+    "F animation"
+   ]
+  },
+  {
+   "v": "#e2c58a",
+   "n": 16,
+   "files": 4,
+   "cats": [
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "#f4b740",
+   "n": 11,
+   "files": 10,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface",
+    "E webgl/canvas/shader",
+    "F animation"
+   ]
+  },
+  {
+   "v": "#150d29",
+   "n": 11,
+   "files": 5,
+   "cats": [
+    "C component-specific visual",
+    "F animation",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#21182f",
+   "n": 9,
+   "files": 8,
+   "cats": [
+    "B shared interface",
+    "C component-specific visual",
+    "D artwork/illustration",
+    "E webgl/canvas/shader"
+   ]
+  },
+  {
+   "v": "#f3eeff",
+   "n": 9,
+   "files": 7,
+   "cats": [
+    "C component-specific visual",
+    "D artwork/illustration",
+    "F animation"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.3)",
+   "n": 9,
+   "files": 5,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#05030a",
+   "n": 9,
+   "files": 4,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "#0c0815",
+   "n": 8,
+   "files": 6,
+   "cats": [
+    "B shared interface",
+    "D artwork/illustration",
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.16)",
+   "n": 8,
+   "files": 6,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "rgb(255 255 255/.14)",
+   "n": 8,
+   "files": 5,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.7)",
+   "n": 8,
+   "files": 5,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.5)",
+   "n": 7,
+   "files": 5,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "#b7a8dc",
+   "n": 6,
+   "files": 2,
+   "cats": [
+    "B shared interface",
+    "D artwork/illustration"
+   ]
+  },
+  {
+   "v": "#24143f",
+   "n": 6,
+   "files": 4,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#0d0818",
+   "n": 6,
+   "files": 4,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.35)",
+   "n": 6,
+   "files": 5,
+   "cats": [
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.1)",
+   "n": 6,
+   "files": 4,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#1c1030",
+   "n": 6,
+   "files": 2,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#592da0",
+   "n": 5,
+   "files": 4,
+   "cats": [
+    "C component-specific visual",
+    "D artwork/illustration",
+    "F animation"
+   ]
+  },
+  {
+   "v": "#050409",
+   "n": 5,
+   "files": 4,
+   "cats": [
+    "B shared interface",
+    "C component-specific visual",
+    "E webgl/canvas/shader"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.2)",
+   "n": 5,
+   "files": 5,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "rgb(255 255 255/.5)",
+   "n": 5,
+   "files": 4,
+   "cats": [
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "rgb(255 255 255/.22)",
+   "n": 5,
+   "files": 5,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "rgb(255 255 255/.16)",
+   "n": 5,
+   "files": 4,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#a18bcb",
+   "n": 4,
+   "files": 4,
+   "cats": [
+    "D artwork/illustration",
+    "E webgl/canvas/shader",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#ecd9a8",
+   "n": 4,
+   "files": 4,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.28)",
+   "n": 4,
+   "files": 4,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.12)",
+   "n": 4,
+   "files": 4,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.55)",
+   "n": 4,
+   "files": 4,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "rgb(255 255 255/.06)",
+   "n": 4,
+   "files": 4,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#f5f2fa",
+   "n": 4,
+   "files": 3,
+   "cats": [
+    "E webgl/canvas/shader"
+   ]
+  },
+  {
+   "v": "rgb(255 255 255/.2)",
+   "n": 4,
+   "files": 4,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#6b42c9",
+   "n": 3,
+   "files": 2,
+   "cats": [
+    "D artwork/illustration",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#f2eefa",
+   "n": 3,
+   "files": 2,
+   "cats": [
+    "D artwork/illustration",
+    "B shared interface"
+   ]
+  }
+ ],
+ "literalsEqualToToken": 252,
+ "topValues": [
+  {
+   "v": "#d4b77a",
+   "n": 64,
+   "files": 15,
+   "cats": [
+    "D artwork/illustration",
+    "B shared interface",
+    "C component-specific visual",
+    "E webgl/canvas/shader"
+   ]
+  },
+  {
+   "v": "#c4b5fd",
+   "n": 59,
+   "files": 30,
+   "cats": [
+    "C component-specific visual",
+    "D artwork/illustration",
+    "B shared interface",
+    "E webgl/canvas/shader",
+    "F animation"
+   ]
+  },
+  {
+   "v": "#fff",
+   "n": 53,
+   "files": 22,
+   "cats": [
+    "E webgl/canvas/shader",
+    "C component-specific visual",
+    "D artwork/illustration",
+    "B shared interface",
+    "F animation"
+   ]
+  },
+  {
+   "v": "#000",
+   "n": 46,
+   "files": 16,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual",
+    "E webgl/canvas/shader",
+    "F animation",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#15101f",
+   "n": 17,
+   "files": 11,
+   "cats": [
+    "B shared interface",
+    "C component-specific visual",
+    "D artwork/illustration",
+    "E webgl/canvas/shader"
+   ]
+  },
+  {
+   "v": "#8b5cf6",
+   "n": 16,
+   "files": 14,
+   "cats": [
+    "C component-specific visual",
+    "E webgl/canvas/shader",
+    "F animation"
+   ]
+  },
+  {
+   "v": "#e2c58a",
+   "n": 16,
+   "files": 4,
+   "cats": [
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "#f1dcaa",
+   "n": 12,
+   "files": 1,
+   "cats": [
+    "D artwork/illustration"
+   ]
+  },
+  {
+   "v": "#f4b740",
+   "n": 11,
+   "files": 10,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface",
+    "E webgl/canvas/shader",
+    "F animation"
+   ]
+  },
+  {
+   "v": "#150d29",
+   "n": 11,
+   "files": 5,
+   "cats": [
+    "C component-specific visual",
+    "F animation",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#07050e",
+   "n": 11,
+   "files": 2,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "#21182f",
+   "n": 9,
+   "files": 8,
+   "cats": [
+    "B shared interface",
+    "C component-specific visual",
+    "D artwork/illustration",
+    "E webgl/canvas/shader"
+   ]
+  },
+  {
+   "v": "#f3eeff",
+   "n": 9,
+   "files": 7,
+   "cats": [
+    "C component-specific visual",
+    "D artwork/illustration",
+    "F animation"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.3)",
+   "n": 9,
+   "files": 5,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#05030a",
+   "n": 9,
+   "files": 4,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "#0c0815",
+   "n": 8,
+   "files": 6,
+   "cats": [
+    "B shared interface",
+    "D artwork/illustration",
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.16)",
+   "n": 8,
+   "files": 6,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "rgb(255 255 255/.14)",
+   "n": 8,
+   "files": 5,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.7)",
+   "n": 8,
+   "files": 5,
+   "cats": [
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#f5f5f7",
+   "n": 8,
+   "files": 2,
+   "cats": [
+    "C component-specific visual",
+    "E webgl/canvas/shader"
+   ]
+  },
+  {
+   "v": "rgb(196 181 253/.5)",
+   "n": 7,
+   "files": 5,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "rgb(0 0 0/.5)",
+   "n": 7,
+   "files": 2,
+   "cats": [
+    "C component-specific visual"
+   ]
+  },
+  {
+   "v": "#b7a8dc",
+   "n": 6,
+   "files": 2,
+   "cats": [
+    "B shared interface",
+    "D artwork/illustration"
+   ]
+  },
+  {
+   "v": "#24143f",
+   "n": 6,
+   "files": 4,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual",
+    "B shared interface"
+   ]
+  },
+  {
+   "v": "#0d0818",
+   "n": 6,
+   "files": 4,
+   "cats": [
+    "D artwork/illustration",
+    "C component-specific visual"
+   ]
+  }
+ ]
+}

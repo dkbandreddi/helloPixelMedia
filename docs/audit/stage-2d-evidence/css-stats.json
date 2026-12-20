@@ -1,0 +1,1851 @@
+{
+ "files": 50,
+ "customProps": {
+  "defined": 223,
+  "definedNeverReadInCss": [
+   {
+    "n": "--bl-violet",
+    "jsMention": 1
+   },
+   {
+    "n": "--grade",
+    "jsMention": 1
+   },
+   {
+    "n": "--tv-ink",
+    "jsMention": 0
+   },
+   {
+    "n": "--tv-ink2",
+    "jsMention": 0
+   },
+   {
+    "n": "--tv-ink3",
+    "jsMention": 0
+   },
+   {
+    "n": "--brand",
+    "jsMention": 4
+   },
+   {
+    "n": "--surface-raised",
+    "jsMention": 0
+   },
+   {
+    "n": "--paper-1",
+    "jsMention": 0
+   },
+   {
+    "n": "--paper-2",
+    "jsMention": 0
+   },
+   {
+    "n": "--paper-ink",
+    "jsMention": 0
+   },
+   {
+    "n": "--paper-muted",
+    "jsMention": 0
+   },
+   {
+    "n": "--paper-accent",
+    "jsMention": 0
+   },
+   {
+    "n": "--logo-tile",
+    "jsMention": 0
+   },
+   {
+    "n": "--h-card",
+    "jsMention": 0
+   },
+   {
+    "n": "--rx-label",
+    "jsMention": 0
+   },
+   {
+    "n": "--tx-1",
+    "jsMention": 0
+   },
+   {
+    "n": "--tx-4",
+    "jsMention": 1
+   },
+   {
+    "n": "--tx-5",
+    "jsMention": 0
+   }
+  ],
+  "usedButNeverDefined": [
+   {
+    "n": "--header-bottom",
+    "uses": 10,
+    "jsMention": 3
+   },
+   {
+    "n": "--swap-stage-w",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--swap-ratio",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--swap-stage-h",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--swap-oy",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--swap-ox",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--swap-w",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--swap-h",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--swap-radius",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--logoloop-gray",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--logoloop-dim",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--logoloop-item-color",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--mh-texture",
+    "uses": 1,
+    "jsMention": 0
+   },
+   {
+    "n": "--pixel-card-radius",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--W",
+    "uses": 21,
+    "jsMention": 2
+   },
+   {
+    "n": "--elevated",
+    "uses": 2,
+    "jsMention": 0
+   },
+   {
+    "n": "--smoked",
+    "uses": 4,
+    "jsMention": 0
+   },
+   {
+    "n": "--i",
+    "uses": 4,
+    "jsMention": 4
+   },
+   {
+    "n": "--grid-top",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--cell",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--o",
+    "uses": 5,
+    "jsMention": 3
+   },
+   {
+    "n": "--tint",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--ix",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--iy",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--iz",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--lo",
+    "uses": 2,
+    "jsMention": 4
+   },
+   {
+    "n": "--lm",
+    "uses": 1,
+    "jsMention": 2
+   },
+   {
+    "n": "--header-clear",
+    "uses": 5,
+    "jsMention": 2
+   },
+   {
+    "n": "--tile-w",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-h",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-pad",
+    "uses": 4,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-bg",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-border-w",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-border",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-radius",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-shadow",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-ms",
+    "uses": 3,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-scale",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-border-hot",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--tile-shadow-hot",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--logo-slot",
+    "uses": 1,
+    "jsMention": 0
+   },
+   {
+    "n": "--hl-w",
+    "uses": 1,
+    "jsMention": 0
+   },
+   {
+    "n": "--hl-x",
+    "uses": 1,
+    "jsMention": 0
+   },
+   {
+    "n": "--hl-y",
+    "uses": 1,
+    "jsMention": 0
+   },
+   {
+    "n": "--hl-s",
+    "uses": 1,
+    "jsMention": 0
+   },
+   {
+    "n": "--dy",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-w",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-h",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-r",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-bg",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-bc",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-shadow",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-out",
+    "uses": 3,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-lift",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-scale",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-bc-hot",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-shadow-hot",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--rv-in",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--body",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--ui",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--svc-bc",
+    "uses": 4,
+    "jsMention": 1
+   },
+   {
+    "n": "--svc-bo",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--svc-bw",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--svc-bf",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--svc-bh",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--svc-bg",
+    "uses": 3,
+    "jsMention": 1
+   },
+   {
+    "n": "--svc-zoom",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--f",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--m",
+    "uses": 2,
+    "jsMention": 1
+   },
+   {
+    "n": "--sf",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--pc",
+    "uses": 2,
+    "jsMention": 2
+   },
+   {
+    "n": "--pw",
+    "uses": 3,
+    "jsMention": 2
+   },
+   {
+    "n": "--pg",
+    "uses": 1,
+    "jsMention": 1
+   },
+   {
+    "n": "--champagne",
+    "uses": 1,
+    "jsMention": 0
+   }
+  ]
+ },
+ "important": {
+  "total": 58,
+  "byFile": {
+   "src/components/blog/blog-editorial.css": 11,
+   "src/components/blog/blog.css": 12,
+   "src/components/reactbits/MaskedHeading.css": 3,
+   "src/components/service/social-hero.css": 6,
+   "src/components/service/social-sections.css": 5,
+   "src/components/service/social-tunnel3d.css": 10,
+   "src/components/service/web.css": 1,
+   "src/service-animations/web-development.css": 2,
+   "src/styles/about.css": 2,
+   "src/styles/global.css": 2,
+   "src/styles/services.css": 4
+  }
+ },
+ "media": [
+  [
+   "(prefers-reduced-motion:reduce)",
+   38
+  ],
+  [
+   "(max-width:719px)",
+   10
+  ],
+  [
+   "(hover:hover)",
+   10
+  ],
+  [
+   "(hover:hover) and (pointer:fine)",
+   8
+  ],
+  [
+   "(max-width:899px)",
+   6
+  ],
+  [
+   "(max-width:1023px)",
+   5
+  ],
+  [
+   "(min-width:768px)",
+   4
+  ],
+  [
+   "(max-width:700px)",
+   4
+  ],
+  [
+   "(max-width:640px)",
+   3
+  ],
+  [
+   "(max-width:1023.98px)",
+   3
+  ],
+  [
+   "(max-width:767.98px)",
+   3
+  ],
+  [
+   "(min-width:900px)",
+   3
+  ],
+  [
+   "(max-width:999px)",
+   3
+  ],
+  [
+   "(max-width:360px)",
+   2
+  ],
+  [
+   "(min-width:900px) and (min-height:640px)",
+   2
+  ],
+  [
+   "(max-width:1100px)",
+   2
+  ],
+  [
+   "(min-width:1000px)",
+   2
+  ],
+  [
+   "(min-width:720px)",
+   1
+  ],
+  [
+   "(min-width:1100px)",
+   1
+  ],
+  [
+   "(prefers-reduced-motion: reduce)",
+   1
+  ],
+  [
+   "(forced-colors:active)",
+   1
+  ],
+  [
+   "(max-width:760px)",
+   1
+  ],
+  [
+   "(min-width:700px)",
+   1
+  ],
+  [
+   "(prefers-reduced-motion:reduce) and (min-width:900px) and (min-height:640px)",
+   1
+  ],
+  [
+   "(prefers-reduced-motion:reduce),(pointer:coarse)",
+   1
+  ],
+  [
+   "(max-width:699px)",
+   1
+  ],
+  [
+   "(max-width:999px) and (min-width:700px)",
+   1
+  ],
+  [
+   "(max-height:500px) and (orientation:landscape)",
+   1
+  ],
+  [
+   "(max-width:430px)",
+   1
+  ],
+  [
+   "(hover:none)",
+   1
+  ],
+  [
+   "(prefers-reduced-transparency:reduce)",
+   1
+  ],
+  [
+   "(prefers-reduced-transparency:no-preference)",
+   1
+  ],
+  [
+   "(max-width:820px)",
+   1
+  ],
+  [
+   "(max-width:420px)",
+   1
+  ]
+ ],
+ "widthBreakpoints": [
+  [
+   "900px",
+   17
+  ],
+  [
+   "720px",
+   11
+  ],
+  [
+   "719px",
+   10
+  ],
+  [
+   "700px",
+   8
+  ],
+  [
+   "640px",
+   8
+  ],
+  [
+   "860px",
+   7
+  ],
+  [
+   "899px",
+   6
+  ],
+  [
+   "560px",
+   5
+  ],
+  [
+   "960px",
+   5
+  ],
+  [
+   "1023px",
+   5
+  ],
+  [
+   "620px",
+   5
+  ],
+  [
+   "1100px",
+   4
+  ],
+  [
+   "1000px",
+   4
+  ],
+  [
+   "768px",
+   4
+  ],
+  [
+   "999px",
+   4
+  ],
+  [
+   "520px",
+   3
+  ],
+  [
+   "1023.98px",
+   3
+  ],
+  [
+   "767.98px",
+   3
+  ],
+  [
+   "480px",
+   2
+  ],
+  [
+   "760px",
+   2
+  ],
+  [
+   "360px",
+   2
+  ],
+  [
+   "600px",
+   1
+  ],
+  [
+   "440px",
+   1
+  ],
+  [
+   "699px",
+   1
+  ],
+  [
+   "430px",
+   1
+  ],
+  [
+   "820px",
+   1
+  ],
+  [
+   "420px",
+   1
+  ]
+ ],
+ "fontWeight": [
+  [
+   "600",
+   122
+  ],
+  [
+   "500",
+   20
+  ],
+  [
+   "var(--h-weight)",
+   17
+  ],
+  [
+   "700",
+   5
+  ],
+  [
+   "400",
+   3
+  ],
+  [
+   "400 900",
+   1
+  ]
+ ],
+ "lineHeight": [
+  [
+   "1.6",
+   31
+  ],
+  [
+   "1.55",
+   28
+  ],
+  [
+   "1.5",
+   23
+  ],
+  [
+   "1.2",
+   15
+  ],
+  [
+   "1.4",
+   14
+  ],
+  [
+   "1.3",
+   11
+  ],
+  [
+   "1",
+   10
+  ],
+  [
+   "1.15",
+   10
+  ],
+  [
+   "1.45",
+   8
+  ],
+  [
+   "1.35",
+   7
+  ],
+  [
+   "1.1",
+   7
+  ],
+  [
+   "1.12",
+   5
+  ],
+  [
+   "1.65",
+   4
+  ],
+  [
+   "1.25",
+   4
+  ],
+  [
+   "var(--h-lh)",
+   3
+  ],
+  [
+   "1.08",
+   2
+  ],
+  [
+   "1.05",
+   1
+  ],
+  [
+   ".95",
+   1
+  ],
+  [
+   "1.02",
+   1
+  ],
+  [
+   "1.75",
+   1
+  ],
+  [
+   "1.18",
+   1
+  ],
+  [
+   "1.16",
+   1
+  ],
+  [
+   "1.62",
+   1
+  ],
+  [
+   "1.04",
+   1
+  ],
+  [
+   "1.7",
+   1
+  ]
+ ],
+ "letterSpacing": [
+  [
+   ".14em",
+   16
+  ],
+  [
+   ".2em",
+   12
+  ],
+  [
+   ".16em",
+   10
+  ],
+  [
+   "var(--h-ls)",
+   7
+  ],
+  [
+   ".12em",
+   5
+  ],
+  [
+   "0",
+   4
+  ],
+  [
+   ".1em",
+   4
+  ],
+  [
+   ".02em",
+   3
+  ],
+  [
+   ".06em",
+   3
+  ],
+  [
+   "-0.01em",
+   2
+  ],
+  [
+   ".01em",
+   2
+  ],
+  [
+   ".3em",
+   1
+  ],
+  [
+   ".24em",
+   1
+  ],
+  [
+   ".03em",
+   1
+  ],
+  [
+   "-.045em",
+   1
+  ],
+  [
+   "-.01em",
+   1
+  ],
+  [
+   ".04em",
+   1
+  ],
+  [
+   ".18em",
+   1
+  ],
+  [
+   "-.02em",
+   1
+  ],
+  [
+   ".08em",
+   1
+  ]
+ ],
+ "fontFamily": [
+  [
+   "var(--font-display)",
+   67
+  ],
+  [
+   "\"Instrument Sans\"",
+   4
+  ],
+  [
+   "var(--font-body)",
+   3
+  ],
+  [
+   "var(--font-body,inherit)",
+   2
+  ],
+  [
+   "ui-monospace,Menlo,monospace",
+   1
+  ],
+  [
+   "\"Cinzel\"",
+   1
+  ]
+ ],
+ "zIndex": [
+  [
+   "1",
+   24
+  ],
+  [
+   "2",
+   19
+  ],
+  [
+   "-1",
+   15
+  ],
+  [
+   "3",
+   9
+  ],
+  [
+   "0",
+   7
+  ],
+  [
+   "5",
+   6
+  ],
+  [
+   "6",
+   5
+  ],
+  [
+   "4",
+   3
+  ],
+  [
+   "7",
+   2
+  ],
+  [
+   "15",
+   2
+  ],
+  [
+   "20",
+   2
+  ],
+  [
+   "-2",
+   2
+  ],
+  [
+   "19",
+   1
+  ],
+  [
+   "60",
+   1
+  ],
+  [
+   "90",
+   1
+  ],
+  [
+   "-3",
+   1
+  ]
+ ],
+ "radius": [
+  [
+   "50%",
+   60
+  ],
+  [
+   "inherit",
+   27
+  ],
+  [
+   "999px",
+   24
+  ],
+  [
+   "12px",
+   19
+  ],
+  [
+   "14px",
+   18
+  ],
+  [
+   "16px",
+   14
+  ],
+  [
+   "2px",
+   14
+  ],
+  [
+   "18px",
+   10
+  ],
+  [
+   "20px",
+   9
+  ],
+  [
+   "99px",
+   8
+  ],
+  [
+   "6px",
+   7
+  ],
+  [
+   "3px",
+   7
+  ],
+  [
+   "9px",
+   6
+  ],
+  [
+   "4px",
+   5
+  ],
+  [
+   "0",
+   4
+  ],
+  [
+   "10px",
+   4
+  ],
+  [
+   "99em",
+   3
+  ],
+  [
+   "55px",
+   3
+  ],
+  [
+   "1px",
+   3
+  ],
+  [
+   "var(--r)",
+   3
+  ],
+  [
+   ".9em",
+   3
+  ],
+  [
+   "3.9em",
+   2
+  ],
+  [
+   ".4em",
+   2
+  ],
+  [
+   "2.2em",
+   2
+  ],
+  [
+   "1em",
+   2
+  ],
+  [
+   "1.2em",
+   2
+  ],
+  [
+   "0 8px 8px 0",
+   2
+  ],
+  [
+   "11px",
+   2
+  ],
+  [
+   "30px",
+   2
+  ],
+  [
+   "32px",
+   2
+  ],
+  [
+   "26px",
+   2
+  ],
+  [
+   "22px",
+   2
+  ],
+  [
+   "24px",
+   2
+  ],
+  [
+   "28px",
+   1
+  ],
+  [
+   "var(--swap-radius)",
+   1
+  ],
+  [
+   "max(0px, calc(var(--swap-radius) - 6px))",
+   1
+  ],
+  [
+   "var(--pixel-card-radius, 24px)",
+   1
+  ],
+  [
+   "1.6em",
+   1
+  ],
+  [
+   "3.2em",
+   1
+  ],
+  [
+   "8px",
+   1
+  ]
+ ],
+ "easing": [
+  [
+   "cubic-bezier(.5,0,.15,1)",
+   1
+  ]
+ ],
+ "durations": [
+  [
+   ".3s",
+   30
+  ],
+  [
+   ".2s",
+   15
+  ],
+  [
+   ".35s",
+   13
+  ],
+  [
+   ".25s",
+   13
+  ],
+  [
+   ".5s",
+   8
+  ],
+  [
+   ".18s",
+   8
+  ],
+  [
+   ".45s",
+   7
+  ],
+  [
+   "0s",
+   5
+  ],
+  [
+   ".22s",
+   5
+  ],
+  [
+   ".8s",
+   4
+  ],
+  [
+   ".9s",
+   4
+  ],
+  [
+   ".55s",
+   3
+  ],
+  [
+   ".4s",
+   3
+  ],
+  [
+   "1s",
+   3
+  ],
+  [
+   ".28s",
+   3
+  ],
+  [
+   ".6s",
+   3
+  ],
+  [
+   "1.3s",
+   2
+  ],
+  [
+   ".92s",
+   2
+  ],
+  [
+   "0.35s",
+   1
+  ],
+  [
+   "0.3s",
+   1
+  ],
+  [
+   "0.25s",
+   1
+  ],
+  [
+   "16s",
+   1
+  ],
+  [
+   "260ms",
+   1
+  ],
+  [
+   "1.4s",
+   1
+  ],
+  [
+   ".85s",
+   1
+  ]
+ ],
+ "easeAny": [
+  [
+   "linear",
+   186
+  ],
+  [
+   "ease",
+   148
+  ],
+  [
+   "cubic-bezier(.2,.7,.2,1)",
+   1
+  ],
+  [
+   "cubic-bezier(0.4,0,0.2,1)",
+   1
+  ],
+  [
+   "ease-out",
+   1
+  ],
+  [
+   "ease-in-out",
+   1
+  ],
+  [
+   "cubic-bezier(.2,.75,.2,1)",
+   1
+  ],
+  [
+   "cubic-bezier(.5,0,.15,1)",
+   1
+  ],
+  [
+   "cubic-bezier(.45,0,.2,1)",
+   1
+  ],
+  [
+   "cubic-bezier(.22,1,.36,1)",
+   1
+  ]
+ ],
+ "fontSizeDistinct": 134,
+ "fontSizeTop": [
+  [
+   "14px",
+   49
+  ],
+  [
+   "15px",
+   42
+  ],
+  [
+   "12px",
+   32
+  ],
+  [
+   "13px",
+   32
+  ],
+  [
+   "14.5px",
+   29
+  ],
+  [
+   "16px",
+   21
+  ],
+  [
+   "17px",
+   20
+  ],
+  [
+   "11.5px",
+   12
+  ],
+  [
+   "12.5px",
+   12
+  ],
+  [
+   "18px",
+   11
+  ],
+  [
+   "13.5px",
+   10
+  ],
+  [
+   "1.5em",
+   8
+  ],
+  [
+   "11px",
+   7
+  ],
+  [
+   "20px",
+   6
+  ],
+  [
+   "15.5px",
+   5
+  ],
+  [
+   "1.4em",
+   4
+  ],
+  [
+   "clamp(28px,6cqw,40px)",
+   4
+  ],
+  [
+   "30px",
+   4
+  ],
+  [
+   "1cqw",
+   4
+  ],
+  [
+   "clamp(28px,3.5vw,54px)",
+   4
+  ],
+  [
+   "clamp(16px,1.3vw,18.5px)",
+   4
+  ],
+  [
+   "1.3em",
+   3
+  ],
+  [
+   "clamp(18px,2.8cqw,22px)",
+   3
+  ],
+  [
+   "19px",
+   3
+  ],
+  [
+   "24px",
+   3
+  ],
+  [
+   "var(--h-section)",
+   3
+  ],
+  [
+   ".95em",
+   3
+  ],
+  [
+   ".72em",
+   3
+  ],
+  [
+   "clamp(26px,3.4vw,44px)",
+   2
+  ],
+  [
+   "1.12em",
+   2
+  ]
+ ],
+ "fontSizeTokenised": 5,
+ "fontSizeTotal": 471,
+ "spacing": {
+  "pxValues": 1174,
+  "offFourGrid_excl_1_2": 327,
+  "offValues": [
+   [
+    "14px",
+    84
+   ],
+   [
+    "10px",
+    68
+   ],
+   [
+    "6px",
+    66
+   ],
+   [
+    "18px",
+    43
+   ],
+   [
+    "22px",
+    15
+   ],
+   [
+    "26px",
+    8
+   ],
+   [
+    "3px",
+    8
+   ],
+   [
+    "34px",
+    8
+   ],
+   [
+    "5px",
+    6
+   ],
+   [
+    "30px",
+    4
+   ],
+   [
+    "1.5px",
+    4
+   ],
+   [
+    "7px",
+    2
+   ],
+   [
+    "38px",
+    2
+   ],
+   [
+    "9px",
+    2
+   ],
+   [
+    "11px",
+    2
+   ]
+  ],
+  "byFile": [
+   [
+    "src/components/service/meta-sections.css",
+    37
+   ],
+   [
+    "src/components/service/mobile-sections.css",
+    35
+   ],
+   [
+    "src/components/service/social-sections.css",
+    29
+   ],
+   [
+    "src/components/service/social-hero.css",
+    25
+   ],
+   [
+    "src/components/blog/blog.css",
+    24
+   ],
+   [
+    "src/components/service/web.css",
+    22
+   ],
+   [
+    "src/components/service/cinema.css",
+    21
+   ],
+   [
+    "src/styles/nav.css",
+    20
+   ],
+   [
+    "src/components/service/social-tunnel3d.css",
+    16
+   ],
+   [
+    "src/components/service/tv.css",
+    15
+   ],
+   [
+    "src/styles/about-page.css",
+    15
+   ],
+   [
+    "src/styles/service-pages.css",
+    11
+   ]
+  ],
+  "tokenised": 53,
+  "clampOrCalc": 142
+ },
+ "shadowDistinct": 109,
+ "shadowTotal": 118,
+ "gradients": 262,
+ "maxWidths": [
+  [
+   "62ch",
+   10
+  ],
+  [
+   "719px",
+   10
+  ],
+  [
+   "640px",
+   7
+  ],
+  [
+   "760px",
+   7
+  ],
+  [
+   "60ch",
+   6
+  ],
+  [
+   "899px",
+   6
+  ],
+  [
+   "56ch",
+   6
+  ],
+  [
+   "72ch",
+   6
+  ],
+  [
+   "1023px",
+   5
+  ],
+  [
+   "52ch",
+   5
+  ],
+  [
+   "46ch",
+   4
+  ],
+  [
+   "560px",
+   4
+  ],
+  [
+   "520px",
+   4
+  ],
+  [
+   "70ch",
+   4
+  ],
+  [
+   "700px",
+   4
+  ],
+  [
+   "999px",
+   4
+  ],
+  [
+   "780px",
+   3
+  ],
+  [
+   "58ch",
+   3
+  ],
+  [
+   "54ch",
+   3
+  ],
+  [
+   "420px",
+   3
+  ],
+  [
+   "620px",
+   3
+  ],
+  [
+   "1023.98px",
+   3
+  ],
+  [
+   "767.98px",
+   3
+  ],
+  [
+   "820px",
+   2
+  ],
+  [
+   "720px",
+   2
+  ]
+ ],
+ "simpleSelectorInSeveralFiles": [
+  [
+   ".card-swap-card-rim",
+   [
+    "src/components/reactbits/CardSwap.css",
+    "src/styles/services.css"
+   ]
+  ],
+  [
+   ".sv-page",
+   [
+    "src/components/service/service-section.css",
+    "src/styles/service-pages.css"
+   ]
+  ],
+  [
+   ".rx-hold",
+   [
+    "src/components/service/service-section.css",
+    "src/styles/service-pages.css"
+   ]
+  ],
+  [
+   ".bf-hold",
+   [
+    "src/components/service/service-section.css",
+    "src/styles/service-pages.css"
+   ]
+  ],
+  [
+   ".jy-hold-sec",
+   [
+    "src/components/service/service-section.css",
+    "src/styles/service-pages.css"
+   ]
+  ],
+  [
+   ".sp-hold",
+   [
+    "src/components/service/service-section.css",
+    "src/components/service/support.css"
+   ]
+  ],
+  [
+   ".as-hold",
+   [
+    "src/components/service/service-section.css",
+    "src/styles/service-pages.css"
+   ]
+  ],
+  [
+   ".pa-hold",
+   [
+    "src/components/service/service-section.css",
+    "src/styles/service-pages.css"
+   ]
+  ],
+  [
+   ".pl-hold",
+   [
+    "src/components/service/service-section.css",
+    "src/styles/service-pages.css"
+   ]
+  ],
+  [
+   ".ga-hold",
+   [
+    "src/components/service/service-section.css",
+    "src/styles/service-pages.css"
+   ]
+  ],
+  [
+   ".sr-only",
+   [
+    "src/components/service/social-tunnel3d.css",
+    "src/styles/nav.css"
+   ]
+  ],
+  [
+   ".ig-top",
+   [
+    "src/components/service/social-tunnel3d.css",
+    "src/styles/contact.css"
+   ]
+  ],
+  [
+   ".ig-av",
+   [
+    "src/components/service/social-tunnel3d.css",
+    "src/styles/contact.css"
+   ]
+  ],
+  [
+   ".ig-grid",
+   [
+    "src/components/service/social-tunnel3d.css",
+    "src/styles/contact.css"
+   ]
+  ],
+  [
+   ".about-cta",
+   [
+    "src/styles/about.css",
+    "src/styles/buttons.css"
+   ]
+  ],
+  [
+   ".reviews-all",
+   [
+    "src/styles/buttons.css",
+    "src/styles/reviews.css"
+   ]
+  ],
+  [
+   ".nav-toggle",
+   [
+    "src/styles/buttons.css",
+    "src/styles/glass.css",
+    "src/styles/nav.css"
+   ]
+  ],
+  [
+   ".svc-pop-close",
+   [
+    "src/styles/buttons.css",
+    "src/styles/services.css"
+   ]
+  ],
+  [
+   ".svc-link",
+   [
+    "src/styles/buttons.css",
+    "src/styles/services.css"
+   ]
+  ],
+  [
+   ".sv-nav-link",
+   [
+    "src/styles/buttons.css",
+    "src/styles/nav.css",
+    "src/styles/service-pages.css"
+   ]
+  ],
+  [
+   ".mm-link",
+   [
+    "src/styles/buttons.css",
+    "src/styles/nav.css"
+   ]
+  ],
+  [
+   ".rv-more",
+   [
+    "src/styles/buttons.css",
+    "src/styles/reviews.css"
+   ]
+  ],
+  [
+   ".ct-card",
+   [
+    "src/styles/buttons.css",
+    "src/styles/contact.css"
+   ]
+  ],
+  [
+   ".hero",
+   [
+    "src/styles/hero.css",
+    "src/styles/sections.css"
+   ]
+  ]
+ ],
+ "cssBytes": 352524
+}
