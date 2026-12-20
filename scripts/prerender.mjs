@@ -5,7 +5,7 @@
 // Chrome: CHROME_PATH or the default macOS location. STAGING=1 writes a robots.txt / header that blocks indexing.
 import { createServer } from 'node:http';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { existsSync, statSync } from 'node:fs';
 import { extname, join, resolve } from 'node:path';
 import puppeteer from 'puppeteer-core';
 import { services } from '../src/data/services.js';
@@ -21,30 +21,31 @@ const template = await readFile(join(DIST, 'index.html'), 'utf8');
 
 const server = createServer(async (req, res) => {
   const path = decodeURIComponent(req.url.split('?')[0]); let file = join(DIST, path);
-  if (!file.startsWith(DIST) || !existsSync(file) || path.endsWith('/')) file = join(DIST, 'index.html');
-  try { res.writeHead(200, { 'content-type': TYPES[extname(file)] || 'application/octet-stream' }); res.end(await readFile(file)); } catch { res.writeHead(404); res.end(); }
+  if (!file.startsWith(DIST) || !existsSync(file) || !statSync(file).isFile() || path.endsWith('/')) file = join(DIST, 'index.html');   // a directory (dist/services) is not a file: serve the shell
+  try { const body = await readFile(file); res.writeHead(200, { 'content-type': TYPES[extname(file)] || 'application/octet-stream' }); res.end(body); } catch { res.writeHead(404); res.end(); }
 });
 await new Promise((r) => server.listen(0, '127.0.0.1', r));
 const origin = `http://127.0.0.1:${server.address().port}`;
 const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 const setTag = (html, re, tag) => (re.test(html) ? html.replace(re, tag) : html.replace('</head>', `${tag}\n</head>`));
 
-function page(html, { title, description, path, noindex, ld, root, css = [], ogType = 'website' }) {
+function page(html, { title, description, path, noindex, ld, root, css = [], ogType = 'website', hideUntilBoot = false, keepCanonical = false }) {
   const url = site.url + path;
   html = html.replace(/<title>.*?<\/title>/s, `<title>${esc(title)}</title>`);
   html = setTag(html, /<meta name="description"[^>]*>/, `<meta name="description" content="${esc(description)}">`);
-  html = noindex ? html.replace(/<link rel="canonical"[^>]*>\n?/, '') : setTag(html, /<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}">`); // same rule as usePage: no canonical while a page is noindex
+  html = noindex && !keepCanonical ? html.replace(/<link rel="canonical"[^>]*>\n?/, '') : setTag(html, /<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}">`); // same rule as usePage: no canonical while a page is noindex
   html = setTag(html, /<meta property="og:title"[^>]*>/, `<meta property="og:title" content="${esc(title)}">`);
   html = setTag(html, /<meta property="og:description"[^>]*>/, `<meta property="og:description" content="${esc(description)}">`);
   html = setTag(html, /<meta property="og:url"[^>]*>/, `<meta property="og:url" content="${url}">`);
   html = setTag(html, /<meta property="og:type"[^>]*>/, `<meta property="og:type" content="${ogType}">`);
   html = setTag(html, /<meta name="twitter:title"[^>]*>/, `<meta name="twitter:title" content="${esc(title)}">`);
-  html = html.replace(/<script type="application\/ld\+json">.*?<\/script>\n?/s, '');
-  if (ld) html = html.replace('</head>', `<script type="application/ld+json">${JSON.stringify(ld)}</script>\n</head>`);
+  html = html.replace(/<script type="application\/ld\+json"[^>]*>.*?<\/script>\n?/s, '');
+  if (ld) html = html.replace('</head>', `<script type="application/ld+json" data-page-ld>${JSON.stringify(ld)}</script>\n</head>`); // data-page-ld: usePage adopts this block instead of appending a duplicate
   // the route's own (lazy) stylesheets, so the markup is styled even before the script has loaded the chunks
   css.filter((h) => !html.includes(h)).forEach((h) => { html = html.replace('</head>', `<link rel="stylesheet" href="${h}">\n</head>`); });
   if (noindex) html = html.replace('</head>', '<meta name="robots" content="noindex">\n</head>');
-  return root == null ? html : html.replace('<div id="root"></div>', `<div id="root">${root}</div>`);
+  if (hideUntilBoot) html = html.replace('</head>', '<style>#root[data-prerender]{visibility:hidden}</style>\n<noscript><style>#root[data-prerender]{visibility:visible}</style></noscript>\n</head>'); // the markup is for crawlers and no-JS readers; the app clears the flag once it has mounted (RootLayout)
+  return root == null ? html : html.replace('<div id="root"></div>', `<div id="root"${hideUntilBoot ? ' data-prerender' : ''}>${root}</div>`);
 }
 
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-sandbox'] });
@@ -104,6 +105,30 @@ for (const b of blogPages) {
   await writeFile(join(DIST, b.file), page(template, { title: b.title, description: b.description, path: b.path, noindex: b.noindex, ld: snap.ld ? JSON.parse(snap.ld) : null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname), ogType: b.og }));
   out.push(`${b.path} -> ${b.file} (${snap.root.length} chars)`);
 }
+// /services (overview) and / (homepage): title, description and JSON-LD are read from the page itself, so the metadata has a single source (the route's usePage call).
+const shellPages = [
+  { path: '/services', file: 'services.html', noindex: true, keepCanonical: true, gate: () => document.querySelectorAll('.sv-list li').length >= 9, drop: 'canvas,.svs-glow,.svs-ring' },
+  { path: '/', file: 'index.html', hide: true, gate: () => document.querySelector('h1') && document.querySelector('#contact') && document.querySelectorAll('.pixel-card,.pc-card,section').length >= 6, drop: 'canvas' },   // last: the other pages above were built from the shell
+];
+for (const b of shellPages) {
+  const pg = await browser.newPage(); await pg.setViewport({ width: 1440, height: 900 });
+  await pg.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
+  await pg.goto(origin + b.path, { waitUntil: 'load' });
+  await pg.waitForFunction(b.gate, { timeout: 60000 });
+  await pg.evaluate(() => document.fonts.ready); await new Promise((r) => setTimeout(r, 2000));
+  const snap = await pg.evaluate((drop) => {
+    const root = document.getElementById('root').cloneNode(true);
+    root.querySelectorAll(drop).forEach((n) => n.remove());
+    // the masked headline is a JS-built texture reveal: without its SVG clips it paints as a bare tile. Snapshot it unmeasured, so its own CSS fail-safe shows the plain text.
+    root.querySelectorAll('.masked-heading').forEach((h) => { h.removeAttribute('data-ready'); h.classList.remove('is-live'); h.querySelectorAll('.masked-heading__reveal,.masked-heading__defs').forEach((n) => n.remove()); });
+    root.querySelectorAll('[style]').forEach((n) => { n.removeAttribute('style'); });
+    const m = (sel, a) => document.head.querySelector(sel)?.getAttribute(a) ?? null;
+    return { css: [...document.querySelectorAll('link[rel=stylesheet]')].map((l) => l.getAttribute('href')), root: root.innerHTML, title: document.title, description: m('meta[name=description]', 'content'), ld: document.head.querySelector('script[data-page-ld]')?.textContent };
+  }, b.drop);
+  await pg.close();
+  await writeFile(join(DIST, b.file), page(template, { title: snap.title, description: snap.description, path: b.path, noindex: Boolean(b.noindex), keepCanonical: Boolean(b.keepCanonical), ld: snap.ld ? JSON.parse(snap.ld) : null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname), hideUntilBoot: Boolean(b.hide) }));
+  out.push(`${b.path} -> ${b.file} (${snap.root.length} chars)`);
+}
 await browser.close(); server.close();
 
 await writeFile(join(DIST, '404.html'), page(template, { title: 'Page not found | Hello Pixel Media', description: 'This page does not exist.', path: '/404', noindex: true }));
@@ -133,13 +158,13 @@ RewriteRule ^about/?$ /about.html [L,E=HPM_NOINDEX:1]
 # Blogs (blog): drafts are prerendered and noindex; a published article drops the flag
 ${articles.some(isPublished) ? 'RewriteRule ^blog/?$ /blog.html [L]' : 'RewriteRule ^blog/?$ /blog.html [L,E=HPM_NOINDEX:1]'}
 ${articles.map((a) => `RewriteRule ^blog/${a.slug}/?$ /blog/${a.slug}.html [L${isPublished(a) ? '' : ',E=HPM_NOINDEX:1'}]`).join('\n')}
-# unfinished service pages: the SPA shell, kept out of the index
-RewriteRule ^services/(${open})/?$ /index.html [L,E=HPM_NOINDEX:1]
-# the other app routes
-RewriteRule ^(services/?)?$ /index.html [L]
+${open ? `# unfinished service pages: the SPA shell, kept out of the index\nRewriteRule ^services/(${open})/?$ /index.html [L,E=HPM_NOINDEX:1]\n` : ''}# Services overview (prerendered, noindex while it is a Phase 1 page)
+RewriteRule ^services/?$ /services.html [L,E=HPM_NOINDEX:1]
 # anything else: a genuine 404 (served from /404.html)
 </IfModule>
 <IfModule mod_headers.c>
+# a rewrite inside .htaccess is an internal redirect, so Apache exposes the variable as REDIRECT_HPM_NOINDEX (verified on Apache 2.4); the plain name is kept for hosts that do not prefix it
+Header set X-Robots-Tag "noindex" env=REDIRECT_HPM_NOINDEX
 Header set X-Robots-Tag "noindex" env=HPM_NOINDEX
 </IfModule>
 `);

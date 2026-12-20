@@ -9,7 +9,7 @@ import Footer from '../components/Footer.jsx';
 import PixelTrace from '../components/PixelTrace.jsx';
 
 // Rendered inside the Suspense boundary, so its effect only runs once the route's own content (and any lazy chunk) is committed, not just the shell.
-function RouteReady() { useEffect(() => { markReady('react'); }, []); return null; }
+function RouteReady() { useEffect(() => { markReady('react'); document.getElementById('root')?.removeAttribute('data-prerender'); }, []); return null; } // data-prerender: the prerendered homepage markup stays hidden until the live page has mounted
 
 export default function RootLayout() {
   const navRef = useRef(null);

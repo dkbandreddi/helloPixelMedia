@@ -9,7 +9,7 @@
 /* Hallmark · rendered review of /services/video-production · dismissed: 44b (the hero carries the client's verbatim h1 and three paragraphs under the shared service header, like the other service pages), 58 and 62 (page-wide counts and the site's shared scroll-reveal), 39b (shared .as-btn at 56px), 49b (footer links outside this page), 80 (shared closing .ca-art), F19 and F20 (seven reasons stay seven) · fixed: 25 measure cap, F26 balanced heads, 26b :active */
 /* Hallmark · dismissed 20 · MaskedHeading.css is a vendored React Bits component partial, imported by the component; the stamp lives at the top of this file */
 /* Hallmark · answered 67 · Cinzel headings read as capitals and small capitals because that is how the face is drawn, matching the HELLO / MEDIA lettering of the logo; headings are not tracked labels */
-/* Hallmark · dismissed 54 · the SectionHeader component renders an h2 inside its header, which the static scan cannot see */
+/* Hallmark · dismissed 54 · the former SectionHeader component (removed in Stage 2C.2) rendered an h2 inside its header, which the static scan could not see */
 /* Hallmark · dismissed F19 · weight 700 is only the hello pixel wordmark in the nav */
 /* Hallmark · dismissed 28a · the lazy images are client logos far below the fold, not the largest contentful paint */
 /* Hallmark · dismissed F15 · five different column gaps come from five different section layouts that are redesigned one by one later */

@@ -28,17 +28,17 @@ const ld = (data) => { // one JSON-LD block owned by the current page; removed a
 };
 let firstKey = null;
 
-export function usePage({ title = base.title, description = base.description, path, noindex = false, jsonLd = null, ogType = 'website' } = {}) {
+export function usePage({ title = base.title, description = base.description, path, noindex = false, keepCanonical = false, jsonLd = null, ogType = 'website' } = {}) {
   const loc = useLocation(), type = useNavigationType();
   useLayoutEffect(() => {
     document.title = title;
     meta('description').content = description;
-    if (noindex) document.head.querySelector('link[rel="canonical"]')?.remove(); else canon().href = site.url + (path ?? loc.pathname);
+    if (noindex && !keepCanonical) document.head.querySelector('link[rel="canonical"]')?.remove(); else canon().href = site.url + (path ?? loc.pathname);
     const robots = noindex ? Object.assign(meta('robots'), { content: 'noindex' }) : document.head.querySelector('meta[name="robots"]');
     if (!noindex) robots?.remove();
     og('og:title', title); og('og:description', description); og('og:url', site.url + (path ?? loc.pathname)); og('og:type', ogType);
     ld(jsonLd);
-  }, [title, description, path, noindex, loc.pathname, jsonLd, ogType]);
+  }, [title, description, path, noindex, keepCanonical, loc.pathname, jsonLd, ogType]);
 
   useLayoutEffect(() => {
     if (loc.hash) return undefined; // a section target: the homepage jumps to it once its layout settles

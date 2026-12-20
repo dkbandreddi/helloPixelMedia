@@ -11,13 +11,14 @@ import ContactHub from '../components/ContactHub.jsx';
 import HeroScene from '../components/HeroScene.jsx';
 import { useRef } from 'react';
 import { usePage } from '../lib/usePage.js';
+import { homeLd } from '../data/jsonld.js';
 
 // Everything that belongs only to the homepage. It unmounts on every other route, so its scenes, timelines and observers are released there.
 export default function HomePage() {
   const { navRef } = useOutletContext();
   const refs = { heroRef: useRef(null), hostRef: useRef(null), copyRef: useRef(null), navRef };
   const { hash } = useLocation();
-  usePage();
+  usePage({ jsonLd: homeLd });
 
   // Arriving at a #section (a direct link, or a link from another route): the page is client-rendered and the pinned About block changes the
   // document height as it settles, so the first jump can land short. Jump again as the layout settles, but only until the visitor scrolls.

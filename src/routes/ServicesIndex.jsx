@@ -8,6 +8,8 @@ export default function ServicesIndex() {
     title: 'Services | Hello Pixel Media',
     description: 'SEO, Google Ads, web and app development, Meta advertising, social media marketing and video production from Hello Pixel Media in Mumbai and Bengaluru.',
     path: '/services',
+    noindex: true,        // Phase 1 placeholder: out of the index (meta and header) until its design and content are final
+    keepCanonical: true,  // the canonical stays on the page's own URL
   });
   return (
     <>

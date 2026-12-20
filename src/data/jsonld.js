@@ -7,6 +7,12 @@ export const organizationLd = {
   email: site.email, telephone: site.phones[0].href.replace('tel:', ''), sameAs: [site.instagram],
 };
 
+// Homepage: the organisation and the website. index.html carries the same graph for the shell; usePage owns the block (data-page-ld) from then on, so it is replaced, not duplicated.
+export const homeLd = {
+  '@context': 'https://schema.org',
+  '@graph': [organizationLd, { '@type': 'WebSite', '@id': `${site.url}/#website`, url: `${site.url}/`, name: site.name, publisher: { '@id': organizationLd['@id'] } }],
+};
+
 // FAQPage is deliberately not emitted: Google limits FAQ rich results to authoritative government and health sites, so it would add markup with no eligible benefit.
 export const serviceLd = (s) => ({
   '@context': 'https://schema.org',
