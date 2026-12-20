@@ -1,0 +1,93 @@
+{
+ "/": {
+  "ls": {},
+  "ss": {
+   "hpm-seen": "1"
+  },
+  "cookie": "",
+  "idb": [],
+  "caches": [],
+  "sw": 0,
+  "hosts": {
+   "localhost:4205": 74
+  },
+  "set_cookie_header": false
+ },
+ "/services/seo": {
+  "ls": {},
+  "ss": {
+   "hpm-seen": "1"
+  },
+  "cookie": "",
+  "idb": [],
+  "caches": [],
+  "sw": 0,
+  "hosts": {
+   "localhost:4205": 46
+  },
+  "set_cookie_header": false
+ },
+ "/services/web-development": {
+  "ls": {},
+  "ss": {
+   "hpm-seen": "1"
+  },
+  "cookie": "",
+  "idb": [],
+  "caches": [],
+  "sw": 0,
+  "hosts": {
+   "localhost:4205": 41
+  },
+  "set_cookie_header": false
+ },
+ "/about": {
+  "ls": {},
+  "ss": {
+   "hpm-seen": "1"
+  },
+  "cookie": "",
+  "idb": [],
+  "caches": [],
+  "sw": 0,
+  "hosts": {
+   "localhost:4205": 33
+  },
+  "set_cookie_header": false
+ },
+ "/blog": {
+  "ls": {},
+  "ss": {
+   "hpm-seen": "1"
+  },
+  "cookie": "",
+  "idb": [],
+  "caches": [],
+  "sw": 0,
+  "hosts": {
+   "localhost:4205": 39
+  },
+  "set_cookie_header": false
+ },
+ "/blog/steel-group-corporate-video-storytelling": {
+  "ls": {},
+  "ss": {
+   "hpm-seen": "1"
+  },
+  "cookie": "",
+  "idb": [],
+  "caches": [],
+  "sw": 0,
+  "hosts": {
+   "localhost:4205": 32
+  },
+  "set_cookie_header": false
+ },
+ "_context_cookies": [],
+ "_pause_buttons": [
+  "Pause automatic swapping",
+  "Pause automatic swapping"
+ ],
+ "_after_pause_ls": {},
+ "_final_cookies": []
+}

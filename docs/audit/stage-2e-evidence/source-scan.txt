@@ -1,0 +1,79 @@
+# Source scans (run from repo root, 2026-12-20). Output trimmed to matches.
+## <form|<input|<textarea|<select|onSubmit|fetch\(|XMLHttpRequest|sendBeacon
+src/scene/createSocialTunnelScene.js:79:  fetch(metaUrl).then((r) => r.json()).then((j) => { meta = j; if (++loaded === 3 && !disposed) build(); }).catch((e) =>
+## storage APIs
+index.html:24:<script>try{var d=document.documentElement;if(sessionStorage.getItem("hpm-seen"))d.className="pl-skip";else if(!matchMedia("(prefers-reduced-motio
+src/lib/motionPref.js:6:try { paused = localStorage.getItem(KEY) === 'paused'; } catch (e) { /* storage blocked: keep it in memory */ }
+src/lib/motionPref.js:13:  try { localStorage.setItem(KEY, paused ? 'paused' : 'on'); } catch (e) { /* ignore */ }
+src/lib/usePage.js:4:// for that history entry (saved on scroll in a Map, kept across reloads in sessionStorage). A #hash is left to its page.
+src/lib/usePage.js:12:try { Object.entries(JSON.parse(sessionStorage.getItem(STORE) || '{}')).forEach(([k, v]) => saved.set(k, v)); } catch { /* storage blocked
+src/lib/usePage.js:16:addEventListener('pagehide', () => { try { sessionStorage.setItem(STORE, JSON.stringify(Object.fromEntries([...saved].slice(-60)))); } cat
+src/lib/preloader.js:129:  try { if (sessionStorage.getItem('hpm-seen')) { html.classList.remove('pl-skip'); el?.remove(); el = null; revealed = true; waiters.l
+## tracker names (case-insensitive, whole-word)
+src/data/articles/steel-group.js:73:    p('Typography is easy to treat as decoration, but in a presentation it is part of the information. Consistent sizes, wei
+src/data/articles/future-kart.js:90:      ['What persuades', 'Appeal, convenience, price', 'Clarity, competence, reliability'],
+src/data/about-content.js:54:      { id: 'mission', title: 'Our Mission', text: 'To combine design, technology and strategy so every digital experience has clar
+## external absolute URLs in code (counts)
+   7 https://hellopixelmedia.com/
+   4 https://www.instagram.com/hellopixelmedia/
+   4 https://schema.org
+   3 https://support.google.com/youtube/answer/12220281
+   3 https://hellopixelmedia.com/brand/hpm-logo.png
+   2 https://www.facebook.com/business/help/1438417719786914
+   2 https://wa.me/
+   2 https://help.pinterest.com/en/guide/guide-to-creating-pins
+   2 https://help.pinterest.com/en/business/article/pin-stats
+   2 https://einvoice.gst.gov.in/faqs
+   2 https://business.linkedin.com/content/lem/business/us/en/marketing-solutions/company-pages/best-practices.html
+   1 https://www.linkedin.com/sharing/share-offsite/
+   1 https://www.google.com/search
+   1 https://www.ascionline.in/
+   1 https://hellopixelmedia.com
+   1 https://external
+   1 http://www.w3.org/2000/svg
+## setPaused callers
+src/lib/motionPref.js:11:export function setPaused(v) {
+## npm licences
+dependencies gsap 3.15.1 Standard 'no charge' license: https://gsap.com/standard-license.
+dependencies react 19.3.1 MIT
+dependencies react-dom 19.3.1 MIT
+dependencies react-router 8.5.4 MIT
+dependencies three 0.170.0 MIT
+dependencies vgpu 0.3.1 MIT
+devDependencies @vitejs/plugin-react 6.3.1 MIT
+devDependencies puppeteer-core 26.1.0 Apache-2.0
+devDependencies shadcn ^4.24.1 MIT
+devDependencies vite 8.4.2 MIT
+
+## tracker scan note: the only hits above are the English word "clarity" in article/about prose (not Microsoft Clarity); no tracker script, pixel or SDK exists
+
+## external absolute URLs in code (count url)
+   7 https://hellopixelmedia.com/
+   4 https://www.instagram.com/hellopixelmedia/
+   4 https://schema.org
+   3 https://support.google.com/youtube/answer/12220281
+   3 https://hellopixelmedia.com/brand/hpm-logo.png
+   2 https://www.facebook.com/business/help/1438417719786914
+   2 https://wa.me/
+   2 https://help.pinterest.com/en/guide/guide-to-creating-pins
+   2 https://help.pinterest.com/en/business/article/pin-stats
+   2 https://einvoice.gst.gov.in/faqs
+   2 https://business.linkedin.com/content/lem/business/us/en/marketing-solutions/company-pages/best-practices.html
+   1 https://www.linkedin.com/sharing/share-offsite/
+   1 https://www.google.com/search
+   1 https://www.ascionline.in/
+   1 https://hellopixelmedia.com
+   1 https://external
+   1 http://www.w3.org/2000/svg
+
+## npm direct dependency licences
+dependencies gsap 3.15.1 Standard 'no charge' license: https://gsap.com/standard-license.
+dependencies react 19.3.1 MIT
+dependencies react-dom 19.3.1 MIT
+dependencies react-router 8.5.4 MIT
+dependencies three 0.170.0 MIT
+dependencies vgpu 0.3.1 MIT
+devDependencies @vitejs/plugin-react 6.3.1 MIT
+devDependencies puppeteer-core 26.1.0 Apache-2.0
+devDependencies shadcn ^4.24.1 MIT
+devDependencies vite 8.4.2 MIT
