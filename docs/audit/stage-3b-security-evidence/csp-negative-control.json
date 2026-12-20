@@ -1,0 +1,10 @@
+{
+ "policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; media-src 'self'; connect-src 'self'",
+ "routes": 34,
+ "violations": {
+  "script-src-elem | inline | ": 34,
+  "style-src-elem | inline | ": 36,
+  "style-src-attr | inline | ": 340,
+  "img-src | data | ": 2
+ }
+}

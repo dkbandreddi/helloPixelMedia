@@ -1,0 +1,6 @@
+dist/ at 3e615f4 build: 225 files. Hidden files: only .htaccess. Extensions: webp 76, js 54, css 29, jpg 27, html 18, png 7, woff2 5, svg 2, xml 1, webm 1, txt 1, mp4 1, mov 1, json 1 (images/social-tunnel/atlas.json), htaccess 1.
+Absent: .env, .git, .map, .md, .log, backups, archives, original masters (moved to the external archive in 3A.2), fps meter, legacy hero, tool scripts.
+JS risk APIs in dist JS: eval 0, new Function 0, WebAssembly 0, Worker 0, importScripts 0, createObjectURL 0, document.write 0, sendBeacon 0, XMLHttpRequest 0, WebSocket 0. innerHTML occurs only in React's own DOM code. postMessage: AeroShards MessageChannel only. toDataURL: three.js internals.
+External hosts appearing in JS are link targets or attribution strings (Instagram, wa.me, linkedin, article sources, mixkit credit text, schema.org, w3.org namespaces); no runtime fetch or script/style/font load from a third party. One fetch(): same-origin atlas.json.
+Browser API use: clipboard write and navigator.share (user click), navigator.gpu (WebGPU). No camera, microphone, geolocation, notifications, device sensors, fullscreen, payment, USB or Bluetooth.
+Storage: sessionStorage hpm-seen, hpm-scroll (scroll offsets); localStorage hpm-motion. No personal data.

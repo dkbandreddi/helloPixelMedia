@@ -1,6 +1,6 @@
 # Project roadmap (stage-based)
 
-Last updated 2026-12-20 (Stage 3A.2 complete). This is the stage roadmap. The performance-only plan stays in `docs/performance/roadmap.md` (not changed). Reports live in `docs/audit/`.
+Last updated 2026-12-20 (Stage 3B.0 security investigation done). This is the stage roadmap. The performance-only plan stays in `docs/performance/roadmap.md` (not changed). Reports live in `docs/audit/`.
 
 ## Status
 
@@ -15,6 +15,7 @@ Last updated 2026-12-20 (Stage 3A.2 complete). This is the stage roadmap. The pe
 | 3A | Production readiness and final QA | Complete (acceptance passed; D1 accessible-name defect fixed and verified) | `audit/stage-3a-acceptance.md` |
 | 3A.1 | Final cleanup investigation | Complete (commits `82d29e3`, `729625c`) | `audit/stage-3a-final-cleanup-investigation.md` |
 | 3A.2 | Final cleanup and optimisation | Complete (committed locally, not pushed) | `audit/stage-3a-final-cleanup-implementation.md` |
+| 3B.0 | Website security investigation | Complete (investigation only, uncommitted; 0 Critical/High, 1 Medium hosting-config item; remediation awaits approval) | `audit/stage-3b-security-investigation.md` |
 | 3B | Hosting, migration and deployment | Pending (needs approval) | n/a |
 | 3C | Post-launch verification | Pending | n/a |
 
