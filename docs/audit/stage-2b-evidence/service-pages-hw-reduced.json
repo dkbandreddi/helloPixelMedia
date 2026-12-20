@@ -1,0 +1,378 @@
+{
+ "social-media-marketing": {
+  "page_height": 17104,
+  "top": {
+   "owners": {
+    "e 10": [
+     60.3,
+     3.07
+    ],
+    "Ya 10": [
+     4.0,
+     0.07
+    ],
+    "Te 726": [
+     60.3,
+     3.6
+    ]
+   },
+   "raf_total": 124.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "mid": {
+   "owners": {
+    "e 10": [
+     60.3,
+     3.0
+    ],
+    "Ya 10": [
+     4.0,
+     0.03
+    ],
+    "Te 726": [
+     60.3,
+     4.03
+    ]
+   },
+   "raf_total": 124.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "bottom": {
+   "owners": {
+    "e 10": [
+     60.3,
+     2.8
+    ],
+    "Ya 10": [
+     4.0,
+     0.03
+    ],
+    "Te 726": [
+     60.3,
+     3.63
+    ]
+   },
+   "raf_total": 124.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "after_nav_to_about": {
+   "owners": {
+    "e 10": [
+     60.0,
+     2.9
+    ],
+    "Ya 10": [
+     4.0,
+     0.0
+    ],
+    "Te 726": [
+     60.0,
+     3.3
+    ]
+   },
+   "raf_total": 124.0,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "errors": []
+ },
+ "seo": {
+  "page_height": 8952,
+  "top": {
+   "owners": {
+    "e 10": [
+     60.3,
+     2.23
+    ],
+    "Ya 10": [
+     4.0,
+     0.1
+    ],
+    "Te 726": [
+     60.3,
+     4.6
+    ]
+   },
+   "raf_total": 124.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "mid": {
+   "owners": {
+    "e 10": [
+     60.3,
+     2.87
+    ],
+    "Ya 10": [
+     4.0,
+     0.0
+    ],
+    "Te 726": [
+     60.3,
+     4.07
+    ]
+   },
+   "raf_total": 124.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "bottom": {
+   "owners": {
+    "e 10": [
+     60.3,
+     2.87
+    ],
+    "Ya 10": [
+     4.0,
+     0.0
+    ],
+    "Te 726": [
+     60.3,
+     4.13
+    ]
+   },
+   "raf_total": 124.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "after_nav_to_about": {
+   "owners": {
+    "e 10": [
+     60.0,
+     3.47
+    ],
+    "Ya 10": [
+     4.0,
+     0.0
+    ],
+    "Te 726": [
+     60.0,
+     3.73
+    ]
+   },
+   "raf_total": 124.0,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "errors": []
+ },
+ "video-production": {
+  "page_height": 12264,
+  "top": {
+   "owners": {
+    "e 10": [
+     60.3,
+     3.37
+    ],
+    "Ya 10": [
+     4.0,
+     0.17
+    ],
+    "Te 726": [
+     60.3,
+     3.63
+    ]
+   },
+   "raf_total": 124.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "mid": {
+   "owners": {
+    "u 10": [
+     4.0,
+     0.07
+    ],
+    "e 10": [
+     60.3,
+     2.7
+    ],
+    "Ya 10": [
+     4.0,
+     0.0
+    ],
+    "Te 726": [
+     60.3,
+     3.4
+    ]
+   },
+   "raf_total": 128.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "bottom": {
+   "owners": {
+    "e 10": [
+     60.0,
+     3.03
+    ],
+    "Ya 10": [
+     4.0,
+     0.03
+    ],
+    "Te 726": [
+     60.0,
+     3.73
+    ]
+   },
+   "raf_total": 124.0,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "after_nav_to_about": {
+   "owners": {
+    "e 10": [
+     60.3,
+     3.17
+    ],
+    "Ya 10": [
+     4.0,
+     0.03
+    ],
+    "Te 726": [
+     60.3,
+     3.6
+    ]
+   },
+   "raf_total": 124.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "errors": []
+ },
+ "tv-commercials-digital-ads": {
+  "page_height": 12575,
+  "top": {
+   "owners": {
+    "e 10": [
+     60.0,
+     2.67
+    ],
+    "Ya 10": [
+     4.0,
+     0.03
+    ],
+    "Te 726": [
+     60.0,
+     3.77
+    ]
+   },
+   "raf_total": 124.0,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "mid": {
+   "owners": {
+    "u 10": [
+     4.0,
+     0.1
+    ],
+    "e 10": [
+     60.3,
+     3.3
+    ],
+    "Ya 10": [
+     4.0,
+     0.1
+    ],
+    "Te 726": [
+     60.3,
+     4.0
+    ]
+   },
+   "raf_total": 128.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "bottom": {
+   "owners": {
+    "e 10": [
+     60.3,
+     2.63
+    ],
+    "Ya 10": [
+     4.0,
+     0.07
+    ],
+    "Te 726": [
+     60.3,
+     4.1
+    ]
+   },
+   "raf_total": 124.6,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "after_nav_to_about": {
+   "owners": {
+    "e 10": [
+     60.0,
+     3.33
+    ],
+    "Ya 10": [
+     4.0,
+     0.0
+    ],
+    "Te 726": [
+     60.0,
+     4.07
+    ]
+   },
+   "raf_total": 124.0,
+   "gl_live": 0,
+   "gl_sizes": [],
+   "orphans": 0,
+   "loaf": 0,
+   "videos": []
+  },
+  "errors": []
+ }
+}

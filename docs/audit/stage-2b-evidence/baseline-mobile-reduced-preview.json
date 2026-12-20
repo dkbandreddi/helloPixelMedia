@@ -1,0 +1,1229 @@
+{
+ "mobile": {
+  "hero": {
+   "cpu_task_pct": 101.6,
+   "script_pct": 1.3,
+   "layout_pct": 0.0,
+   "heap_mb": 10.2,
+   "nodes": 3894,
+   "listeners": 802,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 138.4,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     44.8,
+     1.97
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     44.8,
+     7.53
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.07
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     44.8,
+     3.12
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.2,
+   "shader_links_total": 5,
+   "shader_link_ms_total": 0,
+   "io": 27,
+   "ro": 16,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 526x1363 ve three.module-BR51YtD3.js:3824",
+    "webgl2 564x464 ve three.module-BR51YtD3.js:3824",
+    "2d 390x844 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 14,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 10
+    }
+   }
+  },
+  "about": {
+   "cpu_task_pct": 100.5,
+   "script_pct": 1.5,
+   "layout_pct": 0.0,
+   "heap_mb": 10.1,
+   "nodes": 3898,
+   "listeners": 802,
+   "recalc_per_s": 43.2,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 190.8,
+   "owners": {
+    "u index-kYbT4oYJ.js:10": [
+     14.0,
+     0.12
+    ],
+    "e index-kYbT4oYJ.js:10": [
+     43.2,
+     1.48
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     43.2,
+     8.18
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.0
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     43.2,
+     2.82
+    ],
+    "Q createAboutParticleScene-D7CpkE8x.js:108": [
+     43.2,
+     1.73
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 27,
+   "ro": 16,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 468x1212 ve three.module-BR51YtD3.js:3824",
+    "webgl2 564x464 ve three.module-BR51YtD3.js:3824",
+    "2d 390x844 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 14,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 10
+    }
+   }
+  },
+  "services": {
+   "cpu_task_pct": 10.4,
+   "script_pct": 1.4,
+   "layout_pct": 0.0,
+   "heap_mb": 9.7,
+   "nodes": 4130,
+   "listeners": 827,
+   "recalc_per_s": 60.7,
+   "layouts_per_s": 1.0,
+   "raf_total_per_s": 172.5,
+   "owners": {
+    "u index-kYbT4oYJ.js:10": [
+     30.0,
+     0.83
+    ],
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     2.4
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.12
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     60.0,
+     5.48
+    ],
+    "_ index-kYbT4oYJ.js:14": [
+     0.5,
+     0.12
+    ],
+    "g index-kYbT4oYJ.js:14": [
+     18.0,
+     2.6
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 107.5,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 27,
+   "ro": 17,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 468x1212 ve three.module-BR51YtD3.js:3824",
+    "webgl2 564x464 ve three.module-BR51YtD3.js:3824",
+    "2d 390x844 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 14,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 11
+    }
+   }
+  },
+  "modal_open": {
+   "cpu_task_pct": 6.3,
+   "script_pct": 0.6,
+   "layout_pct": 0.0,
+   "heap_mb": 11.2,
+   "nodes": 4134,
+   "listeners": 840,
+   "recalc_per_s": 60.2,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 124.4,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     3.82
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.08
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     60.2,
+     0.95
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 27,
+   "ro": 17,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 468x1212 ve three.module-BR51YtD3.js:3824",
+    "webgl2 564x464 ve three.module-BR51YtD3.js:3824",
+    "2d 390x844 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 15,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 11
+    }
+   }
+  },
+  "modal_closed": {
+   "cpu_task_pct": 10.6,
+   "script_pct": 1.2,
+   "layout_pct": 0.0,
+   "heap_mb": 11.0,
+   "nodes": 4134,
+   "listeners": 858,
+   "recalc_per_s": 60.5,
+   "layouts_per_s": 1.0,
+   "raf_total_per_s": 142.9,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     2.93
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.07
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     60.2,
+     5.35
+    ],
+    "_ index-kYbT4oYJ.js:14": [
+     0.5,
+     0.07
+    ],
+    "g index-kYbT4oYJ.js:14": [
+     18.0,
+     2.32
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 108.2,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 27,
+   "ro": 17,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 468x1212 ve three.module-BR51YtD3.js:3824",
+    "webgl2 564x464 ve three.module-BR51YtD3.js:3824",
+    "2d 390x844 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 15,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 11
+    }
+   }
+  },
+  "after_5_modal_cycles": {
+   "cpu_task_pct": 11.3,
+   "script_pct": 1.2,
+   "layout_pct": 0.0,
+   "heap_mb": 11.7,
+   "nodes": 4135,
+   "listeners": 858,
+   "recalc_per_s": 60.7,
+   "layouts_per_s": 1.0,
+   "raf_total_per_s": 142.5,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     2.65
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.1
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     60.0,
+     5.3
+    ],
+    "_ index-kYbT4oYJ.js:14": [
+     0.5,
+     0.1
+    ],
+    "g index-kYbT4oYJ.js:14": [
+     18.0,
+     2.22
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 107.5,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 27,
+   "ro": 17,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 468x1212 ve three.module-BR51YtD3.js:3824",
+    "webgl2 564x464 ve three.module-BR51YtD3.js:3824",
+    "2d 390x844 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 15,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 11
+    }
+   }
+  },
+  "bottom": {
+   "cpu_task_pct": 17.1,
+   "script_pct": 1.5,
+   "layout_pct": 0.1,
+   "heap_mb": 12.5,
+   "nodes": 4253,
+   "listeners": 860,
+   "recalc_per_s": 61.0,
+   "layouts_per_s": 3.5,
+   "raf_total_per_s": 184.0,
+   "owners": {
+    "u index-kYbT4oYJ.js:10": [
+     60.0,
+     5.77
+    ],
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     2.7
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.02
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     60.0,
+     5.0
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 818.8,
+   "shader_links_total": 8,
+   "shader_link_ms_total": 0,
+   "io": 21,
+   "ro": 19,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 468x1212 ve three.module-BR51YtD3.js:3824",
+    "webgl2 564x464 ve three.module-BR51YtD3.js:3824",
+    "2d 390x844 index-kYbT4oYJ.js:10",
+    "webgl2 76x888 ve three.module-BR51YtD3.js:3824"
+   ],
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 16,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 13
+    }
+   }
+  },
+  "home_after_3_roundtrips_fullloads": {
+   "cpu_task_pct": 101.5,
+   "script_pct": 1.4,
+   "layout_pct": 0.0,
+   "heap_mb": 11.0,
+   "nodes": 3894,
+   "listeners": 802,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 139.0,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     45.0,
+     1.8
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     45.0,
+     8.1
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.13
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     45.0,
+     2.97
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 5,
+   "shader_link_ms_total": 0,
+   "io": 27,
+   "ro": 16,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 526x1363 ve three.module-BR51YtD3.js:3824",
+    "webgl2 564x464 ve three.module-BR51YtD3.js:3824",
+    "2d 390x844 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 14,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 10
+    }
+   }
+  },
+  "about_route_spa": {
+   "cpu_task_pct": 3.5,
+   "script_pct": 0.7,
+   "layout_pct": 0.0,
+   "heap_mb": 7.8,
+   "nodes": 1053,
+   "listeners": 418,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 124.0,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     2.0
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.1
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     60.0,
+     3.87
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 5,
+   "shader_link_ms_total": 0,
+   "io": 15,
+   "ro": 1,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "2d 390x844 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 0,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 2,
+   "canvases_tracked": 14,
+   "live_listeners": {
+    "window": {
+     "scroll": 2,
+     "resize": 3
+    },
+    "document": {
+     "scroll": 1,
+     "visibilitychange": 4
+    }
+   }
+  },
+  "home_after_spa_return": {
+   "cpu_task_pct": 101.1,
+   "script_pct": 1.3,
+   "layout_pct": 0.0,
+   "heap_mb": 11.5,
+   "nodes": 3911,
+   "listeners": 802,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 139.2,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     45.0,
+     1.57
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     45.0,
+     7.65
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.2,
+     0.0
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     45.0,
+     3.08
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 10,
+   "shader_link_ms_total": 0,
+   "io": 27,
+   "ro": 16,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "2d 390x844 index-kYbT4oYJ.js:10",
+    "webgl2 526x1363 ve three.module-BR51YtD3.js:3824",
+    "webgl2 564x464 ve three.module-BR51YtD3.js:3824"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 2,
+   "canvases_tracked": 25,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 10
+    }
+   }
+  },
+  "home_after_3_spa_roundtrips": {
+   "cpu_task_pct": 100.8,
+   "script_pct": 1.3,
+   "layout_pct": 0.0,
+   "heap_mb": 12.2,
+   "nodes": 3933,
+   "listeners": 802,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 140.7,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     45.5,
+     1.73
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     45.5,
+     8.33
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.2,
+     0.05
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     45.5,
+     2.62
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 20,
+   "shader_link_ms_total": 0,
+   "io": 27,
+   "ro": 16,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "2d 390x844 index-kYbT4oYJ.js:10",
+    "webgl2 526x1363 ve three.module-BR51YtD3.js:3824",
+    "webgl2 564x464 ve three.module-BR51YtD3.js:3824"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 6,
+   "canvases_tracked": 47,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 10
+    }
+   }
+  },
+  "errors": [],
+  "cfg": {
+   "viewport": {
+    "width": 390,
+    "height": 844
+   },
+   "device_scale_factor": 2,
+   "is_mobile": true,
+   "has_touch": true
+  }
+ },
+ "reduced": {
+  "hero": {
+   "cpu_task_pct": 4.3,
+   "script_pct": 0.6,
+   "layout_pct": 0.0,
+   "heap_mb": 7.5,
+   "nodes": 2964,
+   "listeners": 595,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.0,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     5.0
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.07
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.2,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 23,
+   "ro": 18,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1296x702 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 1440x900 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 18,
+   "live_listeners": {
+    "window": {
+     "scroll": 2,
+     "resize": 5,
+     "pointermove": 3,
+     "blur": 3
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 6
+    }
+   }
+  },
+  "about": {
+   "cpu_task_pct": 4.5,
+   "script_pct": 0.6,
+   "layout_pct": 0.0,
+   "heap_mb": 8.2,
+   "nodes": 2964,
+   "listeners": 595,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.2,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     4.4
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.1
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 23,
+   "ro": 18,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1296x702 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 1440x900 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 18,
+   "live_listeners": {
+    "window": {
+     "scroll": 2,
+     "resize": 5,
+     "pointermove": 3,
+     "blur": 3
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 6
+    }
+   }
+  },
+  "services": {
+   "cpu_task_pct": 4.4,
+   "script_pct": 0.6,
+   "layout_pct": 0.0,
+   "heap_mb": 8.2,
+   "nodes": 2991,
+   "listeners": 596,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.2,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     4.55
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.05
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 23,
+   "ro": 18,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1296x702 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 1440x900 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 18,
+   "live_listeners": {
+    "window": {
+     "scroll": 3,
+     "resize": 5,
+     "pointermove": 3,
+     "blur": 3
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 6
+    }
+   }
+  },
+  "modal_open": {
+   "cpu_task_pct": 5.6,
+   "script_pct": 0.5,
+   "layout_pct": 0.0,
+   "heap_mb": 9.4,
+   "nodes": 2996,
+   "listeners": 609,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.0,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     4.85
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.0
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 23,
+   "ro": 18,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1296x702 ve three.module-BR51YtD3.js:3824",
+    "2d 691x571 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 1440x900 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 19,
+   "live_listeners": {
+    "window": {
+     "scroll": 3,
+     "resize": 5,
+     "pointermove": 3,
+     "blur": 3
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 6
+    }
+   }
+  },
+  "modal_closed": {
+   "cpu_task_pct": 4.6,
+   "script_pct": 0.6,
+   "layout_pct": 0.0,
+   "heap_mb": 9.4,
+   "nodes": 2996,
+   "listeners": 609,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.0,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     4.93
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.05
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 23,
+   "ro": 18,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1296x702 ve three.module-BR51YtD3.js:3824",
+    "2d 691x571 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 1440x900 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 19,
+   "live_listeners": {
+    "window": {
+     "scroll": 3,
+     "resize": 5,
+     "pointermove": 3,
+     "blur": 3
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 6
+    }
+   }
+  },
+  "after_5_modal_cycles": {
+   "cpu_task_pct": 4.5,
+   "script_pct": 0.6,
+   "layout_pct": 0.0,
+   "heap_mb": 9.8,
+   "nodes": 2996,
+   "listeners": 609,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.0,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     4.77
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.03
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 23,
+   "ro": 18,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1296x702 ve three.module-BR51YtD3.js:3824",
+    "2d 691x571 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 1440x900 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 19,
+   "live_listeners": {
+    "window": {
+     "scroll": 3,
+     "resize": 5,
+     "pointermove": 3,
+     "blur": 3
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 6
+    }
+   }
+  },
+  "bottom": {
+   "cpu_task_pct": 4.4,
+   "script_pct": 0.5,
+   "layout_pct": 0.0,
+   "heap_mb": 9.8,
+   "nodes": 2996,
+   "listeners": 608,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.2,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     4.25
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.05
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 23,
+   "ro": 18,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1296x702 ve three.module-BR51YtD3.js:3824",
+    "2d 691x571 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 1440x900 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 19,
+   "live_listeners": {
+    "window": {
+     "scroll": 2,
+     "resize": 5,
+     "pointermove": 3,
+     "blur": 3
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 6
+    }
+   }
+  },
+  "home_after_3_roundtrips_fullloads": {
+   "cpu_task_pct": 4.3,
+   "script_pct": 0.5,
+   "layout_pct": 0.0,
+   "heap_mb": 7.7,
+   "nodes": 2991,
+   "listeners": 595,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.2,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     4.32
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.02
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 23,
+   "ro": 18,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1296x702 ve three.module-BR51YtD3.js:3824",
+    "2d 1440x900 index-kYbT4oYJ.js:10",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 18,
+   "live_listeners": {
+    "window": {
+     "scroll": 2,
+     "resize": 5,
+     "pointermove": 3,
+     "blur": 3
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 6
+    }
+   }
+  },
+  "about_route_spa": {
+   "cpu_task_pct": 4.9,
+   "script_pct": 0.5,
+   "layout_pct": 0.0,
+   "heap_mb": 7.0,
+   "nodes": 1063,
+   "listeners": 391,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.4,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     4.2
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.2,
+     0.07
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 0,
+   "ro": 1,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "2d 1440x900 index-kYbT4oYJ.js:10"
+   ],
+   "gl_connected": 0,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 2,
+   "canvases_tracked": 18,
+   "live_listeners": {
+    "window": {
+     "scroll": 2,
+     "resize": 3
+    },
+    "document": {
+     "scroll": 1,
+     "visibilitychange": 2
+    }
+   }
+  },
+  "home_after_spa_return": {
+   "cpu_task_pct": 5.3,
+   "script_pct": 0.6,
+   "layout_pct": 0.0,
+   "heap_mb": 8.3,
+   "nodes": 3066,
+   "listeners": 601,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.4,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     4.45
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.2,
+     0.0
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 12,
+   "shader_link_ms_total": 0,
+   "io": 23,
+   "ro": 18,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "2d 1440x900 index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1296x702 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 2,
+   "canvases_tracked": 32,
+   "live_listeners": {
+    "window": {
+     "scroll": 2,
+     "resize": 5,
+     "pointermove": 3,
+     "blur": 3
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 6
+    }
+   }
+  },
+  "home_after_3_spa_roundtrips": {
+   "cpu_task_pct": 5.2,
+   "script_pct": 0.7,
+   "layout_pct": 0.0,
+   "heap_mb": 8.9,
+   "nodes": 3258,
+   "listeners": 613,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 64.2,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     5.07
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.07
+    ]
+   },
+   "longtasks": 0,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 24,
+   "shader_link_ms_total": 0,
+   "io": 23,
+   "ro": 18,
+   "ctx_live": [
+    "2d 300x150 Lm index-kYbT4oYJ.js:10",
+    "2d 1440x900 index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1296x702 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1"
+   ],
+   "gl_connected": 2,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 6,
+   "canvases_tracked": 60,
+   "live_listeners": {
+    "window": {
+     "scroll": 2,
+     "resize": 5,
+     "pointermove": 3,
+     "blur": 3
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 6
+    }
+   }
+  },
+  "errors": [],
+  "cfg": {
+   "viewport": {
+    "width": 1440,
+    "height": 900
+   },
+   "reduced_motion": "reduce"
+  }
+ }
+}

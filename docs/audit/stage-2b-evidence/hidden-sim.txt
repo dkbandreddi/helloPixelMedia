@@ -1,0 +1,12 @@
+hero 
+  visible: {'_rafBugFix 15670': 27.7, 'frame 755': 27.7, '_sync 15913': 4.0, 'tick 17707': 27.7} 
+  hidden : {'_rafBugFix 15670': 60.3, '_sync 15913': 4.0, 'tick 17707': 60.3} 
+  resumed: {'_rafBugFix 15670': 30.3, 'frame 755': 30.3, '_sync 15913': 4.0, 'tick 17707': 30.3}
+process 
+  visible: {'_tick 23937': 23.3, '_rafBugFix 15670': 23.3, 'frame 755': 23.3, '_sync 15913': 4.0, 'tick 17707': 23.3, 'tick 323': 23.3} 
+  hidden : {'_rafBugFix 15670': 60.0, '_sync 15913': 4.0, 'tick 17707': 60.0} 
+  resumed: {'_rafBugFix 15670': 23.3, 'frame 755': 23.3, '_sync 15913': 4.0, 'tick 17707': 23.3, 'tick 323': 23.3}
+contact 
+  visible: {'_tick 23937': 60.0, '_rafBugFix 15670': 60.0, '_sync 15913': 4.0, 'tick 17707': 60.0} 
+  hidden : {'_rafBugFix 15670': 60.0, '_sync 15913': 4.0, 'tick 17707': 60.0} 
+  resumed: {'_tick 23937': 60.0, '_rafBugFix 15670': 60.0, '_sync 15913': 4.0, 'tick 17707': 60.0}

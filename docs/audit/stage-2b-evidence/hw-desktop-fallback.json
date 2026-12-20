@@ -1,0 +1,248 @@
+{
+ "desktop": {
+  "hero": {
+   "cpu_task_pct": 8.2,
+   "script_pct": 3.9,
+   "layout_pct": 0.0,
+   "heap_mb": 10.4,
+   "proc_cpu_pct": {
+    "browser": 0.1,
+    "renderer": 15.7,
+    "GPU": 23.4
+   },
+   "nodes": 3896,
+   "listeners": 854,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 184.8,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     5.0
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     60.2,
+     8.32
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.2,
+     0.05
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     60.2,
+     23.77
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 0,
+   "loaf_ms": 0,
+   "loaf_max_total": 99,
+   "react_commits_per_s": 0.0,
+   "mutations_per_s": 0.2,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 34,
+   "ro": 20,
+   "ctx_live": [
+    "2d 1440x900 index-kYbT4oYJ.js:10",
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 0,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 19,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 6,
+     "pointermove": 5,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 12
+    }
+   }
+  },
+  "services": {
+   "cpu_task_pct": 13.4,
+   "script_pct": 3.2,
+   "layout_pct": 0.0,
+   "heap_mb": 10.9,
+   "proc_cpu_pct": {
+    "browser": 0.2,
+    "renderer": 24.2,
+    "GPU": 28.6
+   },
+   "nodes": 4128,
+   "listeners": 880,
+   "recalc_per_s": 60.4,
+   "layouts_per_s": 1.0,
+   "raf_total_per_s": 237.7,
+   "owners": {
+    "u index-kYbT4oYJ.js:10": [
+     33.5,
+     1.18
+    ],
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     4.28
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     60.0,
+     7.45
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.05
+    ],
+    "Object.h [as wake] PixelCard-Cnv_phrZ.js:1": [
+     1.5,
+     0.6
+    ],
+    "Q createAboutParticleScene-D7CpkE8x.js:108": [
+     60.0,
+     11.2
+    ],
+    "_ index-kYbT4oYJ.js:14": [
+     0.5,
+     0.15
+    ],
+    "g index-kYbT4oYJ.js:14": [
+     18.2,
+     3.58
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 0,
+   "loaf_ms": 0,
+   "loaf_max_total": 214,
+   "react_commits_per_s": 0.5,
+   "mutations_per_s": 157.5,
+   "shader_links_total": 7,
+   "shader_link_ms_total": 0,
+   "io": 34,
+   "ro": 21,
+   "ctx_live": [
+    "2d 1440x900 index-kYbT4oYJ.js:10",
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 0,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 19,
+   "live_listeners": {
+    "window": {
+     "scroll": 6,
+     "resize": 6,
+     "pointermove": 5,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 13
+    }
+   }
+  },
+  "bottom": {
+   "cpu_task_pct": 26.0,
+   "script_pct": 1.5,
+   "layout_pct": 0.1,
+   "heap_mb": 11.2,
+   "proc_cpu_pct": {
+    "browser": 0.1,
+    "renderer": 33.6,
+    "GPU": 27.8
+   },
+   "nodes": 4311,
+   "listeners": 924,
+   "recalc_per_s": 62.7,
+   "layouts_per_s": 4.5,
+   "raf_total_per_s": 184.6,
+   "owners": {
+    "u index-kYbT4oYJ.js:10": [
+     60.2,
+     5.95
+    ],
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     3.05
+    ],
+    "m index-kYbT4oYJ.js:10": [
+     60.2,
+     4.47
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.05
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 1,
+   "loaf_ms": 51,
+   "loaf_max_total": 214,
+   "react_commits_per_s": 0.0,
+   "mutations_per_s": 833.2,
+   "shader_links_total": 10,
+   "shader_link_ms_total": 0,
+   "io": 32,
+   "ro": 27,
+   "ctx_live": [
+    "2d 1440x900 index-kYbT4oYJ.js:10",
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315",
+    "webgl2 374x672 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x180 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 0,
+   "gl_connected": 5,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 25,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 6,
+     "pointermove": 6,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 16
+    }
+   }
+  },
+  "errors": [],
+  "cfg": {
+   "viewport": {
+    "width": 1440,
+    "height": 900
+   }
+  }
+ }
+}

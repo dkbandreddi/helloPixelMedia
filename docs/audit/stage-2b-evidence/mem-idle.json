@@ -1,0 +1,80 @@
+[
+ {
+  "cycle": 0,
+  "heap_mb": 11.56,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 2,
+  "heap_mb": 11.7,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 4,
+  "heap_mb": 11.73,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 6,
+  "heap_mb": 11.74,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 8,
+  "heap_mb": 11.58,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 10,
+  "heap_mb": 11.84,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 12,
+  "heap_mb": 11.75,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 14,
+  "heap_mb": 11.81,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 16,
+  "heap_mb": 11.73,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 18,
+  "heap_mb": 11.75,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 20,
+  "heap_mb": 11.84,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 22,
+  "heap_mb": 11.77,
+  "nodes": 3899,
+  "listeners": 858
+ },
+ {
+  "cycle": 24,
+  "heap_mb": 11.76,
+  "nodes": 3899,
+  "listeners": 858
+ }
+]

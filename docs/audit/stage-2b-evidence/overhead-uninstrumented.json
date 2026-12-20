@@ -1,0 +1,31 @@
+{
+ "desktop": {
+  "services": {
+   "cpu_task_pct": 45.1,
+   "script_pct": 1.2,
+   "layout_pct": 0.0,
+   "heap_mb": 10.5,
+   "nodes": 4157,
+   "listeners": 879,
+   "recalc_per_s": 59.7,
+   "layouts_per_s": 1.0
+  },
+  "bottom": {
+   "cpu_task_pct": 21.0,
+   "script_pct": 0.9,
+   "layout_pct": 0.1,
+   "heap_mb": 12.2,
+   "nodes": 4313,
+   "listeners": 923,
+   "recalc_per_s": 62.7,
+   "layouts_per_s": 4.5
+  },
+  "errors": [],
+  "cfg": {
+   "viewport": {
+    "width": 1440,
+    "height": 900
+   }
+  }
+ }
+}

@@ -116,3 +116,6 @@ No source files were changed in 2A.1; the final `npm run build:static` was run o
 
 ### Correction to section 15
 The statement that Firefox and WebKit were untested is replaced by section 16, item 3, with the real-Safari/iOS and WebKit Tab-order caveats above.
+
+### Closure note (2026-12-19)
+Stage 2A and 2A.1 were approved with the documented limitations. The work was committed together with all other pending work in `dae1404` ("added services and blogs") before I could separate it, so no separate Stage 2A commit exists. Accepted as deferred: physical Safari/iOS, WebKit keyboard focus, screen reader, real-GPU performance, Apache verification, the unreproducible historical `dist` baseline. Outstanding for a later SEO/prerender stage: `/services` is client-rendered only.

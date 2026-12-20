@@ -1,0 +1,42 @@
+[
+ {
+  "count": 2,
+  "sample": "native:<div>",
+  "path_tail": "synthetic:-[element:1] > synthetic:(GC roots)-[element:10] > synthetic:(Global handles)-[internal:1 / V8PerContextData::context_] > object:Window [JSGlobalObject] / http://127.0.0-[property:_scrollTop] > closure:cachingFunc-[internal:context]"
+ },
+ {
+  "count": 1,
+  "sample": "native:<canvas width=\"1\" height=\"1\">",
+  "path_tail": "native:IntersectionObserver-[element:3] > native:IntersectionObserverDelegate-[element:1] > native:V8IntersectionObserverCallback-[element:1] > closure:-[internal:context] > native:CanvasRenderingContext2D-[element:7]"
+ },
+ {
+  "count": 1,
+  "sample": "native:<canvas height=\"256\" width=\"256\">",
+  "path_tail": "native:V8FrameCallback-[element:1] > native:V8FrameRequestCallback-[element:1] > closure:frame-[internal:context] > object:Array-[element:5] > object:Object-[property:cv]"
+ },
+ {
+  "count": 1,
+  "sample": "native:<canvas height=\"256\" width=\"256\">",
+  "path_tail": "native:V8FrameCallback-[element:1] > native:V8FrameRequestCallback-[element:1] > closure:frame-[internal:context] > object:Array-[element:6] > object:Object-[property:cv]"
+ },
+ {
+  "count": 1,
+  "sample": "native:<canvas height=\"256\" width=\"256\">",
+  "path_tail": "native:V8FrameCallback-[element:1] > native:V8FrameRequestCallback-[element:1] > closure:frame-[internal:context] > object:Array-[element:7] > object:Object-[property:cv]"
+ },
+ {
+  "count": 1,
+  "sample": "native:<canvas height=\"256\" width=\"256\">",
+  "path_tail": "native:V8FrameCallback-[element:1] > native:V8FrameRequestCallback-[element:1] > closure:frame-[internal:context] > object:Array-[element:1] > object:Object-[property:cv]"
+ },
+ {
+  "count": 1,
+  "sample": "native:<canvas height=\"256\" width=\"256\">",
+  "path_tail": "native:V8FrameCallback-[element:1] > native:V8FrameRequestCallback-[element:1] > closure:frame-[internal:context] > object:Array-[element:0] > object:Object-[property:cv]"
+ },
+ {
+  "count": 1,
+  "sample": "native:<canvas height=\"256\" width=\"256\">",
+  "path_tail": "native:V8FrameCallback-[element:1] > native:V8FrameRequestCallback-[element:1] > closure:frame-[internal:context] > object:Array-[element:4] > object:Object-[property:cv]"
+ }
+]

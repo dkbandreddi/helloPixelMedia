@@ -1,0 +1,846 @@
+{
+ "desktop": {
+  "hero": {
+   "cpu_task_pct": 17.2,
+   "script_pct": 13.6,
+   "layout_pct": 0.0,
+   "heap_mb": 14.8,
+   "proc_cpu_pct": {
+    "browser": 0.1,
+    "renderer": 25.7,
+    "GPU": 29.0
+   },
+   "nodes": 3900,
+   "listeners": 859,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 184.6,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     3.1
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.05
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     60.2,
+     15.28
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.2,
+     117.45
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 1,
+   "loaf_ms": 67,
+   "loaf_max_total": 106,
+   "mutations_per_s": 0.2,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 35,
+   "ro": 21,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 20,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5,
+     "pointermove": 6,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 12
+    }
+   }
+  },
+  "about": {
+   "cpu_task_pct": 21.3,
+   "script_pct": 12.2,
+   "layout_pct": 2.2,
+   "heap_mb": 15.3,
+   "proc_cpu_pct": {
+    "browser": 0.2,
+    "renderer": 30.8,
+    "GPU": 34.4
+   },
+   "nodes": 4132,
+   "listeners": 884,
+   "recalc_per_s": 82.0,
+   "layouts_per_s": 21.2,
+   "raf_total_per_s": 313.6,
+   "owners": {
+    "u index-kYbT4oYJ.js:10": [
+     58.8,
+     5.45
+    ],
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     2.65
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.02
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     60.2,
+     14.38
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.2,
+     98.27
+    ],
+    "Q createAboutParticleScene-D7CpkE8x.js:108": [
+     60.2,
+     5.35
+    ],
+    "g index-kYbT4oYJ.js:14": [
+     10.0,
+     1.0
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 0,
+   "loaf_ms": 0,
+   "loaf_max_total": 256,
+   "mutations_per_s": 727.2,
+   "shader_links_total": 7,
+   "shader_link_ms_total": 0,
+   "io": 35,
+   "ro": 22,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 20,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5,
+     "pointermove": 6,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 13
+    }
+   }
+  },
+  "services": {
+   "cpu_task_pct": 20.2,
+   "script_pct": 12.3,
+   "layout_pct": 0.0,
+   "heap_mb": 14.8,
+   "proc_cpu_pct": {
+    "browser": 0.1,
+    "renderer": 29.4,
+    "GPU": 32.1
+   },
+   "nodes": 4132,
+   "listeners": 903,
+   "recalc_per_s": 78.5,
+   "layouts_per_s": 1.0,
+   "raf_total_per_s": 205.1,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     2.85
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.12
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.2,
+     115.45
+    ],
+    "Object.h [as wake] PixelCard-Cnv_phrZ.js:1": [
+     1.5,
+     0.45
+    ],
+    "Q createAboutParticleScene-D7CpkE8x.js:108": [
+     60.2,
+     6.83
+    ],
+    "_ index-kYbT4oYJ.js:14": [
+     0.5,
+     0.07
+    ],
+    "g index-kYbT4oYJ.js:14": [
+     18.5,
+     2.47
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 0,
+   "loaf_ms": 0,
+   "loaf_max_total": 256,
+   "mutations_per_s": 159.2,
+   "shader_links_total": 7,
+   "shader_link_ms_total": 0,
+   "io": 35,
+   "ro": 22,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 20,
+   "live_listeners": {
+    "window": {
+     "scroll": 6,
+     "resize": 5,
+     "pointermove": 6,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 13
+    }
+   }
+  },
+  "modal_open": {
+   "cpu_task_pct": 11.8,
+   "script_pct": 3.4,
+   "layout_pct": 0.0,
+   "heap_mb": 14.3,
+   "proc_cpu_pct": {
+    "browser": 0.1,
+    "renderer": 23.0,
+    "GPU": 38.4
+   },
+   "nodes": 4136,
+   "listeners": 898,
+   "recalc_per_s": 60.2,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 305.0,
+   "owners": {
+    "u index-kYbT4oYJ.js:10": [
+     60.2,
+     6.67
+    ],
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     3.95
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.02
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.2,
+     5.35
+    ],
+    "L LaserFlow-bWfnErQE.js:315": [
+     60.2,
+     20.08
+    ],
+    "Q createAboutParticleScene-D7CpkE8x.js:108": [
+     60.2,
+     7.8
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 0,
+   "loaf_ms": 0,
+   "loaf_max_total": 256,
+   "mutations_per_s": 482.0,
+   "shader_links_total": 7,
+   "shader_link_ms_total": 0,
+   "io": 35,
+   "ro": 22,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4",
+    "2d 691x571 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 668x375 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 21,
+   "live_listeners": {
+    "window": {
+     "scroll": 6,
+     "resize": 5,
+     "pointermove": 6,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 13
+    }
+   }
+  },
+  "modal_closed": {
+   "cpu_task_pct": 20.9,
+   "script_pct": 12.5,
+   "layout_pct": 0.0,
+   "heap_mb": 17.3,
+   "proc_cpu_pct": {
+    "browser": 0.1,
+    "renderer": 30.2,
+    "GPU": 32.8
+   },
+   "nodes": 4136,
+   "listeners": 916,
+   "recalc_per_s": 78.5,
+   "layouts_per_s": 1.0,
+   "raf_total_per_s": 205.1,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     3.25
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.05
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.2,
+     118.4
+    ],
+    "Object.h [as wake] PixelCard-Cnv_phrZ.js:1": [
+     1.5,
+     0.6
+    ],
+    "Q createAboutParticleScene-D7CpkE8x.js:108": [
+     60.2,
+     6.5
+    ],
+    "_ index-kYbT4oYJ.js:14": [
+     0.5,
+     0.07
+    ],
+    "g index-kYbT4oYJ.js:14": [
+     18.5,
+     2.18
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 0,
+   "loaf_ms": 0,
+   "loaf_max_total": 256,
+   "mutations_per_s": 159.5,
+   "shader_links_total": 7,
+   "shader_link_ms_total": 0,
+   "io": 35,
+   "ro": 22,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4",
+    "2d 691x571 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 668x375 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 21,
+   "live_listeners": {
+    "window": {
+     "scroll": 6,
+     "resize": 5,
+     "pointermove": 6,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 13
+    }
+   }
+  },
+  "after_5_modal_cycles": {
+   "cpu_task_pct": 20.1,
+   "script_pct": 12.1,
+   "layout_pct": 0.0,
+   "heap_mb": 17.0,
+   "proc_cpu_pct": {
+    "browser": 0.3,
+    "renderer": 29.1,
+    "GPU": 31.0
+   },
+   "nodes": 4137,
+   "listeners": 916,
+   "recalc_per_s": 78.5,
+   "layouts_per_s": 1.0,
+   "raf_total_per_s": 204.5,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     2.87
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.0
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.0,
+     114.57
+    ],
+    "Object.h [as wake] PixelCard-Cnv_phrZ.js:1": [
+     1.5,
+     0.3
+    ],
+    "Q createAboutParticleScene-D7CpkE8x.js:108": [
+     60.0,
+     5.67
+    ],
+    "_ index-kYbT4oYJ.js:14": [
+     0.5,
+     0.1
+    ],
+    "g index-kYbT4oYJ.js:14": [
+     18.5,
+     2.38
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 1,
+   "loaf_ms": 54,
+   "loaf_max_total": 256,
+   "mutations_per_s": 158.0,
+   "shader_links_total": 7,
+   "shader_link_ms_total": 0,
+   "io": 35,
+   "ro": 22,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4",
+    "2d 691x571 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 668x375 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 21,
+   "live_listeners": {
+    "window": {
+     "scroll": 6,
+     "resize": 5,
+     "pointermove": 6,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 13
+    }
+   }
+  },
+  "bottom": {
+   "cpu_task_pct": 28.4,
+   "script_pct": 8.1,
+   "layout_pct": 0.1,
+   "heap_mb": 15.3,
+   "proc_cpu_pct": {
+    "browser": 0.1,
+    "renderer": 36.7,
+    "GPU": 29.4
+   },
+   "nodes": 4320,
+   "listeners": 942,
+   "recalc_per_s": 62.7,
+   "layouts_per_s": 4.5,
+   "raf_total_per_s": 184.6,
+   "owners": {
+    "u index-kYbT4oYJ.js:10": [
+     60.2,
+     5.02
+    ],
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     2.62
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.1
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.2,
+     72.2
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 1,
+   "loaf_ms": 63,
+   "loaf_max_total": 256,
+   "mutations_per_s": 837.8,
+   "shader_links_total": 10,
+   "shader_link_ms_total": 0,
+   "io": 33,
+   "ro": 28,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4",
+    "2d 691x571 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "2d 228x446 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 668x375 LaserFlow-bWfnErQE.js:315",
+    "webgl2 374x672 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x180 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 5,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 27,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5,
+     "pointermove": 7,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 16
+    }
+   }
+  },
+  "home_after_3_roundtrips_fullloads": {
+   "cpu_task_pct": 17.3,
+   "script_pct": 13.5,
+   "layout_pct": 0.0,
+   "heap_mb": 12.6,
+   "proc_cpu_pct": {
+    "browser": 0.1,
+    "renderer": 27.0,
+    "GPU": 28.1
+   },
+   "nodes": 3900,
+   "listeners": 859,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 184.0,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.0,
+     2.55
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     60.0,
+     14.47
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.1
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.0,
+     116.5
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 1,
+   "loaf_ms": 60,
+   "loaf_max_total": 67,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 35,
+   "ro": 21,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 0,
+   "canvases_tracked": 20,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5,
+     "pointermove": 6,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 12
+    }
+   }
+  },
+  "about_route_spa": {
+   "cpu_task_pct": 16.8,
+   "script_pct": 10.7,
+   "layout_pct": 0.0,
+   "heap_mb": 11.2,
+   "proc_cpu_pct": {
+    "browser": 0.1,
+    "renderer": 29.2,
+    "GPU": 38.9
+   },
+   "nodes": 1166,
+   "listeners": 442,
+   "recalc_per_s": 24.5,
+   "layouts_per_s": 1.0,
+   "raf_total_per_s": 151.4,
+   "owners": {
+    "u index-kYbT4oYJ.js:10": [
+     26.8,
+     3.12
+    ],
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     2.85
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.2,
+     0.02
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.2,
+     100.3
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 0,
+   "loaf_ms": 0,
+   "loaf_max_total": 71,
+   "mutations_per_s": 129.0,
+   "shader_links_total": 6,
+   "shader_link_ms_total": 0,
+   "io": 16,
+   "ro": 2,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 0,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 3,
+   "canvases_tracked": 20,
+   "live_listeners": {
+    "window": {
+     "scroll": 2,
+     "resize": 3,
+     "pointermove": 2,
+     "blur": 1
+    },
+    "document": {
+     "scroll": 1,
+     "visibilitychange": 5
+    }
+   }
+  },
+  "home_after_spa_return": {
+   "cpu_task_pct": 18.2,
+   "script_pct": 14.3,
+   "layout_pct": 0.0,
+   "heap_mb": 14.8,
+   "proc_cpu_pct": {
+    "browser": 0.1,
+    "renderer": 25.4,
+    "GPU": 29.7
+   },
+   "nodes": 4006,
+   "listeners": 865,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 184.6,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     2.85
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     60.2,
+     15.93
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.0
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.2,
+     123.07
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 1,
+   "loaf_ms": 55,
+   "loaf_max_total": 81,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 12,
+   "shader_link_ms_total": 0,
+   "io": 35,
+   "ro": 21,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 3,
+   "canvases_tracked": 36,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5,
+     "pointermove": 6,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 12
+    }
+   }
+  },
+  "home_after_3_spa_roundtrips": {
+   "cpu_task_pct": 18.0,
+   "script_pct": 14.4,
+   "layout_pct": 0.0,
+   "heap_mb": 16.6,
+   "proc_cpu_pct": {
+    "browser": 0.2,
+    "renderer": 24.6,
+    "GPU": 29.8
+   },
+   "nodes": 4206,
+   "listeners": 877,
+   "recalc_per_s": 0.0,
+   "layouts_per_s": 0.0,
+   "raf_total_per_s": 184.6,
+   "owners": {
+    "e index-kYbT4oYJ.js:10": [
+     60.2,
+     2.6
+    ],
+    "ct createHeroScene-C0ZcK7hl.js:76": [
+     60.2,
+     15.9
+    ],
+    "Ya index-kYbT4oYJ.js:10": [
+     4.0,
+     0.0
+    ],
+    "Te AeroShards-CKGIW-0v.js:726": [
+     60.2,
+     123.53
+    ]
+   },
+   "longtasks": 0,
+   "loaf_count": 1,
+   "loaf_ms": 76,
+   "loaf_max_total": 91,
+   "mutations_per_s": 0.0,
+   "shader_links_total": 24,
+   "shader_link_ms_total": 1,
+   "io": 35,
+   "ro": 21,
+   "ctx_live": [
+    "2d 1440x900 Lm index-kYbT4oYJ.js:10",
+    "webgpu 1440x900 new Bo AeroShards-CKGIW-0v.js:4",
+    "webgl2 1440x900 ve three.module-BR51YtD3.js:3824",
+    "webgl2 1244x691 ve three.module-BR51YtD3.js:3824",
+    "2d 1x1 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "2d 34x198 PixelCard-Cnv_phrZ.js:1",
+    "webgl2 1x1 LaserFlow-bWfnErQE.js:315"
+   ],
+   "webgpu_canvases": 1,
+   "gl_connected": 3,
+   "gl_orphaned_not_lost": 0,
+   "gl_lost": 9,
+   "canvases_tracked": 68,
+   "live_listeners": {
+    "window": {
+     "scroll": 5,
+     "resize": 5,
+     "pointermove": 6,
+     "blur": 4
+    },
+    "document": {
+     "keydown": 2,
+     "scroll": 1,
+     "visibilitychange": 12
+    }
+   }
+  },
+  "errors": [],
+  "cfg": {
+   "viewport": {
+    "width": 1440,
+    "height": 900
+   }
+  }
+ }
+}

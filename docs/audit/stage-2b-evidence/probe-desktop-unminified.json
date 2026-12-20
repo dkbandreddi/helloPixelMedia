@@ -1,0 +1,587 @@
+{
+ "hero_top": {
+  "y": 0,
+  "owners_per_s": {
+   "_rafBugFix index-yTbr2O0Z.js:15670": 27.0,
+   "frame createHeroScene-48l4x-b7.js:755": 27.0,
+   "_sync index-yTbr2O0Z.js:15913": 4.0,
+   "tick index-yTbr2O0Z.js:17707": 27.0
+  },
+  "rects": {
+   "hero": [
+    0,
+    900
+   ],
+   "about": [
+    900,
+    1800
+   ],
+   "services": [
+    1800,
+    2972
+   ],
+   "process": [
+    2972,
+    4377
+   ],
+   "contact": [
+    7568,
+    8758
+   ],
+   "canvases": [
+    [
+     "aero-fallback-canvas",
+     "1440x900",
+     0,
+     900
+    ],
+    [
+     "on",
+     "1152x720",
+     0,
+     900
+    ],
+    [
+     "about-canvas",
+     "1244x691",
+     1095,
+     1786
+    ],
+    [
+     "pixel-trace",
+     "1440x900",
+     0,
+     900
+    ]
+   ]
+  }
+ },
+ "about_top": {
+  "y": 900,
+  "owners_per_s": {
+   "_tick index-yTbr2O0Z.js:23937": 17.0,
+   "_rafBugFix index-yTbr2O0Z.js:15670": 17.0,
+   "frame createHeroScene-48l4x-b7.js:755": 17.0,
+   "_sync index-yTbr2O0Z.js:15913": 4.0,
+   "tick index-yTbr2O0Z.js:17707": 17.0,
+   "tick createAboutParticleScene-COhNggTg.js:323": 17.0,
+   "frame index-yTbr2O0Z.js:29704": 4.0
+  },
+  "rects": {
+   "hero": [
+    -900,
+    0
+   ],
+   "about": [
+    0,
+    900
+   ],
+   "services": [
+    900,
+    2072
+   ],
+   "process": [
+    2072,
+    3477
+   ],
+   "contact": [
+    6668,
+    7858
+   ],
+   "canvases": [
+    [
+     "aero-fallback-canvas",
+     "1440x900",
+     0,
+     900
+    ],
+    [
+     "on",
+     "1152x720",
+     -900,
+     0
+    ],
+    [
+     "about-canvas",
+     "1244x691",
+     125,
+     845
+    ],
+    [
+     "pixel-trace",
+     "1440x900",
+     0,
+     900
+    ]
+   ]
+  }
+ },
+ "about_mid": {
+  "y": 1440,
+  "owners_per_s": {
+   "_rafBugFix index-yTbr2O0Z.js:15670": 43.7,
+   "_sync index-yTbr2O0Z.js:15913": 4.0,
+   "tick index-yTbr2O0Z.js:17707": 43.7,
+   "Object.wake PixelCard-DjcIUolw.js:440": 2.0,
+   "tick createAboutParticleScene-COhNggTg.js:323": 43.7,
+   "wake index-yTbr2O0Z.js:29711": 0.7,
+   "frame index-yTbr2O0Z.js:29704": 16.7
+  },
+  "rects": {
+   "hero": [
+    -1440,
+    -540
+   ],
+   "about": [
+    -540,
+    360
+   ],
+   "services": [
+    360,
+    1532
+   ],
+   "process": [
+    1532,
+    2937
+   ],
+   "contact": [
+    6128,
+    7318
+   ],
+   "canvases": [
+    [
+     "aero-fallback-canvas",
+     "1440x900",
+     0,
+     900
+    ],
+    [
+     "on",
+     "1152x720",
+     -1440,
+     -540
+    ],
+    [
+     "about-canvas",
+     "1244x691",
+     -415,
+     305
+    ],
+    [
+     "pixel-trace",
+     "1440x900",
+     0,
+     900
+    ]
+   ]
+  }
+ },
+ "about_end": {
+  "y": 900,
+  "owners_per_s": {
+   "_rafBugFix index-yTbr2O0Z.js:15670": 18.0,
+   "frame createHeroScene-48l4x-b7.js:755": 18.0,
+   "_sync index-yTbr2O0Z.js:15913": 4.0,
+   "tick index-yTbr2O0Z.js:17707": 18.0,
+   "tick createAboutParticleScene-COhNggTg.js:323": 18.0
+  },
+  "rects": {
+   "hero": [
+    -900,
+    0
+   ],
+   "about": [
+    0,
+    900
+   ],
+   "services": [
+    900,
+    2072
+   ],
+   "process": [
+    2072,
+    3477
+   ],
+   "contact": [
+    6668,
+    7858
+   ],
+   "canvases": [
+    [
+     "aero-fallback-canvas",
+     "1440x900",
+     0,
+     900
+    ],
+    [
+     "on",
+     "1152x720",
+     -900,
+     0
+    ],
+    [
+     "about-canvas",
+     "1244x691",
+     125,
+     845
+    ],
+    [
+     "pixel-trace",
+     "1440x900",
+     0,
+     900
+    ]
+   ]
+  }
+ },
+ "services_top": {
+  "y": 1800,
+  "owners_per_s": {
+   "_rafBugFix index-yTbr2O0Z.js:15670": 58.7,
+   "_sync index-yTbr2O0Z.js:15913": 4.0,
+   "tick index-yTbr2O0Z.js:17707": 58.7,
+   "Object.wake PixelCard-DjcIUolw.js:440": 2.0,
+   "tick createAboutParticleScene-COhNggTg.js:323": 58.7,
+   "wake index-yTbr2O0Z.js:29711": 0.7,
+   "frame index-yTbr2O0Z.js:29704": 23.3
+  },
+  "rects": {
+   "hero": [
+    -1800,
+    -900
+   ],
+   "about": [
+    -900,
+    0
+   ],
+   "services": [
+    0,
+    1172
+   ],
+   "process": [
+    1172,
+    2577
+   ],
+   "contact": [
+    5768,
+    6958
+   ],
+   "canvases": [
+    [
+     "aero-fallback-canvas",
+     "1440x900",
+     0,
+     900
+    ],
+    [
+     "on",
+     "1152x720",
+     -1800,
+     -900
+    ],
+    [
+     "about-canvas",
+     "1244x691",
+     -775,
+     -55
+    ],
+    [
+     "pixel-trace",
+     "1440x900",
+     0,
+     900
+    ]
+   ]
+  }
+ },
+ "services_mid": {
+  "y": 2430,
+  "owners_per_s": {
+   "_tick index-yTbr2O0Z.js:23937": 46.0,
+   "_rafBugFix index-yTbr2O0Z.js:15670": 59.7,
+   "_sync index-yTbr2O0Z.js:15913": 4.0,
+   "tick index-yTbr2O0Z.js:17707": 59.7,
+   "Object.wake PixelCard-DjcIUolw.js:440": 1.0,
+   "wake index-yTbr2O0Z.js:29711": 0.3,
+   "frame index-yTbr2O0Z.js:29704": 12.0
+  },
+  "rects": {
+   "hero": [
+    -2430,
+    -1530
+   ],
+   "about": [
+    -1530,
+    -630
+   ],
+   "services": [
+    -630,
+    542
+   ],
+   "process": [
+    542,
+    1947
+   ],
+   "contact": [
+    5138,
+    6328
+   ],
+   "canvases": [
+    [
+     "aero-fallback-canvas",
+     "1440x900",
+     0,
+     900
+    ],
+    [
+     "on",
+     "1152x720",
+     -2430,
+     -1530
+    ],
+    [
+     "about-canvas",
+     "1244x691",
+     -1405,
+     -685
+    ],
+    [
+     "proc-canvas",
+     "374x672",
+     1057,
+     1729
+    ],
+    [
+     "pixel-trace",
+     "1440x900",
+     0,
+     900
+    ]
+   ]
+  }
+ },
+ "process_top": {
+  "y": 2972,
+  "owners_per_s": {
+   "_rafBugFix index-yTbr2O0Z.js:15670": 34.3,
+   "_sync index-yTbr2O0Z.js:15913": 4.0,
+   "tick index-yTbr2O0Z.js:17707": 34.3,
+   "tick createProcessDnaScene-DQuSWhXL.js:554": 34.3
+  },
+  "rects": {
+   "hero": [
+    -2972,
+    -2072
+   ],
+   "about": [
+    -2072,
+    -1172
+   ],
+   "services": [
+    -1172,
+    -0.0
+   ],
+   "process": [
+    -0.0,
+    1405
+   ],
+   "contact": [
+    4596,
+    5786
+   ],
+   "canvases": [
+    [
+     "aero-fallback-canvas",
+     "1440x900",
+     0,
+     900
+    ],
+    [
+     "on",
+     "1152x720",
+     -2972,
+     -2072
+    ],
+    [
+     "about-canvas",
+     "1244x691",
+     -1947,
+     -1227
+    ],
+    [
+     "proc-canvas",
+     "374x672",
+     515,
+     1187
+    ],
+    [
+     "pixel-trace",
+     "1440x900",
+     0,
+     900
+    ]
+   ]
+  }
+ },
+ "process_mid": {
+  "y": 3512,
+  "owners_per_s": {
+   "_tick index-yTbr2O0Z.js:23937": 34.0,
+   "_rafBugFix index-yTbr2O0Z.js:15670": 34.3,
+   "_sync index-yTbr2O0Z.js:15913": 4.0,
+   "tick index-yTbr2O0Z.js:17707": 34.3,
+   "tick createProcessDnaScene-DQuSWhXL.js:554": 34.3
+  },
+  "rects": {
+   "hero": [
+    -3512,
+    -2612
+   ],
+   "about": [
+    -2612,
+    -1712
+   ],
+   "services": [
+    -1712,
+    -540
+   ],
+   "process": [
+    -540,
+    865
+   ],
+   "contact": [
+    4056,
+    5246
+   ],
+   "canvases": [
+    [
+     "aero-fallback-canvas",
+     "1440x900",
+     0,
+     900
+    ],
+    [
+     "on",
+     "1152x720",
+     -3512,
+     -2612
+    ],
+    [
+     "about-canvas",
+     "1244x691",
+     -2487,
+     -1767
+    ],
+    [
+     "proc-canvas",
+     "374x672",
+     -25,
+     647
+    ],
+    [
+     "pixel-trace",
+     "1440x900",
+     0,
+     900
+    ]
+   ]
+  }
+ },
+ "contact_top": {
+  "y": 7568,
+  "owners_per_s": {
+   "_tick index-yTbr2O0Z.js:23937": 60.0,
+   "_rafBugFix index-yTbr2O0Z.js:15670": 60.0,
+   "_sync index-yTbr2O0Z.js:15913": 4.0,
+   "tick index-yTbr2O0Z.js:17707": 60.0
+  },
+  "rects": {
+   "hero": [
+    -7568,
+    -6668
+   ],
+   "about": [
+    -6668,
+    -5768
+   ],
+   "services": [
+    -5768,
+    -4596
+   ],
+   "process": [
+    -4596,
+    -3191
+   ],
+   "contact": [
+    -0.0,
+    1190
+   ],
+   "canvases": [
+    [
+     "aero-fallback-canvas",
+     "1440x900",
+     0,
+     900
+    ],
+    [
+     "on",
+     "1152x720",
+     -7568,
+     -6668
+    ],
+    [
+     "about-canvas",
+     "1244x691",
+     -6543,
+     -5823
+    ],
+    [
+     "proc-canvas",
+     "374x672",
+     -4081,
+     -3409
+    ],
+    [
+     "pixel-trace",
+     "1440x900",
+     0,
+     900
+    ]
+   ]
+  }
+ },
+ "gsap_at_bottom": {
+  "ticker_listeners": 1,
+  "active": [
+   "repeat:-1",
+   "  ft-pl-halo dur=1.50",
+   "repeat:-1",
+   "  ft-pulse dur=1.50",
+   "repeat:-1",
+   "  ft-pl-halo dur=1.50",
+   "repeat:-1",
+   "  ft-pulse dur=1.50",
+   "repeat:-1",
+   "  ft-pl-halo dur=1.50",
+   "repeat:-1",
+   "  ft-pulse dur=1.50"
+  ],
+  "total_children": 22
+ },
+ "gsap_at_top": {
+  "ticker_listeners": 1,
+  "active": [],
+  "total_children": 22
+ },
+ "bg_tab": {
+  "hidden": false,
+  "visibilityState": "visible",
+  "owners_per_s": {
+   "_rafBugFix index-yTbr2O0Z.js:15670": 30.0,
+   "frame createHeroScene-48l4x-b7.js:755": 30.0,
+   "_sync index-yTbr2O0Z.js:15913": 4.0,
+   "tick index-yTbr2O0Z.js:17707": 30.0,
+   "tick createAboutParticleScene-COhNggTg.js:323": 30.0
+  }
+ }
+}
