@@ -194,7 +194,7 @@ const ReviewsGallery = forwardRef(function ReviewsGallery({ reviews, cfg, reduce
           )}
         </div>
         <svg ref={perim} className="svc-perim" aria-hidden="true" preserveAspectRatio="none" style={{ '--pc': laser.color, '--pw': 1.4 }}>
-          <rect x="0.5" y="0.5" width="calc(100% - 1px)" height="calc(100% - 1px)" rx={cfg.card.radius} pathLength="1" className="svc-perim-core" fill="none" strokeDasharray="1 1" strokeDashoffset="1" />
+          <rect x="0.5" y="0.5" style={{ width: 'calc(100% - 1px)', height: 'calc(100% - 1px)' }} rx={cfg.card.radius} pathLength="1" className="svc-perim-core" fill="none" strokeDasharray="1 1" strokeDashoffset="1" />
         </svg>
         <button ref={closeBtn} type="button" className="svc-pop-close svc-pop-ui" onClick={() => close()} aria-label="Close review">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18" /></svg>
