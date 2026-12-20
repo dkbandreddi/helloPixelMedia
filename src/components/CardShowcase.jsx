@@ -277,7 +277,6 @@ export default function CardShowcase({ id, items: services, cfg, copy, cta, noun
               {services.map((x, i) => (
                 <Card key={x.id}>
                   <div className="svc-card" role="button" tabIndex={0} aria-haspopup="dialog"
-                    aria-label={`${pad(i)} of ${total}: ${x.title}. Open preview`}
                     onKeyDown={e => {
                       if (e.key !== 'Enter' && e.key !== ' ') return;
                       e.preventDefault(); e.stopPropagation();

@@ -7,8 +7,8 @@ const waDigits = waPhone.href.replace(/\D/g, '');
 
 export const contact = [
   { id: 'call', title: 'Call Us', text: 'Speak with our team directly.', phones: site.phones },
-  { id: 'email', title: 'Email', text: 'Send us a message anytime.', href: `mailto:${site.email}`, label: `Email ${site.email}` },
-  { id: 'whatsapp', title: 'WhatsApp', text: 'Chat with us instantly.', external: true, label: `Chat with us on WhatsApp, ${waPhone.label}`,
+  { id: 'email', title: 'Email', text: 'Send us a message anytime.', detail: site.email, href: `mailto:${site.email}`, label: `Email ${site.email}` },
+  { id: 'whatsapp', title: 'WhatsApp', text: 'Chat with us instantly.', detail: waPhone.label, external: true, label: `Chat with us on WhatsApp, ${waPhone.label}`,
     href: `https://wa.me/${waDigits}?text=${encodeURIComponent('Hello Pixel Media, I would like to talk about a project.')}` },
   { id: 'instagram', title: 'Instagram', text: 'Explore our work and send us a DM.', href: site.instagram, external: true, label: 'Hello Pixel Media on Instagram' },
 ];

@@ -17,15 +17,15 @@ const items = list.map((review, index) => ({ review, index, alt: review.name }))
 
 function Card({ review, index, onOpen, onHold }) {
   return (
-    <div className="rv-hit" role="button" tabIndex={0} data-index={index} aria-haspopup="dialog" aria-label={`Read full review by ${review.name}`}
+    <div className="rv-hit" role="button" tabIndex={0} data-index={index} aria-haspopup="dialog"
       onClick={(e) => onOpen(index, e.currentTarget.firstElementChild)} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); onOpen(index, e.currentTarget.firstElementChild); } }}
       onPointerEnter={(e) => { if (e.pointerType === 'mouse') onHold(true); }} onPointerLeave={(e) => { if (e.pointerType === 'mouse') onHold(false); }}>
-      <article className="rv-card">
+      <div className="rv-card">
         <Who review={review} />
         <Stars rating={review.rating} />
         <p className="rv-text">{review.text}{review.truncated ? '…' : ''}</p>
         <span className="rv-more">Read full review <Arrow /></span>
-      </article>
+      </div>
     </div>
   );
 }

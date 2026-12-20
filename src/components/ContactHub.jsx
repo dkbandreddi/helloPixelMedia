@@ -13,6 +13,8 @@ const Body = ({ c }) => {
     <span className="ct-ico" aria-hidden="true"><Icon /></span>
     <span className="ct-txt"><b>{c.title}</b><span>{c.text}</span></span>
     <span className="ct-go" aria-hidden="true"><IconArrow /></span>
+    {/* The accessible name is the visible title and text (WCAG 2.5.3); only the extra detail the old aria-label carried is added, off-screen. */}
+    {(c.detail || c.external) && <span className="sr-only"> {c.detail}{c.external ? ' (opens in a new tab)' : ''}</span>}
   </>);
 };
 
@@ -30,7 +32,7 @@ function CallCard({ c }) {
   return (
     <div className="ct-in" ref={box}>
       <button type="button" className="ct-card" data-id="call" ref={btn} aria-expanded={open} aria-controls="ct-nums" aria-haspopup="true"
-        aria-label={`${c.title}. ${c.text} Choose a number`} onClick={() => setOpen((v) => !v)}><Body c={c} /></button>
+        onClick={() => setOpen((v) => !v)}><Body c={c} /></button>
       <div className="ct-nums" id="ct-nums" role="group" aria-label="Choose a number to call" hidden={!open}>
         {c.phones.map((p, i) => <a key={p.href} href={p.href} ref={i ? null : first} className="ct-num">{p.label}</a>)}
       </div>
@@ -41,7 +43,7 @@ function CallCard({ c }) {
 function Card({ c }) {
   return (
     <div className="ct-in">
-      <a className="ct-card" data-id={c.id} href={c.href} aria-label={c.external ? `${c.label} (opens in a new tab)` : c.label}
+      <a className="ct-card" data-id={c.id} href={c.href}
         {...(c.external ? { target: '_blank', rel: 'noreferrer noopener' } : {})}><Body c={c} /></a>
     </div>
   );
