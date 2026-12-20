@@ -1,7 +1,7 @@
 /* Service routes (Phase 1 functional preview, loaded only with the service route chunks). Tokens only; final design comes in Phase 2. */
 .route-hold{min-height:100svh}
 .sv-page{position:relative;z-index:1;padding:calc(var(--header-clear,96px) + 4px) 0 clamp(48px,7vw,96px)}
-.sv-wrap{display:grid;gap:24px;width:min(1320px,100% - 2*var(--pad-x));margin-inline:auto}
+.sv-wrap{display:grid;gap:24px;width:min(var(--container),100% - 2*var(--pad-x));margin-inline:auto}
 .sv-crumbs ol{display:flex;flex-wrap:wrap;gap:2px 8px;margin:0;padding:0;list-style:none;font-size:14px;color:var(--muted)}
 .sv-crumbs li{min-width:0;overflow-wrap:anywhere}
 .sv-crumbs li+li::before{content:"/";margin-right:8px;color:var(--lavender);opacity:.45}
@@ -19,19 +19,17 @@
 .sv-nav.is-open .sv-nav-panel{grid-template-rows:1fr;visibility:visible;transition-delay:0s}
 .sv-nav-in{min-height:0;overflow:hidden;padding:0 8px}
 .sv-nav.is-open .sv-nav-in{padding-bottom:8px}
-.sv-nav-h{display:none;margin:0;padding:16px 14px 12px;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--lavender);border-bottom:1px solid rgb(196 181 253/.16)}
 .sv-nav ul{display:grid;gap:2px;margin:6px 0 0;padding:0;list-style:none}
 .sv-nav-t{min-width:0;overflow-wrap:anywhere}
 .sv-nav-link{min-height:48px}
-.sv-nav-all{display:flex;align-items:center;min-height:48px;margin:4px 0 0;padding:8px 14px 8px 18px;border-radius:14px;color:var(--lavender);font-weight:600;text-decoration:none;border-top:1px solid rgb(196 181 253/.16);border-top-left-radius:0;border-top-right-radius:0;transition:color .18s var(--ease),background-color .18s var(--ease)}
-@media (hover:hover){.sv-nav-all:hover{color:#fff;background:rgb(196 181 253/.09)}}
+.sv-nav-all{display:flex;align-items:center;min-height:48px;margin:4px 0 0;padding:8px 14px 8px 18px;border-radius:14px;color:var(--lavender);font-weight:600;text-decoration:none;border-top:1px solid rgb(var(--lavender-rgb)/.16);border-top-left-radius:0;border-top-right-radius:0;transition:color .18s var(--ease),background-color .18s var(--ease)}
+@media (hover:hover){.sv-nav-all:hover{color:#fff;background:rgb(var(--lavender-rgb)/.09)}}
 .sv-nav-all[aria-current=page]{color:#fff}
 .sv-nav-all:focus-visible{outline:2px solid var(--lavender);outline-offset:-2px}
 .sv-list a{display:flex;align-items:center;gap:12px;min-height:40px;padding:4px 12px;border-radius:12px;color:var(--muted);text-decoration:none;transition:color .2s var(--ease),background-color .2s var(--ease)}
 .sv-list a:hover{color:var(--ink);background:color-mix(in srgb,var(--lavender) 12%,transparent)}
 .sv-page :focus-visible{outline:2px solid var(--lavender);outline-offset:2px}
 .sv-body h1,.sv-404 h1{margin:0 0 12px;font-family:var(--font-display);font-weight:var(--h-weight);font-size:var(--h-section);line-height:var(--h-lh);color:var(--h-ink);text-wrap:balance}
-.sv-kicker{margin:0 0 8px;font-size:14px;color:var(--gold)}
 .sv-tagline{margin:0 0 24px;font-size:18px;color:var(--muted);max-width:60ch}
 .sv-visual{margin:0 0 24px;position:relative;aspect-ratio:4/3;overflow:hidden;border-radius:24px;background:color-mix(in srgb,var(--midnight) 70%,transparent)}
 .sv-visual img,.sv-anim{position:absolute;inset:0;width:100%;height:100%}
@@ -68,7 +66,7 @@
 /* Services Dock (768px up): a glass bar under the header, the same width as the header. It scrolls away with the page (the main header is the only sticky bar);
    anchor offsets use the header's real bottom edge (--header-bottom, published by Nav.jsx). */
 @media (min-width:768px){
-  .sv-dock{--dock-h:68px;--lg-alpha:.93;position:relative;z-index:15;width:min(1320px,100% - 2*clamp(12px,1.7vw,24px));margin:0 auto 20px;height:var(--dock-h)}
+  .sv-dock{--dock-h:68px;--lg-alpha:.93;position:relative;z-index:15;width:min(var(--container),100% - 2*clamp(12px,1.7vw,24px));margin:0 auto 20px;height:var(--dock-h)}
   .sv-nav-toggle{display:none}
   .sv-nav-panel{grid-template-rows:1fr;visibility:visible;transition:none;height:100%}
   .sv-nav-in{overflow:visible;padding:0;height:100%;display:flex;align-items:stretch;gap:4px;padding:6px 8px}
@@ -85,7 +83,7 @@
   .sv-dock .sv-nav-link::before{left:50%;right:auto;top:auto;bottom:4px;width:22px;height:2px;margin-left:-11px}
   .sv-nav-all{flex:none;align-self:center;margin:0;min-height:44px;border:0;border-radius:14px;padding:8px 14px;white-space:nowrap;font-size:14px}
 }
-@media (max-width:767.98px){.sv-nav-short,.sv-all-s{display:none}.sv-dock{margin:0 auto 16px;width:min(1320px,100% - 2*var(--pad-x))}}
+@media (max-width:767.98px){.sv-nav-short,.sv-all-s{display:none}.sv-dock{margin:0 auto 16px;width:min(var(--container),100% - 2*var(--pad-x))}}
 .sv-page :where([id],a,button,[tabindex]){scroll-margin-top:calc(var(--header-bottom,84px) + 28px)}
 @media (prefers-reduced-motion:reduce){.sv-list a,.sv-nav-panel,.sv-chev,.sv-crumbs a{transition:none}}
 .rx-hold{min-height:520px}
@@ -97,7 +95,7 @@
 /* Web Development hero: the cinematic assembly is wide (1.35:1, room above and below for the separated layers). data-scene reserves its box before the chunk loads. */
 .sv-visual--scene[data-scene=web-development]{aspect-ratio:1.35;width:100%;max-width:760px;justify-self:center}
 .sv-hero-caps{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
-.sv-hero-caps li{padding:5px 12px;border-radius:999px;font-size:13.5px;color:var(--lavender);border:1px solid rgb(196 181 253/.28);background:rgb(36 20 63/.45)}
+.sv-hero-caps li{padding:5px 12px;border-radius:999px;font-size:13.5px;color:var(--lavender);border:1px solid rgb(var(--lavender-rgb)/.28);background:rgb(36 20 63/.45)}
 .sv-hero .btn[disabled]{cursor:not-allowed;color:var(--muted);border-style:dashed}
 @container (min-width:720px){
   .sv-hero--long{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}

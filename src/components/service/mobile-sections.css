@@ -30,8 +30,8 @@
 .mb-lab .mb-sub{display:grid;gap:14px;margin-top:clamp(28px,4.4cqw,52px);padding-top:clamp(24px,3.6cqw,40px);border-top:1px solid color-mix(in srgb,var(--lavender) 16%,transparent)}
 .mb-lab .mb-sub:first-of-type{margin-top:clamp(20px,3cqw,32px)}
 .mb-ben{display:grid;gap:14px;margin-top:6px}
-.mb-ben li{position:relative;display:grid;gap:6px;align-content:start;padding:16px 16px 18px;border-radius:14px;border:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);background:color-mix(in srgb,var(--smoked,#15101f) 85%,transparent);
-  box-shadow:5px 5px 0 -1px color-mix(in srgb,var(--elevated,#21182f) 90%,transparent),5px 5px 0 0 color-mix(in srgb,var(--lavender) 18%,transparent);transition:transform .3s var(--ease)}
+.mb-ben li{position:relative;display:grid;gap:6px;align-content:start;padding:16px 16px 18px;border-radius:14px;border:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);background:color-mix(in srgb,var(--purple-dark) 85%,transparent);
+  box-shadow:5px 5px 0 -1px color-mix(in srgb,var(--surface-raised) 90%,transparent),5px 5px 0 0 color-mix(in srgb,var(--lavender) 18%,transparent);transition:transform .3s var(--ease)}
 .mb-ben li:hover{transform:translate(-2px,-2px)}
 .mb-ben p{font-size:14.5px;line-height:1.55;color:color-mix(in srgb,var(--ink) 78%,transparent)}
 /* technology: columns of panels around a hub, with static connectors (wide) or a plain stack (narrow) */
@@ -51,7 +51,7 @@
 /* process */
 .mb-steps{position:relative;display:grid;gap:12px;margin-top:6px;padding-left:26px}
 .mb-steps::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:2px;border-radius:2px;background:linear-gradient(var(--gold),color-mix(in srgb,var(--lavender) 40%,transparent))}
-.mb-st{position:relative;display:grid;gap:5px;align-content:start;padding:14px 14px 16px;border-radius:14px;border:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);background:color-mix(in srgb,var(--smoked,#15101f) 85%,transparent)}
+.mb-st{position:relative;display:grid;gap:5px;align-content:start;padding:14px 14px 16px;border-radius:14px;border:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);background:color-mix(in srgb,var(--purple-dark) 85%,transparent)}
 .mb-st::before{content:"";position:absolute;left:-24px;top:20px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 20%,transparent)}
 .mb-sico{display:grid;place-items:center;width:34px;height:34px;border-radius:10px;border:1px solid color-mix(in srgb,var(--lavender) 28%,transparent)}
 .mb-sico svg,.mb-iico svg{width:20px;height:20px;fill:none;stroke:var(--lavender);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}

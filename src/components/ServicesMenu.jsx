@@ -3,7 +3,7 @@
 // the panel expands in place. The list comes from data/services.js; the current service comes from the route (NavLink -> aria-current="page").
 // Closed = visibility:hidden, so closed links are never focusable. No overlay, no portal, no renderer: just this subtree.
 import { useEffect, useRef, useState } from 'react';
-import { Link, NavLink, useLocation } from 'react-router';
+import { NavLink, useLocation } from 'react-router';
 import { services } from '../data/services.js';
 
 const HOVER = '(min-width:1000px) and (hover:hover) and (pointer:fine)';

@@ -1,4 +1,4 @@
-import { useLayoutEffect, useMemo, useRef, useSyncExternalStore } from 'react';
+import { useMemo, useRef, useSyncExternalStore } from 'react';
 import { useReveal } from '../lib/reveal.js';
 import LogoLoop from './reactbits/LogoLoop.jsx';
 import MaskedHeading from './reactbits/MaskedHeading.jsx';

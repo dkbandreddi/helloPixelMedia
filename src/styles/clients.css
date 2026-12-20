@@ -1,7 +1,7 @@
 /* Clients: one Liquid Glass panel (tokens in glass.css), a centred head and two React Bits Logo Loop rows.
    Logos are the original client artwork on a neutral pearl tile. Tile values come from clientsConfig.js. */
 .clients{overflow-x:clip}
-.clients .wrap{width:min(1320px,100% - 2*var(--pad-x))}
+.clients .wrap{width:min(var(--container),100% - 2*var(--pad-x))}
 .clients h2{font-size:clamp(28px,3.5vw,54px);text-wrap:balance}
 .clients-panel{--cl-pad:64px;--cl-head:48px;--cl-row-gap:20px;position:relative;overflow:clip;padding:var(--cl-pad)}
 .clients-head{position:relative;z-index:2;max-width:760px;margin:0 auto;text-align:center}

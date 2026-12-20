@@ -1,9 +1,9 @@
-import { useId, useRef, useState } from 'react';
+import { useId, useRef } from 'react';
 import ServiceSection, { Sentences } from './ServiceSection.jsx';
 import { useReducedMotion } from '../../lib/useReducedMotion.js';
 import { REVEAL, useReveal } from '../../lib/reveal.js';
 import { useHashScroll } from '../../lib/useHashScroll.js';
-import useGlassSpot from '../useGlassSpot.js';
+import useDisclosure from '../useDisclosure.js';
 import './support.css';
 import './solutions.css';
 import './mobile-sections.css';
@@ -11,9 +11,7 @@ import './mobile-sections.css';
 // The shared "service gallery" section: eight .as-card tiles with an SVG composition each and an expandable deliverables panel (all in the markup).
 // Used by the Mobile App Development and Google Business Profile pages; `art` maps each item's `art` key to its SVG children.
 function Service({ c, uid, i, art }) {
-  const panel = useRef(null), spot = useRef(null), [open, setOpen] = useState(false);
-  useGlassSpot(panel, spot);
-  const b = `${uid}b${c.no}`, h = `${uid}h${c.no}`, p = `${uid}p${c.no}`;
+  const { panel, spot, open, toggle, b, h, p } = useDisclosure(uid, c.no);
   return (
     <article ref={panel} className={`as-card mb-svc mb-c${i}${open ? ' is-open' : ''} ft-panel lg-rim`}>
       <i className="lg-spot" ref={spot} aria-hidden="true" />
@@ -23,7 +21,7 @@ function Service({ c, uid, i, art }) {
       <p className="as-t">{c.lead}</p>
       <p className="as-ideal"><span>Typical uses:</span> {c.uses}</p>
       <p className="mb-count">{c.deliverables.length} deliverables</p>
-      <button type="button" className="as-btn" id={b} aria-expanded={open} aria-controls={p} onClick={() => setOpen(!open)}>
+      <button type="button" className="as-btn" id={b} aria-expanded={open} aria-controls={p} onClick={toggle}>
         <span>{open ? 'Hide' : 'Explore'} Deliverables</span><i className="as-pm" aria-hidden="true" />
       </button>
       <div className="as-panel" id={p} role="region" aria-labelledby={`${h} ${b}`}>

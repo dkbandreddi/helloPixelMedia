@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from 'react';
+import { useId, useRef } from 'react';
 import { Link } from 'react-router';
 import { gsap } from 'gsap';
 import ServiceSection, { Sentences } from './ServiceSection.jsx';
@@ -6,9 +6,8 @@ import FaqAccordion from './FaqAccordion.jsx';
 import { useReducedMotion } from '../../lib/useReducedMotion.js';
 import { REVEAL, useReveal } from '../../lib/reveal.js';
 import { useHashScroll } from '../../lib/useHashScroll.js';
-import useGlassSpot from '../useGlassSpot.js';
+import useDisclosure from '../useDisclosure.js';
 import { site } from '../../data/site.js';
-import { SOCIAL_SECTIONS as S } from '../../data/social-media-sections.js';
 import './support.css';
 import './solutions.css';
 import './activation.css';
@@ -37,9 +36,7 @@ const ART = {
 const Mini = ({ k }) => <svg className="sx-svg" viewBox="0 0 250 124" focusable="false" aria-hidden="true">{ART[k]}</svg>;
 
 function Card({ c, uid, i }) {
-  const panel = useRef(null), spot = useRef(null), [open, setOpen] = useState(false);
-  useGlassSpot(panel, spot);
-  const b = `${uid}b${c.no}`, h = `${uid}h${c.no}`, p = `${uid}p${c.no}`;
+  const { panel, spot, open, toggle, b, h, p } = useDisclosure(uid, c.no);
   return (
     <article ref={panel} className={`as-card sx-card sx-c${i}${open ? ' is-open' : ''} ft-panel lg-rim`}>
       <i className="lg-spot" ref={spot} aria-hidden="true" />
@@ -50,7 +47,7 @@ function Card({ c, uid, i }) {
       <p className="sx-count">{c.deliverables.length} deliverables</p>
       <p className="as-ideal"><span>Ideal for</span> {c.ideal}</p>
       {c.art === 'amplify' && <p className="sx-cap">Looking for dedicated ad management? See our <Link to="/services/meta-ads">Meta Advertising service</Link>.</p>}
-      <button type="button" className="as-btn" id={b} aria-expanded={open} aria-controls={p} onClick={() => setOpen(!open)}>
+      <button type="button" className="as-btn" id={b} aria-expanded={open} aria-controls={p} onClick={toggle}>
         <span>{open ? 'Hide' : 'Explore'} Deliverables</span><i className="as-pm" aria-hidden="true" />
       </button>
       <div className="as-panel" id={p} role="region" aria-labelledby={`${h} ${b}`}>

@@ -42,7 +42,7 @@
 /* Design tokens. Every colour in the project is declared here; other files only reference var(--name).
    Palette values are proposed from the company profile, not mandatory brand colours. */
 :root{
-  --midnight:#150D29; --purple-dark:#24143F; --purple-royal:#592DA0; --violet:#8B5CF6; --lavender:#C4B5FD; --offwhite:#F5F2FA; --gold:#F4B740;
+  --midnight:#150D29; --purple-dark:#24143F; --purple-royal:#592DA0; --violet:#8B5CF6; --lavender:#C4B5FD; --lavender-rgb:196 181 253; /* rgb triple of --lavender, for rgb(var(--lavender-rgb)/alpha) */ --offwhite:#F5F2FA; --gold:#F4B740;
   --deep:#1c1030; --glow:#8250f0; --glow-deep:#5028aa;
   /* default theme is dark; the scene also sets --bg at runtime from its config */
   --bg:#130a24; --band:#0d0719; --ink:#f3eeff; --muted:#b7a8dc; --accent:#a88cff;
@@ -50,6 +50,7 @@
   /* pale lavender clients band (logos are JPEGs on pure white, so their tiles must be white) */
   --paper-1:#e9e2fa; --paper-2:#f1ecfb; --paper-ink:#1b1130; --paper-muted:#55477a; --paper-accent:#5a2fd6; --logo-tile:#ffffff;
   --ease:cubic-bezier(.22,1,.36,1);
+  --container:1320px; /* shared page container (the 1240px blog / .wrap measure is a different, narrower column) */
   --pad-x:max(5vw,20px); --section-y:clamp(80px,12vw,160px);
   /* Brand typography: Cinzel (display, headings only) + Instrument Sans (everything functional). Sizes are tuned for Cinzel's wide capitals. */
   --font-display:"Cinzel","Trajan Pro",Georgia,"Times New Roman",serif; --font-body:"Instrument Sans",system-ui,sans-serif;

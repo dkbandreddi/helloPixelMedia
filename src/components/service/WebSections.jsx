@@ -1,11 +1,11 @@
-import { useId, useRef, useState } from 'react';
+import { useId, useRef } from 'react';
 import { Link } from 'react-router';
 import ServiceSection, { Sentences } from './ServiceSection.jsx';
 import FaqAccordion from './FaqAccordion.jsx';
 import { useReducedMotion } from '../../lib/useReducedMotion.js';
 import { REVEAL, useReveal } from '../../lib/reveal.js';
 import { useHashScroll } from '../../lib/useHashScroll.js';
-import useGlassSpot from '../useGlassSpot.js';
+import useDisclosure from '../useDisclosure.js';
 import { CARD_ART, ICON, INDUSTRY_ICONS, PERF_ICONS, InfinitePixel } from './web-art.jsx';
 import './support.css';
 import './solutions.css';
@@ -22,9 +22,8 @@ import './web.css';
 const Icon = ({ k }) => <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true">{ICON[k]}</svg>;
 
 function Card({ c, uid, wide }) {
-  const panel = useRef(null), spot = useRef(null), [open, setOpen] = useState(false);
-  useGlassSpot(panel, spot);
-  const Art = CARD_ART[c.art], b = `${uid}b${c.no}`, h = `${uid}h${c.no}`, p = `${uid}p${c.no}`;
+  const { panel, spot, open, toggle, b, h, p } = useDisclosure(uid, c.no);
+  const Art = CARD_ART[c.art];
   const [first, ...rest] = c.lines, kicker = c.lines.length > 1;
   return (
     <article ref={panel} className={`as-card wx-card ft-panel lg-rim${open ? ' is-open' : ''}${wide ? ' wx-wide' : ''}`}>
@@ -37,7 +36,7 @@ function Card({ c, uid, wide }) {
       <p className="as-ideal"><span>Ideal for</span> {c.ideal}</p>
       {c.art === 'redesign' && <p className="wx-cap">Illustrative concept, not a client project.</p>}
       {c.art === 'landing' && <p className="wx-cap">Running paid campaigns? See our <Link to="/services/google-ads">Google Ads service</Link>.</p>}
-      <button type="button" className="as-btn" id={b} aria-expanded={open} aria-controls={p} onClick={() => setOpen(!open)}>
+      <button type="button" className="as-btn" id={b} aria-expanded={open} aria-controls={p} onClick={toggle}>
         <span>{open ? 'Hide' : 'Explore'} Deliverables</span><i className="as-pm" aria-hidden="true" />
       </button>
       <div className="as-panel" id={p} role="region" aria-labelledby={`${h} ${b}`}>

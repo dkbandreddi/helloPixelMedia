@@ -49,7 +49,7 @@
 .ma-cam{background-image:linear-gradient(color-mix(in srgb,var(--lavender) 5%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--lavender) 5%,transparent) 1px,transparent 1px);background-size:44px 44px}
 .ma-steps{position:relative;display:grid;gap:14px;margin-top:26px;padding-left:28px}
 .ma-rail{position:absolute;left:8px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),color-mix(in srgb,var(--lavender) 40%,transparent));border-radius:2px}
-.ma-st{position:relative;display:grid;gap:6px;align-content:start;padding:16px 16px 18px;border-radius:16px;border:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);background:linear-gradient(160deg,color-mix(in srgb,var(--elevated,#21182f) 88%,transparent),color-mix(in srgb,var(--smoked,#15101f) 92%,transparent));box-shadow:0 14px 30px rgb(5 4 9/.35)}
+.ma-st{position:relative;display:grid;gap:6px;align-content:start;padding:16px 16px 18px;border-radius:16px;border:1px solid color-mix(in srgb,var(--lavender) 22%,transparent);background:linear-gradient(160deg,color-mix(in srgb,var(--surface-raised) 88%,transparent),color-mix(in srgb,var(--purple-dark) 92%,transparent));box-shadow:0 14px 30px rgb(5 4 9/.35)}
 .ma-st::before{content:"";position:absolute;left:-26px;top:22px;width:10px;height:10px;border-radius:50%;background:var(--gold);box-shadow:0 0 0 4px color-mix(in srgb,var(--gold) 20%,transparent)}
 .ma-sico{display:grid;place-items:center;width:38px;height:38px;border-radius:11px;border:1px solid color-mix(in srgb,var(--lavender) 28%,transparent);background:color-mix(in srgb,var(--purple-dark) 60%,transparent)}
 .ma-sico svg{width:20px;height:20px;fill:none;stroke:var(--lavender);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
@@ -74,7 +74,7 @@
 .ma-join{display:none;width:84px;height:auto}
 .ma-appr{display:grid;gap:10px;margin-top:clamp(22px,3cqw,32px);padding-top:clamp(18px,2.6cqw,26px);border-top:1px solid color-mix(in srgb,var(--lavender) 16%,transparent);max-width:78ch}
 .ma-tiles{display:grid;gap:14px;margin-top:22px;grid-template-columns:minmax(0,1fr)}
-.ma-tile{display:grid;gap:8px;align-content:start;padding:16px;border-radius:16px;border:1px solid color-mix(in srgb,var(--lavender) 20%,transparent);background:color-mix(in srgb,var(--smoked,#15101f) 78%,transparent);transition:transform .35s var(--ease),border-color .35s}
+.ma-tile{display:grid;gap:8px;align-content:start;padding:16px;border-radius:16px;border:1px solid color-mix(in srgb,var(--lavender) 20%,transparent);background:color-mix(in srgb,var(--purple-dark) 78%,transparent);transition:transform .35s var(--ease),border-color .35s}
 .ma-tile:hover{transform:translateY(-3px);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
 .ma-tile p{font-size:14.5px;line-height:1.55;color:color-mix(in srgb,var(--ink) 78%,transparent)}
 .ma-tart{display:block;width:100%;height:auto;max-height:76px;margin-bottom:4px;overflow:visible}

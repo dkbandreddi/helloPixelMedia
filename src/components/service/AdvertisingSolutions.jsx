@@ -1,9 +1,9 @@
-import { useId, useRef, useState } from 'react';
+import { useId, useRef } from 'react';
 import ServiceSection, { Sentences } from './ServiceSection.jsx';
 import { useReducedMotion } from '../../lib/useReducedMotion.js';
 import { REVEAL, useReveal } from '../../lib/reveal.js';
 import { useHashScroll } from '../../lib/useHashScroll.js';
-import useGlassSpot from '../useGlassSpot.js';
+import useDisclosure from '../useDisclosure.js';
 import { ICON, ICON_KEYS, SCULPTURE } from './ads-sculptures.jsx';
 import './support.css'; // shared .sp-head / .sp-lead (also loaded by the support sections; one file, deduplicated by the bundler)
 import './solutions.css';
@@ -14,9 +14,8 @@ import './solutions.css';
 // plus-to-minus icon). Every deliverable is real markup from first paint (collapsed with visibility, never removed), so it is in the prerendered HTML.
 // Cards open independently; nothing scrolls the page and no panel scrolls internally. No effects of its own: CSS only, no listeners, no loops.
 function Card({ c, i, uid, label }) {
-  const panel = useRef(null), spot = useRef(null), [open, setOpen] = useState(false);
-  useGlassSpot(panel, spot);
-  const Sculpture = SCULPTURE[i], b = `${uid}b${i}`, h = `${uid}h${i}`, p = `${uid}p${i}`;
+  const { panel, spot, open, toggle, b, h, p } = useDisclosure(uid, i);
+  const Sculpture = SCULPTURE[i];
   return (
     <article ref={panel} className={`as-card ft-panel lg-rim${open ? ' is-open' : ''}`}>
       <i className="lg-spot" ref={spot} aria-hidden="true" />
@@ -29,7 +28,7 @@ function Card({ c, i, uid, label }) {
       <h3 className="as-h3" id={h}>{c.title}</h3>
       <p className="as-t">{c.text}</p>
       <p className="as-ideal"><span>Ideal for</span> {c.ideal}</p>
-      <button type="button" className="as-btn" id={b} aria-expanded={open} aria-controls={p} onClick={() => setOpen(!open)}>
+      <button type="button" className="as-btn" id={b} aria-expanded={open} aria-controls={p} onClick={toggle}>
         <span>{open ? 'Hide' : 'Explore'} Management Deliverables</span><i className="as-pm" aria-hidden="true" />
       </button>
       <div className="as-panel" id={p} role="region" aria-labelledby={`${h} ${b}`}>

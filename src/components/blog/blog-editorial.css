@@ -119,6 +119,5 @@
 .bl-ed-s1 figcaption,.bl-ed-s2 figcaption,.bl-strip figcaption{display:none}
 /* the lead's caption moves to the free top-right corner so the layered photographs never cover it */
 .bl-ed-lead figcaption{left:auto;right:12px;bottom:auto;top:12px}
-.bl-ed--panorama .bl-ed-lead figcaption{left:12px;right:auto;top:auto;bottom:12px}
 .bl-sec .bl-ph figcaption{max-width:calc(100% - 24px);overflow:hidden;text-overflow:ellipsis}
 @media (max-width:899px){.bl-sec--lead-left .bl-ed-lead{max-height:420px}}

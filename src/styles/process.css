@@ -3,7 +3,7 @@
    (the scene writes --ex-l / --ex-r and a per-stage --dy only when the sculpture is moved).
    Hallmark · dismissed 67 (Process) · the "Our process" eyebrow and the stage numbers are the approved label style */
 .process{overflow-x:clip}
-.process .wrap{width:min(1320px,100% - 2*var(--pad-x))}
+.process .wrap{width:min(var(--container),100% - 2*var(--pad-x))}
 .process h2{font-size:clamp(28px,3.5vw,54px);text-wrap:balance}
 .proc-panel{position:relative;overflow:clip;padding:var(--lg-proc-pad)}
 .proc-panel.is-pre::before{opacity:0}

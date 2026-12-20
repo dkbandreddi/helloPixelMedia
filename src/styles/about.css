@@ -1,7 +1,7 @@
 /* About: a glass stage. Stacked flow by default; the sticky side-by-side stage only where there is room (STICKY_QUERY in aboutParticleConfig.js).
    Hallmark · dismissed 67/54 (About) · the "About us" eyebrow and the Mumbai · Bengaluru line are requested content in the approved label style */
 .about{position:relative;padding:calc(var(--section-y)*.6) 0 calc(var(--section-y)*.8);scroll-margin-top:max(0px,calc(var(--header-clear,96px) - var(--section-y)*.6))} /* stacked: an anchor jump leaves the panel's top border clear of the floating header */
-.about-stage{position:relative;width:min(1320px,100% - 2*var(--pad-x));margin-inline:auto}
+.about-stage{position:relative;width:min(var(--container),100% - 2*var(--pad-x));margin-inline:auto}
 
 /* The panel: translucent midnight surface that dims the shards behind it; they stay visible around it */
 .about-panel{
@@ -56,9 +56,6 @@
 .about-actions:focus-within{opacity:1!important;transform:none!important}
 
 /* Placeholder for the future /about page */
-.about-soon{position:relative;z-index:1;min-height:100vh;display:grid;place-content:center;gap:20px;padding:var(--pad-x);text-align:left}
-.about-soon h1{margin:0;text-wrap:balance;font-family:var(--font-display);font-size:var(--h-section);letter-spacing:var(--h-ls);font-weight:var(--h-weight);line-height:var(--h-lh)}
-.about-soon p{margin:0;max-width:46ch;color:var(--muted)}
 
 @media (min-width:900px) and (min-height:640px){
   .about{height:290vh;padding:0;scroll-margin-top:0}

@@ -2,7 +2,7 @@
    Defaults below are the FINISHED state (phone awake, cards in place), so with no script or with reduced motion the section is complete. */
 .lg--contact{--lg-alpha:.4;--lg-bf:none;--lg-radius:32px}
 .contact{overflow-x:clip}
-.contact .wrap{width:min(1320px,100% - 2*var(--pad-x))}
+.contact .wrap{width:min(var(--container),100% - 2*var(--pad-x))}
 .ct-panel{position:relative;overflow:clip;padding:clamp(28px,5vw,72px) clamp(16px,3vw,56px) clamp(8px,1.6vw,20px)}
 .ct-head{max-width:760px;margin:0 auto;text-align:center}
 .ct-head .eyebrow{margin-bottom:20px}
@@ -38,7 +38,7 @@
 .ct-card{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:16px;width:100%;box-sizing:border-box;padding:20px 22px;border-radius:26px;font:inherit;text-align:left;text-decoration:none;color:var(--ink);cursor:pointer;
   /* darker, mostly opaque glass (no backdrop blur): a lit upper-left bevel, a deep violet body, a faint lavender pool at the lower right */
   background:radial-gradient(120% 90% at 0% 0%,rgb(167 139 250/.26),transparent 52%),radial-gradient(90% 80% at 100% 100%,rgb(89 45 160/.3),transparent 70%),linear-gradient(150deg,rgb(52 30 98/.9),rgb(30 17 62/.93) 55%,rgb(17 9 38/.95));
-  border:1px solid rgb(196 181 253/.3);
+  border:1px solid rgb(var(--lavender-rgb)/.3);
   box-shadow:inset 0 1px 0 rgb(255 255 255/.34),inset 1px 0 0 rgb(255 255 255/.1),inset 0 -1px 0 rgb(5 2 14/.55),inset 0 0 0 1px rgb(120 90 210/.14),inset 0 -14px 24px -16px rgb(139 92 246/.35),0 26px 44px -26px rgb(4 2 12/.95),0 8px 16px -10px rgb(4 2 12/.7);
   transition:border-color .3s var(--ease),box-shadow .3s var(--ease)}
 .ct-card:focus-visible{transition:none}
@@ -53,13 +53,13 @@
 .ct-txt{display:grid;gap:4px;min-width:0}
 .ct-txt b{font-family:var(--font-display);font-weight:var(--h-weight);font-size:clamp(18px,1.55vw,22px);line-height:1.15;letter-spacing:var(--h-ls)}
 .ct-txt span{font-size:14.5px;line-height:1.4;color:color-mix(in srgb,var(--ink) 82%,transparent)}
-.ct-go{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid rgb(196 181 253/.45);color:var(--ink);transition:transform .3s var(--ease),background .3s var(--ease)}
+.ct-go{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid rgb(var(--lavender-rgb)/.45);color:var(--ink);transition:transform .3s var(--ease),background .3s var(--ease)}
 .ct-go svg{width:16px;height:16px}
-.ct-card:hover .ct-go,.ct-card:focus-visible .ct-go{transform:translateX(3px);background:rgb(196 181 253/.2)}
-.ct-nums{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:20;display:grid;gap:4px;padding:8px;border-radius:20px;background:linear-gradient(180deg,rgb(52 30 92/.97),rgb(28 16 52/.98));border:1px solid rgb(196 181 253/.5);box-shadow:0 24px 50px -16px rgb(8 4 22/.9)}
+.ct-card:hover .ct-go,.ct-card:focus-visible .ct-go{transform:translateX(3px);background:rgb(var(--lavender-rgb)/.2)}
+.ct-nums{position:absolute;left:0;right:0;top:calc(100% + 8px);z-index:20;display:grid;gap:4px;padding:8px;border-radius:20px;background:linear-gradient(180deg,rgb(52 30 92/.97),rgb(28 16 52/.98));border:1px solid rgb(var(--lavender-rgb)/.5);box-shadow:0 24px 50px -16px rgb(8 4 22/.9)}
 .ct-nums[hidden]{display:none}
 .ct-num{display:flex;align-items:center;min-height:48px;padding:0 16px;border-radius:14px;font-size:16px;font-weight:500;text-decoration:none;color:var(--ink)}
-.ct-num:hover,.ct-num:focus-visible{background:rgb(196 181 253/.16);outline:0}
+.ct-num:hover,.ct-num:focus-visible{background:rgb(var(--lavender-rgb)/.16);outline:0}
 .ct-num:focus-visible{box-shadow:inset 0 0 0 2px var(--lavender)}
 
 /* ---- phone ------------------------------------------------------------------------------------------------------------------------------------- */

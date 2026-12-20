@@ -1,4 +1,4 @@
-import { useId, useRef, useState } from 'react';
+import { useId, useRef } from 'react';
 import { Link } from 'react-router';
 import ServiceSection, { Sentences } from './ServiceSection.jsx';
 import FaqAccordion from './FaqAccordion.jsx';
@@ -6,7 +6,7 @@ import { Aura, Scene } from './tv-art.jsx';
 import { useReducedMotion } from '../../lib/useReducedMotion.js';
 import { REVEAL, useReveal } from '../../lib/reveal.js';
 import { useHashScroll } from '../../lib/useHashScroll.js';
-import useGlassSpot from '../useGlassSpot.js';
+import useDisclosure from '../useDisclosure.js';
 import { site } from '../../data/site.js';
 import { TV_ADS_CONTENT as C } from '../../data/tv-ads-content.js';
 import './support.css';
@@ -31,9 +31,7 @@ const ALT = {
 };
 
 function Service({ c, uid }) {
-  const panel = useRef(null), spot = useRef(null), [open, setOpen] = useState(false);
-  useGlassSpot(panel, spot);
-  const b = `${uid}b${c.no}`, h = `${uid}h${c.no}`, p = `${uid}p${c.no}`;
+  const { panel, spot, open, toggle, b, h, p } = useDisclosure(uid, c.no);
   return (
     <article ref={panel} className={`as-card cv-svc cv-svc--${c.ratio} cv-s${c.no}${open ? ' is-open' : ''} ft-panel lg-rim`}>
       <i className="lg-spot" ref={spot} aria-hidden="true" />
@@ -44,7 +42,7 @@ function Service({ c, uid }) {
         <p className="as-t">{c.lead}</p>
         <p className="as-ideal"><span>Typical uses:</span> {c.uses}</p>
         <p className="mb-count">{c.deliverables.length} deliverables</p>
-        <button type="button" className="as-btn" id={b} aria-expanded={open} aria-controls={p} onClick={() => setOpen(!open)}>
+        <button type="button" className="as-btn" id={b} aria-expanded={open} aria-controls={p} onClick={toggle}>
           <span>{open ? 'Hide' : 'Explore'} Deliverables<span className="cv-bn"> ({c.deliverables.length})</span></span><i className="as-pm" aria-hidden="true" />
         </button>
         <div className="as-panel" id={p} role="region" aria-labelledby={`${h} ${b}`}>

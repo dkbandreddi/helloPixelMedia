@@ -46,7 +46,7 @@
 .ft-links li{margin-inline:-8px}
 .ft-links a{padding:0 8px;border-radius:10px}
 .ft-arr{width:14px;height:14px;flex:none;opacity:0;transition:opacity .2s var(--ease)}
-.ft-links a:hover,.ft-links a:focus-visible{color:var(--offwhite);transform:translateX(3px);background:rgb(196 181 253/.1)}
+.ft-links a:hover,.ft-links a:focus-visible{color:var(--offwhite);transform:translateX(3px);background:rgb(var(--lavender-rgb)/.1)}
 .ft-links a:hover .ft-arr,.ft-links a:focus-visible .ft-arr{opacity:1}
 .ft-links a:focus-visible,.ft-mail:focus-visible,.ft-nums a:focus-visible,.ft-top:focus-visible,.ft-ico:focus-visible,.ft-legal a:focus-visible{outline:2px solid var(--lavender);outline-offset:2px}
 
@@ -87,7 +87,7 @@
 .ft-top{margin-left:auto;display:flex;align-items:center;gap:12px;color:var(--offwhite);border-radius:999px}
 .ft-top-btn{position:relative;isolation:isolate;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--offwhite)}
 .ft-top-btn svg{width:20px;height:20px;transition:transform .25s var(--ease)}
-.ft-top:hover .ft-top-btn,.ft-top:focus-visible .ft-top-btn{background:linear-gradient(180deg,rgb(255 255 255/.22),rgb(196 181 253/.12));border-color:rgb(196 181 253/.6)}
+.ft-top:hover .ft-top-btn,.ft-top:focus-visible .ft-top-btn{background:linear-gradient(180deg,rgb(255 255 255/.22),rgb(196 181 253/.12));border-color:rgb(var(--lavender-rgb)/.6)}
 .ft-top:hover svg,.ft-top:focus-visible svg{transform:translateY(-3px)}
 
 @media (max-width:1100px){
@@ -108,7 +108,7 @@
 }
 /* touch: no pointer light; a pressed state instead */
 @media (hover:none){
-  .ft-links a:active{background:rgb(196 181 253/.16);color:var(--offwhite)}
+  .ft-links a:active{background:rgb(var(--lavender-rgb)/.16);color:var(--offwhite)}
   .ft-top:active .ft-top-btn{transform:scale(.95)}
 }
 /* reduced motion: a static highlight, no travelling light, no slide */

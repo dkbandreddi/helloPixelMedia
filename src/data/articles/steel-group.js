@@ -1,4 +1,4 @@
-import { pho, h2, p, ul, ol, tag, quote, take, note, table, fig, dia } from './blocks.js';
+import { pho, h2, p, ul, ol, tag, quote, take, note, table, dia } from './blocks.js';
 import { LISTING } from './listing.js';
 
 // Case study 2. Source: blogs.docx (Steel Group section). The source establishes a corporate presentation, professional editing and storytelling for audiences in India and Kenya.

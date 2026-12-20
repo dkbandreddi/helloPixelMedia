@@ -3,7 +3,7 @@ import { Link } from 'react-router';
 import ServiceSection, { Sentences } from './ServiceSection.jsx';
 import FaqAccordion from './FaqAccordion.jsx';
 import Ecosystem from './EcoGallery.jsx';
-import { Defs, Platform, Prism, Ring, Pin, iso } from './gbp-art.jsx';
+import { Defs, Prism, Ring, Pin, iso } from './gbp-art.jsx';
 import { useReducedMotion } from '../../lib/useReducedMotion.js';
 import { REVEAL, useReveal } from '../../lib/reveal.js';
 import { useHashScroll } from '../../lib/useHashScroll.js';

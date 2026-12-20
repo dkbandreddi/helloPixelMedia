@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react';
 import { useReveal } from '../lib/reveal.js';
 import LogoLoop from './reactbits/LogoLoop.jsx';
 import MaskedHeading from './reactbits/MaskedHeading.jsx';

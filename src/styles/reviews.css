@@ -1,7 +1,7 @@
 /* Reviews: a Liquid Glass panel (tokens in glass.css), a centred head, one React Bits Logo Loop row of review cards and a link to Google.
    The expanded gallery reuses the Services gallery classes (svc-modal, svc-pop, svc-side ...) from services.css. Values come from reviewsConfig.js. */
 .reviews{overflow-x:clip}
-.reviews .wrap{width:min(1320px,100% - 2*var(--pad-x))}
+.reviews .wrap{width:min(var(--container),100% - 2*var(--pad-x))}
 .reviews h2{font-size:clamp(28px,3.5vw,54px);text-wrap:balance}
 .reviews-panel{--rv-pad:64px;--rv-head:40px;position:relative;overflow:clip;padding:var(--rv-pad)}
 .reviews-head{position:relative;z-index:2;max-width:760px;margin:0 auto;text-align:center}

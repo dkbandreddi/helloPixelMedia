@@ -19,9 +19,6 @@
 .au-row i{width:1em;height:1em;border-radius:50%;background:#d4b77a}
 .au-row span{flex:1;font-size:1.6em}
 .au-row b{font-size:1.4em;font-weight:500;color:#b7a8dc;font-variant-numeric:tabular-nums}
-.au-done{margin-top:auto;display:grid;gap:.8em;font-size:1.4em;color:#b7a8dc}
-.au-done u{display:block;height:.6em;border-radius:99em;background:rgb(196 181 253/.2);text-decoration:none}
-.au-done s{display:block;width:60%;height:100%;border-radius:inherit;background:#c4b5fd}
 /* navigation layer: outlined bars */
 .au-nav{pointer-events:none}
 .au-top{position:absolute;left:0;right:0;top:0;height:7.4em;display:flex;justify-content:space-between;align-items:flex-end;padding:0 2.4em 1.1em;font-size:1.3em;letter-spacing:.3em;color:#d4b77a;font-weight:600}
