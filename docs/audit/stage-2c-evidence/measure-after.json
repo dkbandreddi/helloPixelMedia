@@ -1,0 +1,121 @@
+{
+ "working_dir_excl_git_and_node_modules": {
+  "files": 1115,
+  "bytes": 537956445,
+  "mb": 513.04
+ },
+ "working_dir_excl_git_node_modules_and_generated": {
+  "files": 732,
+  "bytes": 519382791,
+  "mb": 495.32
+ },
+ "tracked_files": {
+  "files": 709,
+  "bytes": 519122873,
+  "mb": 495.07
+ },
+ "dist": {
+  "files": 251,
+  "bytes": 12230563,
+  "mb": 11.66
+ },
+ "public": {
+  "files": 149,
+  "bytes": 8665779,
+  "mb": 8.26
+ },
+ "generated_dirs": {
+  "dist": {
+   "files": 251,
+   "bytes": 12230563,
+   "mb": 11.66
+  },
+  "graphify-out": {
+   "files": 132,
+   "bytes": 6343091,
+   "mb": 6.05
+  }
+ },
+ "top_level": {
+  ".claude": {
+   "files": 2,
+   "bytes": 825,
+   "mb": 0.0
+  },
+  "Google reviews": {
+   "files": 0,
+   "bytes": 0,
+   "mb": 0.0
+  },
+  "assets": {
+   "files": 95,
+   "bytes": 181121968,
+   "mb": 172.73
+  },
+  "dist": {
+   "files": 251,
+   "bytes": 12230563,
+   "mb": 11.66
+  },
+  "docs": {
+   "files": 191,
+   "bytes": 83432560,
+   "mb": 79.57
+  },
+  "graphify-out": {
+   "files": 132,
+   "bytes": 6343091,
+   "mb": 6.05
+  },
+  "public": {
+   "files": 149,
+   "bytes": 8665779,
+   "mb": 8.26
+  },
+  "resources": {
+   "files": 20,
+   "bytes": 36446215,
+   "mb": 34.76
+  },
+  "scripts": {
+   "files": 2,
+   "bytes": 19682,
+   "mb": 0.02
+  },
+  "src": {
+   "files": 232,
+   "bytes": 1864080,
+   "mb": 1.78
+  },
+  "tools": {
+   "files": 18,
+   "bytes": 79705,
+   "mb": 0.08
+  },
+  "video references": {
+   "files": 11,
+   "bytes": 206529655,
+   "mb": 196.96
+  }
+ },
+ "dist_html_pages": [
+  "404.html",
+  "about.html",
+  "blog.html",
+  "blog/future-kart-solutions-ecommerce-brand-storytelling.html",
+  "blog/osj-aesthetic-solutions-social-media-marketing.html",
+  "blog/steel-group-corporate-video-storytelling.html",
+  "blog/why-social-media-marketing-is-important-2027.html",
+  "index.html",
+  "services.html",
+  "services/google-ads.html",
+  "services/google-business-profile-management.html",
+  "services/meta-ads.html",
+  "services/mobile-app-development.html",
+  "services/seo.html",
+  "services/social-media-marketing.html",
+  "services/tv-commercials-digital-ads.html",
+  "services/video-production.html",
+  "services/web-development.html"
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "first-visit 1440": {
+  "before_boot": {
+   "root": 5,
+   "h1": "Where dreams become brands.",
+   "preloader": true,
+   "cls": 0
+  },
+  "after_boot": {
+   "h1": "Where dreams become brands.",
+   "cls": 0.005293898610977152,
+   "preloader": false,
+   "canvases": 8
+  }
+ },
+ "first-visit 390": {
+  "before_boot": {
+   "root": 5,
+   "h1": "Where dreams become brands.",
+   "preloader": true,
+   "cls": 0
+  },
+  "after_boot": {
+   "h1": "Where dreams become brands.",
+   "cls": 0.012627885711453369,
+   "preloader": false,
+   "canvases": 4
+  }
+ },
+ "returning 1440": {
+  "before_boot": {
+   "root": 5,
+   "h1": "Where dreams become brands.",
+   "preloader": true,
+   "cls": 0
+  },
+  "after_boot": {
+   "h1": "Where dreams become brands.",
+   "cls": 0,
+   "preloader": false,
+   "canvases": 8
+  }
+ },
+ "returning 390": {
+  "before_boot": {
+   "root": 5,
+   "h1": "Where dreams become brands.",
+   "preloader": true,
+   "cls": 0
+  },
+  "after_boot": {
+   "h1": "Where dreams become brands.",
+   "cls": 0.012627885711453369,
+   "preloader": false,
+   "canvases": 4
+  }
+ }
+}

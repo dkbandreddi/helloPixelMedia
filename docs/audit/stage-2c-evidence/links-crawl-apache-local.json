@@ -1,0 +1,2473 @@
+{
+ "summary": {
+  "inbound": {
+   "(same page anchor)": 17,
+   "/about": 17,
+   "/services/social-media-marketing": 17,
+   "/services/web-development": 17,
+   "/services/seo": 17,
+   "/services/google-ads": 17,
+   "/services/meta-ads": 17,
+   "/services/google-business-profile-management": 17,
+   "/services/mobile-app-development": 17,
+   "/services/video-production": 17,
+   "/services/tv-commercials-digital-ads": 17,
+   "/services": 17,
+   "/blog": 17,
+   "/blog/osj-aesthetic-solutions-social-media-marketing": 5,
+   "/": 16,
+   "/blog/steel-group-corporate-video-storytelling": 4,
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": 4,
+   "/blog/why-social-media-marketing-is-important-2027": 4
+  },
+  "status": {
+   "(same page anchor)": null,
+   "/about": 200,
+   "/services/social-media-marketing": 200,
+   "/services/web-development": 200,
+   "/services/seo": 200,
+   "/services/google-ads": 200,
+   "/services/meta-ads": 200,
+   "/services/google-business-profile-management": 200,
+   "/services/mobile-app-development": 200,
+   "/services/video-production": 200,
+   "/services/tv-commercials-digital-ads": 200,
+   "/services": 200,
+   "/blog": 200,
+   "/blog/osj-aesthetic-solutions-social-media-marketing": 200,
+   "/": 200,
+   "/blog/steel-group-corporate-video-storytelling": 200,
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": 200,
+   "/blog/why-social-media-marketing-is-important-2027": 200
+  },
+  "external": [
+   "https://business.linkedin.com/content/lem/business/us/en/marketing-solutions/company-pages/best-practices.html",
+   "https://einvoice.gst.gov.in/faqs",
+   "https://help.pinterest.com/en/business/article/pin-stats",
+   "https://help.pinterest.com/en/guide/guide-to-creating-pins",
+   "https://support.google.com/youtube/answer/12220281",
+   "https://wa.me/917021203869?text=Hello%20Pixel%20Media%2C%20I%20would%20like%20to%20talk%20about%20a%20project.",
+   "https://www.ascionline.in/",
+   "https://www.facebook.com/business/help/1438417719786914",
+   "https://www.google.com/search?q=hello+pixel+media#lrd=0x3be7b179a77e54bb:0x8a9951e142543b4c,1,,,,",
+   "https://www.instagram.com/hellopixelmedia/",
+   "https://www.instagram.com/hellopixelmedia/?hl=en"
+  ],
+  "failed_requests": {
+   "/": [
+    [
+     404,
+     "/earth/earth-day-2048.jpg"
+    ],
+    [
+     404,
+     "/earth/earth-clouds-1024.jpg"
+    ],
+    [
+     404,
+     "/earth/earth-relief-1024.jpg"
+    ],
+    [
+     404,
+     "/earth/earth-lights-2048.jpg"
+    ]
+   ],
+   "/about": [],
+   "/services": [],
+   "/blog": [],
+   "/services/seo": [],
+   "/services/social-media-marketing": [],
+   "/services/web-development": [],
+   "/services/google-ads": [],
+   "/services/meta-ads": [],
+   "/services/google-business-profile-management": [],
+   "/services/mobile-app-development": [],
+   "/services/video-production": [],
+   "/services/tv-commercials-digital-ads": [],
+   "/blog/osj-aesthetic-solutions-social-media-marketing": [],
+   "/blog/steel-group-corporate-video-storytelling": [],
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": [],
+   "/blog/why-social-media-marketing-is-important-2027": []
+  },
+  "imgs_missing_alt": {
+   "/": [],
+   "/about": [],
+   "/services": [],
+   "/blog": [],
+   "/services/seo": [],
+   "/services/social-media-marketing": [],
+   "/services/web-development": [],
+   "/services/google-ads": [],
+   "/services/meta-ads": [],
+   "/services/google-business-profile-management": [],
+   "/services/mobile-app-development": [],
+   "/services/video-production": [],
+   "/services/tv-commercials-digital-ads": [],
+   "/blog/osj-aesthetic-solutions-social-media-marketing": [],
+   "/blog/steel-group-corporate-video-storytelling": [],
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": [],
+   "/blog/why-social-media-marketing-is-important-2027": []
+  },
+  "imgs_empty_alt": {
+   "/": 22,
+   "/about": 1,
+   "/services": 0,
+   "/blog": 0,
+   "/services/seo": 3,
+   "/services/social-media-marketing": 9,
+   "/services/web-development": 1,
+   "/services/google-ads": 0,
+   "/services/meta-ads": 0,
+   "/services/google-business-profile-management": 0,
+   "/services/mobile-app-development": 0,
+   "/services/video-production": 4,
+   "/services/tv-commercials-digital-ads": 0,
+   "/blog/osj-aesthetic-solutions-social-media-marketing": 0,
+   "/blog/steel-group-corporate-video-storytelling": 0,
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": 0,
+   "/blog/why-social-media-marketing-is-important-2027": 0
+  },
+  "imgs_total": {
+   "/": 47,
+   "/about": 4,
+   "/services": 1,
+   "/blog": 12,
+   "/services/seo": 4,
+   "/services/social-media-marketing": 11,
+   "/services/web-development": 2,
+   "/services/google-ads": 1,
+   "/services/meta-ads": 1,
+   "/services/google-business-profile-management": 1,
+   "/services/mobile-app-development": 1,
+   "/services/video-production": 13,
+   "/services/tv-commercials-digital-ads": 1,
+   "/blog/osj-aesthetic-solutions-social-media-marketing": 7,
+   "/blog/steel-group-corporate-video-storytelling": 7,
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": 6,
+   "/blog/why-social-media-marketing-is-important-2027": 5
+  },
+  "imgs_no_dims": {
+   "/": 0,
+   "/about": 0,
+   "/services": 0,
+   "/blog": 0,
+   "/services/seo": 0,
+   "/services/social-media-marketing": 9,
+   "/services/web-development": 0,
+   "/services/google-ads": 0,
+   "/services/meta-ads": 0,
+   "/services/google-business-profile-management": 0,
+   "/services/mobile-app-development": 0,
+   "/services/video-production": 0,
+   "/services/tv-commercials-digital-ads": 0,
+   "/blog/osj-aesthetic-solutions-social-media-marketing": 0,
+   "/blog/steel-group-corporate-video-storytelling": 0,
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": 0,
+   "/blog/why-social-media-marketing-is-important-2027": 0
+  },
+  "generic_link_text": {
+   "/": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/about": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/services": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/blog": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/services/seo": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/services/social-media-marketing": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/services/web-development": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/services/google-ads": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/services/meta-ads": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/services/google-business-profile-management": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/services/mobile-app-development": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/services/video-production": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/services/tv-commercials-digital-ads": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/blog/osj-aesthetic-solutions-social-media-marketing": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/blog/steel-group-corporate-video-storytelling": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ],
+   "/blog/why-social-media-marketing-is-important-2027": [
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  "landmarks": {
+   "/": {
+    "main": 1,
+    "nav": 3,
+    "header": 5,
+    "footer": 1
+   },
+   "/about": {
+    "main": 1,
+    "nav": 3,
+    "header": 3,
+    "footer": 1
+   },
+   "/services": {
+    "main": 1,
+    "nav": 5,
+    "header": 0,
+    "footer": 1
+   },
+   "/blog": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "/services/seo": {
+    "main": 1,
+    "nav": 5,
+    "header": 6,
+    "footer": 1
+   },
+   "/services/social-media-marketing": {
+    "main": 1,
+    "nav": 5,
+    "header": 4,
+    "footer": 1
+   },
+   "/services/web-development": {
+    "main": 1,
+    "nav": 5,
+    "header": 3,
+    "footer": 1
+   },
+   "/services/google-ads": {
+    "main": 1,
+    "nav": 5,
+    "header": 6,
+    "footer": 1
+   },
+   "/services/meta-ads": {
+    "main": 1,
+    "nav": 5,
+    "header": 7,
+    "footer": 1
+   },
+   "/services/google-business-profile-management": {
+    "main": 1,
+    "nav": 5,
+    "header": 3,
+    "footer": 1
+   },
+   "/services/mobile-app-development": {
+    "main": 1,
+    "nav": 5,
+    "header": 3,
+    "footer": 1
+   },
+   "/services/video-production": {
+    "main": 1,
+    "nav": 5,
+    "header": 3,
+    "footer": 1
+   },
+   "/services/tv-commercials-digital-ads": {
+    "main": 1,
+    "nav": 5,
+    "header": 3,
+    "footer": 1
+   },
+   "/blog/osj-aesthetic-solutions-social-media-marketing": {
+    "main": 1,
+    "nav": 6,
+    "header": 1,
+    "footer": 1
+   },
+   "/blog/steel-group-corporate-video-storytelling": {
+    "main": 1,
+    "nav": 6,
+    "header": 1,
+    "footer": 1
+   },
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": {
+    "main": 1,
+    "nav": 6,
+    "header": 1,
+    "footer": 1
+   },
+   "/blog/why-social-media-marketing-is-important-2027": {
+    "main": 1,
+    "nav": 6,
+    "header": 1,
+    "footer": 1
+   }
+  },
+  "lang": {
+   "/": "en",
+   "/about": "en",
+   "/services": "en",
+   "/blog": "en",
+   "/services/seo": "en",
+   "/services/social-media-marketing": "en",
+   "/services/web-development": "en",
+   "/services/google-ads": "en",
+   "/services/meta-ads": "en",
+   "/services/google-business-profile-management": "en",
+   "/services/mobile-app-development": "en",
+   "/services/video-production": "en",
+   "/services/tv-commercials-digital-ads": "en",
+   "/blog/osj-aesthetic-solutions-social-media-marketing": "en",
+   "/blog/steel-group-corporate-video-storytelling": "en",
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": "en",
+   "/blog/why-social-media-marketing-is-important-2027": "en"
+  },
+  "heading_skips": {
+   "/": [],
+   "/about": [],
+   "/services": [],
+   "/blog": [],
+   "/services/seo": [],
+   "/services/social-media-marketing": [],
+   "/services/web-development": [],
+   "/services/google-ads": [],
+   "/services/meta-ads": [],
+   "/services/google-business-profile-management": [],
+   "/services/mobile-app-development": [],
+   "/services/video-production": [],
+   "/services/tv-commercials-digital-ads": [],
+   "/blog/osj-aesthetic-solutions-social-media-marketing": [],
+   "/blog/steel-group-corporate-video-storytelling": [],
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": [],
+   "/blog/why-social-media-marketing-is-important-2027": []
+  },
+  "media": {
+   "/": {
+    "video": 0,
+    "canvas": 11
+   },
+   "/about": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/services": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/blog": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/services/seo": {
+    "video": 0,
+    "canvas": 3
+   },
+   "/services/social-media-marketing": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/services/web-development": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/services/google-ads": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/services/meta-ads": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/services/google-business-profile-management": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/services/mobile-app-development": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/services/video-production": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/services/tv-commercials-digital-ads": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/blog/osj-aesthetic-solutions-social-media-marketing": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/blog/steel-group-corporate-video-storytelling": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/blog/future-kart-solutions-ecommerce-brand-storytelling": {
+    "video": 0,
+    "canvas": 2
+   },
+   "/blog/why-social-media-marketing-is-important-2027": {
+    "video": 0,
+    "canvas": 2
+   }
+  }
+ },
+ "pages": {
+  "/": {
+   "imgs": [
+    {
+     "src": "/images/services/social-media-marketing-768.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/services/web-development.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/services/seo.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/services/google-ads.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/services/meta-ads.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/services/google-business-profile-768.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/services/app-development.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/services/videography.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/services/tv-commercials-768.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/clients/midtown.jpg",
+     "alt": "Midtown",
+     "w": "126",
+     "h": "126",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/rua-salon.jpg",
+     "alt": "RUA Salon",
+     "w": "226",
+     "h": "135",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/osj-aesthetic-solution.jpg",
+     "alt": "OSJ Aesthetic Solution",
+     "w": "209",
+     "h": "126",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/easycare.jpg",
+     "alt": "EasyCare",
+     "w": "244",
+     "h": "128",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/vicks.jpg",
+     "alt": "Vicks",
+     "w": "144",
+     "h": "143",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/jbl.jpg",
+     "alt": "JBL",
+     "w": "205",
+     "h": "144",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/annapoorani.jpg",
+     "alt": "Annapoorani",
+     "w": "301",
+     "h": "81",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/makk-pictures.jpg",
+     "alt": "MAKK Pictures",
+     "w": "313",
+     "h": "122",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/rise-and-shine.jpg",
+     "alt": "Rise & Shine, The Young Learners",
+     "w": "174",
+     "h": "142",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/sunfeast-yippee.jpg",
+     "alt": "Sunfeast YiPPee!",
+     "w": "188",
+     "h": "117",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/philips.jpg",
+     "alt": "Philips",
+     "w": "122",
+     "h": "122",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/ceat.svg",
+     "alt": "CEAT",
+     "w": "438",
+     "h": "151",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/future-kart-solution.jpg",
+     "alt": "Future Kart Solution",
+     "w": "195",
+     "h": "122",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/gcc-hotel-and-club.jpg",
+     "alt": "GCC Hotel and Club",
+     "w": "280",
+     "h": "78",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/steel-group.jpg",
+     "alt": "Steel Group",
+     "w": "308",
+     "h": "105",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/moms-cuisine.jpg",
+     "alt": "Mom's Cuisine (name to confirm)",
+     "w": "126",
+     "h": "131",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/payafta.jpg",
+     "alt": "Payafta",
+     "w": "139",
+     "h": "120",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/shree-shyam.png",
+     "alt": "Shree Shyam",
+     "w": "414",
+     "h": "180",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/caviure.jpg",
+     "alt": "Caviure",
+     "w": "183",
+     "h": "183",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/gold-s-emblem.jpg",
+     "alt": "Gold \"S\" emblem (name pending)",
+     "w": "170",
+     "h": "170",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/me-and-my.jpg",
+     "alt": "me & my Perfect Kitchen Ware",
+     "w": "246",
+     "h": "81",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/joshi-bandhu.jpg",
+     "alt": "Joshi Bandhu",
+     "w": "220",
+     "h": "137",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/shagun.jpg",
+     "alt": "Shagun",
+     "w": "313",
+     "h": "148",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/clients/niharika-glam-studio.png",
+     "alt": "Niharika Glam Studio",
+     "w": "430",
+     "h": "330",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/osj-lead-640.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/blog/steel-lead-640.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/blog/fk-lead-640.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/blog/smm-lead-640.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "",
+     "w": "1687",
+     "h": "607",
+     "lazy": "auto"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "",
+     "w": "1687",
+     "h": "607",
+     "lazy": "auto"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "",
+     "w": "1687",
+     "h": "607",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/services/graphic-design.webp",
+     "alt": "",
+     "w": "736",
+     "h": "920",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/services/videography.webp",
+     "alt": "",
+     "w": "736",
+     "h": "920",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/services/web-development.webp",
+     "alt": "",
+     "w": "736",
+     "h": "920",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "",
+     "w": "1687",
+     "h": "607",
+     "lazy": "auto"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/services/social-media-marketing-768.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/blog/osj-lead-640.webp",
+     "alt": "",
+     "w": "960",
+     "h": "686",
+     "lazy": "auto"
+    }
+   ],
+   "videos": 0,
+   "canvases": 11,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 5,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3
+   ],
+   "link_count": 54
+  },
+  "/about": {
+   "imgs": [
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "",
+     "w": "1687",
+     "h": "607",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/about/founder.webp",
+     "alt": "Portrait of Riya Bachchan, founder of Hello Pixel Media, smiling, with long dark hair and a black blazer",
+     "w": "960",
+     "h": "1200",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/about/co-founder.webp",
+     "alt": "Portrait of Khushal Dhokya, co-founder of Hello Pixel Media, in a black blazer and a patterned white shirt",
+     "w": "871",
+     "h": "1089",
+     "lazy": "auto"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 3,
+    "header": 3,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 44
+  },
+  "/services": {
+   "imgs": [
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 0,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    2,
+    2
+   ],
+   "link_count": 61
+  },
+  "/blog": {
+   "imgs": [
+    {
+     "src": "/images/blog/osj-lead-1074.webp",
+     "alt": "A clinician in pink scrubs performing a treatment while a team member photographs it with a camera, behind the scenes at OSJ Aesthetic Solutions",
+     "w": "1074",
+     "h": "1289",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/blog/osj-a-843.webp",
+     "alt": "The OSJ Aesthetic Solutions Instagram feed: pink and cream treatment explainers, portraits and festive greetings in one consistent visual style",
+     "w": "843",
+     "h": "562",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/osj-b-640.webp",
+     "alt": "A detail of the OSJ Aesthetic Solutions feed showing a sale announcement, a skin-care quote and seasonal posts in the same pink palette",
+     "w": "562",
+     "h": "562",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/steel-lead-1280.webp",
+     "alt": "A speaker at a lectern on the conference stage with a large presentation screen and sponsor boards, at the 2nd Sandwich Panel Conference in Mumbai",
+     "w": "1920",
+     "h": "823",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/steel-a-1280.webp",
+     "alt": "A group of delegates from India and Kenya posing on stage at the Coil Coating and Sandwich Panel Conference",
+     "w": "1320",
+     "h": "739",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/steel-c-725.webp",
+     "alt": "A speaker at a lectern bearing the Steel Group logo on the conference stage, with sponsor boards behind",
+     "w": "725",
+     "h": "725",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/steel-b-1280.webp",
+     "alt": "The presentation screen on the conference stage showing a title slide",
+     "w": "1320",
+     "h": "880",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/fk-lead-912.webp",
+     "alt": "The Future Kart Solution Instagram feed: black and gold educational posts about e-commerce topics in one consistent style",
+     "w": "912",
+     "h": "608",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/fk-a-1080.webp",
+     "alt": "The Future Kart Solution logo in gold on black",
+     "w": "1080",
+     "h": "1350",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/fk-b-640.webp",
+     "alt": "A detail of the Future Kart Solution feed showing gold-on-black posts about e-invoicing, account management and product listing",
+     "w": "608",
+     "h": "608",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/smm-lead-1280.webp",
+     "alt": "A creative team around a table with a ring light, boom microphone, camera and laptops showing a video timeline",
+     "w": "1372",
+     "h": "1372",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 4,
+    "header": 1,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 50
+  },
+  "/services/seo": {
+   "imgs": [
+    {
+     "src": "/images/services/google-ads.webp",
+     "alt": "",
+     "w": "640",
+     "h": "400",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/services/web-development.webp",
+     "alt": "",
+     "w": "640",
+     "h": "400",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/services/google-business-profile-768.webp",
+     "alt": "",
+     "w": "640",
+     "h": "400",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 3,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 6,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 60
+  },
+  "/services/social-media-marketing": {
+   "imgs": [
+    {
+     "src": "/images/social-tunnel/static.webp",
+     "alt": "Illustrative collage of temporary stock photography standing in for Hello Pixel Media social content.",
+     "w": "1600",
+     "h": "800",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/social-video/phone-1.webp",
+     "alt": "",
+     "w": null,
+     "h": null,
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/social-video/phone-2.webp",
+     "alt": "",
+     "w": null,
+     "h": null,
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/social-video/phone-3.webp",
+     "alt": "",
+     "w": null,
+     "h": null,
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/social-video/phone-4.webp",
+     "alt": "",
+     "w": null,
+     "h": null,
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/social-video/phone-5.webp",
+     "alt": "",
+     "w": null,
+     "h": null,
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/social-video/phone-6.webp",
+     "alt": "",
+     "w": null,
+     "h": null,
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/social-video/phone-7.webp",
+     "alt": "",
+     "w": null,
+     "h": null,
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/social-video/phone-8.webp",
+     "alt": "",
+     "w": null,
+     "h": null,
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/social-video/phone-9.webp",
+     "alt": "",
+     "w": null,
+     "h": null,
+     "lazy": "lazy"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 4,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2
+   ],
+   "link_count": 66
+  },
+  "/services/web-development": {
+   "imgs": [
+    {
+     "src": "/images/web-development/cinematic-landscape.webp",
+     "alt": "",
+     "w": "1552",
+     "h": "944",
+     "lazy": "auto"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 3,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    2,
+    2,
+    2
+   ],
+   "link_count": 59
+  },
+  "/services/google-ads": {
+   "imgs": [
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 6,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    4,
+    2,
+    3,
+    2,
+    2,
+    2
+   ],
+   "link_count": 58
+  },
+  "/services/meta-ads": {
+   "imgs": [
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 7,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 64
+  },
+  "/services/google-business-profile-management": {
+   "imgs": [
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 3,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 66
+  },
+  "/services/mobile-app-development": {
+   "imgs": [
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 3,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 69
+  },
+  "/services/video-production": {
+   "imgs": [
+    {
+     "src": "/images/cinema/product-sm.webp",
+     "alt": "",
+     "w": "640",
+     "h": "360",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/cinema/architecture-sm.webp",
+     "alt": "",
+     "w": "640",
+     "h": "360",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/cinema/human-sm.webp",
+     "alt": "",
+     "w": "640",
+     "h": "360",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/cinema/human-sm.webp",
+     "alt": "Concept image for brand films: a person in profile against a golden-hour field.",
+     "w": "1280",
+     "h": "720",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/cinema/product-sm.webp",
+     "alt": "Concept image for product films: white high-heeled shoes against a red painted wall.",
+     "w": "1280",
+     "h": "720",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/cinema/corporate-sm.webp",
+     "alt": "Concept image for corporate films: people in silhouette at tables in front of a large window.",
+     "w": "1280",
+     "h": "720",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/cinema/architecture-sm.webp",
+     "alt": "Concept image for real estate and architectural films: a steel arch bridge seen from below.",
+     "w": "1280",
+     "h": "720",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/cinema/documentary-sm.webp",
+     "alt": "Concept image for documentary films: a person holding a vintage twin-lens camera.",
+     "w": "1280",
+     "h": "720",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/cinema/event-sm.webp",
+     "alt": "Concept image for event films: stage light beams over an audience in silhouette.",
+     "w": "1280",
+     "h": "720",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/cinema/aerial-sm.webp",
+     "alt": "General landscape concept image, shot from the ground and not drone footage: a hiker looking over a hazy mountain valley.",
+     "w": "1280",
+     "h": "720",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/cinema/aerial-sm.webp",
+     "alt": "General landscape concept image for colour grading: the same ground-level mountain view shown flat on the left and graded on the right.",
+     "w": "1280",
+     "h": "720",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/cinema/aerial-sm.webp",
+     "alt": "",
+     "w": "1280",
+     "h": "720",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 3,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 69
+  },
+  "/services/tv-commercials-digital-ads": {
+   "imgs": [
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 5,
+    "header": 3,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    3,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    4,
+    3,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 69
+  },
+  "/blog/osj-aesthetic-solutions-social-media-marketing": {
+   "imgs": [
+    {
+     "src": "/images/blog/osj-lead-1074.webp",
+     "alt": "A clinician in pink scrubs performing a treatment while a team member photographs it with a camera, behind the scenes at OSJ Aesthetic Solutions",
+     "w": "1074",
+     "h": "1289",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/blog/osj-a-843.webp",
+     "alt": "The OSJ Aesthetic Solutions Instagram feed: pink and cream treatment explainers, portraits and festive greetings in one consistent visual style",
+     "w": "843",
+     "h": "562",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/osj-b-640.webp",
+     "alt": "A detail of the OSJ Aesthetic Solutions feed showing a sale announcement, a skin-care quote and seasonal posts in the same pink palette",
+     "w": "562",
+     "h": "562",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/fk-lead-912.webp",
+     "alt": "The Future Kart Solution Instagram feed: black and gold educational posts about e-commerce topics in one consistent style",
+     "w": "912",
+     "h": "608",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/steel-lead-1280.webp",
+     "alt": "A speaker at a lectern on the conference stage with a large presentation screen and sponsor boards, at the 2nd Sandwich Panel Conference in Mumbai",
+     "w": "1920",
+     "h": "823",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/smm-lead-1280.webp",
+     "alt": "A creative team around a table with a ring light, boom microphone, camera and laptops showing a video timeline",
+     "w": "1372",
+     "h": "1372",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 6,
+    "header": 1,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 77
+  },
+  "/blog/steel-group-corporate-video-storytelling": {
+   "imgs": [
+    {
+     "src": "/images/blog/steel-lead-1280.webp",
+     "alt": "A speaker at a lectern on the conference stage with a large presentation screen and sponsor boards, at the 2nd Sandwich Panel Conference in Mumbai",
+     "w": "1920",
+     "h": "823",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/blog/steel-b-1280.webp",
+     "alt": "The presentation screen on the conference stage showing a title slide",
+     "w": "1320",
+     "h": "880",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/steel-a-1280.webp",
+     "alt": "A group of delegates from India and Kenya posing on stage at the Coil Coating and Sandwich Panel Conference",
+     "w": "1320",
+     "h": "739",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/osj-lead-1074.webp",
+     "alt": "A clinician in pink scrubs performing a treatment while a team member photographs it with a camera, behind the scenes at OSJ Aesthetic Solutions",
+     "w": "1074",
+     "h": "1289",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/fk-lead-912.webp",
+     "alt": "The Future Kart Solution Instagram feed: black and gold educational posts about e-commerce topics in one consistent style",
+     "w": "912",
+     "h": "608",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/smm-lead-1280.webp",
+     "alt": "A creative team around a table with a ring light, boom microphone, camera and laptops showing a video timeline",
+     "w": "1372",
+     "h": "1372",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 6,
+    "header": 1,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 72
+  },
+  "/blog/future-kart-solutions-ecommerce-brand-storytelling": {
+   "imgs": [
+    {
+     "src": "/images/blog/fk-lead-912.webp",
+     "alt": "The Future Kart Solution Instagram feed: black and gold educational posts about e-commerce topics in one consistent style",
+     "w": "912",
+     "h": "608",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/blog/fk-a-1080.webp",
+     "alt": "The Future Kart Solution logo in gold on black",
+     "w": "1080",
+     "h": "1350",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/osj-lead-1074.webp",
+     "alt": "A clinician in pink scrubs performing a treatment while a team member photographs it with a camera, behind the scenes at OSJ Aesthetic Solutions",
+     "w": "1074",
+     "h": "1289",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/steel-lead-1280.webp",
+     "alt": "A speaker at a lectern on the conference stage with a large presentation screen and sponsor boards, at the 2nd Sandwich Panel Conference in Mumbai",
+     "w": "1920",
+     "h": "823",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/smm-lead-1280.webp",
+     "alt": "A creative team around a table with a ring light, boom microphone, camera and laptops showing a video timeline",
+     "w": "1372",
+     "h": "1372",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 6,
+    "header": 1,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 78
+  },
+  "/blog/why-social-media-marketing-is-important-2027": {
+   "imgs": [
+    {
+     "src": "/images/blog/smm-lead-1280.webp",
+     "alt": "A creative team around a table with a ring light, boom microphone, camera and laptops showing a video timeline",
+     "w": "1372",
+     "h": "1372",
+     "lazy": "auto"
+    },
+    {
+     "src": "/images/blog/osj-lead-1074.webp",
+     "alt": "A clinician in pink scrubs performing a treatment while a team member photographs it with a camera, behind the scenes at OSJ Aesthetic Solutions",
+     "w": "1074",
+     "h": "1289",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/fk-lead-912.webp",
+     "alt": "The Future Kart Solution Instagram feed: black and gold educational posts about e-commerce topics in one consistent style",
+     "w": "912",
+     "h": "608",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/images/blog/steel-lead-1280.webp",
+     "alt": "A speaker at a lectern on the conference stage with a large presentation screen and sponsor boards, at the 2nd Sandwich Panel Conference in Mumbai",
+     "w": "1920",
+     "h": "823",
+     "lazy": "lazy"
+    },
+    {
+     "src": "/brand/hpm-logo.png",
+     "alt": "Hello Pixel Media",
+     "w": "1687",
+     "h": "607",
+     "lazy": "lazy"
+    }
+   ],
+   "videos": 0,
+   "canvases": 2,
+   "landmarks": {
+    "main": 1,
+    "nav": 6,
+    "header": 1,
+    "footer": 1
+   },
+   "lang": "en",
+   "h": [
+    1,
+    2,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    3,
+    3,
+    3,
+    3,
+    3,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    3,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2,
+    2
+   ],
+   "link_count": 102
+  }
+ }
+}

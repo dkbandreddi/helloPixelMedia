@@ -1,0 +1,1 @@
+{"chromium": {"requests": [[200, "hpm-animated-logo-poster.png"], [206, "hpm-animated-logo-240.webm"]], "currentSrc": ["hpm-animated-logo-240.webm"], "prerenderFlagCleared": true}, "webkit": {"requests": [[200, "hpm-animated-logo-poster.png"], [206, "hpm-animated-logo.mov"], [206, "hpm-animated-logo.mov"]], "currentSrc": ["hpm-animated-logo.mov"], "prerenderFlagCleared": true}}

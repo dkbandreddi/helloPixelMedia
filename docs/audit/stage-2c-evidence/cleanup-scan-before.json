@@ -1,0 +1,20 @@
+{
+ "counts": {
+  "src": 234,
+  "srcReached": 227,
+  "public": 149
+ },
+ "unusedSrc": [
+  "src/components/SectionHeader.jsx",
+  "src/data/articles/governance.js",
+  "src/data/video-assets.json",
+  "src/layout/AppLayout.jsx"
+ ],
+ "publicUnreferenced": [
+  "clients/SOURCES.md (1340)",
+  "images/social-tunnel/CREDITS.md (184)",
+  "images/social-tunnel/atlas-blur.webp (24504)"
+ ],
+ "publicOnlyByPrefixOrStem": 84,
+ "publicExact": 62
+}

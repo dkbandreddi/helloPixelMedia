@@ -1,0 +1,437 @@
+{
+ "default /": {
+  "t1500": {
+   "h1": [
+    "Where dreams become brands."
+   ],
+   "h2": 10,
+   "textContentWords": 2405,
+   "innerTextWords": 2306,
+   "wordsDisplayNoneOrHidden": 447,
+   "wordsOpacityZero": 2274,
+   "preloaderPresent": true,
+   "htmlClass": "preloading",
+   "canvases": 8
+  },
+  "t6000": {
+   "h1": [
+    "Where dreams become brands."
+   ],
+   "h2": 10,
+   "textContentWords": 2405,
+   "innerTextWords": 2306,
+   "wordsDisplayNoneOrHidden": 447,
+   "wordsOpacityZero": 2274,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 8
+  },
+  "pageerrors": []
+ },
+ "default /services": {
+  "t1500": {
+   "h1": [
+    "Our services"
+   ],
+   "h2": 3,
+   "textContentWords": 190,
+   "innerTextWords": 226,
+   "wordsDisplayNoneOrHidden": 92,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": true,
+   "htmlClass": "preloading",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Our services"
+   ],
+   "h2": 3,
+   "textContentWords": 190,
+   "innerTextWords": 226,
+   "wordsDisplayNoneOrHidden": 92,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "default /services/seo": {
+  "t1500": {
+   "h1": [
+    "Search Engine Optimization"
+   ],
+   "h2": 10,
+   "textContentWords": 1174,
+   "innerTextWords": 914,
+   "wordsDisplayNoneOrHidden": 538,
+   "wordsOpacityZero": 807,
+   "preloaderPresent": true,
+   "htmlClass": "preloading",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Search Engine Optimization"
+   ],
+   "h2": 10,
+   "textContentWords": 1177,
+   "innerTextWords": 918,
+   "wordsDisplayNoneOrHidden": 538,
+   "wordsOpacityZero": 802,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "default /services/google-ads": {
+  "t1500": {
+   "h1": [
+    "Turn Searches Into Customers With Strategic Google Ads Campaigns."
+   ],
+   "h2": 8,
+   "textContentWords": 1827,
+   "innerTextWords": 1536,
+   "wordsDisplayNoneOrHidden": 627,
+   "wordsOpacityZero": 1423,
+   "preloaderPresent": true,
+   "htmlClass": "preloading",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Turn Searches Into Customers With Strategic Google Ads Campaigns."
+   ],
+   "h2": 8,
+   "textContentWords": 1827,
+   "innerTextWords": 1536,
+   "wordsDisplayNoneOrHidden": 627,
+   "wordsOpacityZero": 1412,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "default /blog/why-social-media-marketing-is-important-2027": {
+  "t1500": {
+   "h1": [
+    "Why Social Media Marketing Is Important in 2027: Benefits, Challenges, Strategie"
+   ],
+   "h2": 22,
+   "textContentWords": 3692,
+   "innerTextWords": 3480,
+   "wordsDisplayNoneOrHidden": 159,
+   "wordsOpacityZero": 75,
+   "preloaderPresent": true,
+   "htmlClass": "preloading",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Why Social Media Marketing Is Important in 2027: Benefits, Challenges, Strategie"
+   ],
+   "h2": 22,
+   "textContentWords": 3692,
+   "innerTextWords": 3480,
+   "wordsDisplayNoneOrHidden": 159,
+   "wordsOpacityZero": 75,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "no-webgl-no-gpu /": {
+  "t1500": {
+   "h1": [
+    "Where dreams become brands."
+   ],
+   "h2": 10,
+   "textContentWords": 2405,
+   "innerTextWords": 2306,
+   "wordsDisplayNoneOrHidden": 447,
+   "wordsOpacityZero": 2274,
+   "preloaderPresent": true,
+   "htmlClass": "preloading",
+   "canvases": 7
+  },
+  "t6000": {
+   "h1": [
+    "Where dreams become brands."
+   ],
+   "h2": 10,
+   "textContentWords": 2405,
+   "innerTextWords": 2306,
+   "wordsDisplayNoneOrHidden": 447,
+   "wordsOpacityZero": 2274,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 7
+  },
+  "pageerrors": []
+ },
+ "no-webgl-no-gpu /services": {
+  "t1500": {
+   "h1": [
+    "Our services"
+   ],
+   "h2": 3,
+   "textContentWords": 190,
+   "innerTextWords": 226,
+   "wordsDisplayNoneOrHidden": 92,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": true,
+   "htmlClass": "preloading",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Our services"
+   ],
+   "h2": 3,
+   "textContentWords": 190,
+   "innerTextWords": 226,
+   "wordsDisplayNoneOrHidden": 92,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "no-webgl-no-gpu /services/seo": {
+  "t1500": {
+   "h1": [
+    "Search Engine Optimization"
+   ],
+   "h2": 10,
+   "textContentWords": 1174,
+   "innerTextWords": 914,
+   "wordsDisplayNoneOrHidden": 538,
+   "wordsOpacityZero": 807,
+   "preloaderPresent": true,
+   "htmlClass": "preloading",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Search Engine Optimization"
+   ],
+   "h2": 10,
+   "textContentWords": 1177,
+   "innerTextWords": 918,
+   "wordsDisplayNoneOrHidden": 538,
+   "wordsOpacityZero": 802,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "no-webgl-no-gpu /services/google-ads": {
+  "t1500": {
+   "h1": [
+    "Turn Searches Into Customers With Strategic Google Ads Campaigns."
+   ],
+   "h2": 8,
+   "textContentWords": 1827,
+   "innerTextWords": 1536,
+   "wordsDisplayNoneOrHidden": 627,
+   "wordsOpacityZero": 1423,
+   "preloaderPresent": true,
+   "htmlClass": "preloading",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Turn Searches Into Customers With Strategic Google Ads Campaigns."
+   ],
+   "h2": 8,
+   "textContentWords": 1827,
+   "innerTextWords": 1536,
+   "wordsDisplayNoneOrHidden": 627,
+   "wordsOpacityZero": 1412,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "no-webgl-no-gpu /blog/why-social-media-marketing-is-important-2027": {
+  "t1500": {
+   "h1": [
+    "Why Social Media Marketing Is Important in 2027: Benefits, Challenges, Strategie"
+   ],
+   "h2": 22,
+   "textContentWords": 3692,
+   "innerTextWords": 3480,
+   "wordsDisplayNoneOrHidden": 159,
+   "wordsOpacityZero": 75,
+   "preloaderPresent": true,
+   "htmlClass": "preloading",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Why Social Media Marketing Is Important in 2027: Benefits, Challenges, Strategie"
+   ],
+   "h2": 22,
+   "textContentWords": 3692,
+   "innerTextWords": 3480,
+   "wordsDisplayNoneOrHidden": 159,
+   "wordsOpacityZero": 75,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "no-webgl+reduced-motion /": {
+  "t1500": {
+   "h1": [
+    "Where dreams become brands."
+   ],
+   "h2": 10,
+   "textContentWords": 1379,
+   "innerTextWords": 1173,
+   "wordsDisplayNoneOrHidden": 503,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 6
+  },
+  "t6000": {
+   "h1": [
+    "Where dreams become brands."
+   ],
+   "h2": 10,
+   "textContentWords": 1379,
+   "innerTextWords": 1173,
+   "wordsDisplayNoneOrHidden": 503,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 6
+  },
+  "pageerrors": []
+ },
+ "no-webgl+reduced-motion /services": {
+  "t1500": {
+   "h1": [
+    "Our services"
+   ],
+   "h2": 3,
+   "textContentWords": 191,
+   "innerTextWords": 228,
+   "wordsDisplayNoneOrHidden": 92,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Our services"
+   ],
+   "h2": 3,
+   "textContentWords": 191,
+   "innerTextWords": 228,
+   "wordsDisplayNoneOrHidden": 92,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "no-webgl+reduced-motion /services/seo": {
+  "t1500": {
+   "h1": [
+    "Search Engine Optimization"
+   ],
+   "h2": 10,
+   "textContentWords": 1178,
+   "innerTextWords": 920,
+   "wordsDisplayNoneOrHidden": 538,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Search Engine Optimization"
+   ],
+   "h2": 10,
+   "textContentWords": 1178,
+   "innerTextWords": 920,
+   "wordsDisplayNoneOrHidden": 538,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "no-webgl+reduced-motion /services/google-ads": {
+  "t1500": {
+   "h1": [
+    "Turn Searches Into Customers With Strategic Google Ads Campaigns."
+   ],
+   "h2": 8,
+   "textContentWords": 1828,
+   "innerTextWords": 1538,
+   "wordsDisplayNoneOrHidden": 627,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Turn Searches Into Customers With Strategic Google Ads Campaigns."
+   ],
+   "h2": 8,
+   "textContentWords": 1828,
+   "innerTextWords": 1538,
+   "wordsDisplayNoneOrHidden": 627,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ },
+ "no-webgl+reduced-motion /blog/why-social-media-marketing-is-important-2027": {
+  "t1500": {
+   "h1": [
+    "Why Social Media Marketing Is Important in 2027: Benefits, Challenges, Strategie"
+   ],
+   "h2": 22,
+   "textContentWords": 3693,
+   "innerTextWords": 3482,
+   "wordsDisplayNoneOrHidden": 159,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "t6000": {
+   "h1": [
+    "Why Social Media Marketing Is Important in 2027: Benefits, Challenges, Strategie"
+   ],
+   "h2": 22,
+   "textContentWords": 3693,
+   "innerTextWords": 3482,
+   "wordsDisplayNoneOrHidden": 159,
+   "wordsOpacityZero": 0,
+   "preloaderPresent": false,
+   "htmlClass": "",
+   "canvases": 2
+  },
+  "pageerrors": []
+ }
+}
