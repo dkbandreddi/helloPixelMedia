@@ -1,5 +1,7 @@
 node_modules/
 dist/
+dist-staging/
+release/
 shots/
 .hallmark/
 .DS_Store

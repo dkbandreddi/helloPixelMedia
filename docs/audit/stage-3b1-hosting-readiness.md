@@ -39,7 +39,7 @@ Hostinger's LiteSpeed terminates TLS itself, so `%{HTTPS}` is reliable and the `
 - Rollback if staging loops: restore the previous `.htaccess` (the generator output is unchanged until approved).
 
 ## 5. Staging strategy
-1. Build from a clean checkout of the approved commit: `npm ci && STAGING=1 npm run build:static` (needs Chrome for prerender). STAGING writes `robots.txt` Disallow and `X-Robots-Tag: noindex, nofollow`.
+1. Build from a clean checkout of the approved commit: `npm ci && STAGING=1 npm run build:static` (needs Chrome for prerender). STAGING writes noindex meta tags and `X-Robots-Tag: noindex, nofollow`; `robots.txt` allows crawling so those can be read (updated in 3B.2A).
 2. Upload to the staging subdomain docroot; protect it with hPanel password protection so crawlers and strangers stay out.
 3. Run the section 10 checks, then the section 11 acceptance list. Staging passes before production is touched.
 4. Production build is a separate non-STAGING build; never copy the staging `.htaccess` or `robots.txt` to production (it would de-index the site).
@@ -75,7 +75,7 @@ Proposal (not applied): `stage-3b1-evidence/htaccess-hosting.proposed`, tested o
 - Rollback triggers: redirect loop, 5xx, missing assets or a blocked page under CSP, wrong indexing headers.
 
 ## 10. Staging verification commands (to run when approved)
-Redirect matrix (HTTP and HTTPS × apex and www, with a query string, a lookalike host), headers on 5 URL types, `Accept-Encoding` check, cache headers, Range on mp4, webm and mov, 404 body and status, `X-Robots-Tag: noindex` on every route except `/` and `/services/seo`, `robots.txt` and `sitemap.xml` (staging: Disallow all).
+Redirect matrix (HTTP and HTTPS × apex and www, with a query string, a lookalike host), headers on 5 URL types, `Accept-Encoding` check, cache headers, Range on mp4, webm and mov, 404 body and status, `X-Robots-Tag: noindex` on every route except `/` and `/services/seo`, `robots.txt` and `sitemap.xml` (staging: crawling allowed, noindex only, no sitemap).
 
 ## 11. Production acceptance plan
 17 routes return 200 and the 404 page returns 404; only `/` and `/services/seo` are indexable (drafts carry `noindex`); canonical equals apex; one H1 per page; valid JSON-LD; sitemap lists only the two indexable URLs; certificate valid and www redirects to apex over HTTPS; headers as designed; compression on; caching headers as proposed; video seeks on iOS Safari and Chrome; no console errors or CSP reports on real devices; preloader, header logo and WebGPU fallback work; contact links (mailto, tel, WhatsApp) work; rollback rehearsed. Search Console and DNS verification belong to 3C and need approval.

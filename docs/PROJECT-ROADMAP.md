@@ -19,6 +19,7 @@ Last updated 2026-12-20 (Stage 3B.0.2 security remediation done). This is the st
 | 3B.0.2 | Website security remediation | Complete locally (headers, report-only CSP, link and JSON-LD fixes, dev-only test parameters; SEC-06 pending owner facts; CSP not enforced) | `audit/stage-3b-security-remediation.md` |
 | 3A.3 | Final homepage content, footer robot logo, email fallback | **Closed** with owner-approved deferrals (client logos, metadata, hi-res logo, minor checks); baseline commit `abcd02e` | `audit/stage-3a-final-content-update.md` |
 | 3B.1 | Hosting and infrastructure readiness | Planning complete, **awaiting owner answers and approval**; nothing deployed, pushed or changed live | `audit/stage-3b1-hosting-readiness.md` |
+| 3B.2A | Staging package | Package prepared and verified locally (119 Apache checks, CSP enforced, 0 violations); **not uploaded**; awaiting owner upload and staging acceptance | `audit/stage-3b2a-staging-package.md`; ZIP in `release/` (git-ignored) |
 | 3B | Hosting, migration and deployment | Pending 3B.1 approval (needs approval; Stage 3B.1 verifies headers on the real host) | n/a |
 | 3C | Post-launch verification | Pending | n/a |
 

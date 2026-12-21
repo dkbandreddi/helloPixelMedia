@@ -27,8 +27,10 @@ const ld = (data) => { // one JSON-LD block owned by the current page; removed a
   s.textContent = JSON.stringify(data);
 };
 let firstKey = null;
+const STAGING = import.meta.env.VITE_STAGING === '1'; // staging build: every page stays noindex with no canonical, also after the client boots
 
-export function usePage({ title = base.title, description = base.description, path, noindex = false, keepCanonical = false, jsonLd = null, ogType = 'website' } = {}) {
+export function usePage({ title = base.title, description = base.description, path, noindex: nx = false, keepCanonical: kc = false, jsonLd = null, ogType = 'website' } = {}) {
+  const noindex = nx || STAGING, keepCanonical = kc && !STAGING;
   const loc = useLocation(), type = useNavigationType();
   useLayoutEffect(() => {
     document.title = title;

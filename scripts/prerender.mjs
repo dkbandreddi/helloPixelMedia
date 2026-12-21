@@ -2,7 +2,7 @@
 // puppeteer-core (already a dev dependency) with reduced motion (so no entrance has hidden anything), and writes the rendered #root plus the page's own
 // head metadata into a copy of dist/index.html. The client still boots with createRoot and replaces the markup, so nothing hydrates and nothing can mismatch.
 // Also writes the 404 page, sitemap.xml, robots.txt and .htaccess from the same registry. Run after `vite build`: `npm run build:static`.
-// Chrome: CHROME_PATH or the default macOS location. STAGING=1 writes a robots.txt / header that blocks indexing.
+// Chrome: CHROME_PATH or the default macOS location. STAGING=1 writes noindex meta tags and an X-Robots-Tag header, and a robots.txt that still ALLOWS crawling so they can be read.
 import { createServer } from 'node:http';
 import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -13,7 +13,7 @@ import { services } from '../src/data/services.js';
 import { site } from '../src/data/site.js';
 import { articles, BLOG, isPublished, articlePath } from '../src/data/articles.js';
 
-const DIST = resolve('dist'), STAGING = process.env.STAGING === '1';
+const DIST = resolve(process.env.OUT_DIR || 'dist'), STAGING = process.env.STAGING === '1'; // STAGING=1: noindex everywhere, no canonical, no sitemap, staging .htaccess
 const CHROME = process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.webp': 'image/webp', '.woff2': 'font/woff2', '.webm': 'video/webm', '.mov': 'video/quicktime' };
 const published = services.filter((s) => s.published);
@@ -31,6 +31,7 @@ const esc = (t) => t.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g
 const setTag = (html, re, tag) => (re.test(html) ? html.replace(re, tag) : html.replace('</head>', `${tag}\n</head>`));
 
 function page(html, { title, description, path, noindex, ld, root, css = [], ogType = 'website', hideUntilBoot = false, keepCanonical = false }) {
+  if (STAGING) { noindex = true; keepCanonical = false; } // staging is never indexable and never points at the production URL
   const url = site.url + path;
   html = html.replace(/<title>.*?<\/title>/s, `<title>${esc(title)}</title>`);
   html = setTag(html, /<meta name="description"[^>]*>/, `<meta name="description" content="${esc(description)}">`);
@@ -134,8 +135,9 @@ await browser.close(); server.close();
 
 await writeFile(join(DIST, '404.html'), page(template, { title: 'Page not found | Hello Pixel Media', description: 'This page does not exist.', path: '/404', noindex: true }));
 const urls = ['/', ...published.map((s) => s.canonicalPath), ...(articles.some(isPublished) ? [BLOG.path] : []), ...articles.filter(isPublished).map(articlePath)]; // lastmod omitted on purpose: no invented dates
-await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${site.url}${u === '/' ? '/' : u}</loc></url>`).join('\n')}\n</urlset>\n`);
-await writeFile(join(DIST, 'robots.txt'), STAGING ? 'User-agent: *\nDisallow: /\n' : `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
+if (!STAGING) await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${site.url}${u === '/' ? '/' : u}</loc></url>`).join('\n')}\n</urlset>\n`);
+await writeFile(join(DIST, 'robots.txt'), STAGING ? 'User-agent: *\nAllow: /\n' :  // staging must stay crawlable so search engines can read its noindex meta tag and X-Robots-Tag header (a Disallow would hide them)
+   `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
 const open = services.filter((s) => !s.published && !s.prerender).map((s) => s.slug).join('|');
 // Content-Security-Policy-Report-Only, generated from the FINAL pages: every inline <script> (JSON-LD is data, not executed) and <style> block is hashed here, so the policy cannot go stale.
 // Not enforced: report-only until verified on the real host. style-src-attr 'unsafe-inline' is needed for the style="" attributes in the prerendered markup and React inline styles; it does not allow script.
@@ -148,18 +150,47 @@ for (const f of htmlFiles) {
   for (const m of h.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)) inlineStyles.add(sha(m[1]));
 }
 const CSP = ["default-src 'none'", `script-src 'self' ${[...inlineScripts].join(' ')}`, `style-src 'self' ${[...inlineStyles].join(' ')}`, "style-src-attr 'unsafe-inline'", "img-src 'self' data:", "font-src 'self'", "media-src 'self'", "connect-src 'self'", "manifest-src 'self'", "worker-src 'none'", "frame-src 'none'", "object-src 'none'", "base-uri 'none'", "form-action 'none'", "frame-ancestors 'none'"].join('; ');
-await writeFile(join(DIST, '.htaccess'), `# Generated by scripts/prerender.mjs from the route registry. Review on Hostinger before use; do not overwrite an existing WordPress .htaccess.
-# Security headers: tested on a local Apache 2.4 only; NOT yet verified on the production host (LiteSpeed or otherwise).
+const HOST = new URL(site.url).host, STAGING_HOST = `staging.${HOST}`, escHost = (h) => h.replace(/\./g, '\\.');
+// Staging lives in /public_html/staging, which is ALSO reachable as <production host>/staging. Its own rules (no RewriteOptions Inherit, so a parent WordPress/production
+// rewrite set is replaced, not merged) send every other host to the staging subdomain, so there is one address, and nothing ever redirects to production.
+const httpsRules = STAGING
+  ? `# one address: any other host (e.g. ${HOST}/staging) goes to the staging subdomain; fixed destination, the Host header is only compared
+RewriteCond %{HTTP_HOST} !^${escHost(STAGING_HOST)}(:\\d+)?$ [NC]
+RewriteRule ^(.*)$ https://${STAGING_HOST}/$1 [L,R=302]
+RewriteCond %{HTTPS} !=on
+RewriteRule ^(.*)$ https://${STAGING_HOST}/$1 [L,R=301]`
+  : `# the staging site has its own .htaccess: never rewrite it from here (also if a host applies this file to /staging or to the staging subdomain)
+RewriteRule ^staging(/|$) - [L]
+RewriteCond %{HTTP_HOST} ^${escHost(STAGING_HOST)}(:\\d+)?$ [NC]
+RewriteRule ^ - [L]
+# HTTPS and canonical host (SEC-06): fixed destination, the Host header is only compared, never copied. No X-Forwarded-Proto: the host terminates TLS itself.
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://${HOST}%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} !^${escHost(HOST)}(:443)?$ [NC]
+RewriteRule ^ https://${HOST}%{REQUEST_URI} [L,R=301]`;
+const stagingHeaders = STAGING ? `Header always set X-Robots-Tag "noindex, nofollow"
+# staging enforces the generated CSP so violations show up as blocked content before production
+<FilesMatch "\\.html$">
+Header always set Content-Security-Policy "${CSP}"
+</FilesMatch>
+` : `# CSP is report-only (not enforced), on HTML documents only. frame-ancestors is ignored in report-only mode; X-Frame-Options covers framing.
+<FilesMatch "\\.html$">
+Header always set Content-Security-Policy-Report-Only "${CSP}"
+</FilesMatch>
+# "always" so it is the same header table staging uses (a staging .htaccess nested below this one then replaces the value instead of adding a second one). A rewrite inside .htaccess is an internal redirect, so Apache exposes the variable as REDIRECT_HPM_NOINDEX (verified on Apache 2.4); the plain name is kept for hosts that do not prefix it
+Header always set X-Robots-Tag "noindex" env=REDIRECT_HPM_NOINDEX
+Header always set X-Robots-Tag "noindex" env=HPM_NOINDEX
+`;
+await writeFile(join(DIST, '.htaccess'), `# Generated by scripts/prerender.mjs (${STAGING ? 'STAGING' : 'PRODUCTION'} build) from the route registry. Upload with the site; never merge into another .htaccess (e.g. WordPress).
+# Verified on local Apache 2.4 only; Hostinger LiteSpeed compatibility is checked at staging acceptance.
 Options -MultiViews -Indexes
 DirectorySlash Off
+DirectoryIndex index.html
 ErrorDocument 404 /404.html
-${STAGING ? 'Header set X-Robots-Tag "noindex, nofollow"\n' : ''}<IfModule mod_rewrite.c>
+<IfModule mod_rewrite.c>
 RewriteEngine On
 RewriteBase /
-# HTTPS
-RewriteCond %{HTTPS} !=on
-RewriteCond %{HTTP:X-Forwarded-Proto} !https
-RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+${httpsRules}
 # real files (assets, prerendered pages, sitemap, robots) are served as they are
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
@@ -175,19 +206,39 @@ ${open ? `# unfinished service pages: the SPA shell, kept out of the index\nRewr
 RewriteRule ^services/?$ /services.html [L,E=HPM_NOINDEX:1]
 # anything else: a genuine 404 (served from /404.html)
 </IfModule>
+<IfModule mod_mime.c>
+AddType text/javascript .js
+AddType font/woff2 .woff2
+AddType image/webp .webp
+AddType video/mp4 .mp4
+AddType video/webm .webm
+AddType video/quicktime .mov
+AddType image/svg+xml .svg
+AddDefaultCharset UTF-8
+</IfModule>
+# compression: text formats only (never images, fonts or video, so Range requests stay byte-exact); many hosts already do this at server level
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json application/xml text/xml image/svg+xml text/plain
+</IfModule>
 <IfModule mod_headers.c>
 # "always" so error responses (the 404 page) carry them too; "set" replaces, so no header is duplicated
 Header always set X-Content-Type-Options "nosniff"
 Header always set X-Frame-Options "DENY"
 Header always set Referrer-Policy "strict-origin-when-cross-origin"
 Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), bluetooth=(), accelerometer=(), gyroscope=(), magnetometer=()"
-# CSP is report-only (not enforced), on HTML documents only. frame-ancestors is ignored in report-only mode; X-Frame-Options covers framing.
-<FilesMatch "\\.html$">
-Header always set Content-Security-Policy-Report-Only "${CSP}"
+${stagingHeaders}# caching: /assets holds only content-hashed .js and .css (immutable); other media keeps stable names (30 days); HTML always revalidates because a deploy changes the hashed names it references
+<FilesMatch "\\.(js|css)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
 </FilesMatch>
-# a rewrite inside .htaccess is an internal redirect, so Apache exposes the variable as REDIRECT_HPM_NOINDEX (verified on Apache 2.4); the plain name is kept for hosts that do not prefix it
-Header set X-Robots-Tag "noindex" env=REDIRECT_HPM_NOINDEX
-Header set X-Robots-Tag "noindex" env=HPM_NOINDEX
+<FilesMatch "\\.(woff2|webp|jpg|jpeg|png|svg|mp4|webm|mov)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+<FilesMatch "\\.html$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+<FilesMatch "^(sitemap\\.xml|robots\\.txt)$">
+Header set Cache-Control "public, max-age=3600"
+</FilesMatch>
 </IfModule>
 `);
 console.log(out.join('\n'));

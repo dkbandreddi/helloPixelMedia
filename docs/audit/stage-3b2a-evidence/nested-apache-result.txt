@@ -1,0 +1,127 @@
+===== PHASE A: WordPress-style parent .htaccess present =====
+--- staging checks (phase A)
+PASS HTTP staging host -> HTTPS staging                             got 301 https://staging.hellopixelmedia.com/services/seo (want 301 https://staging.hellopixelmedia.com/services/seo)
+PASS HTTP staging + query keeps query                               got 301 https://staging.hellopixelmedia.com/about?a=1&b=2 (want 301 https://staging.hellopixelmedia.com/about?a=1&b=2)
+PASS HTTP apex /staging/x -> staging host (302, prefix removed)     got 302 https://staging.hellopixelmedia.com/services/seo (want 302 https://staging.hellopixelmedia.com/services/seo)
+PASS HTTPS apex /staging/ -> staging host root                      got 302 https://staging.hellopixelmedia.com/ (want 302 https://staging.hellopixelmedia.com/)
+PASS HTTPS apex /staging (bare, no slash) = 403, never content      got 403 - (want 403 -)
+PASS HTTPS www /staging/blog -> staging host                        got 302 https://staging.hellopixelmedia.com/blog (want 302 https://staging.hellopixelmedia.com/blog)
+PASS HTTPS staging / (200, no redirect to production)               got 200 - (want 200 -)
+PASS HTTPS staging /                                                got 200 - (want 200 -)
+PASS HTTPS staging /services                                        got 200 - (want 200 -)
+PASS HTTPS staging /services/seo                                    got 200 - (want 200 -)
+PASS HTTPS staging /services/social-media-marketing                 got 200 - (want 200 -)
+PASS HTTPS staging /services/web-development                        got 200 - (want 200 -)
+PASS HTTPS staging /services/google-ads                             got 200 - (want 200 -)
+PASS HTTPS staging /services/meta-ads                               got 200 - (want 200 -)
+PASS HTTPS staging /services/google-business-profile-management     got 200 - (want 200 -)
+PASS HTTPS staging /services/mobile-app-development                 got 200 - (want 200 -)
+PASS HTTPS staging /services/video-production                       got 200 - (want 200 -)
+PASS HTTPS staging /services/tv-commercials-digital-ads             got 200 - (want 200 -)
+PASS HTTPS staging /about                                           got 200 - (want 200 -)
+PASS HTTPS staging /blog                                            got 200 - (want 200 -)
+PASS HTTPS staging /blog/osj-aesthetic-solutions-social-media-marketing got 200 - (want 200 -)
+PASS HTTPS staging /blog/steel-group-corporate-video-storytelling   got 200 - (want 200 -)
+PASS HTTPS staging /blog/future-kart-solutions-ecommerce-brand-storytelling got 200 - (want 200 -)
+PASS HTTPS staging /blog/why-social-media-marketing-is-important-2027 got 200 - (want 200 -)
+PASS HTTPS staging /404.html direct (served as a file)              got 200 - (want 200 -)
+PASS HTTPS staging unknown route = real 404                         got 404 - (want 404 -)
+PASS HTTPS staging unknown deep route = 404                         got 404 - (want 404 -)
+PASS HTTPS staging /assets/ no directory listing                    got 403 - (want 403 -)
+PASS HTTPS staging /images/ no directory listing                    got 403 - (want 403 -)
+PASS staging X-Robots-Tag noindex, nofollow on HTML
+PASS staging X-Robots-Tag on 404 too
+PASS staging X-Robots-Tag on a static asset
+PASS staging CSP is ENFORCED
+PASS staging has no report-only CSP
+PASS staging robots.txt does not block crawlers
+PASS staging 404 body is the site's 404 page (not WordPress)
+PASS staging home has meta robots noindex
+PASS staging home has no canonical
+PASS apex-path /staging/ HTML also carries noindex header (before redirect target)
+PASS Parent WordPress still serves apex / (unaffected)              got 200 - (want 200 -)
+===== PHASE B: production build as parent, staging nested =====
+--- staging checks (phase B)
+PASS HTTP staging host -> HTTPS staging                             got 301 https://staging.hellopixelmedia.com/services/seo (want 301 https://staging.hellopixelmedia.com/services/seo)
+PASS HTTP staging + query keeps query                               got 301 https://staging.hellopixelmedia.com/about?a=1&b=2 (want 301 https://staging.hellopixelmedia.com/about?a=1&b=2)
+PASS HTTP apex /staging/x -> staging host (302, prefix removed)     got 302 https://staging.hellopixelmedia.com/services/seo (want 302 https://staging.hellopixelmedia.com/services/seo)
+PASS HTTPS apex /staging/ -> staging host root                      got 302 https://staging.hellopixelmedia.com/ (want 302 https://staging.hellopixelmedia.com/)
+PASS HTTPS apex /staging (bare, no slash) = 403, never content      got 403 - (want 403 -)
+PASS HTTPS www /staging/blog -> staging host                        got 302 https://staging.hellopixelmedia.com/blog (want 302 https://staging.hellopixelmedia.com/blog)
+PASS HTTPS staging / (200, no redirect to production)               got 200 - (want 200 -)
+PASS HTTPS staging /                                                got 200 - (want 200 -)
+PASS HTTPS staging /services                                        got 200 - (want 200 -)
+PASS HTTPS staging /services/seo                                    got 200 - (want 200 -)
+PASS HTTPS staging /services/social-media-marketing                 got 200 - (want 200 -)
+PASS HTTPS staging /services/web-development                        got 200 - (want 200 -)
+PASS HTTPS staging /services/google-ads                             got 200 - (want 200 -)
+PASS HTTPS staging /services/meta-ads                               got 200 - (want 200 -)
+PASS HTTPS staging /services/google-business-profile-management     got 200 - (want 200 -)
+PASS HTTPS staging /services/mobile-app-development                 got 200 - (want 200 -)
+PASS HTTPS staging /services/video-production                       got 200 - (want 200 -)
+PASS HTTPS staging /services/tv-commercials-digital-ads             got 200 - (want 200 -)
+PASS HTTPS staging /about                                           got 200 - (want 200 -)
+PASS HTTPS staging /blog                                            got 200 - (want 200 -)
+PASS HTTPS staging /blog/osj-aesthetic-solutions-social-media-marketing got 200 - (want 200 -)
+PASS HTTPS staging /blog/steel-group-corporate-video-storytelling   got 200 - (want 200 -)
+PASS HTTPS staging /blog/future-kart-solutions-ecommerce-brand-storytelling got 200 - (want 200 -)
+PASS HTTPS staging /blog/why-social-media-marketing-is-important-2027 got 200 - (want 200 -)
+PASS HTTPS staging /404.html direct (served as a file)              got 200 - (want 200 -)
+PASS HTTPS staging unknown route = real 404                         got 404 - (want 404 -)
+PASS HTTPS staging unknown deep route = 404                         got 404 - (want 404 -)
+PASS HTTPS staging /assets/ no directory listing                    got 403 - (want 403 -)
+PASS HTTPS staging /images/ no directory listing                    got 403 - (want 403 -)
+--- production redirects (fixed host, real HTTPS)
+PASS HTTP apex -> HTTPS apex                                        got 301 https://hellopixelmedia.com/services/seo (want 301 https://hellopixelmedia.com/services/seo)
+PASS HTTP apex + query                                              got 301 https://hellopixelmedia.com/services/seo?a=1&b=two (want 301 https://hellopixelmedia.com/services/seo?a=1&b=two)
+PASS HTTP www -> HTTPS apex                                         got 301 https://hellopixelmedia.com/about (want 301 https://hellopixelmedia.com/about)
+PASS HTTP unexpected host -> fixed apex                             got 301 https://hellopixelmedia.com/services/seo (want 301 https://hellopixelmedia.com/services/seo)
+PASS HTTPS www -> apex                                              got 301 https://hellopixelmedia.com/blog?z=1 (want 301 https://hellopixelmedia.com/blog?z=1)
+PASS HTTPS apex / = 200 (no loop)                                   got 200 - (want 200 -)
+PASS HTTPS apex /services/seo = 200                                 got 200 - (want 200 -)
+PASS HTTPS apex unknown = 404 (no loop)                             got 404 - (want 404 -)
+PASS HTTPS lookalike host -> apex                                   got 301 https://hellopixelmedia.com/about (want 301 https://hellopixelmedia.com/about)
+PASS HTTPS spoofed X-Forwarded-Proto: http still 200 on real HTTPS  got 200 - (want 200 -)
+PASS HTTP spoofed X-Forwarded-Proto: https is NOT trusted           got 301 https://hellopixelmedia.com/about (want 301 https://hellopixelmedia.com/about)
+PASS CRLF path is encoded in Location                               got 301 https://hellopixelmedia.com/%0d%0aSet-Cookie:x=1 (want 301 https://hellopixelmedia.com/%0d%0aSet-Cookie:x=1)
+--- production SEO, headers, assets
+PASS prod / has no noindex header
+PASS prod / no X-Robots-Tag
+PASS prod /services/seo no X-Robots-Tag
+PASS prod /about draft noindex header
+PASS prod /services draft noindex header
+PASS prod CSP is REPORT-ONLY
+PASS prod CSP not enforced
+PASS prod has NO HSTS
+PASS staging has NO HSTS
+PASS prod header x-content-type-options: nosniff
+PASS prod header x-frame-options: DENY
+PASS prod header referrer-policy: strict-origin
+PASS prod header permissions-policy: camera
+PASS prod robots.txt allows + sitemap
+PASS staging robots.txt allows crawling (noindex must be readable)
+PASS prod no listing at /assets/
+PASS MIME js
+PASS MIME css
+PASS MIME woff2
+PASS MIME webp
+PASS MIME mp4
+PASS MIME webm
+PASS MIME mov
+PASS MIME html charset
+PASS cache js immutable 1y
+PASS cache css immutable 1y
+PASS cache image 30d
+PASS cache html no-cache
+PASS cache sitemap 1h
+PASS gzip on js
+PASS gzip on html
+PASS no compression on mp4
+PASS no compression on webp
+PASS range mp4 -> 206
+PASS range mp4 content-range
+PASS range webm -> 206
+PASS range mov -> 206
+PASS range via staging -> 206
+
+RESULT: 119 passed, 0 failed
