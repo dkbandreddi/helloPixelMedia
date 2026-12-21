@@ -1,6 +1,6 @@
 # Stage 3A.3 — Final homepage content and contact functionality update
 
-Baseline: commit `34b2a7a`. Status: **implemented locally, uncommitted, awaiting owner visual and functional approval.** Stage 3B.1 stays on hold.
+Baseline: commit `34b2a7a`. Status: **CLOSED with owner-approved deferrals (2026-12-21).** Approved application baseline: commit `abcd02e`.
 Evidence: `stage-3a-final-content-evidence/` (`verify.py`, `verify.json`, `shots/*.jpg`). Run against `npm run preview` on the final `build:static` output.
 
 ## 1. Summary
@@ -69,3 +69,16 @@ Platinum/Authentize missing; footer logo master is 411 px; real mail-app launch 
 ## 24. Approvals needed
 1. Visual approval of the homepage (screenshots). 2. Supply the two client logos. 3. Metadata proposal above. 4. Permission to commit (not done).
 Manual email check: on your phone and on a desktop with a mail app, click or tap the Email card: your mail app should open a new message addressed to marketing.hellopixelmedia@gmail.com. On a device with no mail app, nothing opens by design; use "Copy email address" and paste it to confirm the address.
+
+## 25. Closure (2026-12-21)
+Owner accepted the implementation (homepage copy, footer robot logo, native mailto with the Copy email address fallback, unchanged footer navigation, performance and security as measured above).
+
+**Deferred, not completed (owner decision, no further work in this stage):**
+1. Platinum and Authentize client logos (assets not supplied).
+2. Homepage metadata proposal (og/twitter title, meta description).
+3. Higher-resolution robot logo master (current source 411 px).
+4. Additional Safari keyboard verification.
+5. Comparison of the overflow-hidden text nodes in Services/Blogs against the baseline.
+6. Additional homepage transfer and CLS measurements.
+
+**Commit record:** the owner committed and pushed everything as one commit, `abcd02e` "homepage content change" (code, assets, report, roadmap and evidence together; `origin/main` = `abcd02e`, 0 ahead). The separate code and docs commits suggested for this closure were therefore not possible without rewriting pushed history, which I did not do. The closure documentation lives in the follow-up docs commit.
