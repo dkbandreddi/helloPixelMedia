@@ -5,8 +5,8 @@ import { servicesConfig } from '../scene/servicesConfig.js';
 // Blogs reuse the Services showcase as is (same Card Swap, gallery and effects); only the content, image framing and link target differ.
 const cfg = { ...servicesConfig, images: Object.fromEntries(blogs.map((b) => [b.id, b.frame])) };
 const copy = {
-  eyebrow: 'Blogs & Case Studies', headline: 'Stories That Inspire.\nStrategies That Drive Growth.', accent: 'Strategies That Drive Growth.',
-  lede: 'Discover the stories behind our work, explore our creative approach and gain fresh perspectives on digital marketing, technology and brand growth.',
+  eyebrow: 'Blogs & Case Studies', headline: 'The Digital\nPixel Press.', accent: 'Pixel Press.',
+  lede: 'Stay ahead of the digital curve with fresh industry updates, insightful case studies, emerging technologies and evolving trends shaping tomorrow’s digital landscape.',
   more: { label: 'Explore All Blogs', href: '/blog' },
 };
 const cta = { label: 'Read Article', href: (b) => b.href, internal: true }; // real article routes from the registry

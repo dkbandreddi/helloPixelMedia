@@ -7,7 +7,7 @@ import { aboutParticleConfig as cfg, AUTO_QUERY, cycle, phases, STICKY_QUERY } f
 
 gsap.registerPlugin(ScrollTrigger);
 
-const headline = 'Creative minds.\nStrategic thinking.\nMeaningful growth.';
+const headline = 'Behind Every Pixel,\nA Purpose.';
 const span = ([a, b]) => ({ duration: b - a });
 const arrow = <path d="M7 17 17 7M8 7h9v9" />;
 
@@ -144,9 +144,9 @@ export default function AboutSection() {
           <div className="about-inner">
             <div className="about-copy">
               <p className="eyebrow about-label"><span className="mask"><span className="mask-line">About us</span></span></p>
-              <MaskedHeading ref={heading} tag="h2" id="about-title" className="about-title" text={headline} accent="Meaningful growth." trigger="manual" />
+              <MaskedHeading ref={heading} tag="h2" id="about-title" className="about-title" text={headline} accent="A Purpose." trigger="manual" />
               <p className="about-lede">
-                We combine strategy, creativity and technology to transform ideas into digital experiences that help brands connect, stand out and grow.
+                We transform ideas into digital success through creative marketing, strategic branding and innovative solutions that help businesses grow.
               </p>
               <div className="about-actions">
                 <a className="about-cta" href="/about">

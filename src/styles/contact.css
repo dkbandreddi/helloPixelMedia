@@ -221,3 +221,12 @@
 @media (prefers-reduced-motion:reduce){.ct-card,.ct-go{transition:none}}
 /* short landscape screens (phones turned sideways): the phone must fit the viewport height */
 @media (max-height:500px) and (orientation:landscape){.ct-stage{--ph:clamp(240px,72vh,330px)}}
+
+/* Copy-email fallback: a quiet line under the stage, outside the cards and their fibre layout */
+.ct-fallback{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 14px;margin:0 auto;padding:0 16px 8px;font-size:15px;color:var(--muted);text-align:center}
+.ct-fallback p{margin:0}
+.ct-addr{color:var(--ink);overflow-wrap:anywhere;user-select:all}
+.ct-copy{font:inherit;font-weight:600;color:var(--lavender);background:none;border:0;border-bottom:1px solid currentColor;padding:12px 2px 3px;cursor:pointer;min-height:44px}
+.ct-copy:hover{color:var(--ink)}
+.ct-copy:focus-visible{outline:2px solid var(--lavender);outline-offset:4px;border-radius:4px}
+.ct-copy-msg{flex-basis:100%;min-height:1.4em;font-size:14px}

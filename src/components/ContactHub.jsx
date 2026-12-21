@@ -2,7 +2,7 @@ import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { useReveal } from '../lib/reveal.js';
 import { useReducedMotion } from '../lib/useReducedMotion.js';
 import { createContactFx } from '../lib/contactFx.js';
-import { contact } from '../data/contact.js';
+import { contact, site } from '../data/contact.js';
 import MaskedHeading from './reactbits/MaskedHeading.jsx';
 import ContactPhone from './ContactPhone.jsx';
 import { ICONS, IconArrow } from './ContactIcons.jsx';
@@ -49,6 +49,26 @@ function Card({ c }) {
   );
 }
 
+// Fallback for visitors without a mail app or browser mail handler: the mailto card above stays the primary action.
+function CopyEmail() {
+  const [msg, setMsg] = useState(''), addr = useRef(null);
+  const say = (t) => { setMsg(''); setTimeout(() => setMsg(t), 60); }; // clear first so a repeated message is announced again
+  const copy = async () => {
+    try { await navigator.clipboard.writeText(site.email); say('Email address copied.'); }
+    catch { // no clipboard access (permission, insecure context, old browser): select the address so Ctrl/Cmd+C works
+      const r = document.createRange(); r.selectNodeContents(addr.current); const sel = getSelection(); sel.removeAllRanges(); sel.addRange(r);
+      say('Could not copy automatically. The address is selected: press Ctrl+C or Cmd+C.');
+    }
+  };
+  return (
+    <div className="ct-fallback">
+      <p>No email app opening? Use this address: <span className="ct-addr" ref={addr}>{site.email}</span></p>
+      <button type="button" className="ct-copy" onClick={copy}>Copy email address</button>
+      <p className="ct-copy-msg" role="status">{msg}</p>
+    </div>
+  );
+}
+
 const Slot = ({ c }) => <li className="ct-slot" data-id={c.id}>{c.id === 'call' ? <CallCard c={c} /> : <Card c={c} />}</li>;
 // One optical fibre per card: resting glow + core, a hot copy shown while selected, the travelling pulse (halo, three trail layers, core) and a spark at the card.
 const LAYERS = ['halo', 't3', 't2', 't1', 'core'];
@@ -83,6 +103,7 @@ export default function ContactHub() {
             <ContactPhone />
             <ul className="ct-col ct-col--r" aria-label="Message Hello Pixel Media"><Slot c={wa} /><Slot c={ig} /></ul>
           </div>
+          <CopyEmail />
         </div>
       </div>
     </section>

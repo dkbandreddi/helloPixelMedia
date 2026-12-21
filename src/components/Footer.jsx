@@ -145,7 +145,7 @@ export default function Footer() {
           <span className="ft-sweep" aria-hidden="true" />
           <div className="ft-grid">
             <div className="ft-brand">
-              <span className="ft-logo"><img src="/brand/hpm-logo.webp" alt="Hello Pixel Media" width="1687" height="607" loading="lazy" decoding="async" /></span>
+              <span className="ft-logo"><img src="/brand/hpm-logo-robot.webp" alt="Hello Pixel Media" width="411" height="183" loading="lazy" decoding="async" /></span>
               <div className="ft-rest">
                 <p className="ft-where">{site.locations.join(' · ')}</p>
                 <ul className="ft-social" aria-label="Social and contact links">

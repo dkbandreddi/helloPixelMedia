@@ -1,0 +1,311 @@
+{
+ "resp 320": {
+  "scrollW/innerW": [
+   320,
+   320
+  ],
+  "overflow": false,
+  "clipped_text_nodes": {
+   "hero": 0,
+   "about": 0,
+   "services": 1,
+   "clients": 0,
+   "blogs": 1,
+   "footer": 0,
+   "contact": 0
+  }
+ },
+ "resp 390": {
+  "scrollW/innerW": [
+   390,
+   390
+  ],
+  "overflow": false,
+  "clipped_text_nodes": {
+   "hero": 0,
+   "about": 0,
+   "services": 1,
+   "clients": 0,
+   "blogs": 1,
+   "footer": 0,
+   "contact": 0
+  }
+ },
+ "resp 768": {
+  "scrollW/innerW": [
+   768,
+   768
+  ],
+  "overflow": false,
+  "clipped_text_nodes": {
+   "hero": 0,
+   "about": 0,
+   "services": 1,
+   "clients": 0,
+   "blogs": 1,
+   "footer": 0,
+   "contact": 0
+  }
+ },
+ "resp 1024": {
+  "scrollW/innerW": [
+   1024,
+   1024
+  ],
+  "overflow": false,
+  "clipped_text_nodes": {
+   "hero": 0,
+   "about": 0,
+   "services": 1,
+   "clients": 0,
+   "blogs": 1,
+   "footer": 0,
+   "contact": 0
+  }
+ },
+ "resp 1440": {
+  "scrollW/innerW": [
+   1440,
+   1440
+  ],
+  "overflow": false,
+  "clipped_text_nodes": {
+   "hero": 0,
+   "about": 0,
+   "services": 1,
+   "clients": 0,
+   "blogs": 1,
+   "footer": 0,
+   "contact": 0
+  }
+ },
+ "resp 1920": {
+  "scrollW/innerW": [
+   1920,
+   1920
+  ],
+  "overflow": false,
+  "clipped_text_nodes": {
+   "hero": 0,
+   "about": 0,
+   "services": 1,
+   "clients": 0,
+   "blogs": 1,
+   "footer": 0,
+   "contact": 0
+  }
+ },
+ "reduced clients grid items": 24,
+ "reduced overflow": false,
+ "reduced log": {},
+ "email chromium": {
+  "desktop": {
+   "href": "mailto:marketing.hellopixelmedia@gmail.com",
+   "accessible_text": "Email | Send us a message anytime. | marketing.hellopixelmedia@gmail.com",
+   "sr_extra": "marketing.hellopixelmedia@gmail.com",
+   "nested_interactive": 0,
+   "hit_target_in_card": true,
+   "mouse_click_events_defaultPrevented": [
+    false
+   ],
+   "url_after_click_same": true,
+   "framenavigated": [],
+   "keyboard_enter_events": [
+    false
+   ],
+   "focus_visible_outline": 0,
+   "focus_after_tab": [
+    "email",
+    true,
+    "solid",
+    "2px"
+   ],
+   "copy_button_name": "Copy email address",
+   "copy_in_button_in_anchor": false,
+   "copy_success_msg": "Email address copied.",
+   "clipboard_content": "marketing.hellopixelmedia@gmail.com",
+   "copy_via_keyboard_msg": "Email address copied.",
+   "copy_failure_msg": "Could not copy automatically. The address is selected: press Ctrl+C or Cmd+C.",
+   "selection_on_failure": "marketing.hellopixelmedia@gmail.com",
+   "status_role": "status",
+   "console_errors": [],
+   "failed_requests": [
+    "mailto:marketing.hellopixelmedia@gmail.com",
+    "mailto:marketing.hellopixelmedia@gmail.com"
+   ],
+   "axe": []
+  },
+  "mobile": {
+   "href": "mailto:marketing.hellopixelmedia@gmail.com",
+   "accessible_text": "Email | Send us a message anytime. | marketing.hellopixelmedia@gmail.com",
+   "sr_extra": "marketing.hellopixelmedia@gmail.com",
+   "nested_interactive": 0,
+   "hit_target_in_card": true,
+   "mouse_click_events_defaultPrevented": [
+    false
+   ],
+   "url_after_click_same": true,
+   "framenavigated": [],
+   "keyboard_enter_events": [
+    false
+   ],
+   "focus_visible_outline": 0,
+   "focus_after_tab": [
+    "email",
+    true,
+    "solid",
+    "2px"
+   ],
+   "touch_tap_url_same": true,
+   "copy_button_name": "Copy email address",
+   "copy_in_button_in_anchor": false,
+   "copy_success_msg": "Email address copied.",
+   "clipboard_content": "marketing.hellopixelmedia@gmail.com",
+   "copy_via_keyboard_msg": "Email address copied.",
+   "copy_failure_msg": "Could not copy automatically. The address is selected: press Ctrl+C or Cmd+C.",
+   "selection_on_failure": "marketing.hellopixelmedia@gmail.com",
+   "status_role": "status",
+   "console_errors": [],
+   "failed_requests": [
+    "mailto:marketing.hellopixelmedia@gmail.com",
+    "mailto:marketing.hellopixelmedia@gmail.com",
+    "mailto:marketing.hellopixelmedia@gmail.com"
+   ],
+   "axe": []
+  }
+ },
+ "email firefox": {
+  "desktop": {
+   "href": "mailto:marketing.hellopixelmedia@gmail.com",
+   "accessible_text": "Email | Send us a message anytime. | marketing.hellopixelmedia@gmail.com",
+   "sr_extra": "marketing.hellopixelmedia@gmail.com",
+   "nested_interactive": 0,
+   "hit_target_in_card": true,
+   "mouse_click_events_defaultPrevented": [
+    false
+   ],
+   "url_after_click_same": true,
+   "framenavigated": [],
+   "keyboard_enter_events": [
+    false
+   ],
+   "focus_visible_outline": 0,
+   "focus_after_tab": [
+    "email",
+    true,
+    "solid",
+    "2px"
+   ],
+   "copy_button_name": "Copy email address",
+   "copy_in_button_in_anchor": false,
+   "copy_success_msg": "Email address copied.",
+   "copy_via_keyboard_msg": "Email address copied.",
+   "copy_failure_msg": "Could not copy automatically. The address is selected: press Ctrl+C or Cmd+C.",
+   "selection_on_failure": "marketing.hellopixelmedia@gmail.com",
+   "status_role": "status",
+   "console_errors": [],
+   "failed_requests": [],
+   "axe": []
+  },
+  "mobile": {
+   "href": "mailto:marketing.hellopixelmedia@gmail.com",
+   "accessible_text": "Email | Send us a message anytime. | marketing.hellopixelmedia@gmail.com",
+   "sr_extra": "marketing.hellopixelmedia@gmail.com",
+   "nested_interactive": 0,
+   "hit_target_in_card": true,
+   "mouse_click_events_defaultPrevented": [
+    false
+   ],
+   "url_after_click_same": true,
+   "framenavigated": [],
+   "keyboard_enter_events": [
+    false
+   ],
+   "focus_visible_outline": 0,
+   "focus_after_tab": [
+    "email",
+    true,
+    "solid",
+    "2px"
+   ],
+   "touch_tap_url_same": true,
+   "copy_button_name": "Copy email address",
+   "copy_in_button_in_anchor": false,
+   "copy_success_msg": "Email address copied.",
+   "copy_via_keyboard_msg": "Email address copied.",
+   "copy_failure_msg": "Could not copy automatically. The address is selected: press Ctrl+C or Cmd+C.",
+   "selection_on_failure": "marketing.hellopixelmedia@gmail.com",
+   "status_role": "status",
+   "console_errors": [],
+   "failed_requests": [],
+   "axe": []
+  }
+ },
+ "email webkit": {
+  "desktop": {
+   "href": "mailto:marketing.hellopixelmedia@gmail.com",
+   "accessible_text": "Email | Send us a message anytime. | marketing.hellopixelmedia@gmail.com",
+   "sr_extra": "marketing.hellopixelmedia@gmail.com",
+   "nested_interactive": 0,
+   "hit_target_in_card": true,
+   "mouse_click_events_defaultPrevented": [
+    false
+   ],
+   "url_after_click_same": true,
+   "framenavigated": [],
+   "keyboard_enter_events": [
+    false
+   ],
+   "focus_visible_outline": 0,
+   "focus_after_tab": [
+    "BODY",
+    false,
+    "none",
+    "3px"
+   ],
+   "copy_button_name": "Copy email address",
+   "copy_in_button_in_anchor": false,
+   "copy_success_msg": "Email address copied.",
+   "copy_via_keyboard_msg": "Email address copied.",
+   "copy_failure_msg": "Could not copy automatically. The address is selected: press Ctrl+C or Cmd+C.",
+   "selection_on_failure": "marketing.hellopixelmedia@gmail.com",
+   "status_role": "status",
+   "console_errors": [],
+   "failed_requests": [],
+   "axe": []
+  },
+  "mobile": {
+   "href": "mailto:marketing.hellopixelmedia@gmail.com",
+   "accessible_text": "Email | Send us a message anytime. | marketing.hellopixelmedia@gmail.com",
+   "sr_extra": "marketing.hellopixelmedia@gmail.com",
+   "nested_interactive": 0,
+   "hit_target_in_card": true,
+   "mouse_click_events_defaultPrevented": [
+    false
+   ],
+   "url_after_click_same": true,
+   "framenavigated": [],
+   "keyboard_enter_events": [
+    false
+   ],
+   "focus_visible_outline": 0,
+   "focus_after_tab": [
+    "BODY",
+    false,
+    "none",
+    "3px"
+   ],
+   "touch_tap_url_same": true,
+   "copy_button_name": "Copy email address",
+   "copy_in_button_in_anchor": false,
+   "copy_success_msg": "Email address copied.",
+   "copy_via_keyboard_msg": "Email address copied.",
+   "copy_failure_msg": "Could not copy automatically. The address is selected: press Ctrl+C or Cmd+C.",
+   "selection_on_failure": "marketing.hellopixelmedia@gmail.com",
+   "status_role": "status",
+   "console_errors": [],
+   "failed_requests": [],
+   "axe": []
+  }
+ }
+}

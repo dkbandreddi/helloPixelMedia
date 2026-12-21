@@ -9,7 +9,7 @@ import { clientsConfig } from '../scene/clientsConfig.js';
 
 
 
-const headline = 'Great brands.\nMeaningful partnerships.';
+const headline = 'Brands That\nTrust Us.';
 // alternate clients between the rows so each row mixes light and dark logos; the engine adds the copies it needs for a seamless loop
 const logos = clients.map((c) => ({ src: c.src, alt: c.name, width: c.width, height: c.height }));
 const rows = [logos.filter((_, i) => i % 2 === 0), logos.filter((_, i) => i % 2 === 1)];
@@ -54,8 +54,8 @@ export default function ClientsSection() {
           <span className="lg-spot" ref={spot} aria-hidden="true" />
           <header className="clients-head">
             <p className="eyebrow">Our clients</p>
-            <MaskedHeading ref={heading} tag="h2" id="clients-title" text={headline} accent="Meaningful partnerships." trigger={reduced ? 'view' : 'manual'} />
-            <p className="clients-lede">Building meaningful connections with brands across industries through creativity, strategy and trust.</p>
+            <MaskedHeading ref={heading} tag="h2" id="clients-title" text={headline} accent="Trust Us." trigger={reduced ? 'view' : 'manual'} />
+            <p className="clients-lede">Different industries, different ambitions, one creative universe. Here&rsquo;s a glimpse of the brands we&rsquo;ve helped bring to life through ideas, imagination and digital creativity.</p>
           </header>
           {reduced ? (
             <ul className="clients-grid" aria-label="Our clients">{clients.map((x) => <li key={x.src}><Tile c={x} /></li>)}</ul>
