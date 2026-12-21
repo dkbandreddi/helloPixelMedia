@@ -1,0 +1,103 @@
+
+## GET /
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 97624
+Cache-Control: no-cache
+Content-Type: text/html; charset=UTF-8
+
+## GET /services/seo
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 54914
+Cache-Control: no-cache
+Content-Type: text/html; charset=UTF-8
+
+## GET /assets/About--rB1dtWc.js
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 23850
+Cache-Control: public, max-age=31536000, immutable
+Content-Type: text/javascript
+
+## GET /assets/About-D00cmB0T.css
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 14734
+Cache-Control: public, max-age=31536000, immutable
+Content-Type: text/css
+
+## GET /fonts/cinzel-latin-wght-normal.woff2
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 25904
+Cache-Control: public, max-age=2592000
+Content-Type: font/woff2
+
+## GET /brand/hpm-logo-robot.webp
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 32246
+Cache-Control: public, max-age=2592000
+Content-Type: image/webp
+
+## GET /videos/atlas/atlas-a.mp4
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 1350279
+Cache-Control: public, max-age=2592000
+Content-Type: video/mp4
+
+## GET /brand/hpm-animated-logo-240.webm
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 185473
+Cache-Control: public, max-age=2592000
+Content-Type: video/webm
+
+## GET /sitemap.xml
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 228
+Cache-Control: public, max-age=3600
+Content-Type: application/xml
+
+## GET /robots.txt
+HTTP/1.1 200 OK
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 73
+Cache-Control: public, max-age=3600
+Content-Type: text/plain; charset=UTF-8
+
+## GET /nope
+HTTP/1.1 404 Not Found
+X-Content-Type-Options: nosniff
+Accept-Ranges: bytes
+Content-Length: 6255
+Cache-Control: no-cache
+Content-Type: text/html; charset=UTF-8
+
+## Range 0-99 on mp4
+HTTP/1.1 206 Partial Content
+Accept-Ranges: bytes
+Content-Length: 100
+Content-Range: bytes 0-99/1350279
+
+## Range 0-99 on webm
+HTTP/1.1 206 Partial Content
+Content-Length: 100
+Content-Range: bytes 0-99/185473
+
+## Range past end (mp4)
+HTTP/1.1 416 Requested Range Not Satisfiable
+apache stopped

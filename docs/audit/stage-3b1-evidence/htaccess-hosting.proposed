@@ -1,0 +1,38 @@
+# STAGE 3B.1 PROPOSAL, NOT APPLIED. Candidate additions to the generated .htaccess (to be merged into scripts/prerender.mjs only after owner approval).
+# Local Apache 2.4 can only exercise the mod_headers / mod_mime parts (see run-local-test.sh); compression and real HTTPS must be verified on the Hostinger staging host.
+
+# 1. MIME types (explicit, so nothing depends on the host's defaults; charset on text types)
+<IfModule mod_mime.c>
+AddType text/javascript .js
+AddType font/woff2 .woff2
+AddType image/webp .webp
+AddType video/mp4 .mp4
+AddType video/webm .webm
+AddType video/quicktime .mov
+AddType image/svg+xml .svg
+AddDefaultCharset UTF-8
+</IfModule>
+
+# 2. Compression: text formats only. Never images, fonts (woff2 is already compressed) or video, so Range requests stay byte-exact.
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json application/xml text/xml image/svg+xml text/plain
+</IfModule>
+
+# 3. Caching. /assets holds only content-hashed .js and .css (checked in dist/): safe to cache for a year as immutable.
+#    Fonts, images, brand, earth, clients and videos keep stable file names, so they get a shorter lifetime (a replaced file must show up).
+<IfModule mod_headers.c>
+<FilesMatch "\.(js|css)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+<FilesMatch "\.(woff2|webp|jpg|jpeg|png|svg|mp4|webm|mov)$">
+Header set Cache-Control "public, max-age=2592000"
+</FilesMatch>
+# HTML must always revalidate: a deploy changes the hashed asset names it references.
+<FilesMatch "\.html$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+<FilesMatch "^(sitemap\.xml|robots\.txt)$">
+Header set Cache-Control "public, max-age=3600"
+</FilesMatch>
+</IfModule>
+# 4. Range requests: Apache and LiteSpeed answer "Range" natively with 206 and Accept-Ranges for static files; no configuration needed, only verification.

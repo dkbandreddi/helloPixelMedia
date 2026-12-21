@@ -1,0 +1,8 @@
+# SEC-06 RECOMMENDED variant for Hostinger/LiteSpeed (server terminates TLS, so %{HTTPS} is reliable). NOT applied.
+# Replaces the "# HTTPS" block of the generated .htaccess. Canonical host = apex (owner to confirm). Destination is a fixed string: the Host header is compared, never copied.
+# Do NOT use for the staging build: it would redirect the staging host to production. The staging build needs the first rule only, with the request host (see report section 5).
+# If staging shows a redirect loop, the host sits behind a proxy/CDN that terminates TLS: stop, restore the previous .htaccess and use redirect-canonical.htaccess.proposed (X-Forwarded-Proto variant).
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://hellopixelmedia.com%{REQUEST_URI} [L,R=301]
+RewriteCond %{HTTP_HOST} !^hellopixelmedia\.com(:443)?$ [NC]
+RewriteRule ^ https://hellopixelmedia.com%{REQUEST_URI} [L,R=301]
