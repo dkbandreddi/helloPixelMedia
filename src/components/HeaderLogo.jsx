@@ -1,6 +1,7 @@
 import { memo, useEffect, useRef, useSyncExternalStore } from 'react';
 import { getFailed, getPaused, setFailed, subscribe } from '../lib/motionPref.js';
 import { LOGO_SRC } from '../lib/logoSrc.js';
+import { whenRevealed } from '../lib/preloader.js';
 
 const POSTER = '/brand/hpm-animated-logo-poster.png';
 const SRC = LOGO_SRC, CAN = Boolean(SRC);
@@ -26,10 +27,12 @@ export const LogoMedia = memo(function LogoMedia() {
     const v = ref.current; let idle = 0, gone = false;
     const start = () => { if (gone || !v) return; v.muted = true; v.src = SRC; v.play().catch(() => {}); }; // after the page has loaded: never competes with the Hero
     const arm = () => { idle = window.requestIdleCallback ? requestIdleCallback(start, { timeout: 2500 }) : setTimeout(start, 400); };
-    if (document.readyState === 'complete') arm(); else addEventListener('load', arm, { once: true });
+    // never while the full-screen opening is still playing: one logo video at a time, and the opening gets the bandwidth
+    const go = () => whenRevealed(arm);
+    if (document.readyState === 'complete') go(); else addEventListener('load', go, { once: true });
     const vis = () => { if (document.hidden) v.pause(); else if (v.src) v.play().catch(() => {}); };
     document.addEventListener('visibilitychange', vis);
-    return () => { gone = true; removeEventListener('load', arm); window.cancelIdleCallback ? cancelIdleCallback(idle) : clearTimeout(idle); document.removeEventListener('visibilitychange', vis); };
+    return () => { gone = true; removeEventListener('load', go); window.cancelIdleCallback ? cancelIdleCallback(idle) : clearTimeout(idle); document.removeEventListener('visibilitychange', vis); };
   }, [animated]);
 
   if (!animated) return <StaticLogo />;

@@ -1,5 +1,5 @@
-// Branded opening ("Pixel Gravity"). The overlay is plain HTML in index.html (so it shows before any script); this module animates the original logo
-// layers with the Web Animations API (transform + opacity only, no library) and docks the finished logo into the real header.
+// Branded opening. The overlay is plain HTML in index.html (so the dark screen shows before any script); this module plays the approved animated logo
+// (one muted <video>, no library) and docks the finished logo into the real header with the Web Animations API (transform + opacity only).
 //
 // Two independent conditions, never simulated with a timer:
 //   animDone  the single logo assembly finished (or was skipped)
@@ -9,10 +9,12 @@
 //               earth  the hero Earth drew its first frame, or it failed and the CSS fallback applies (non-home routes mark it at once)
 // Aero Shards is decorative: markReady('shards') is accepted but never required. Below-the-fold sections initialise on their own.
 // The reveal runs at the first moment both are true; MAX_MS is the fail-open for readiness that never arrives.
+import { INTRO_SRC } from './logoSrc.js';
+
 const MAX_MS = 10000, FONT_CAP = 4000, DOCK_MS = 800, FADE_MS = 400, WAIT_GRACE = 300, LONG_WAIT = 6000;
 const need = new Set(['react', 'fonts', 'earth']);
 const waiters = [];
-let revealed = false, el = null, animDone = false, anims = [], timers = [], waiting = false;
+let revealed = false, failOpen = 0, el = null, animDone = false, anims = [], timers = [], waiting = false;
 
 export const markReady = (key) => { need.delete(key); check(); };
 // run fn once the page is revealed (immediately if it already is): entrances wait for this so the visitor sees them, not the opening
@@ -45,7 +47,7 @@ function cleanup() {
   if (el.contains(document.activeElement)) document.activeElement.blur(); // focus goes back to the start of the document, never into a removed node
   el.remove(); el = null;
   const r = rootEl(); if (r) r.inert = false;
-  html.classList.remove('preloading', 'pl-anim', 'pl-dock');
+  html.classList.remove('preloading', 'pl-dock');
 }
 
 // where the logo lands: the visible artwork inside the header's animated logo box (poster alpha bounds 69,49 to 476,228 of 480x254), or the whole static logo
@@ -68,8 +70,9 @@ function reveal(force) {
   let ms = FADE_MS;
   if (t) {
     ms = DOCK_MS;
-    const s = logo.getBoundingClientRect(), k = t.width / s.width;
-    const dx = t.left - s.left, dy = t.top + t.height / 2 - (s.top + (s.height * k) / 2);
+    // scale and move the clip's frame so its visible artwork lands exactly on the header logo's artwork (transform-origin is the frame's top-left)
+    const s = logo.getBoundingClientRect(), k = t.width / (s.width * ART.w);
+    const dx = t.left - s.left - k * ART.x * s.width, dy = t.top + t.height / 2 - s.top - k * (ART.y + ART.h / 2) * s.height;
     html.classList.add('pl-dock'); // hides the header logo (layout kept) until the docked copy replaces it
     anims.push(logo.animate([{ transform: 'none' }, { transform: `translate(${dx}px,${dy}px) scale(${k})` }], { duration: ms, easing: 'cubic-bezier(.7,0,.2,1)', fill: 'forwards' }));
     out([$('.pl-bg')], ms, { easing: 'cubic-bezier(.4,0,.8,1)' });
@@ -77,42 +80,33 @@ function reveal(force) {
   later(cleanup, ms + 60);
 }
 
-// the visitor skipped, or pressed "Continue to site" while waiting: finish the assembly at once; if it was already finished, stop waiting
+// the visitor skipped, or pressed "Continue to site" while waiting: jump to the clip's lit last frame and dock at once; if it was already finished, stop waiting
 function skip() {
-  if (!animDone) { anims.forEach((a) => { try { a.finish(); } catch (e) { /* ignore */ } }); done(); }
-  else reveal(true);
+  if (animDone) return reveal(true);
+  const v = $('.pl-vid');
+  if (started) { try { v.pause(); if (v.duration) v.currentTime = v.duration; } catch (e) { /* the frame in view is docked as it is */ } } else $('.pl-logo').hidden = true;
+  done();
 }
 function done() { if (animDone) return; animDone = true; check(); }
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-// P, humanoid, camera, X, E, L fall one after another; HELLO descends, MEDIA slides in, then one reflection follows the logo surfaces. Times in ms.
-const FALL = { p: [80, 580], man: [290, 650], cam: [480, 580], x: [650, 580], e: [830, 580], l: [1010, 580] };
-const EASE_IN = 'cubic-bezier(.55,.06,.68,.19)', EASE_LAND = 'cubic-bezier(.2,.7,.4,1)';
+// The opening plays the approved animated logo itself (the spotlight reveal: the camera figure lights P-I-X-E-L, ending on the lit logo), once, muted.
+// Its last frame is the docked logo. `started` flips when the first frame is really playing; until then nothing of the logo is visible.
+const START_CAP = 6000, TAIL = 1500; // no playback within START_CAP ms (slow network, autoplay blocked, decode error) means the opening is skipped
+let started = false;
+// the visible artwork inside the intro clip's frame, as fractions of that frame (measured on its last, lit frame)
+const ART = { x: 0.1479, y: 0.1867, w: 0.7042, h: 0.6266 };
 
 function play() {
-  const logo = $('.pl-logo'), q = (k) => $(`.pl-pc[data-k="${k}"]`), add = (a) => { anims.push(a); return a; };
-  const W = logo.getBoundingClientRect().width, hop = Math.max(2, W * 0.004);
-  for (const [k, [delay, dur]] of Object.entries(FALL)) {
-    const n = q(k), d = n.getBoundingClientRect().bottom + 24; // far enough that the piece starts above the visible screen
-    add(n.animate([
-      { transform: `translateY(${-d}px)`, easing: EASE_IN },
-      { offset: 0.82, transform: 'translateY(0)', easing: EASE_LAND },
-      { offset: 0.91, transform: `translateY(${-hop}px)`, easing: 'cubic-bezier(.5,0,.8,.5)' },
-      { offset: 1, transform: 'translateY(0)' },
-    ], { delay, duration: dur, fill: 'both' }));
-  }
-  const glow = (k, at, peak) => add($(`.pl-fx[data-fx="${k}"]`).animate(
-    [{ opacity: 0, transform: 'scale(.6)' }, { opacity: peak, transform: 'scale(1)', offset: 0.3 }, { opacity: 0, transform: 'scale(1.15)' }], { delay: at, duration: 520, easing: 'ease-out' }));
-  glow('p', FALL.p[0] + FALL.p[1] * 0.82, 0.85); glow('cam', FALL.cam[0] + FALL.cam[1] * 0.82, 0.55);
-  const hello = q('hello'), media = q('media'), ease = 'cubic-bezier(.16,1,.3,1)';
-  add(hello.animate([{ opacity: 0, transform: `translateY(${-W * 0.05}px)` }, { opacity: 1, transform: 'none' }], { delay: 1600, duration: 480, easing: ease, fill: 'both' }));
-  add(media.animate([{ opacity: 0, transform: `translateX(${W * 0.08}px)` }, { opacity: 1, transform: 'none' }], { delay: 1800, duration: 480, easing: ease, fill: 'both' }));
-  // the sheen is masked by the logo's own silhouette; without the mask it would be a rectangle, so it only runs once the mask has loaded
-  const m = new Image();
-  m.onload = () => { if (!el) return; logo.style.setProperty('--pl-mask', 'url(/brand/open/mask.webp)'); add($('.pl-sheen i').animate([{ transform: 'translateX(-110%)' }, { transform: 'translateX(390%)' }], { delay: 2250, duration: 550, easing: 'cubic-bezier(.45,0,.25,1)' })); };
-  m.src = '/brand/open/mask.webp';
-  html.classList.remove('pl-anim'); // the layers are now driven by their own (filled) animations
-  later(done, 2800); // the opening's one clock (also correct in a hidden tab, where animation events are throttled)
+  const v = $('.pl-vid'), logo = $('.pl-logo');
+  const fail = () => { logo.hidden = true; done(); }; // a missing or blocked clip must never leave a blank logo or a held page
+  if (!INTRO_SRC) return fail();
+  v.addEventListener('playing', () => { started = true; v.classList.add('on'); const ms = (v.duration || 4) * 1000; later(done, ms + TAIL); clearTimeout(failOpen); failOpen = later(() => reveal(true), ms + MAX_MS - 3000); }, { once: true }); // the clock also covers a hidden tab
+  v.addEventListener('ended', done, { once: true });
+  v.addEventListener('error', () => { if (!animDone) fail(); });
+  later(() => { if (!started) fail(); }, START_CAP);
+  v.muted = true; v.src = INTRO_SRC;
+  v.play().catch(() => { if (!started) fail(); });
 }
 
 function markFonts() {
@@ -128,14 +122,11 @@ export function startPreloader() {
   // once per browser session: later full page loads (for example /about and back) go straight to the page
   try { if (sessionStorage.getItem('hpm-seen')) { html.classList.remove('pl-skip'); el?.remove(); el = null; revealed = true; waiters.length = 0; markFonts(); return; } sessionStorage.setItem('hpm-seen', '1'); } catch (e) { /* storage blocked: the opening simply plays each load */ }
   html.classList.add('preloading');
-  later(() => reveal(true), MAX_MS);
+  failOpen = later(() => reveal(true), MAX_MS);
   markFonts();
   if (!el) return;
   const r = rootEl(); if (r) r.inert = true; // nothing behind the overlay is reachable by keyboard or screen reader
   $('.pl-skip').addEventListener('click', skip);
-  const logo = $('.pl-logo'), imgs = [...logo.querySelectorAll('img')];
-  const fail = () => { logo.hidden = true; html.classList.remove('pl-anim'); done(); }; // a missing layer must never leave a broken logo or a held page
-  if (reduced()) { html.classList.remove('pl-anim'); done(); return; }
-  // start the assembly once every layer is decoded; the page keeps loading meanwhile
-  Promise.race([Promise.all(imgs.map((i) => i.decode())), new Promise((_, no) => setTimeout(no, 3000))]).then(() => { if (el && !animDone && !revealed) play(); }, fail);
+  if (reduced()) { $('.pl-logo').hidden = true; done(); return; } // reduced motion: no animation, the page simply fades in
+  play();
 }

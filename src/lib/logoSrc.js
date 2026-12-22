@@ -9,3 +9,7 @@ const probe = document.createElement('video');
 export const LOGO_SRC = WEBKIT
   ? (probe.canPlayType('video/mp4; codecs="hvc1"') ? '/brand/hpm-animated-logo.mov' : '')
   : (probe.canPlayType('video/webm; codecs="vp9"') ? '/brand/hpm-animated-logo-240.webm' : '');
+// The full-screen opening uses its own larger clip (the spotlight reveal cut from the approved animation, 960 px wide); the header keeps the 240 px file.
+export const INTRO_SRC = WEBKIT
+  ? (probe.canPlayType('video/mp4; codecs="hvc1"') ? '/brand/hpm-intro.mov' : '')
+  : (probe.canPlayType('video/webm; codecs="vp9"') ? '/brand/hpm-intro.webm' : '');
