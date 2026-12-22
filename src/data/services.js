@@ -1,4 +1,4 @@
-// Nine individual services in card order. `image` files live in public/images/services/ (see docs for sources).
+// Nine individual services in the official order (see below). `image` files live in public/images/services/ (see docs for sources).
 // google-business-profile and tv-commercials still use temporary placeholders until dedicated images arrive.
 import { SEO_CONTENT } from './seo-content.js';
 import { GOOGLE_ADS_CONTENT as G } from './google-ads-content.js';
@@ -76,12 +76,12 @@ const RESP = new Set(['social-media-marketing', 'google-business-profile', 'tv-c
 export const services = [
   { id: 'social-media-marketing', category: 'Social Media Marketing', title: 'Social Media Marketing', blurb: 'Strategy, content and community for your brand.', text: 'Build your brand on social media through strategy, content planning and creation, short-form video, community management and clear performance reporting.' },
   { id: 'web-development', category: 'Digital Marketing', title: 'Web Development & Design', blurb: 'Responsive websites that reflect your brand.', text: 'Create visually compelling, responsive and user-friendly websites that reflect your brand identity and deliver exceptional digital experiences.' },
+  { id: 'videography', category: 'Production House', title: 'Cinematic Video Production', blurb: 'Bring your brand to life through compelling visual storytelling.', text: 'Bring your brand to life through compelling visual storytelling, from concept and filming to polished, cinematic final edits.' },
   { id: 'seo', category: 'Digital Marketing', title: 'Search Engine Optimization', blurb: 'Rank higher and earn relevant organic traffic.', text: 'Improve search visibility, attract relevant organic traffic and strengthen your online presence through targeted search optimization strategies.' },
   { id: 'google-ads', category: 'Digital Marketing', title: 'Google Ads', blurb: 'Targeted campaigns designed to generate leads.', text: 'Reach relevant audiences through targeted advertising campaigns designed to generate leads, increase conversions and provide actionable performance insights.' },
   { id: 'meta-ads', category: 'Social Media Marketing', title: 'Meta Advertising', blurb: 'Paid social that is creative and cost-efficient.', text: 'Reach the right audiences across Facebook and Instagram through creative, cost-efficient and results-oriented paid social media campaigns.' },
   { id: 'google-business-profile', category: 'Digital Marketing', title: 'Google Business Profile Management', blurb: 'Be found and trusted in local search.', text: 'Set up, optimize and maintain your Google Business Profile so customers can find accurate information about your business in local search and on maps.' },
   { id: 'app-development', category: 'Digital Marketing', title: 'Mobile App Development', blurb: 'Apps built around how your customers use them.', text: 'Design and build mobile applications that give your customers a smooth, reliable and branded experience on the devices they use every day.' },
-  { id: 'videography', category: 'Production House', title: 'Cinematic Video Production', blurb: 'Bring your brand to life through compelling visual storytelling.', text: 'Bring your brand to life through compelling visual storytelling, from concept and filming to polished, cinematic final edits.' },
   { id: 'tv-commercials', category: 'Production House', title: 'TV Commercials / Digital Ads', blurb: 'Story-driven commercials and digital ads.', text: 'Produce creative, story-driven commercials and digital advertisements designed to capture attention, build trust and enhance brand visibility.' },
 ].map((s, i) => ({
   ...s,

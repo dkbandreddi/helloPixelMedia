@@ -1,6 +1,6 @@
-// 24 logos extracted from page 9 of the company profile (temporary, low resolution). See public/clients/SOURCES.md.
+// 26 logos: 24 extracted from page 9 of the company profile (temporary, low resolution) plus Platinum Group and Authentize (supplied files, prepared transparent WebP). See public/clients/SOURCES.md.
 // Original extractions, unmodified. An entry with `exclude: '<reason>'` stays in this file but is not rendered (nothing is excluded today:
-// all 24 files exist, decode and are real logo artwork).
+// all 26 files exist, decode and are real logo artwork).
 const all = [
   { name: "Midtown", src: '/clients/midtown.jpg', width: 126, height: 126 },
   { name: "RUA Salon", src: '/clients/rua-salon.jpg', width: 226, height: 135 },
@@ -26,6 +26,8 @@ const all = [
   { name: "Joshi Bandhu", src: '/clients/joshi-bandhu.jpg', width: 220, height: 137 },
   { name: "Shagun", src: '/clients/shagun.jpg', width: 313, height: 148 },
   { name: "Niharika Glam Studio", src: '/clients/niharika-glam-studio.png', width: 430, height: 330 },
+  { name: "Platinum Group", src: '/clients/platinum-group.webp', width: 480, height: 329 },
+  { name: "Authentize", src: '/clients/authentize.webp', width: 294, height: 281 },
 ];
 export const clients = all.filter(c => !c.exclude);
 export const excludedClients = all.filter(c => c.exclude);

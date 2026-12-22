@@ -10,7 +10,7 @@
 .logo-wrap:hover .logo i{display:grid;grid-template-columns:repeat(2,8px);gap:2px;flex:none}
 .logo b{width:8px;height:8px;background:var(--accent);border-radius:2px}
 .logo b:last-child{opacity:.35}
-.links{position:relative;display:flex;gap:2px;margin:0;padding:0;list-style:none;font-weight:500;font-size:15px}
+.links{position:relative;display:flex;gap:6px;margin:0;padding:0;list-style:none;font-weight:500;font-size:15px}
 .links>li>a{position:relative;z-index:1;display:block;padding:9px 14px;border-radius:999px;text-decoration:none;opacity:.78;transition:opacity .25s var(--ease),color .25s var(--ease)}
 .links>li>a:hover{opacity:1}
 .links>li>a[aria-current=true]{opacity:1;color:#fff}

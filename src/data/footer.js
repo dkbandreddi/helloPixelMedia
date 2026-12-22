@@ -17,6 +17,8 @@ export const footerLegal = [];
 const byId = (id) => contact.find((c) => c.id === id);
 export const footerSocial = [
   { id: 'instagram', label: 'Hello Pixel Media on Instagram (opens in a new tab)', href: byId('instagram').href },
+  ...(site.facebook ? [{ id: 'facebook', label: 'Hello Pixel Media on Facebook (opens in a new tab)', href: site.facebook }] : []),
+  ...(site.linkedin ? [{ id: 'linkedin', label: 'Hello Pixel Media on LinkedIn (opens in a new tab)', href: site.linkedin }] : []),
   { id: 'whatsapp', label: 'Chat with us on WhatsApp (opens in a new tab)', href: byId('whatsapp').href },
   { id: 'email', label: `Email ${site.email}`, href: byId('email').href },
 ];

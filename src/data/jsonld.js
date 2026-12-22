@@ -4,7 +4,7 @@ import { site } from './site.js';
 const abs = (p) => site.url + p;
 export const organizationLd = {
   '@type': 'Organization', '@id': `${site.url}/#organization`, name: site.name, url: `${site.url}/`, logo: abs(site.logo),
-  email: site.email, telephone: site.phones[0].href.replace('tel:', ''), sameAs: [site.instagram],
+  email: site.email, telephone: site.phones[0].href.replace('tel:', ''), sameAs: [site.instagram, site.facebook, site.linkedin],
 };
 
 // Homepage: the organisation and the website. index.html carries the same graph for the shell; usePage owns the block (data-page-ld) from then on, so it is replaced, not duplicated.

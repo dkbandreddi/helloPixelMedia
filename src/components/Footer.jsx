@@ -4,12 +4,12 @@ import { Link, useLocation } from 'react-router';
 import { useReveal } from '../lib/reveal.js';
 import { useReducedMotion } from '../lib/useReducedMotion.js';
 import { footerExplore, footerExpertise, footerLegal, footerSocial, site } from '../data/footer.js';
-import { IconArrow, IconInstagram, IconMail, IconPhone, IconWhatsApp } from './ContactIcons.jsx';
+import { IconArrow, IconFacebook, IconInstagram, IconLinkedIn, IconMail, IconPhone, IconWhatsApp } from './ContactIcons.jsx';
 import useGlassSpot from './useGlassSpot.js';
 import { getPaused, subscribe } from '../lib/motionPref.js';
 import { scrollToSection } from '../lib/navScroll.js';
 
-const SOCIAL_ICON = { instagram: IconInstagram, whatsapp: IconWhatsApp, email: IconMail };
+const SOCIAL_ICON = { instagram: IconInstagram, facebook: IconFacebook, linkedin: IconLinkedIn, whatsapp: IconWhatsApp, email: IconMail };
 // Optical fibre flow: a fixed set of reusable pulses (POOL per direction, one new pulse every GAP s, the two directions offset by half a gap).
 // Same technique as Contact Hub V3: pathLength=1000 normalises every path, a dash of length L at offset o has its head at L - o, so giving each
 // layer o = L - head keeps the five layers (halo, three trail layers, core) together while the head runs 0 -> 1000 + L.

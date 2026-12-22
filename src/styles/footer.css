@@ -27,9 +27,10 @@
 .ft-social{display:flex;gap:12px}
 
 /* icon tiles: Pixel Card canvas is added on hover by pixelButtons.js (selector list there) */
-.ft-ico{position:relative;isolation:isolate;display:grid;place-items:center;width:44px;height:44px;border-radius:14px;color:var(--lavender)}
+.ft-ico{position:relative;isolation:isolate;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;color:var(--lavender)}
 .ft-ico svg{width:20px;height:20px}
 .ft-ico--instagram{color:#f0a6d4}
+.ft-ico--facebook,.ft-ico--linkedin{color:var(--lavender)}
 .ft-ico--whatsapp{color:#8fe0b0}
 
 .ft-panel{--lg-edge:.4;position:relative;isolation:isolate;padding:clamp(16px,1.8vw,24px);border-radius:22px;

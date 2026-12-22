@@ -13,4 +13,6 @@ export const IconClip = (p) => <svg {...S} {...p}><path d="m20.5 11.5-8.2 8.2a5 
 export const IconSend = (p) => <svg {...S} {...p}><path d="M21.5 3 10.2 14M21.5 3l-7 18-4.3-7L3 9.7z" /></svg>;
 export const IconDots = (p) => <svg {...S} fill="currentColor" stroke="none" {...p}><circle cx="12" cy="5" r="1.7" /><circle cx="12" cy="12" r="1.7" /><circle cx="12" cy="19" r="1.7" /></svg>;
 export const IconGrid = (p) => <svg {...S} strokeWidth={2} {...p}><rect x="3.5" y="3.5" width="17" height="17" rx="1.5" /><path d="M9.2 3.5v17M14.8 3.5v17M3.5 9.2h17M3.5 14.8h17" /></svg>;
+export const IconFacebook = (p) => <svg {...S} {...p}><path d="M14 8.5h2.5V5H14a3.5 3.5 0 0 0-3.5 3.5V11H8v3.5h2.5V21H14v-6.5h2.4l.6-3.5H14V8.8c0-.2.1-.3.3-.3z" /></svg>;
+export const IconLinkedIn = (p) => <svg {...S} {...p}><rect x="3" y="3" width="18" height="18" rx="3" /><path d="M8 10.5V16M8 7.8v.1M11.5 16v-3.2a2.3 2.3 0 0 1 4.6 0V16M11.5 10.5V16" /></svg>;
 export const ICONS = { call: IconPhone, email: IconMail, whatsapp: IconWhatsApp, instagram: IconInstagram };

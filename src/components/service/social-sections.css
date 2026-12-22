@@ -28,8 +28,9 @@
   .sx-c0,.sx-c1{grid-column:span 3}
   .sx-c2,.sx-c3,.sx-c4{grid-column:span 2}
   .sx-c5,.sx-c6{grid-column:span 3}
-  .sx-c0,.sx-c4{margin-top:0}.sx-c1{margin-top:clamp(16px,3cqw,36px)}.sx-c3{margin-top:clamp(10px,2cqw,24px)}
+  .sx-c4 .sx-art{width:min(100%,460px);margin-inline:auto} /* the full-width card keeps a sensible illustration size */
 }
+@container (min-width:1000px){.sx-c1{margin-top:clamp(16px,3cqw,36px)}.sx-c3{margin-top:clamp(10px,2cqw,24px)}} /* the staggered rhythm only where three columns fit */
 @container (min-width:720px) and (max-width:1000px){.sx-c2,.sx-c3,.sx-c4{grid-column:span 3}.sx-c4{grid-column:span 6}}
 
 /* 3 growth hub: seven equal rows, spokes drawn in a stretched viewBox so each ends exactly on its row centre */
