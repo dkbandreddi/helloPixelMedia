@@ -6,13 +6,14 @@ import { useEffect, useLayoutEffect } from 'react';
 import { useLocation, useNavigationType } from 'react-router';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { site } from '../data/site.js';
+import { isCovered } from './preloader.js';
 
 const STORE = 'hpm-scroll';
 const saved = new Map();
 try { Object.entries(JSON.parse(sessionStorage.getItem(STORE) || '{}')).forEach(([k, v]) => saved.set(k, v)); } catch { /* storage blocked: positions live in memory only */ }
 export const scrollKey = { v: '' }; // the history entry the scroll listener writes to; RootLayout keeps it current
 if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
-addEventListener('scroll', () => { if (scrollKey.v) saved.set(scrollKey.v, scrollY); }, { passive: true });
+addEventListener('scroll', () => { if (scrollKey.v && !isCovered()) saved.set(scrollKey.v, scrollY); }, { passive: true }); // not while a route transition covers a half-loaded page: that clamped position is not the visitor's
 addEventListener('pagehide', () => { try { sessionStorage.setItem(STORE, JSON.stringify(Object.fromEntries([...saved].slice(-60)))); } catch { /* ignore */ } });
 
 const base = { title: document.title, description: document.querySelector('meta[name="description"]')?.content ?? '' };

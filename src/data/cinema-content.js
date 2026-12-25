@@ -1,5 +1,5 @@
 // Cinematic Video Production page, original copy ("The Cinematic Atelier"). No client document was supplied, so every capability below is PROPOSED until the
-// business confirms it (see claims.confirm). Sources actually consulted: Ministry of Civil Aviation backgrounder "Drone Rules, 2021" (PIB, 28 Jan 2022: weight classes,
+// business confirms it (see docs/governance/claims-register.json). Sources actually consulted: Ministry of Civil Aviation backgrounder "Drone Rules, 2021" (PIB, 28 Jan 2022: weight classes,
 // airspace map and zones, remote-pilot requirement as it then stood), YouTube Help "Recommended upload encoding settings" (answer 1722171) and "Using copyrighted content
 // in your videos" (answer 2797466). No price, timeline, ownership, rights, ranking, award, client, crew-size, equipment or years-of-experience claim is made anywhere.
 const HERO_ALT = 'An original illustration of an Obsidian Violet cinema camera with its lens separated into precision optical elements along one axis, and three concept images: a product, a building and a person. The camera is not a real model, and the images are stock photographs, not client work.';
@@ -43,12 +43,12 @@ export const CINEMA_CONTENT = {
       { no: '02', concept: 'The Product Atelier', title: 'Product & Commercial Films', media: 'product', ratio: 'tall',
         lead: 'Product cinematography that shows how something is made, how it feels and how it fits a life, lit with care down to the reflection in a surface.',
         uses: 'Product launches, e-commerce and retail, packaging stories, lifestyle product films.',
-        deliverables: ['Product and brand brief', 'Shot list and lighting plan', 'Controlled studio or on-location set-up', 'Macro and detail cinematography where the product suits it', 'Product demonstration sequences', 'Lifestyle and in-use scenes', 'Motion graphics for features and callouts, where offered', 'Hero film and short product cut-downs'],
+        deliverables: ['Product and brand brief', 'Shot list and lighting plan', 'Controlled studio or on-location set-up', 'Macro and detail cinematography where the product suits it', 'Product demonstration sequences', 'Lifestyle and in-use scenes', 'Motion graphics for features and callouts, where agreed', 'Hero film and short product cut-downs'],
         note: 'This is film production. Planning and running advertising campaigns is a separate service, TV & Digital Ads.' },
       { no: '03', concept: 'The Corporate Narrative', title: 'Corporate Video Production', media: 'corporate', ratio: 'tall',
         lead: 'Clear, well-made films for how a company introduces itself, informs its people and speaks with its customers.',
         uses: 'Company introductions, leadership messages, culture films, investor and partner presentations, internal communication.',
-        deliverables: ['Message and audience workshop', 'Company introduction film', 'Leadership and expert interviews', 'Workplace and team storytelling', 'Presentation and explainer films', 'Training or internal communication videos, where offered', 'Captions and subtitles', 'Versions for web, events and internal channels'],
+        deliverables: ['Message and audience workshop', 'Company introduction film', 'Leadership and expert interviews', 'Workplace and team storytelling', 'Presentation and explainer films', 'Training or internal communication videos, where agreed', 'Captions and subtitles', 'Versions for web, events and internal channels'],
         note: 'Interviews are lit and recorded for natural, confident delivery. We do not script people into saying things they would not say.' },
       { no: '04', concept: 'The Architecture of Space', title: 'Real Estate & Architectural Films', media: 'space', ratio: 'wide',
         lead: 'Spaces filmed so you feel their scale, light and flow, whether a home, a hotel, an office or a project still being built.',
@@ -73,7 +73,7 @@ export const CINEMA_CONTENT = {
       { no: '08', concept: 'The Finishing Studio', title: 'Post-Production & Colour Grading', media: 'grade', ratio: 'tall',
         lead: 'Where footage becomes a film: structure, rhythm, colour and sound, finished and delivered for the places it will be seen.',
         uses: 'Films we have shot, and footage you already have that needs a proper edit and finish.',
-        deliverables: ['Footage review and organisation', 'Narrative assembly and editing', 'Colour correction and matching', 'Creative colour grade', 'Dialogue clean-up and sound design', 'Licensed music selection and mixing', 'Motion graphics and titles, where offered', 'Captions, subtitles and platform-specific mastering'],
+        deliverables: ['Footage review and organisation', 'Narrative assembly and editing', 'Colour correction and matching', 'Creative colour grade', 'Dialogue clean-up and sound design', 'Licensed music selection and mixing', 'Motion graphics and titles, where agreed', 'Captions, subtitles and platform-specific mastering'],
         note: 'We confirm the software and delivery specifications for your project before we begin.' },
     ],
   },
@@ -105,11 +105,11 @@ export const CINEMA_CONTENT = {
       text: 'A production is built from seven disciplines. Which of them a project needs depends on the film.',
       groups: [
         { k: 'Creative direction', items: ['Concept development', 'Creative treatments', 'Visual references', 'Story development'] },
-        { k: 'Pre-production', items: ['Scripting', 'Storyboarding', 'Location planning', 'Talent coordination, where offered', 'Production scheduling'] },
+        { k: 'Pre-production', items: ['Scripting', 'Storyboarding', 'Location planning', 'Talent coordination, where agreed', 'Production scheduling'] },
         { k: 'Cinematography', items: ['Composition', 'Camera movement', 'Lens selection', 'Lighting', 'Visual continuity'] },
         { k: 'Production', items: ['Filming', 'Production coordination', 'On-set creative direction', 'Audio capture where appropriate'] },
-        { k: 'Post-production', items: ['Editing', 'Colour correction', 'Colour grading', 'Motion graphics, where offered'] },
-        { k: 'Sound', items: ['Dialogue refinement', 'Sound design', 'Appropriately licensed music', 'Voice-over coordination, where offered'] },
+        { k: 'Post-production', items: ['Editing', 'Colour correction', 'Colour grading', 'Motion graphics, where agreed'] },
+        { k: 'Sound', items: ['Dialogue refinement', 'Sound design', 'Appropriately licensed music', 'Voice-over coordination, where agreed'] },
         { k: 'Finishing', items: ['Captions and subtitles', 'Platform formatting', 'Mastering', 'Delivery'] },
       ],
       note: 'Cameras, lenses, lights and editing software are chosen to suit each production. Professional cinema-camera systems and tools such as DaVinci Resolve, Adobe Premiere Pro and After Effects are options we may use or recommend, not a list of what we own.',
@@ -216,28 +216,4 @@ export const CINEMA_CONTENT = {
     ctas: { primary: 'Let’s Create Your Film', secondary: 'Discuss Your Production' },
   },
 
-  claims: {
-    confirm: [
-      'Whether HPM produces cinematic video in-house, with partner crews, or both, and the roles and crew available.',
-      'Camera, lens, lighting and audio equipment, owned or hired. The page states none, and says choice is project-dependent.',
-      'Each of the eight production categories, and every deliverable listed under them.',
-      'Aerial and drone work: who operates, whether HPM or a partner holds registration, operator certification and insurance, and where HPM will fly. The page makes no ownership or certification claim.',
-      'Scripting, storyboarding, treatment writing and voice-over coordination.',
-      'Talent casting, location scouting and permit handling.',
-      'Colour grading, sound design, motion graphics, captions, and the editing and grading software used (DaVinci Resolve, Adobe Premiere Pro and After Effects are named only as possible options).',
-      'The music-licensing method (library accounts, commissioned music, client-supplied rights).',
-      'Review rounds, turnaround expectations, delivery formats, raw-footage policy and ownership terms. The page promises none of them.',
-      'The eight-stage process as HPM’s real workflow, and the seven “why HPM” principles.',
-      'Event types supported, and Mumbai, Bangalore and wider India production availability.',
-      'That “Let’s Create Your Film” and “Discuss Your Production” are both a plain conversation (they link to the existing contact hub); no free consultation or proposal is promised.',
-      'Replacement of every concept stock photograph with approved HPM film stills, and the rights to publish them.',
-    ],
-    unverified: [
-      'Drone rules: read in full from the Ministry of Civil Aviation backgrounder (PIB, Jan 2022). Later changes come from search summaries of official and secondary sources, not from the Gazette or DGCA pages: the Drone (Amendment) Rules 2022 replaced the remote pilot licence with a Remote Pilot Certificate; a DGCA public notice (3 Jul 2025) moved registration, UIN and certificate services from Digital Sky to the eGCA portal, while airspace map and flight permissions stay on Digital Sky (a PIB backgrounder of 17 Feb 2026 is reported to say the same); a draft Civil Drone (Promotion and Regulation) Bill 2025 was released for consultation. The PIB 2026 page, civilaviation.gov.in and Digital Sky returned 403 or an expired certificate, so none could be read directly. Copy therefore states principles only and says requirements are checked for every location. Verify with DGCA before publishing aerial claims.',
-      'Copyright: section 17(b) of the Copyright Act, 1957 (first ownership of a commissioned cinematograph film, absent a contrary agreement) was read in the official Copyright Office PDF. Assignment, licensing, moral-rights and music-licensing provisions were not reviewed, and the FAQ gives no legal advice.',
-      'YouTube pages (upload settings, using copyrighted content) cover YouTube only. Other platforms (Instagram, LinkedIn, broadcast) have their own specifications that were not reviewed.',
-      'No keyword volume or difficulty data was available; keywords were chosen by search-intent reasoning.',
-      'The concept images are licensed Unsplash stock photographs (see public/images/cinema/CREDITS.md); the Unsplash licence carries no model or property releases.',
-    ],
-  },
 };

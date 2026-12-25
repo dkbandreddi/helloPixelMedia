@@ -2,7 +2,7 @@
 // the Meta Ads source: in-house creative production, SEO, Google Ads, Meta Ads, social media, branding, web design and development) and from official platform
 // documentation (Apple App Review Guidelines, Google Play target API requirements, OWASP MASVS, Flutter and React Native docs).
 // RULES: nothing here claims a completed app, client, rating, award, certification, partnership, team size, years of experience, price, timeline or store approval.
-// Every technology is a project-dependent option. App development capabilities are PROPOSED service offerings that the business must confirm (see claims.confirm).
+// Every technology is a project-dependent option. App development capabilities are PROPOSED service offerings that the business must confirm (see docs/governance/claims-register.json).
 export const MOBILE_APP_CONTENT = {
   meta: {
     title: 'Mobile App Development Company in Mumbai & Bangalore | HPM',
@@ -203,16 +203,4 @@ export const MOBILE_APP_CONTENT = {
   },
 
   /* what the business has to confirm before this page is approved (also listed in the report) */
-  claims: {
-    confirm: [
-      'That Hello Pixel Media offers (or will offer) native iOS and Android, cross-platform and backend development, as proposed here',
-      'Which of Swift, Kotlin, Flutter, React Native, Node.js, Python, PostgreSQL, Firebase, MongoDB, AWS, Google Cloud and Azure it actually works with',
-      'App store submission support and TestFlight / Play testing-track support',
-      'Maintenance and post-launch support as an offered service, and its terms',
-      'Source-code ownership position (the page defers to the contract)',
-      'Backend, API and third-party integration offering, including payments',
-      'Real-device testing and security testing practices described in the process',
-      'Mumbai and Bangalore service positioning wording (existing site uses "Bengaluru" in places)',
-    ],
-  },
 };

@@ -16,3 +16,5 @@ body{background:var(--midnight);color:var(--ink);font:16px/1.55 "Instrument Sans
 a{color:inherit}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* a page chunk that would not download (RootLayout) */
+.route-fail{min-height:70svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;text-align:center;padding:var(--header-clear,96px) 24px 48px;position:relative;z-index:1}

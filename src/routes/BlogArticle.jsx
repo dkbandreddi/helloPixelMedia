@@ -1,4 +1,4 @@
-// /blog/:slug: the one reusable article template. Unknown slugs render the site's normal not-found page. Draft policy as /blog: noindex, no canonical, not in the sitemap.
+// /blog/:slug: the one reusable article template. Unknown slugs render the site's normal not-found page. A draft is noindex, with no canonical and no sitemap entry.
 import { useEffect, useMemo, useRef } from 'react';
 import { Link, useParams } from 'react-router';
 import { BLOG, adjacentArticles, articleBySlug, articlePath, categoryLabel, headingsOf, isPublished, readingMinutes, relatedArticles } from '../data/articles.js';
@@ -49,7 +49,8 @@ function Article({ a }) {
             <p className="bl-sub">{a.subtitle}</p>
             <p className="bl-meta">
               <span>By {a.author}</span>
-              {isPublished(a) && a.publishedAt ? <time dateTime={a.publishedAt}>{fmt(a.publishedAt)}</time> : <span className="bl-draft">Draft preview, not yet published</span>}
+              {!isPublished(a) && <span className="bl-draft">Draft preview, not yet published</span>}
+              {a.publishedAt && <time dateTime={a.publishedAt}>{fmt(a.publishedAt)}</time>}
               {a.modifiedAt && <span>Updated <time dateTime={a.modifiedAt}>{fmt(a.modifiedAt)}</time></span>}
               <span>{readingMinutes(a)} min read</span>
             </p>

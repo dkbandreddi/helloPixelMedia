@@ -1,6 +1,6 @@
 // The one article registry. Add an article by adding a file in ./articles/ and one line below; the listing, routes, related lists, previous/next, sitemap and prerender all read this.
-// Publication: every article is a draft (status 'draft', no dates), so every blog route is noindex and out of the sitemap. To publish one: set status 'published' and publishedAt
-// (an ISO date the business approves); to hide drafts from the listing once the listing itself is live, set BLOG.listDrafts to false.
+// Publication: status lives in articles/listing.js. All four were approved by the owner (2026-12-24). A draft is noindex and out of the sitemap.
+// publishedAt stays null until the business confirms a date (ISO): no date is then shown or emitted, never an invented one.
 import osj from './articles/osj.js';
 import steel from './articles/steel-group.js';
 import futureKart from './articles/future-kart.js';

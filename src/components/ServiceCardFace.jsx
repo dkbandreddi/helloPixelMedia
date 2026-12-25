@@ -8,7 +8,7 @@ export default function ServiceCardFace({ service, index, total, frame, mediaExt
   return (
     <>
       <div className="svc-media">
-        <img src={service.image} srcSet={service.imageSet} sizes={service.imageSet ? '(min-width:900px) 480px, 80vw' : undefined} alt="" width="960" height="686" decoding={eager ? 'sync' : 'async'} draggable={false}
+        <img src={service.image} srcSet={service.imageSet} sizes={service.imageSet ? '(min-width:900px) 480px, 80vw' : undefined} alt="" width="960" height="686" loading={eager ? 'eager' : 'lazy'} decoding={eager ? 'sync' : 'async'} draggable={false}
           style={{ objectPosition: `${frame.x}% ${frame.y}%`, '--z': frame.zoom }}
           onError={e => { e.currentTarget.hidden = true; }} />
         {mediaExtra}

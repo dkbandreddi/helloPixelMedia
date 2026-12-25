@@ -25,12 +25,12 @@ def pack(atlas, clips):  # shelf packing, tallest first
 
 manifest = {'_generated': 'by tools/video-atlas/build_video_atlas.py; do not edit', 'atlases': [], 'clips': []}
 for ai, atlas in enumerate(CFG['atlases']):
-    clips = [c for c in CFG['clips'] if c['atlas'] == atlas['id'] and (os.path.exists(os.path.join(ROOT, c['file'])) or print('  MISSING source, clip skipped:', c['id'], c['file']))]
+    clips = [c for c in CFG['clips'] if c['atlas'] == atlas['id'] and not c.get('hold') and (os.path.exists(os.path.join(ROOT, c['file'])) or print('  MISSING source, clip skipped:', c['id'], c['file']))]
     rects, used_h = pack(atlas, clips); D, fps = atlas['duration'], atlas['fps']
     print(f"atlas {atlas['id']}: {len(clips)} clips, {atlas['width']}x{atlas['height']}, content height {used_h}px ({used_h / atlas['height']:.0%})")
     manifest['atlases'].append({'id': atlas['id'], 'file': f"/videos/atlas/{atlas['id']}.mp4", 'width': atlas['width'], 'height': atlas['height'], 'fps': fps, 'duration': D})
     for c in clips:
-        manifest['clips'].append({k: c[k] for k in ('id', 'category', 'screens', 'placeholder', 'crop', 'offset', 'loopDuration', 'aspect', 'keep') if k in c} | {'atlas': ai, 'rect': rects[c['id']], 'source': c.get('source', ''), 'license': c.get('license', '')})
+        manifest['clips'].append({k: c[k] for k in ('id', 'category', 'screens', 'placeholder', 'crop', 'offset', 'loopDuration', 'aspect', 'keep') if k in c} | {'atlas': ai, 'rect': rects[c['id']]})  # rights notes stay in video-assets.json: this file ships in the public bundle
     if dry or (only and only != atlas['id']): continue
     args = ['ffmpeg', '-y', '-v', 'error', '-stats']; fl = [f"color=c=0x0a0618:s={atlas['width']}x{atlas['height']}:r={fps}:d={D}[bg]"]; last = 'bg'
     for i, c in enumerate(clips):

@@ -28,7 +28,7 @@ export default function ServiceShell() {
       <div className="sv-wrap">
         <Breadcrumb s={s} />
         {/* the dock stays put while a page chunk loads; the body holds its height meanwhile */}
-        <div className="sv-body"><Suspense fallback={<div className="sv-hold" aria-hidden="true" />}><Outlet /></Suspense></div>
+        <div className="sv-body"><Suspense fallback={<div className="sv-hold" data-route-hold aria-hidden="true" />}><Outlet /></Suspense></div>
       </div>
     </main>
   );

@@ -53,3 +53,19 @@ export const articleLd = (a, path, categoryName, imageSrc) => ({
     },
   ],
 });
+
+// Overview pages (/about, /blog, /services): the page itself plus its breadcrumb.
+export const pageLd = (type, name, description, path, crumb) => ({
+  '@context': 'https://schema.org',
+  '@graph': [
+    organizationLd,
+    { '@type': type, '@id': `${abs(path)}#page`, url: abs(path), name, description, inLanguage: 'en', publisher: { '@id': organizationLd['@id'] } },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: `${site.url}/` },
+        { '@type': 'ListItem', position: 2, name: crumb, item: abs(path) },
+      ],
+    },
+  ],
+});

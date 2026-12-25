@@ -5,7 +5,7 @@ import { SOCIAL_CONTENT as C } from '../../data/social-media-content.js';
 
 export default function SocialHold() {
   return (
-    <section className="smh-hold" aria-labelledby="sv-h1">
+    <section className="smh-hold" data-route-hold aria-labelledby="sv-h1">
       <div className="sv-hero-copy">
         <p className="sv-eyebrow">{C.hero.eyebrow}</p>
         <h1 id="sv-h1">{C.hero.h1}</h1>

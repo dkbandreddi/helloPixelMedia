@@ -12,8 +12,8 @@ const useReduced = () => useSyncExternalStore(subReduced, () => reducedMq.matche
 const usePaused = () => useSyncExternalStore(subscribe, getPaused);
 const useFailed = () => useSyncExternalStore(subscribe, getFailed);
 
-// the existing static logo (mark + wordmark text): fallback for reduced motion, pause, unsupported browsers and load errors
-const StaticLogo = () => <><i aria-hidden="true"><b></b><b></b><b></b><b></b></i>hello pixel</>;
+// still frame of the real logo: reduced motion, pause, unsupported browsers and load errors (the link around it carries the name)
+const StaticLogo = () => <img className="logo-vid" src={POSTER} width="480" height="254" alt="" draggable={false} />;
 
 // One <video>, native looping playback, no canvas and no JS loop. memo + no props: Nav re-renders never touch it.
 export const LogoMedia = memo(function LogoMedia() {

@@ -16,14 +16,6 @@ export default {
   sources: [
     { label: 'GST e-Invoice FAQs, e-Invoice Portal (GST system)', url: 'https://einvoice.gst.gov.in/faqs', note: 'Read via search summary of the official portal, accessed 19 Dec 2026. Used only for the general description of e-invoicing; thresholds and deadlines change, so none are quoted.' },
   ],
-  claims: [
-    'Future Kart Solutions agreed to be named and to have the project described as written.',
-    'Future Kart\u2019s services are described as the source states: marketplace management, multi-platform operations, e-invoicing and payment reconciliation, across Amazon, Flipkart, Blinkit, Swiggy Instamart and Zepto. Confirm each, and confirm Future Kart is comfortable with the platform names appearing.',
-    'Marketplace names appear as text only. No platform logo is used and no official partnership, integration or certification is stated. Confirm none is intended.',
-    'HPM\u2019s role was content only: educational content, brand awareness videos, reels, editing and graphics, visual storytelling and digital brand communication. HPM does not manage marketplaces, issue e-invoices or reconcile payments.',
-    'No sales, growth or financial results are published. Any result needs Future Kart\u2019s approval and a source.',
-    'The e-invoicing and reconciliation explanations are general information, not tax or legal advice; confirm Future Kart is comfortable with them sitting beside its name.',
-  ],
   body: [
     h2('Project overview: explaining marketplace operations'),
     tag('From the project'),

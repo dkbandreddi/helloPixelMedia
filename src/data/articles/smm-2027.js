@@ -22,14 +22,6 @@ export default {
     { label: 'LinkedIn Marketing Solutions: LinkedIn Pages best practices', url: 'https://business.linkedin.com/content/lem/business/us/en/marketing-solutions/company-pages/best-practices.html', note: 'Via search summary, accessed 19 Dec 2026. Used only for qualitative guidance (complete Page information, captions on video). LinkedIn\u2019s undated engagement figures are deliberately not quoted.' },
     { label: 'Advertising Standards Council of India', url: 'https://www.ascionline.in/', note: 'Publishes the ASCI Code and influencer advertising guidelines. Read earlier via search excerpts, not in full, and not re-checked for this article.' },
   ],
-  claims: [
-    'The ten service descriptions match what HPM actually offers today, including photography, graphic design and branding, which are listed in the source but have no dedicated service page.',
-    'The Mumbai and Bengaluru service statement is current. The source says \u201cServing businesses in Mumbai, Bengaluru and beyond\u201d.',
-    'No HPM client example is given as proof of a general marketing claim. The three client stories are linked only as examples of the kinds of content described.',
-    'All platform guidance (objectives, metrics, formats) reflects the official pages on the date they were consulted and will need rechecking before publication.',
-    'The article states no pricing, no universal posting frequency and no guaranteed outcome. Confirm that is the intended position.',
-    'Industry examples (clinics, e-commerce, real estate, restaurants, hospitality, B2B, professional services, local businesses) are illustrative and not HPM engagements.',
-  ],
   body: [
     h2('How customers find businesses has changed'),
     tag('General principle'),

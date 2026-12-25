@@ -1,3 +1,3 @@
-// true while the blog is in review: draft articles appear in the (noindex) /blog listing and on the homepage showcase. Set false to list published articles only.
+// false: only published articles appear in the /blog listing and on the homepage showcase. true shows drafts too, for a review period.
 // Kept in its own tiny module so the homepage can read it without importing the articles.
-export const LIST_DRAFTS = true;
+export const LIST_DRAFTS = false;

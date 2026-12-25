@@ -46,7 +46,7 @@ for k, d in V.items():
         ff('-ss', str(t), '-i', src, '-frames:v', '1', '-vf', 'scale=1080:-2', os.path.join(FR, f'{k}-{n}-p.png'))
         if d['ly'] is not None: ff('-ss', str(t), '-i', src, '-frames:v', '1', '-vf', f"scale=1620:-2,crop=1620:1080:0:(ih-1080)*{d['ly']}", os.path.join(FR, f'{k}-{n}-l.png'))
 # phone grid: nine 4:5 crops (kind of frame the profile grid shows) from distinct clips
-GRID = [('haircut4', 0), ('cake', 1), ('clothing', 0), ('haircut2', 1), ('cake2', 1), ('haircut1', 1), ('clothing2', 1), ('osj', 1), ('necklace', 0)]
+GRID = [('clothing2', 2), ('cake', 1), ('clothing', 0), ('redad', 1), ('cake2', 1), ('clothing', 1), ('clothing2', 1), ('cake2', 0), ('necklace', 0)]   # no held clips here either
 for i, (k, n) in enumerate(GRID, 1):
     d = V[k]; ff('-ss', str(d['stills'][n]), '-i', os.path.join(ROOT, REF, d['f']), '-frames:v', '1', '-vf', 'scale=720:-2,crop=720:900:0:(ih-900)*0.42', os.path.join(FR, f'..phone-{i}.png'))
     subprocess.run(['cwebp', '-quiet', '-q', '82', os.path.join(FR, f'..phone-{i}.png'), '-o', os.path.join(PH, f'phone-{i}.webp')], check=True); os.remove(os.path.join(FR, f'..phone-{i}.png'))
@@ -66,6 +66,9 @@ for k, d in V.items():
     if d['ly'] is not None:
         clips.append(mk(f'{k}-l', k, 'L', d['start'], LANDSCAPE_SCREENS + [s for s in d['stages']], [0.5, d['ly']], loop))
         if d.get('l2'): clips.append(mk(f'{k}-l2', k, 'L', d['l2'], LANDSCAPE_SCREENS, [0.5, min(0.9, d['ly'] + 0.15)], loop))
+held = {c['id']: c['hold'] for c in cfg['clips'] if c.get('hold')}
+for c in clips:
+    if c['id'] in held: c['hold'] = held[c['id']]   # a re-ingest must not release held footage
 cfg['clips'] = clips + keep
 json.dump(cfg, open(os.path.join(ROOT, 'src/data/video-assets.json'), 'w'), indent=1)
 print(len(clips), 'supplied clip entries +', len(keep), 'kept stock; stills:', len(os.listdir(FR)))

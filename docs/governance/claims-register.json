@@ -1,0 +1,112 @@
+{
+ "mobile": {
+  "confirm": [
+   "That Hello Pixel Media offers (or will offer) native iOS and Android, cross-platform and backend development, as proposed here",
+   "Which of Swift, Kotlin, Flutter, React Native, Node.js, Python, PostgreSQL, Firebase, MongoDB, AWS, Google Cloud and Azure it actually works with",
+   "App store submission support and TestFlight / Play testing-track support",
+   "Maintenance and post-launch support as an offered service, and its terms",
+   "Source-code ownership position (the page defers to the contract)",
+   "Backend, API and third-party integration offering, including payments",
+   "Real-device testing and security testing practices described in the process",
+   "Mumbai and Bangalore service positioning wording (existing site uses \"Bengaluru\" in places)"
+  ]
+ },
+ "gbp": {
+  "confirm": [
+   "Whether a free Business Profile audit is an approved offer (the page currently says \"Request a Business Profile Audit\")",
+   "That HPM offers every one of the eight service areas, and who delivers each",
+   "Business photography and video for profiles, and the capacity to do it per client",
+   "Review-reply drafting and monitoring as a service, and who approves replies",
+   "Support with suspension appeals, and the wording of that offer",
+   "Multi-location management, and any limit on number of locations",
+   "Reporting format and frequency (and whether the Google performance metrics can be accessed for each client)",
+   "The management process stages and the setup versus ongoing split",
+   "The seven \"why HPM\" working principles, especially plain-language reporting and in-house creative support",
+   "Service coverage statement: Mumbai, Bangalore and elsewhere in India"
+  ],
+  "unverified": "Google’s performance-metrics page (answer 9918094) and posts page (answer 7342169) were read in the refinement pass. Messaging, bookings and product features were not reviewed, so the copy does not promise them."
+ },
+ "cinema": {
+  "confirm": [
+   "Whether HPM produces cinematic video in-house, with partner crews, or both, and the roles and crew available.",
+   "Camera, lens, lighting and audio equipment, owned or hired. The page states none, and says choice is project-dependent.",
+   "Each of the eight production categories, and every deliverable listed under them.",
+   "Aerial and drone work: who operates, whether HPM or a partner holds registration, operator certification and insurance, and where HPM will fly. The page makes no ownership or certification claim.",
+   "Scripting, storyboarding, treatment writing and voice-over coordination.",
+   "Talent casting, location scouting and permit handling.",
+   "Colour grading, sound design, motion graphics, captions, and the editing and grading software used (DaVinci Resolve, Adobe Premiere Pro and After Effects are named only as possible options).",
+   "The music-licensing method (library accounts, commissioned music, client-supplied rights).",
+   "Review rounds, turnaround expectations, delivery formats, raw-footage policy and ownership terms. The page promises none of them.",
+   "The eight-stage process as HPM’s real workflow, and the seven “why HPM” principles.",
+   "Event types supported, and Mumbai, Bangalore and wider India production availability.",
+   "That “Let’s Create Your Film” and “Discuss Your Production” are both a plain conversation (they link to the existing contact hub); no free consultation or proposal is promised.",
+   "Replacement of every concept stock photograph with approved HPM film stills, and the rights to publish them."
+  ],
+  "unverified": [
+   "Drone rules: read in full from the Ministry of Civil Aviation backgrounder (PIB, Jan 2022). Later changes come from search summaries of official and secondary sources, not from the Gazette or DGCA pages: the Drone (Amendment) Rules 2022 replaced the remote pilot licence with a Remote Pilot Certificate; a DGCA public notice (3 Jul 2025) moved registration, UIN and certificate services from Digital Sky to the eGCA portal, while airspace map and flight permissions stay on Digital Sky (a PIB backgrounder of 17 Feb 2026 is reported to say the same); a draft Civil Drone (Promotion and Regulation) Bill 2025 was released for consultation. The PIB 2026 page, civilaviation.gov.in and Digital Sky returned 403 or an expired certificate, so none could be read directly. Copy therefore states principles only and says requirements are checked for every location. Verify with DGCA before publishing aerial claims.",
+   "Copyright: section 17(b) of the Copyright Act, 1957 (first ownership of a commissioned cinematograph film, absent a contrary agreement) was read in the official Copyright Office PDF. Assignment, licensing, moral-rights and music-licensing provisions were not reviewed, and the FAQ gives no legal advice.",
+   "YouTube pages (upload settings, using copyrighted content) cover YouTube only. Other platforms (Instagram, LinkedIn, broadcast) have their own specifications that were not reviewed.",
+   "No keyword volume or difficulty data was available; keywords were chosen by search-intent reasoning.",
+   "The concept images are licensed Unsplash stock photographs (see public/images/cinema/CREDITS.md); the Unsplash licence carries no model or property releases."
+  ]
+ },
+ "tv": {
+  "confirm": [
+   "Whether HPM produces commercials in-house, with partner crews, or both, and the roles and crew available (director, DOP, producers, editors, sound).",
+   "Each of the eight advertising categories and every deliverable listed under them.",
+   "Camera, lens, lighting, sound and post-production equipment and software. The page states none and says choice is project-dependent.",
+   "Studio or production-facility access. The page claims none.",
+   "Broadcast-ready delivery: which broadcaster specifications, file formats and QC HPM can actually prepare, and whether HPM can arrange clearances. The page promises no approval or airtime.",
+   "Cinema advertising: mastering capability, distributor or exhibitor relationships and screen placements. None are claimed.",
+   "OTT and connected-TV delivery preparation. No inventory access or platform partnership is claimed.",
+   "Digital outdoor creative and display-specific file preparation. No media ownership or buying is claimed.",
+   "Language adaptation, subtitles and voice-over: which languages and talent are available. Multilingual production is not claimed.",
+   "Casting, talent coordination, location scouting, permits and music licensing methods.",
+   "The eight-stage process as HPM’s real workflow, and the seven “why HPM” principles.",
+   "That HPM does not buy media and that media planning and buying are separate (the page says so), and any relationship with media-buying partners.",
+   "Mumbai, Bangalore and wider India production availability.",
+   "That “Let’s Create Your Campaign”, “Discuss Your Commercial” and “Talk to Our Creative Team” are all a plain conversation (they link to the existing contact hub); no free consultation or proposal is promised.",
+   "Replacement of the fictional AURA campaign art with approved HPM commercial stills or footage, and the right to publish them."
+  ],
+  "unverified": [
+   "Regulation: the CCPA 2022 guidelines, the ASCI Code and ASCI influencer guidelines were read through search summaries and excerpts, not the Gazette notification or the full PDFs. The copy states principles and says rules and approvals depend on the channel, sector and campaign. It gives no clause numbers.",
+   "Not reviewed: the Cable Television Networks Act 1995 and Rules 1994 advertising code, broadcaster clearance rules, cinema distributor and exhibitor requirements, OTT and CTV platform specifications, sector-specific rules (health, food, finance, property, alcohol-like products) and the Google and Meta ad policy pages. Nothing in the copy depends on them beyond saying they exist and differ.",
+   "Platform formats: the 16:9, 9:16, 1:1 and 4:5 shapes in the format illustration match third-party summaries of Google and Meta guidance, not the official pages. They are shown as representative shapes, with no durations, codecs or file sizes.",
+   "Copyright: performer rights (Copyright Act 1957 ss. 38A and 38B) and first-ownership of commissioned films (s. 17) were read in part earlier or via secondary summaries. The page gives no legal conclusion and recommends the client’s own legal review.",
+   "No keyword volume or difficulty data was available, so keywords were chosen by search-intent reasoning. Primary: TV commercial production, TV advertisement production, digital ad production, advertising film production; local: the same with Mumbai and Bangalore; secondary: YouTube ad production, OTT advertising production, cinema advertising films, digital billboard creatives.",
+   "The AURA campaign, its bottle, brand name and artwork are original fictional illustrations. No third-party brand or photograph is used. All six screens show illustrative concept art, not footage."
+  ]
+ },
+ "art-osj": [
+  "OSJ Aesthetic Solutions agreed to be named and to have the project described as written.",
+  "The treatment list (HIFU, HydraFacial, Carbon and Q-Switch Laser, PRP, GFC, Microneedling, MNRF, Laser Hair Reduction, skin rejuvenation) is current and approved for publication.",
+  "HPM performed every activity listed: concepts, scripting, filming, editing and publishing, doctor-led content, SEO-focused captions, engagement and promotional planning.",
+  "Doctor appearances in the content have the doctors’ consent, and the content has been reviewed against current healthcare advertising rules.",
+  "No follower, reach, enquiry or patient figures are published; any figure added later needs OSJ’s approval, a source and a time period.",
+  "OSJ clinic locations are not named in this article; confirm whether they may be."
+ ],
+ "art-steel": [
+  "Steel Group agreed to be named and to have the project described as written.",
+  "HPM’s role was the presentation’s structure and editing (sequencing, transitions, typography, footage arrangement). Confirm who supplied the footage and who shot it; this article does not say HPM filmed any facility.",
+  "The presentation was intended for audiences in India and Kenya, including Nairobi. Confirm whether the Kenya audience may be named, and whether the presentation was actually shown there.",
+  "No company facts (products, capacity, locations, ownership, partners) are stated. Confirm which, if any, may be added.",
+  "No outcomes (enquiries, contracts, expansion) are stated. Any outcome needs Steel Group’s approval and a source.",
+  "Frames from the real presentation: none are used. Obtain approval before any real frame, logo or screen is shown."
+ ],
+ "art-fk": [
+  "Future Kart Solutions agreed to be named and to have the project described as written.",
+  "Future Kart’s services are described as the source states: marketplace management, multi-platform operations, e-invoicing and payment reconciliation, across Amazon, Flipkart, Blinkit, Swiggy Instamart and Zepto. Confirm each, and confirm Future Kart is comfortable with the platform names appearing.",
+  "Marketplace names appear as text only. No platform logo is used and no official partnership, integration or certification is stated. Confirm none is intended.",
+  "HPM’s role was content only: educational content, brand awareness videos, reels, editing and graphics, visual storytelling and digital brand communication. HPM does not manage marketplaces, issue e-invoices or reconcile payments.",
+  "No sales, growth or financial results are published. Any result needs Future Kart’s approval and a source.",
+  "The e-invoicing and reconciliation explanations are general information, not tax or legal advice; confirm Future Kart is comfortable with them sitting beside its name."
+ ],
+ "art-smm": [
+  "The ten service descriptions match what HPM actually offers today, including photography, graphic design and branding, which are listed in the source but have no dedicated service page.",
+  "The Mumbai and Bengaluru service statement is current. The source says “Serving businesses in Mumbai, Bengaluru and beyond”.",
+  "No HPM client example is given as proof of a general marketing claim. The three client stories are linked only as examples of the kinds of content described.",
+  "All platform guidance (objectives, metrics, formats) reflects the official pages on the date they were consulted and will need rechecking before publication.",
+  "The article states no pricing, no universal posting frequency and no guaranteed outcome. Confirm that is the intended position.",
+  "Industry examples (clinics, e-commerce, real estate, restaurants, hospitality, B2B, professional services, local businesses) are illustrative and not HPM engagements."
+ ]
+}

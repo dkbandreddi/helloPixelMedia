@@ -79,5 +79,5 @@ for gy in range(5):
 st = ImageEnhance.Brightness(st).enhance(0.62); vg = Image.radial_gradient('L').resize((1600, 800))
 st = Image.composite(st, Image.new('RGB', (1600, 800), (7, 4, 15)), vg.point(lambda v: 255 - min(255, int(v * 1.35)))); st.save('/tmp/static.png')
 subprocess.run(['cwebp', '-quiet', '-q', '72', '/tmp/static.png', '-o', os.path.join(OUT, 'static.webp')], check=True)
-open(os.path.join(OUT, 'CREDITS.md'), 'w').write('# Corridor prototype imagery\n\nTEMPORARY ILLUSTRATIVE CONTENT: not Hello Pixel Media client work. Unsplash License via picsum.photos (free for commercial use).\n\n' + '\n'.join(f"- {i}: {m['cat']} ({m['w']}x{m['h']}) {it['src']}" for i, ((it, *_), m) in enumerate(zip(pk, meta_out))) + '\n')
+open(os.path.join(OUT, 'CREDITS.md'), 'w').write('# Corridor imagery\n\nItems marked "supplied" are stills from client footage supplied to Hello Pixel Media (rights: docs/governance/media-rights.md). Any other item is an Unsplash photo via picsum.photos (Unsplash License).\n\n' + '\n'.join(f"- {i}: {m['cat']} ({m['w']}x{m['h']}) {it['src']}" for i, ((it, *_), m) in enumerate(zip(pk, meta_out))) + '\n')
 print(len(pk), 'items, scale', round(scale, 2), '| sizes', sorted({(m['cls'], m['w'], m['h']) for m in meta_out})[:6], '...')

@@ -43,7 +43,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"Cake.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use",
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
    "keep": true
   },
   {
@@ -68,7 +68,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"cake2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)"
   },
   {
    "id": "cake2-l",
@@ -93,7 +93,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"cake2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)"
   },
   {
    "id": "clothing-p",
@@ -116,7 +116,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"clothing .mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)"
   },
   {
    "id": "clothing-l",
@@ -140,7 +140,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"clothing .mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)"
   },
   {
    "id": "clothing2-p",
@@ -163,7 +163,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"clothing 2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)"
   },
   {
    "id": "clothing2-l",
@@ -187,7 +187,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"clothing 2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)"
   },
   {
    "id": "clothing2-l2",
@@ -209,7 +209,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"clothing 2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)"
   },
   {
    "id": "haircut1-p",
@@ -231,7 +231,8 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"Haircut 1.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
+   "hold": "shows a young child; no guardian consent recorded"
   },
   {
    "id": "haircut1-l",
@@ -254,7 +255,8 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"Haircut 1.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
+   "hold": "shows a young child; no guardian consent recorded"
   },
   {
    "id": "haircut1-l2",
@@ -276,7 +278,8 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"Haircut 1.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
+   "hold": "shows a young child; no guardian consent recorded"
   },
   {
    "id": "haircut2-p",
@@ -298,7 +301,8 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"haircut 2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
+   "hold": "identifiable person who may be under 18; age and consent not recorded"
   },
   {
    "id": "haircut2-l",
@@ -321,7 +325,8 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"haircut 2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
+   "hold": "identifiable person who may be under 18; age and consent not recorded"
   },
   {
    "id": "haircut4-p",
@@ -343,7 +348,8 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"Haircut4.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
+   "hold": "identifiable person who may be under 18; age and consent not recorded"
   },
   {
    "id": "haircut4-l",
@@ -366,7 +372,8 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"Haircut4.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
+   "hold": "identifiable person who may be under 18; age and consent not recorded"
   },
   {
    "id": "necklace-p",
@@ -387,7 +394,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"New.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use",
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
    "keep": true
   },
   {
@@ -409,7 +416,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"New2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use",
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
    "keep": true
   },
   {
@@ -432,7 +439,8 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"OSJ.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
+   "hold": "identifiable person receiving a facial treatment; individual consent not recorded"
   },
   {
    "id": "osj-l",
@@ -455,7 +463,8 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"OSJ.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)",
+   "hold": "identifiable person receiving a facial treatment; individual consent not recorded"
   },
   {
    "id": "bts-p",
@@ -477,7 +486,7 @@
    ],
    "placeholder": false,
    "source": "Supplied reference \"WhatsApp Video 2026-12-19 at 2.08.32 PM.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   "license": "Publication permission confirmed by the owner on 2026-12-24 (no written release on file)"
   },
   {
    "id": "mx42664",

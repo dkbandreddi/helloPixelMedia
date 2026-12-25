@@ -1,3 +1,8 @@
+# Blog approvals (private; moved out of src/ on 2026-12-24, not part of the website)
+
+The claims per article are in `claims-register.json`. This is the previous inventory, kept verbatim; `media-rights.md` and `claims-approval-checklist.md` hold the current position.
+
+```js
 import { articles } from '../articles.js';
 import { ARTICLE_MEDIA } from './media.js';
 
@@ -14,6 +19,4 @@ export const APPROVALS = [
   { item: 'Verified project outcomes', clients: 'all three', status: 'none published; none exist in the source' },
   { item: 'Contact details match site configuration', clients: 'HPM', status: 'checked: phones, email and Instagram match src/data/site.js (see report)' },
 ];
-
-export const claimsToConfirm = () => articles.map((a) => ({ article: a.slug, claims: a.claims }));
-export const mediaInventory = () => [...Object.entries(ARTICLE_MEDIA.featured).map(([k, m]) => ({ key: `featured.${k}`, ...m })), ...Object.entries(ARTICLE_MEDIA.inline).map(([k, m]) => ({ key: `inline.${k}`, ...m }))];
+```

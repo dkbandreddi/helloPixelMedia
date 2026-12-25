@@ -1,7 +1,7 @@
 // Google Business Profile Management page, original copy. Sources consulted (Google Business Profile Help): "Improve your local ranking on Google" (7091),
 // "Representing your business on Google" (3038177), "Review policies" (2622994), "Verify your business" (7107242), "Appeal a suspension" (4569145),
 // "Manage photos & videos" (6103862). Not reachable (404): the performance-metrics articles, so metric wording stays generic and is flagged below.
-// No ranking, review, lead or timeline claim is made anywhere; capabilities are PROPOSED until the business confirms them (see claims.confirm).
+// No ranking, review, lead or timeline claim is made anywhere; capabilities are PROPOSED until the business confirms them (see docs/governance/claims-register.json).
 const GBP_ALT = 'An original illustration of the Obsidian City: a scale model of a street of small businesses, one lit central building with a champagne location marker, and a conceptual business profile card. It is not a real place or a live Google listing.';
 
 export const GBP_CONTENT = {
@@ -55,7 +55,7 @@ export const GBP_CONTENT = {
       { no: '05', art: 'showcase', concept: 'The business showcase', title: 'Business Photography & Visual Content',
         lead: 'Real photographs of your premises, products, services and team, prepared to Google’s image guidelines and kept current.',
         uses: 'Restaurants, clinics, salons, shops, hotels and any business where people want to see the place before they visit.',
-        deliverables: ['A shot list for exterior, interior, products, services and team', 'Photography and short video, subject to confirmed production capacity', 'Selection and editing that keeps images true to life', 'Logo and cover image preparation', 'File preparation for Google’s size and format guidance', 'A schedule for refreshing photos', 'Review of customer-added photos'],
+        deliverables: ['A shot list for exterior, interior, products, services and team', 'Photography and short video, where agreed in the scope', 'Selection and editing that keeps images true to life', 'Logo and cover image preparation', 'File preparation for Google’s size and format guidance', 'A schedule for refreshing photos', 'Review of customer-added photos'],
         note: 'We use photographs of your actual business, never stock images presented as your premises. Photography is offered subject to HPM confirming capacity for each engagement.' },
       { no: '06', art: 'studio', concept: 'The local content studio', title: 'Business Posts & Updates',
         lead: 'Keeping the profile fresh with accurate information about offers, events, services and changes, where the profile supports it.',
@@ -195,19 +195,4 @@ export const GBP_CONTENT = {
     ctas: { primary: 'Request a Business Profile Audit', secondary: 'Talk to Our Local SEO Team' },
   },
 
-  claims: {
-    confirm: [
-      'Whether a free Business Profile audit is an approved offer (the page currently says "Request a Business Profile Audit")',
-      'That HPM offers every one of the eight service areas, and who delivers each',
-      'Business photography and video for profiles, and the capacity to do it per client',
-      'Review-reply drafting and monitoring as a service, and who approves replies',
-      'Support with suspension appeals, and the wording of that offer',
-      'Multi-location management, and any limit on number of locations',
-      'Reporting format and frequency (and whether the Google performance metrics can be accessed for each client)',
-      'The management process stages and the setup versus ongoing split',
-      'The seven "why HPM" working principles, especially plain-language reporting and in-house creative support',
-      'Service coverage statement: Mumbai, Bangalore and elsewhere in India',
-    ],
-    unverified: 'Google’s performance-metrics page (answer 9918094) and posts page (answer 7342169) were read in the refinement pass. Messaging, bookings and product features were not reviewed, so the copy does not promise them.',
-  },
 };

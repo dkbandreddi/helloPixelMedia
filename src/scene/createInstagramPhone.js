@@ -40,7 +40,7 @@ function drawScreen(ctx, P, K = 1) {
   ctx.fillStyle = '#a8a8b0'; ctx.font = f(500, 19); ctx.fillText('@' + P.username, 160, 198);
   if (P.snapshot) { const s = P.snapshot, cols = [[s.posts, 'posts'], [s.followers, 'followers'], [s.following, 'following']]; ctx.textAlign = 'center'; cols.forEach(([n, l], i) => { const x = 215 + i * 112; ctx.fillStyle = '#f5f5f7'; ctx.font = f(700, 22); ctx.fillText(String(n), x, 232); ctx.fillStyle = '#a8a8b0'; ctx.font = f(500, 15); ctx.fillText(l, x, 254); }); ctx.textAlign = 'left'; }
   let y = 262; ctx.fillStyle = '#f0f0f3'; ctx.font = f(500, 19); (P.bio || []).forEach((t) => { ctx.fillText(t, 28, (y += 27)); });
-  if (P.placeholder) { ctx.font = f(600, 12.5); const t = 'TEMPORARY PLACEHOLDER PROFILE', w = ctx.measureText(t).width + 22; ctx.strokeStyle = '#6d5d9a'; ctx.lineWidth = 1.5; roundRect(ctx, 28, 296, w, 26, 13); ctx.stroke(); ctx.fillStyle = '#b9a8e8'; ctx.fillText(t, 39, 310); }
+  if (P.placeholder) { ctx.font = f(600, 12.5); const t = 'ILLUSTRATIVE PROFILE PREVIEW', w = ctx.measureText(t).width + 22; ctx.strokeStyle = '#6d5d9a'; ctx.lineWidth = 1.5; roundRect(ctx, 28, 296, w, 26, 13); ctx.stroke(); ctx.fillStyle = '#b9a8e8'; ctx.fillText(t, 39, 310); }
   [['Follow', '#0a84e6', 28, 232], ['Message', '#2b2b31', 270, 232]].forEach(([t, c, x, w]) => { ctx.fillStyle = c; roundRect(ctx, x, 340, w, 46, 11); ctx.fill(); ctx.fillStyle = '#fff'; ctx.font = f(700, 20); ctx.textAlign = 'center'; ctx.fillText(t, x + w / 2, 364); ctx.textAlign = 'left'; });
   ctx.fillStyle = '#2b2b31'; roundRect(ctx, 512, 340, 24, 46, 8); ctx.fill();
   ctx.strokeStyle = '#2a2a30'; ctx.lineWidth = 1.5; ctx.beginPath(); ctx.moveTo(0, 404); ctx.lineTo(CW, 404); ctx.stroke();

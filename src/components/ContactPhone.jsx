@@ -28,7 +28,7 @@ export default memo(function ContactPhone() {
         <div className="ct-front">
           <div className="ct-bezel"><div className="ct-display">
             <div className="scr-home">
-              <img className="hm-logo" src={LOGO} alt="" width="1687" height="607" />
+              <img className="hm-logo" src={LOGO} loading="lazy" alt="" width="1687" height="607" />
               <div className="hm-apps">{APP_ORDER.map((id) => { const I = ICONS[id]; return <span key={id} className={`ct-app ct-app--${id}`}><I /></span>; })}</div>
             </div>
             <div className="scr-app" data-id="call">
@@ -39,7 +39,7 @@ export default memo(function ContactPhone() {
             </div>
             <div className="scr-app" data-id="whatsapp">
               <StatusBar />
-              <div className="wa-head"><IconBack /><span className="wa-av"><img src={LOGO} alt="" width="1687" height="607" /></span><b>Hello Pixel Media</b><IconDots className="wa-more" /></div>
+              <div className="wa-head"><IconBack /><span className="wa-av"><img src={LOGO} loading="lazy" alt="" width="1687" height="607" /></span><b>Hello Pixel Media</b><IconDots className="wa-more" /></div>
               <div className="wa-chat">
                 <p className="wa-b wa-b--out wa-m1">Hey! I&rsquo;m looking to grow my business online.<span className="wa-meta">10:24 <Ticks /></span></p>
                 <div className="wa-slot"><span className="wa-b wa-b--in wa-typing wa-t1"><i /><i /><i /></span>
@@ -62,13 +62,13 @@ export default memo(function ContactPhone() {
             <div className="scr-app" data-id="instagram">
               <StatusBar />
               <div className="ig-top"><IconBack /><b>{handle.slice(1)}</b><IconDots className="ig-more" /></div>
-              <div className="ig-prof"><span className="ig-av"><img src={LOGO} alt="" width="1687" height="607" /></span>
+              <div className="ig-prof"><span className="ig-av"><img src={LOGO} loading="lazy" alt="" width="1687" height="607" /></span>
                 <span className="ig-name"><b>Hello Pixel Media</b><em>{handle}</em></span>
                 <span className="ig-acts"><span>Follow</span><span>Message</span></span></div>
               <div className="ig-tabs"><IconGrid /></div>
               <div className="ig-grid">{portfolio.map((s) => <img key={s} className="ig-tile" src={s} alt="" width="736" height="920" loading="lazy" decoding="async" />)}</div>
             </div>
-            <div className="scr-boot"><img src={LOGO} alt="" width="1687" height="607" /></div>
+            <div className="scr-boot"><img src={LOGO} loading="lazy" alt="" width="1687" height="607" /></div>
             <div className="scr-lock"><span className="lk-time">10:24</span><b className="lk-hello">Hello.</b><i className="lk-bar" /></div>
             <i className="scr-dark" />
             <i className="ct-sheen" />

@@ -14,11 +14,16 @@ import { INTRO_SRC } from './logoSrc.js';
 const MAX_MS = 10000, FONT_CAP = 4000, DOCK_MS = 800, FADE_MS = 400, WAIT_GRACE = 300, LONG_WAIT = 6000;
 const need = new Set(['react', 'fonts', 'earth']);
 const waiters = [];
-let revealed = false, failOpen = 0, el = null, animDone = false, anims = [], timers = [], waiting = false;
+let revealed = false, covered = false, failOpen = 0, el = null, animDone = false, anims = [], timers = [], waiting = false;
 
 export const markReady = (key) => { need.delete(key); check(); };
-// run fn once the page is revealed (immediately if it already is): entrances wait for this so the visitor sees them, not the opening
-export const whenRevealed = (fn) => { if (revealed) fn(); else waiters.push(fn); };
+// run fn once the page is revealed (immediately if it already is): entrances wait for this so the visitor sees them, not the opening or a route transition
+export const whenRevealed = (fn) => { if (revealed && !covered) fn(); else waiters.push(fn); };
+const flush = () => waiters.splice(0).forEach((fn) => { try { fn(); } catch (e) { /* one failing entrance must not block the others */ } });
+// the route transition (components/RouteTransition.jsx) holds entrances back again while it covers the next page
+export const isOpening = () => !revealed;
+export const isCovered = () => covered;
+export const setCovered = (v) => { covered = v; if (!v && revealed) flush(); };
 
 const later = (fn, ms) => { const t = setTimeout(fn, ms); timers.push(t); return t; };
 const html = document.documentElement;
@@ -61,7 +66,7 @@ function dockTarget() {
 function reveal(force) {
   if (revealed) return;
   revealed = true; timers.forEach(clearTimeout); timers = [];
-  waiters.splice(0).forEach((fn) => { try { fn(); } catch (e) { /* one failing entrance must not block the others */ } });
+  if (!covered) flush();
   if (!el) return;
   const logo = $('.pl-logo'), t = !force && !reduced() && !logo.hidden && dockTarget();
   const out = (nodes, ms, o = {}) => anims.push(...nodes.map((n) => n.animate([{ opacity: 1 }, { opacity: 0 }], { duration: ms, fill: 'forwards', ...o })));
@@ -119,8 +124,10 @@ function markFonts() {
 
 export function startPreloader() {
   el = document.getElementById('preloader');
-  // once per browser session: later full page loads (for example /about and back) go straight to the page
-  try { if (sessionStorage.getItem('hpm-seen')) { html.classList.remove('pl-skip'); el?.remove(); el = null; revealed = true; waiters.length = 0; markFonts(); return; } sessionStorage.setItem('hpm-seen', '1'); } catch (e) { /* storage blocked: the opening simply plays each load */ }
+  // once per browser session, and never on data saver or a 2g/3g connection (index.html decides that before any script loads and sets pl-skip)
+  let skipped = html.classList.contains('pl-skip');
+  try { skipped ||= !!sessionStorage.getItem('hpm-seen'); sessionStorage.setItem('hpm-seen', '1'); } catch (e) { /* storage blocked: the opening simply plays each load */ }
+  if (skipped) { html.classList.remove('pl-skip'); el?.remove(); el = null; revealed = true; waiters.length = 0; markFonts(); return; }
   html.classList.add('preloading');
   failOpen = later(() => reveal(true), MAX_MS);
   markFonts();

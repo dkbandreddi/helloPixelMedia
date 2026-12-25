@@ -69,10 +69,12 @@ const HERO = {
 // descriptive alt text for the supplied illustrative service visuals (AI-style illustrations, not photographs of HPM work or clients)
 const ALT = {
   'social-media-marketing': 'Illustration: a smartphone on a glowing platform showing a social video, surrounded by floating content panels, engagement icons, analytics and content-creation equipment',
+  'meta-ads': 'Illustration: a smartphone showing a fictional advertisement, surrounded by audience-targeting rings and campaign panels',
+  'google-ads': 'Illustration: a search bar above a sponsored result, with keyword and channel panels feeding a funnel',
   'google-business-profile': 'Illustration: a premium storefront beside a smartphone showing a map pin and star reviews, with location markers and business analytics panels',
   'tv-commercials': 'Illustration: a cinema camera and studio lights facing a large screen showing a luxury perfume commercial, with editing and advertising screens',
 };
-const RESP = new Set(['social-media-marketing', 'google-business-profile', 'tv-commercials']);
+const RESP = new Set(['social-media-marketing', 'google-business-profile', 'tv-commercials', 'meta-ads', 'google-ads']);
 export const services = [
   { id: 'social-media-marketing', category: 'Social Media Marketing', title: 'Social Media Marketing', blurb: 'Strategy, content and community for your brand.', text: 'Build your brand on social media through strategy, content planning and creation, short-form video, community management and clear performance reporting.' },
   { id: 'web-development', category: 'Digital Marketing', title: 'Web Development & Design', blurb: 'Responsive websites that reflect your brand.', text: 'Create visually compelling, responsive and user-friendly websites that reflect your brand identity and deliver exceptional digital experiences.' },
@@ -85,7 +87,7 @@ export const services = [
   { id: 'tv-commercials', category: 'Production House', title: 'TV Commercials / Digital Ads', blurb: 'Story-driven commercials and digital ads.', text: 'Produce creative, story-driven commercials and digital advertisements designed to capture attention, build trust and enhance brand visibility.' },
 ].map((s, i) => ({
   ...s,
-  // three services have 16:9 art with responsive variants (-480/-768/-1280; `image` = the 768 one, used by the large preview and its preload); the rest are single files
+  // these services have 16:9 art with responsive variants (-480/-768/-1280; `image` = the 768 one, used by the large preview and its preload); the rest are single files
   image: RESP.has(s.id) ? `/images/services/${s.id}-768.webp` : `/images/services/${s.id}.webp`,
   imageSet: RESP.has(s.id) ? [480, 768, 1280].map((w) => `/images/services/${s.id}-${w}.webp ${w}w`).join(', ') : undefined,
   // Phase 1 route data. Titles, descriptions, order and images above are the approved homepage content; everything below is derived from it or empty.
@@ -98,7 +100,7 @@ export const services = [
   seoTitle: HERO[s.id]?.meta?.title ?? `${s.title} | Hello Pixel Media`,
   metaDescription: HERO[s.id]?.meta?.description ?? `${s.blurb} Hello Pixel Media is a digital marketing agency in Mumbai and Bengaluru.`,
   canonicalPath: `/services/${SLUGS[s.id]}`,
-  published: s.id === 'seo',                   // only finished pages are indexable and listed in the sitemap; the rest get noindex until their content is approved
+  published: true,                             // owner approved all nine pages (2026-12-24); set false to return one to noindex and out of the sitemap
   prerender: s.id === 'google-ads' || s.id === 'web-development' || s.id === 'social-media-marketing' || s.id === 'meta-ads' || s.id === 'app-development' || s.id === 'google-business-profile' || s.id === 'videography' || s.id === 'tv-commercials', // draft pages are prerendered (hero HTML in the build) but stay noindex and out of the sitemap until `published`
   animation: s.id,                             // id of the optional animation module: src/service-animations/<id>.jsx (none exist yet)
   // Content the client has not supplied. Left empty on purpose (no invented deliverables, results, process or questions); Phase 2 fills them in.

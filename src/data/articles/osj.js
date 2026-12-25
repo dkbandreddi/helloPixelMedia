@@ -13,14 +13,6 @@ export default {
   keywords: { primary: 'social media marketing for aesthetic clinics', secondary: ['healthcare digital marketing', 'clinic social media management', 'aesthetic clinic marketing', 'professional reel production for clinics', 'healthcare content creation', 'educational video production'] },
   cta: { title: "Looking to grow your clinic's digital presence?", text: 'Whether you run an aesthetic clinic, a dermatology centre, a salon or another healthcare brand, we can talk through what to communicate, to whom, and in which formats.' },
   sources: [],
-  claims: [
-    'OSJ Aesthetic Solutions agreed to be named and to have the project described as written.',
-    'The treatment list (HIFU, HydraFacial, Carbon and Q-Switch Laser, PRP, GFC, Microneedling, MNRF, Laser Hair Reduction, skin rejuvenation) is current and approved for publication.',
-    'HPM performed every activity listed: concepts, scripting, filming, editing and publishing, doctor-led content, SEO-focused captions, engagement and promotional planning.',
-    'Doctor appearances in the content have the doctors\u2019 consent, and the content has been reviewed against current healthcare advertising rules.',
-    'No follower, reach, enquiry or patient figures are published; any figure added later needs OSJ\u2019s approval, a source and a time period.',
-    'OSJ clinic locations are not named in this article; confirm whether they may be.',
-  ],
   body: [
     h2('Project overview: social media for a skin, hair and laser clinic'),
     tag('From the project'),

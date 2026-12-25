@@ -16,7 +16,7 @@ import './social-tunnel3d.css';
 import './social-hero.css'; // after the tunnel sheet on purpose: the shared rules must win the same ties they won before the legacy hero was removed
 
 gsap.registerPlugin(ScrollTrigger);
-const DIR = '/images/social-tunnel/', STATIC_ALT = 'Illustrative collage of temporary stock photography standing in for Hello Pixel Media social content.';
+const DIR = '/images/social-tunnel/', STATIC_ALT = 'A collage of stills from food, fashion and jewellery social videos.';
 const mqPhone = matchMedia('(max-width:767.98px)'), mqTab = matchMedia('(max-width:1023.98px)');
 const subM = (fn) => { mqPhone.addEventListener('change', fn); mqTab.addEventListener('change', fn); return () => { mqPhone.removeEventListener('change', fn); mqTab.removeEventListener('change', fn); }; };
 const tier = () => (mqPhone.matches ? 'phone' : mqTab.matches ? 'tablet' : 'desktop');
@@ -76,7 +76,7 @@ export default function SocialTunnel3D() {
           <div ref={stage} className="smh-stage">
             {flat
               ? <div className="smh-world"><img className="smh3-still" src={`${DIR}static.webp`} width="1600" height="800" alt={STATIC_ALT} decoding="async" />
-                  <div className="ig-phone" role="img" aria-label={`Instagram profile of ${IG.displayName}, @${IG.username}${IG.placeholder ? ' (temporary placeholder preview)' : ''}`}>
+                  <div className="ig-phone" role="img" aria-label={`Instagram profile of ${IG.displayName}, @${IG.username}${IG.placeholder ? ' (illustrative preview)' : ''}`}>
                     <div className="ig-top"><span className="ig-av" aria-hidden="true">P</span><b>{IG.displayName}</b><i>@{IG.username}</i></div>
                     <div className="ig-grid">{IG.grid.map((g) => <img key={g.src} src={g.src} alt="" loading="lazy" decoding="async" />)}</div>
                   </div></div>
@@ -86,6 +86,9 @@ export default function SocialTunnel3D() {
               <h1 id="sv-h1">{hero.h1}</h1>
               <p className="smh-lede">{hero.paragraphs[0]}</p>
             </div>
+            <p className="smh-actions">
+              <Link className="btn pri sv-cta smh3-cta" to="/#contact">{hero.ctas.primary}</Link>
+            </p>
             <div ref={caps} className="smh3-caps" aria-hidden={flat ? undefined : 'false'}>
               {UNIVERSE.chapters.map((c) => <div key={c.id} className="smh3-cap" data-ch={c.id}><h2>{c.title}</h2><p>{c.line}</p></div>)}
             </div>
@@ -98,9 +101,6 @@ export default function SocialTunnel3D() {
             <ol ref={labs} className="smh3-labs" aria-label="Six creative capabilities">
               {UNIVERSE.capabilities.map((c) => <li key={c.n}><span className="smh3-n">{c.n}</span><b>{c.title}</b><i>{c.line}</i></li>)}
             </ol>
-            <p className="smh-actions">
-              <Link className="btn pri sv-cta smh3-cta" to="/#contact">{hero.ctas.primary}</Link>
-            </p>
           </div>
         </div>
         <div className="smh-after lg lg--smh" style={{ scrollMarginTop: 'calc(var(--header-bottom,84px) + 16px)' }}>

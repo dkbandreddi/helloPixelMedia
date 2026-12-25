@@ -9,17 +9,17 @@ export const INSTAGRAM = {
   bio: null,                   // string[] (lines) from the real profile, or null while pending
   avatar: null,                // '/images/instagram/avatar.webp' or null (draws the pixel "P" mark)
   snapshot: null,              // { date:'2026-..', posts, followers, following } from a real capture, or null: no numbers are drawn
-  placeholder: true,           // true = temporary content; the screen then carries a small "Temporary placeholder" note
+  placeholder: true,           // true = not the live profile; the screen then carries a small "Illustrative profile preview" note
   grid: [                      // nine creatives, grid order. kind: 'reel' | 'carousel' | undefined shows the Instagram corner indicator
-    { src: '/images/social-video/phone-1.webp', alt: 'Frame 1 from supplied reference footage (client content, permission unconfirmed)', kind: 'reel' },
-    { src: '/images/social-video/phone-2.webp', alt: 'Frame 2 from supplied reference footage (client content, permission unconfirmed)' },
-    { src: '/images/social-video/phone-3.webp', alt: 'Frame 3 from supplied reference footage (client content, permission unconfirmed)', kind: 'carousel' },
-    { src: '/images/social-video/phone-4.webp', alt: 'Frame 4 from supplied reference footage (client content, permission unconfirmed)' },
-    { src: '/images/social-video/phone-5.webp', alt: 'Frame 5 from supplied reference footage (client content, permission unconfirmed)', kind: 'reel' },
-    { src: '/images/social-video/phone-6.webp', alt: 'Frame 6 from supplied reference footage (client content, permission unconfirmed)' },
-    { src: '/images/social-video/phone-7.webp', alt: 'Frame 7 from supplied reference footage (client content, permission unconfirmed)' },
-    { src: '/images/social-video/phone-8.webp', alt: 'Frame 8 from supplied reference footage (client content, permission unconfirmed)', kind: 'carousel' },
-    { src: '/images/social-video/phone-9.webp', alt: 'Frame 9 from supplied reference footage (client content, permission unconfirmed)' },
+    { src: '/images/social-video/phone-1.webp', alt: 'A beaded necklace held on a display stand', kind: 'reel' },
+    { src: '/images/social-video/phone-2.webp', alt: 'A cake turned on a wooden stand' },
+    { src: '/images/social-video/phone-3.webp', alt: 'An embroidered kurta held up in a boutique', kind: 'carousel' },
+    { src: '/images/social-video/phone-4.webp', alt: 'A gold necklace in a gift box on a red background' },
+    { src: '/images/social-video/phone-5.webp', alt: 'A bakery display counter', kind: 'reel' },
+    { src: '/images/social-video/phone-6.webp', alt: 'Embroidered garments folded on a shop counter' },
+    { src: '/images/social-video/phone-7.webp', alt: 'Embroidered details held in close-up' },
+    { src: '/images/social-video/phone-8.webp', alt: 'A branded box and flowers on a bakery table', kind: 'carousel' },
+    { src: '/images/social-video/phone-9.webp', alt: 'A gold initial necklace being worn' },
   ],
   final: {
     eyebrow: 'From Content to Connection',

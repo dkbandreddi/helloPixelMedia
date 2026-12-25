@@ -39,7 +39,7 @@
 .smh--static .smh-world{position:relative;inset:auto;order:2;height:min(72svh,680px)}
 .smh--static .smh-cap{display:none}
 .smh--static .smh-fin{order:3;opacity:1!important}
-.smh--static .smh-actions{order:4}
+.smh--static .smh-actions{order:1} /* with the introduction, above the picture: not a screen and a half further down */
 /* without the client script (crawlers, no-JS): the copy panel only, in flow */
 .smh:not(.is-live) .smh-world,.smh:not(.is-live) .smh-lines{display:none}
 .smh:not(.is-live) .smh-stage{position:relative;top:auto;height:auto;background:none;border:0}

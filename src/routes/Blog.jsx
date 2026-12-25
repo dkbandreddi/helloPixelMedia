@@ -1,9 +1,10 @@
 // /blog: Blogs. A compact introduction, accessible category filters (client state only, so no filter URLs and no duplicate indexable pages), then one full-width
 // editorial section per article (01 to 04), each with its own composition. Sections come from the registry (src/data/articles.js + articles/listing.js), so a new
-// article only needs a registry entry. Draft policy: noindex, no canonical, not in the sitemap until articles are approved.
+// article only needs a registry entry. With no published article the page is noindex and out of the sitemap.
 import { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router';
 import { BLOG, articles, articlePath, categoryLabel, readingMinutes, visibleArticles, isPublished } from '../data/articles.js';
+import { pageLd } from '../data/jsonld.js';
 import { ARTICLE_MEDIA } from '../data/articles/media.js';
 import Photo from '../components/blog/Photo.jsx';
 import { Media } from '../components/blog/blog-art.jsx';
@@ -93,9 +94,11 @@ function jump(e, id, reduced) {
   document.getElementById(`${id}-h`)?.focus({ preventScroll: true });
 }
 
+const LD = pageLd('CollectionPage', BLOG.seoTitle, BLOG.metaDescription, BLOG.path, 'Blogs');
+
 export default function Blog() {
   const [cat, setCat] = useState('all');
-  usePage({ title: BLOG.seoTitle, description: BLOG.metaDescription, path: BLOG.path, noindex: !articles.some(isPublished) });
+  usePage({ title: BLOG.seoTitle, description: BLOG.metaDescription, path: BLOG.path, noindex: !articles.some(isPublished), jsonLd: LD });
   useEffect(() => { document.documentElement.dataset.bg = 'calm'; return () => { delete document.documentElement.dataset.bg; }; }, []); // calmer shards on blog routes only (aero.css)
   const reduced = useReducedMotion();
   const list = visibleArticles().filter((a) => cat === 'all' || a.category === cat);

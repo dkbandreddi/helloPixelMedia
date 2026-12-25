@@ -1,16 +1,15 @@
 import { Link } from 'react-router';
 import { services } from '../data/services.js';
 import { usePage } from '../lib/usePage.js';
+import { pageLd } from '../data/jsonld.js';
 
-// Phase 1: a plain overview from the shared service data. The final All Services directory design comes later.
+const TITLE = 'Services | Hello Pixel Media';
+const DESCRIPTION = 'SEO, Google Ads, web and app development, Meta advertising, social media marketing and video production from Hello Pixel Media in Mumbai and Bengaluru.';
+const LD = pageLd('CollectionPage', TITLE, DESCRIPTION, '/services', 'Services');
+
+// A plain overview from the shared service data.
 export default function ServicesIndex() {
-  usePage({
-    title: 'Services | Hello Pixel Media',
-    description: 'SEO, Google Ads, web and app development, Meta advertising, social media marketing and video production from Hello Pixel Media in Mumbai and Bengaluru.',
-    path: '/services',
-    noindex: true,        // Phase 1 placeholder: out of the index (meta and header) until its design and content are final
-    keepCanonical: true,  // the canonical stays on the page's own URL
-  });
+  usePage({ title: TITLE, description: DESCRIPTION, path: '/services', jsonLd: LD });
   return (
     <>
       <h1>Our services</h1>

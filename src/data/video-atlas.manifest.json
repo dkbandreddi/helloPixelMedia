@@ -32,13 +32,11 @@
    "keep": true,
    "atlas": 0,
    "rect": [
-    1571,
-    538,
+    1099,
+    269,
     147,
     261
-   ],
-   "source": "Supplied reference \"Cake.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "cake2-p",
@@ -60,13 +58,11 @@
    "aspect": 0.5632,
    "atlas": 0,
    "rect": [
-    1726,
-    538,
+    1254,
+    269,
     147,
     261
-   ],
-   "source": "Supplied reference \"cake2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "cake2-l",
@@ -93,9 +89,7 @@
     0,
     464,
     261
-   ],
-   "source": "Supplied reference \"cake2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "clothing-p",
@@ -116,13 +110,11 @@
    "aspect": 0.5632,
    "atlas": 0,
    "rect": [
-    0,
-    807,
+    1409,
+    269,
     147,
     261
-   ],
-   "source": "Supplied reference \"clothing .mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "clothing-l",
@@ -148,9 +140,7 @@
     0,
     464,
     261
-   ],
-   "source": "Supplied reference \"clothing .mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "clothing2-p",
@@ -171,13 +161,11 @@
    "aspect": 0.5632,
    "atlas": 0,
    "rect": [
-    155,
-    807,
+    1564,
+    269,
     147,
     261
-   ],
-   "source": "Supplied reference \"clothing 2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "clothing2-l",
@@ -203,9 +191,7 @@
     0,
     464,
     261
-   ],
-   "source": "Supplied reference \"clothing 2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "clothing2-l2",
@@ -229,194 +215,7 @@
     0,
     464,
     261
-   ],
-   "source": "Supplied reference \"clothing 2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
-  },
-  {
-   "id": "haircut1-p",
-   "category": "Salon haircut and blow-dry (RUA badge overlay)",
-   "screens": [
-    "panel-3",
-    "wall-left",
-    "wall-right"
-   ],
-   "placeholder": false,
-   "crop": [
-    0.5,
-    0.5
-   ],
-   "offset": 0.69,
-   "loopDuration": 3,
-   "aspect": 0.5632,
-   "atlas": 0,
-   "rect": [
-    310,
-    807,
-    147,
-    261
-   ],
-   "source": "Supplied reference \"Haircut 1.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
-  },
-  {
-   "id": "haircut1-l",
-   "category": "Salon haircut and blow-dry (RUA badge overlay)",
-   "screens": [
-    "wall-left",
-    "wall-right",
-    "ceiling",
-    "panel-3"
-   ],
-   "placeholder": false,
-   "crop": [
-    0.5,
-    0.4
-   ],
-   "offset": 1.1,
-   "loopDuration": 3,
-   "aspect": 1.7778,
-   "atlas": 0,
-   "rect": [
-    0,
-    269,
-    464,
-    261
-   ],
-   "source": "Supplied reference \"Haircut 1.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
-  },
-  {
-   "id": "haircut1-l2",
-   "category": "Salon haircut and blow-dry (RUA badge overlay)",
-   "screens": [
-    "wall-left",
-    "wall-right",
-    "ceiling"
-   ],
-   "placeholder": false,
-   "crop": [
-    0.5,
-    0.55
-   ],
-   "offset": 1.51,
-   "loopDuration": 3,
-   "aspect": 1.7778,
-   "atlas": 0,
-   "rect": [
-    472,
-    269,
-    464,
-    261
-   ],
-   "source": "Supplied reference \"Haircut 1.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
-  },
-  {
-   "id": "haircut2-p",
-   "category": "Hair styling transformation in a salon (RUA badge)",
-   "screens": [
-    "panel-3",
-    "wall-left",
-    "wall-right"
-   ],
-   "placeholder": false,
-   "crop": [
-    0.5,
-    0.5
-   ],
-   "offset": 1.92,
-   "loopDuration": 3,
-   "aspect": 0.5632,
-   "atlas": 0,
-   "rect": [
-    465,
-    807,
-    147,
-    261
-   ],
-   "source": "Supplied reference \"haircut 2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
-  },
-  {
-   "id": "haircut2-l",
-   "category": "Hair styling transformation in a salon (RUA badge)",
-   "screens": [
-    "wall-left",
-    "wall-right",
-    "ceiling",
-    "panel-3"
-   ],
-   "placeholder": false,
-   "crop": [
-    0.5,
-    0.45
-   ],
-   "offset": 2.33,
-   "loopDuration": 3,
-   "aspect": 1.7778,
-   "atlas": 0,
-   "rect": [
-    944,
-    269,
-    464,
-    261
-   ],
-   "source": "Supplied reference \"haircut 2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
-  },
-  {
-   "id": "haircut4-p",
-   "category": "Foil colouring to finished curls (RUA badge)",
-   "screens": [
-    "panel-3",
-    "wall-left",
-    "wall-right"
-   ],
-   "placeholder": false,
-   "crop": [
-    0.5,
-    0.5
-   ],
-   "offset": 2.74,
-   "loopDuration": 3,
-   "aspect": 0.5632,
-   "atlas": 0,
-   "rect": [
-    620,
-    807,
-    147,
-    261
-   ],
-   "source": "Supplied reference \"Haircut4.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
-  },
-  {
-   "id": "haircut4-l",
-   "category": "Foil colouring to finished curls (RUA badge)",
-   "screens": [
-    "wall-left",
-    "wall-right",
-    "ceiling",
-    "panel-3"
-   ],
-   "placeholder": false,
-   "crop": [
-    0.5,
-    0.4
-   ],
-   "offset": 0.15,
-   "loopDuration": 3,
-   "aspect": 1.7778,
-   "atlas": 0,
-   "rect": [
-    1416,
-    269,
-    464,
-    261
-   ],
-   "source": "Supplied reference \"Haircut4.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "necklace-p",
@@ -436,13 +235,11 @@
    "keep": true,
    "atlas": 0,
    "rect": [
-    775,
-    807,
+    1719,
+    269,
     147,
     261
-   ],
-   "source": "Supplied reference \"New.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "redad-p",
@@ -462,66 +259,11 @@
    "keep": true,
    "atlas": 0,
    "rect": [
-    1085,
-    807,
-    147,
-    261
-   ],
-   "source": "Supplied reference \"New2.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
-  },
-  {
-   "id": "osj-p",
-   "category": "Behind-the-scenes: makeup session then a facial treatment",
-   "screens": [
-    "panel-1",
-    "wall-left",
-    "wall-right"
-   ],
-   "placeholder": false,
-   "crop": [
-    0.5,
-    0.5
-   ],
-   "offset": 1.38,
-   "loopDuration": 3,
-   "aspect": 0.5632,
-   "atlas": 0,
-   "rect": [
-    930,
-    807,
-    147,
-    261
-   ],
-   "source": "Supplied reference \"OSJ.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
-  },
-  {
-   "id": "osj-l",
-   "category": "Behind-the-scenes: makeup session then a facial treatment",
-   "screens": [
-    "wall-left",
-    "wall-right",
-    "ceiling",
-    "panel-1"
-   ],
-   "placeholder": false,
-   "crop": [
-    0.5,
-    0.55
-   ],
-   "offset": 1.79,
-   "loopDuration": 3,
-   "aspect": 1.7778,
-   "atlas": 0,
-   "rect": [
-    944,
+    0,
     538,
-    464,
+    147,
     261
-   ],
-   "source": "Supplied reference \"OSJ.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "bts-p",
@@ -541,13 +283,11 @@
    "aspect": 0.5632,
    "atlas": 0,
    "rect": [
-    1416,
-    538,
+    944,
+    269,
     147,
     261
-   ],
-   "source": "Supplied reference \"WhatsApp Video 2026-12-19 at 2.08.32 PM.mp4\" (client/third-party content, publication permission unconfirmed)",
-   "license": "UNCONFIRMED: not cleared for public use"
+   ]
   },
   {
    "id": "mx42664",
@@ -566,12 +306,10 @@
    "atlas": 0,
    "rect": [
     0,
-    538,
+    269,
     464,
     261
-   ],
-   "source": "https://mixkit.co/free-stock-video/professional-woman-working-in-an-office-42664/",
-   "license": "Mixkit Stock Video Free License (commercial use, no attribution required)"
+   ]
   },
   {
    "id": "mx4800",
@@ -590,12 +328,10 @@
    "atlas": 0,
    "rect": [
     472,
-    538,
+    269,
     464,
     261
-   ],
-   "source": "https://mixkit.co/free-stock-video/woman-meditating-with-her-dog-in-the-sunset-4800/",
-   "license": "Mixkit Stock Video Free License (commercial use, no attribution required)"
+   ]
   }
  ]
 }

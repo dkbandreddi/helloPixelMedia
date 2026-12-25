@@ -1,0 +1,28 @@
+/* page transition (RouteTransition.jsx): below the opening (100) and the pixel trace (90), above the header and everything on the page */
+.rt{position:fixed;inset:0;z-index:80}
+.rt-grid{position:absolute;inset:0;display:grid;grid-template-columns:repeat(12,1fr);grid-template-rows:repeat(8,1fr)}
+.rt-grid i{background:#0C0815;outline:1px solid #0C0815}
+@media (orientation:portrait){.rt-grid{grid-template-columns:repeat(8,1fr);grid-template-rows:repeat(12,1fr)}}
+
+/* the logo materialises after a beat, so a page that is ready at once never flashes it */
+.rt-mark{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
+  background:radial-gradient(38% 30% at 50% 50%,rgb(139 92 246/.2),transparent 70%)}
+.rt-mark img{width:min(240px,56vw);height:auto;animation:rt-in .12s .08s var(--ease,ease-out) both}
+.rt-bar{position:relative;overflow:hidden;width:150px;height:2px;border-radius:2px;background:#2A1F47;animation:rt-fade .15s .4s both}
+.rt-bar::after{content:"";position:absolute;inset:0;width:38%;border-radius:inherit;background:linear-gradient(90deg,#C4B5FD,#F3E6C0,#D4B77A);box-shadow:0 0 8px rgb(212 183 122/.55);animation:rt-sweep 1.2s cubic-bezier(.45,0,.25,1) infinite}
+@keyframes rt-in{from{opacity:0;transform:scale(.94);filter:drop-shadow(0 0 14px #C4B5FD)}to{opacity:1;transform:none;filter:drop-shadow(0 0 0 transparent)}}
+@keyframes rt-fade{from{opacity:0}}
+@keyframes rt-sweep{from{transform:translateX(-100%)}to{transform:translateX(263%)}}
+
+/* leaving: each tile glints lavender and shrinks away; 160ms each, scattered over 120ms */
+.rt.is-out{pointer-events:none}
+.rt.is-out .rt-grid i{animation:rt-px .16s calc(var(--d) * 1.2ms) ease-in forwards}
+.rt.is-out .rt-mark{animation:rt-out .14s ease-in forwards}
+@keyframes rt-px{40%{background:#2C1E52;outline-color:#8B5CF6;opacity:.85}to{background:#C4B5FD;outline-color:transparent;opacity:0;transform:scale(.35)}}
+@keyframes rt-out{to{opacity:0}}
+
+@media (prefers-reduced-motion:reduce){
+  .rt-mark img,.rt-bar::after{animation:none}
+  .rt-bar::after{width:100%;opacity:.6}
+  .rt.is-out .rt-grid i,.rt.is-out .rt-mark{animation:rt-out .15s linear forwards}
+}

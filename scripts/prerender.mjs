@@ -33,6 +33,9 @@ const setTag = (html, re, tag) => (re.test(html) ? html.replace(re, tag) : html.
 function page(html, { title, description, path, noindex, ld, root, css = [], ogType = 'website', hideUntilBoot = false, keepCanonical = false }) {
   if (STAGING) { noindex = true; keepCanonical = false; } // staging is never indexable and never points at the production URL
   const url = site.url + path;
+  const card = `/images/og/${path.split('/').pop()}.jpg`, image = site.url + (existsSync(join(DIST, card)) ? card : '/images/og/default.jpg'); // tools/make_brand_images.py
+  html = setTag(html, /<meta property="og:image" content="[^"]*">/, `<meta property="og:image" content="${image}">`);
+  html = setTag(html, /<meta name="twitter:image"[^>]*>/, `<meta name="twitter:image" content="${image}">`);
   html = html.replace(/<title>.*?<\/title>/s, `<title>${esc(title)}</title>`);
   html = setTag(html, /<meta name="description"[^>]*>/, `<meta name="description" content="${esc(description)}">`);
   html = noindex && !keepCanonical ? html.replace(/<link rel="canonical"[^>]*>\n?/, '') : setTag(html, /<link rel="canonical"[^>]*>/, `<link rel="canonical" href="${url}">`); // same rule as usePage: no canonical while a page is noindex
@@ -52,11 +55,13 @@ function page(html, { title, description, path, noindex, ld, root, css = [], ogT
 
 const browser = await puppeteer.launch({ executablePath: CHROME, headless: true, args: ['--use-gl=angle', '--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--no-sandbox'] });
 const out = [];
+// the app is told it is being snapshotted, so the seasonal header never ends up in the static HTML (it would outlive its expiry date there)
+const newPage = async () => { const pg = await browser.newPage(); await pg.evaluateOnNewDocument(() => { window.__HPM_PRERENDER = true; }); return pg; };
 for (const s of [...published, ...drafts]) {
-  const pg = await browser.newPage(); await pg.setViewport({ width: 1440, height: 900 });
+  const pg = await newPage(); await pg.setViewport({ width: 1440, height: 900 });
   await pg.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
   await pg.goto(origin + s.canonicalPath, { waitUntil: 'load' });
-  await pg.waitForFunction((pub, sol, web, soc, met, app, gbp, cine, tvc) => (document.querySelectorAll('section.svs').length >= 8 && document.querySelectorAll('.fq-item').length >= 1) || (!pub && document.querySelector('#sv-h1') && (!soc || (document.querySelector('.smh3-fin') && document.querySelectorAll('.sx-card').length >= 7 && document.querySelectorAll('.fq-item').length >= 10 && document.querySelector('#attention-gateway .ca-btn'))) && (!cine || (document.querySelectorAll('.cv-frame').length >= 3 && document.querySelectorAll('.cv-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#final-frame .ca-btn'))) && (!tvc || (document.querySelectorAll('.tv-slot').length >= 6 && document.querySelectorAll('.cv-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#broadcast-gateway .ca-btn'))) && (!gbp || (document.querySelectorAll('.gb-b').length >= 11 && document.querySelectorAll('.mb-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#discovery-gateway .ca-btn'))) && (!app || (document.querySelectorAll('.ap-plate').length >= 6 && document.querySelectorAll('.mb-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#launch-gateway .ca-btn'))) && (!met || (document.querySelectorAll('.mh-in').length >= 10 && document.querySelectorAll('.ma-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 12 && document.querySelector('#conversion-gateway .ca-btn'))) && (!web || document.querySelectorAll('.wx-card').length >= 7 && document.querySelectorAll('.fq-item').length >= 12 && document.querySelector('#creation-gateway .ca-btn')) && (!sol || (document.querySelectorAll('.as-card').length >= 4 && document.querySelectorAll('.pa-card').length >= 6 && document.querySelectorAll('.pl-m').length >= 7 && document.querySelectorAll('.fq-item').length >= 10 && document.querySelector('#campaign-activation .ca-btn')))), { timeout: 60000 }, s.published, Boolean(s.hero?.solutions), Boolean(s.hero?.gallery), Boolean(s.hero?.social), Boolean(s.hero?.ma), Boolean(s.hero?.app), Boolean(s.hero?.gbp), Boolean(s.hero?.cine), Boolean(s.hero?.tvc));
+  await pg.waitForFunction((pub, sol, web, soc, met, app, gbp, cine, tvc) => (document.querySelectorAll('section.svs').length >= 8 && document.querySelectorAll('.fq-item').length >= 1) || (!pub && document.querySelector('#sv-h1') && (!soc || (document.querySelector('.smh3-fin') && document.querySelectorAll('.sx-card').length >= 7 && document.querySelectorAll('.fq-item').length >= 10 && document.querySelector('#attention-gateway .ca-btn'))) && (!cine || (document.querySelectorAll('.cv-frame').length >= 3 && document.querySelectorAll('.cv-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#final-frame .ca-btn'))) && (!tvc || (document.querySelectorAll('.tv-slot').length >= 6 && document.querySelectorAll('.cv-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#broadcast-gateway .ca-btn'))) && (!gbp || (document.querySelectorAll('.gb-b').length >= 11 && document.querySelectorAll('.mb-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#discovery-gateway .ca-btn'))) && (!app || (document.querySelectorAll('.ap-plate').length >= 6 && document.querySelectorAll('.mb-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 15 && document.querySelector('#launch-gateway .ca-btn'))) && (!met || (document.querySelectorAll('.mh-in').length >= 10 && document.querySelectorAll('.ma-svc').length >= 8 && document.querySelectorAll('.fq-item').length >= 12 && document.querySelector('#conversion-gateway .ca-btn'))) && (!web || document.querySelectorAll('.wx-card').length >= 7 && document.querySelectorAll('.fq-item').length >= 12 && document.querySelector('#creation-gateway .ca-btn')) && (!sol || (document.querySelectorAll('.as-card').length >= 4 && document.querySelectorAll('.pa-card').length >= 6 && document.querySelectorAll('.pl-m').length >= 7 && document.querySelectorAll('.fq-item').length >= 10 && document.querySelector('#campaign-activation .ca-btn')))), { timeout: 60000 }, s.id === 'seo', Boolean(s.hero?.solutions), Boolean(s.hero?.gallery), Boolean(s.hero?.social), Boolean(s.hero?.ma), Boolean(s.hero?.app), Boolean(s.hero?.gbp), Boolean(s.hero?.cine), Boolean(s.hero?.tvc));
   await pg.evaluate(() => document.fonts.ready); await new Promise((r) => setTimeout(r, 1500));
   const snap = await pg.evaluate(() => {
     const root = document.getElementById('root').cloneNode(true);
@@ -70,9 +75,9 @@ for (const s of [...published, ...drafts]) {
   await writeFile(file, page(template, { title: s.seoTitle, description: s.metaDescription, path: s.canonicalPath, noindex: !s.published, ld: snap.ld ? JSON.parse(snap.ld) : null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname) }));
   out.push(`${s.canonicalPath} -> services/${s.slug}.html (${snap.root.length} chars)`);
 }
-// /about (draft): prerendered with its real copy for no-JS readers and crawlers, but noindex and not in the sitemap until the page is approved
+// /about: prerendered with its real copy for no-JS readers and crawlers
 {
-  const pg = await browser.newPage(); await pg.setViewport({ width: 1440, height: 900 });
+  const pg = await newPage(); await pg.setViewport({ width: 1440, height: 900 });
   await pg.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
   await pg.goto(origin + '/about', { waitUntil: 'load' });
   await pg.waitForFunction(() => document.querySelector('#ab-h1') && document.querySelectorAll('.vr').length === 2 && document.querySelectorAll('.ab-card').length === 3, { timeout: 60000 });
@@ -81,17 +86,17 @@ for (const s of [...published, ...drafts]) {
     const root = document.getElementById('root').cloneNode(true);
     root.querySelectorAll('canvas,.svs-glow,.svs-ring').forEach((n) => n.remove());
     root.querySelectorAll('[style]').forEach((n) => { n.removeAttribute('style'); });
-    return { css: [...document.querySelectorAll('link[rel=stylesheet]')].map((l) => l.getAttribute('href')), root: root.innerHTML };
+    return { css: [...document.querySelectorAll('link[rel=stylesheet]')].map((l) => l.getAttribute('href')), root: root.innerHTML, ld: document.head.querySelector('script[data-page-ld]')?.textContent };
   });
   await pg.close();
-  await writeFile(join(DIST, 'about.html'), page(template, { title: 'About Hello Pixel Media | Creative Digital Agency', description: 'Meet the people behind Hello Pixel Media, a creative digital agency combining design, technology, strategy and digital craftsmanship.', path: '/about', noindex: true, ld: null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname) }));
+  await writeFile(join(DIST, 'about.html'), page(template, { title: 'About Hello Pixel Media | Creative Digital Agency', description: 'Meet the people behind Hello Pixel Media, a creative digital agency combining design, technology, strategy and digital craftsmanship.', path: '/about', ld: snap.ld ? JSON.parse(snap.ld) : null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname) }));
   out.push(`/about -> about.html (${snap.root.length} chars)`);
 }
 // /blog and /blog/<slug> (Blogs): prerendered with the full article text for no-JS readers and crawlers. Drafts are noindex and out of the sitemap; a published article is indexable.
 const blogPages = [{ path: BLOG.path, file: 'blog.html', title: BLOG.seoTitle, description: BLOG.metaDescription, noindex: !articles.some(isPublished), gate: '.bl-sec' },
   ...articles.map((a) => ({ path: articlePath(a), file: `blog/${a.slug}.html`, title: a.seoTitle, description: a.metaDescription, noindex: !isPublished(a), og: 'article', gate: '.bl-prose h2' }))];
 for (const b of blogPages) {
-  const pg = await browser.newPage(); await pg.setViewport({ width: 1440, height: 900 });
+  const pg = await newPage(); await pg.setViewport({ width: 1440, height: 900 });
   await pg.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
   await pg.goto(origin + b.path, { waitUntil: 'load' });
   await pg.waitForSelector(b.gate, { timeout: 60000 });
@@ -109,11 +114,11 @@ for (const b of blogPages) {
 }
 // /services (overview) and / (homepage): title, description and JSON-LD are read from the page itself, so the metadata has a single source (the route's usePage call).
 const shellPages = [
-  { path: '/services', file: 'services.html', noindex: true, keepCanonical: true, gate: () => document.querySelectorAll('.sv-list li').length >= 9, drop: 'canvas,.svs-glow,.svs-ring' },
+  { path: '/services', file: 'services.html', gate: () => document.querySelectorAll('.sv-list li').length >= 9, drop: 'canvas,.svs-glow,.svs-ring' },
   { path: '/', file: 'index.html', hide: true, gate: () => document.querySelector('h1') && document.querySelector('#contact') && document.querySelectorAll('.pixel-card,.pc-card,section').length >= 6, drop: 'canvas' },   // last: the other pages above were built from the shell
 ];
 for (const b of shellPages) {
-  const pg = await browser.newPage(); await pg.setViewport({ width: 1440, height: 900 });
+  const pg = await newPage(); await pg.setViewport({ width: 1440, height: 900 });
   await pg.emulateMediaFeatures([{ name: 'prefers-reduced-motion', value: 'reduce' }]);
   await pg.goto(origin + b.path, { waitUntil: 'load' });
   await pg.waitForFunction(b.gate, { timeout: 60000 });
@@ -128,13 +133,13 @@ for (const b of shellPages) {
     return { css: [...document.querySelectorAll('link[rel=stylesheet]')].map((l) => l.getAttribute('href')), root: root.innerHTML, title: document.title, description: m('meta[name=description]', 'content'), ld: document.head.querySelector('script[data-page-ld]')?.textContent };
   }, b.drop);
   await pg.close();
-  await writeFile(join(DIST, b.file), page(template, { title: snap.title, description: snap.description, path: b.path, noindex: Boolean(b.noindex), keepCanonical: Boolean(b.keepCanonical), ld: snap.ld ? JSON.parse(snap.ld) : null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname), hideUntilBoot: Boolean(b.hide) }));
+  await writeFile(join(DIST, b.file), page(template, { title: snap.title, description: snap.description, path: b.path, ld: snap.ld ? JSON.parse(snap.ld) : null, root: snap.root, css: snap.css.map((h) => new URL(h, origin).pathname), hideUntilBoot: Boolean(b.hide) }));
   out.push(`${b.path} -> ${b.file} (${snap.root.length} chars)`);
 }
 await browser.close(); server.close();
 
-await writeFile(join(DIST, '404.html'), page(template, { title: 'Page not found | Hello Pixel Media', description: 'This page does not exist.', path: '/404', noindex: true }));
-const urls = ['/', ...published.map((s) => s.canonicalPath), ...(articles.some(isPublished) ? [BLOG.path] : []), ...articles.filter(isPublished).map(articlePath)]; // lastmod omitted on purpose: no invented dates
+await writeFile(join(DIST, '404.html'), page(template, { title: 'Page not found | Hello Pixel Media', description: 'This page does not exist.', path: '/404', noindex: true, root: '<main style="padding:6rem 1.5rem;text-align:center"><h1>Page not found</h1><p><a href="/">Go to the homepage</a></p></main>', hideUntilBoot: true }));
+const urls = ['/', '/about', '/services', ...published.map((s) => s.canonicalPath), ...(articles.some(isPublished) ? [BLOG.path] : []), ...articles.filter(isPublished).map(articlePath)]; // lastmod omitted on purpose: no invented dates
 if (!STAGING) await writeFile(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `  <url><loc>${site.url}${u === '/' ? '/' : u}</loc></url>`).join('\n')}\n</urlset>\n`);
 await writeFile(join(DIST, 'robots.txt'), STAGING ? 'User-agent: *\nAllow: /\n' :  // staging must stay crawlable so search engines can read its noindex meta tag and X-Robots-Tag header (a Disallow would hide them)
    `User-agent: *\nAllow: /\n\nSitemap: ${site.url}/sitemap.xml\n`);
@@ -191,19 +196,25 @@ ErrorDocument 404 /404.html
 RewriteEngine On
 RewriteBase /
 ${httpsRules}
+# one address per page: /x.html and /x/ redirect to /x (THE_REQUEST is the visitor's own request, so the internal rewrites below cannot loop)
+RewriteCond %{THE_REQUEST} \\s/+(?:([^?\\s]*?)/)?index\\.html[?\\s]
+RewriteRule ^ /%1 [L,R=301]
+RewriteCond %{THE_REQUEST} \\s/+(?!404\\.html)([^?\\s]+?)\\.html[?\\s]
+RewriteRule ^ /%1 [L,R=301]
+RewriteRule ^(.+?)/+$ /$1 [L,R=301]
 # real files (assets, prerendered pages, sitemap, robots) are served as they are
 RewriteCond %{REQUEST_FILENAME} -f
 RewriteRule ^ - [L]
 # prerendered pages
 ${published.map((s) => `RewriteRule ^services/${s.slug}/?$ /services/${s.slug}.html [L]`).join('\n')}
 ${drafts.map((s) => `RewriteRule ^services/${s.slug}/?$ /services/${s.slug}.html [L,E=HPM_NOINDEX:1]`).join('\n')}
-# About Us (draft: prerendered, noindex)
-RewriteRule ^about/?$ /about.html [L,E=HPM_NOINDEX:1]
+# About Us
+RewriteRule ^about/?$ /about.html [L]
 # Blogs (blog): drafts are prerendered and noindex; a published article drops the flag
 ${articles.some(isPublished) ? 'RewriteRule ^blog/?$ /blog.html [L]' : 'RewriteRule ^blog/?$ /blog.html [L,E=HPM_NOINDEX:1]'}
 ${articles.map((a) => `RewriteRule ^blog/${a.slug}/?$ /blog/${a.slug}.html [L${isPublished(a) ? '' : ',E=HPM_NOINDEX:1'}]`).join('\n')}
-${open ? `# unfinished service pages: the SPA shell, kept out of the index\nRewriteRule ^services/(${open})/?$ /index.html [L,E=HPM_NOINDEX:1]\n` : ''}# Services overview (prerendered, noindex while it is a Phase 1 page)
-RewriteRule ^services/?$ /services.html [L,E=HPM_NOINDEX:1]
+${open ? `# unfinished service pages: the SPA shell, kept out of the index\nRewriteRule ^services/(${open})/?$ /index.html [L,E=HPM_NOINDEX:1]\n` : ''}# Services overview
+RewriteRule ^services/?$ /services.html [L]
 # anything else: a genuine 404 (served from /404.html)
 </IfModule>
 <IfModule mod_mime.c>

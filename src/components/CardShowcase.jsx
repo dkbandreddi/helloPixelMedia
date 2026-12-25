@@ -71,7 +71,8 @@ export default function CardShowcase({ id, items: services, cfg, copy, cta, noun
   useLayoutEffect(() => { if (reduced) setShown(true); }, [reduced]);
 
   // warm the browser cache so upcoming cards never show an empty frame
-  useEffect(() => { services.forEach(s => { const i = new Image(); i.src = s.image; i.decode?.().catch(() => {}); }); }, []);
+  // only once the section is reached: at page load these downloads delay the script and the intro on slow connections
+  useEffect(() => { if (shown) services.forEach(s => { const i = new Image(); i.src = s.image; i.decode?.().catch(() => {}); }); }, [shown]);
 
   const c = small ? { ...cfg, ...cfg.small } : cfg;
   const ex = cfg.expand;

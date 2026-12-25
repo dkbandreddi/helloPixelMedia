@@ -6,7 +6,7 @@ export default function Photo({ slot, sizes = '(min-width:1100px) 600px, 100vw',
   const p = photo(slot);
   const note = p.note ?? (p.status === 'client' || p.status === 'hpm' ? '' : 'Illustrative photograph');
   return (
-    <figure className={`bl-ph ${p.pending ? 'is-pending' : ''} ${className}`} style={{ aspectRatio: p.ratio }} data-photo-status={p.status} data-photo-origin={p.origin || undefined} data-photo-permission={p.approval || undefined}>
+    <figure className={`bl-ph ${p.pending ? 'is-pending' : ''} ${className}`} style={{ aspectRatio: p.ratio }} data-photo-status={p.status}>
       {p.pending ? (
         <div className="bl-ph-slot" role="img" aria-label={`Photograph to come: ${p.brief}`}><span>Photograph to come</span></div>
       ) : (

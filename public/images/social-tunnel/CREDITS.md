@@ -1,2 +1,45 @@
 # Corridor imagery
-Stills are frames extracted from the supplied reference videos (see tools/video-atlas/INVENTORY.md). Client/third-party content; publication permission UNCONFIRMED.
+
+Items marked "supplied" are stills from client footage supplied to Hello Pixel Media (rights: docs/governance/media-rights.md). Any other item is an Unsplash photo via picsum.photos (Unsplash License).
+
+- 0: supplied (224x399) cake-0-p.png
+- 1: supplied (224x399) cake-1-p.png
+- 2: supplied (224x399) cake-2-p.png
+- 3: supplied (224x399) cake-3-p.png
+- 4: supplied (598x399) cake2-0-l.png
+- 5: supplied (224x399) cake2-0-p.png
+- 6: supplied (598x399) cake2-1-l.png
+- 7: supplied (224x399) cake2-1-p.png
+- 8: supplied (598x399) cake2-2-l.png
+- 9: supplied (224x399) cake2-2-p.png
+- 10: supplied (598x399) cake2-3-l.png
+- 11: supplied (224x399) cake2-3-p.png
+- 12: supplied (598x399) cake2-4-l.png
+- 13: supplied (224x399) cake2-4-p.png
+- 14: supplied (598x399) cake2-5-l.png
+- 15: supplied (224x399) cake2-5-p.png
+- 16: supplied (598x399) clothing-0-l.png
+- 17: supplied (224x399) clothing-0-p.png
+- 18: supplied (598x399) clothing-1-l.png
+- 19: supplied (224x399) clothing-1-p.png
+- 20: supplied (598x399) clothing-2-l.png
+- 21: supplied (224x399) clothing-2-p.png
+- 22: supplied (598x399) clothing-3-l.png
+- 23: supplied (224x399) clothing-3-p.png
+- 24: supplied (598x399) clothing-4-l.png
+- 25: supplied (224x399) clothing-4-p.png
+- 26: supplied (598x399) clothing2-0-l.png
+- 27: supplied (224x399) clothing2-0-p.png
+- 28: supplied (598x399) clothing2-1-l.png
+- 29: supplied (224x399) clothing2-1-p.png
+- 30: supplied (598x399) clothing2-2-l.png
+- 31: supplied (224x399) clothing2-2-p.png
+- 32: supplied (598x399) clothing2-3-l.png
+- 33: supplied (224x399) clothing2-3-p.png
+- 34: supplied (598x399) clothing2-4-l.png
+- 35: supplied (598x399) clothing2-5-l.png
+- 36: supplied (224x399) clothing2-5-p.png
+- 37: supplied (226x399) necklace-0-p.png
+- 38: supplied (226x399) necklace-1-p.png
+- 39: supplied (226x399) redad-0-p.png
+- 40: supplied (226x399) redad-1-p.png

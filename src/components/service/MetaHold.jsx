@@ -4,7 +4,7 @@ import { META_ADS_CONTENT as C } from '../../data/meta-ads-content.js';
 
 export default function MetaHold({ c = C.hero }) {
   return (
-    <section className="mh-hold" aria-labelledby="sv-h1">
+    <section className="mh-hold" data-route-hold aria-labelledby="sv-h1">
       <div className="sv-hero-copy">
         <p className="sv-eyebrow">{c.eyebrow}</p>
         <h1 id="sv-h1">{c.h1}</h1>

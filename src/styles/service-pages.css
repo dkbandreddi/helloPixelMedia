@@ -7,7 +7,7 @@
 .sv-crumbs li+li::before{content:"/";margin-right:8px;color:var(--lavender);opacity:.45}
 .sv-crumbs a{color:var(--muted);text-decoration:none;border-radius:6px;transition:color .18s var(--ease)}.sv-crumbs a:hover{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
 .sv-crumbs [aria-current]{color:var(--ink)}
-.sv-hold{min-height:60svh}
+.sv-hold{min-height:100svh}
 /* Service navigation: compact glass disclosure below 768px, the Services Dock (not sticky) from 768px up. */
 .lg--sv{--lg-alpha:.64;--lg-radius:22px;--lg-bf:none;--lg-edge:.45;min-width:0}
 .sv-nav-toggle{background:none;border:0;display:flex;align-items:center;gap:12px;width:100%;min-height:54px;padding:8px 16px;text-align:left;color:var(--ink);cursor:pointer;border-radius:inherit}

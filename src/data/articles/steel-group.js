@@ -14,14 +14,6 @@ export default {
   keywords: { primary: 'corporate video editing services', secondary: ['company profile video production', 'corporate presentation video', 'industrial corporate storytelling', 'professional corporate video editing', 'manufacturing company profile videos'] },
   cta: { title: 'Need a professional corporate video or company presentation?', text: 'We help businesses turn their ideas, products and company profiles into clear visual communication. Tell us who the audience is and where they are.' },
   sources: [],
-  claims: [
-    'Steel Group agreed to be named and to have the project described as written.',
-    'HPM\u2019s role was the presentation\u2019s structure and editing (sequencing, transitions, typography, footage arrangement). Confirm who supplied the footage and who shot it; this article does not say HPM filmed any facility.',
-    'The presentation was intended for audiences in India and Kenya, including Nairobi. Confirm whether the Kenya audience may be named, and whether the presentation was actually shown there.',
-    'No company facts (products, capacity, locations, ownership, partners) are stated. Confirm which, if any, may be added.',
-    'No outcomes (enquiries, contracts, expansion) are stated. Any outcome needs Steel Group\u2019s approval and a source.',
-    'Frames from the real presentation: none are used. Obtain approval before any real frame, logo or screen is shown.',
-  ],
   body: [
     h2('Project overview: a corporate presentation for two markets'),
     tag('From the project'),
