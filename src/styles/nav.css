@@ -7,6 +7,14 @@
 .logo-wrap{position:relative;flex:none;min-width:var(--logo-slot,118px);display:flex;align-items:center}
 /* animated logo: it overflows the 42px row with negative margins, so the header keeps its height; scale/offset use transform only */
 .logo-vid{display:block;width:var(--hl-w,104px);height:auto;aspect-ratio:480/254;margin-block:-7px;transform:translate(var(--hl-x,0px),var(--hl-y,0px)) scale(var(--hl-s,1));transform-origin:left center;pointer-events:none;object-fit:contain}
+/* still logo and video share one cell; the video is seen only while it plays (components/HeaderLogo.jsx) */
+.logo-media{display:grid}
+.logo-media>*{grid-area:1/1}
+.logo-anim{opacity:0}
+.logo-media.is-live .logo-anim{opacity:1}
+.logo-media.is-live img{visibility:hidden}
+.logo-anim::-webkit-media-controls{display:none!important}
+.logo-anim::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
 .logo-wrap:hover .logo i{display:grid;grid-template-columns:repeat(2,8px);gap:2px;flex:none}
 .logo b{width:8px;height:8px;background:var(--accent);border-radius:2px}
 .logo b:last-child{opacity:.35}

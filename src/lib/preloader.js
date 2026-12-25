@@ -9,7 +9,7 @@
 //               earth  the hero Earth drew its first frame, or it failed and the CSS fallback applies (non-home routes mark it at once)
 // Aero Shards is decorative: markReady('shards') is accepted but never required. Below-the-fold sections initialise on their own.
 // The reveal runs at the first moment both are true; MAX_MS is the fail-open for readiness that never arrives.
-import { INTRO_SRC } from './logoSrc.js';
+import { INTRO_SRC, POSTER } from './logoSrc.js';
 
 const MAX_MS = 10000, FONT_CAP = 4000, DOCK_MS = 800, FADE_MS = 400, WAIT_GRACE = 300, LONG_WAIT = 6000;
 const need = new Set(['react', 'fonts', 'earth']);
@@ -91,27 +91,81 @@ function skip() {
   const v = $('.pl-vid');
   if (started) { try { v.pause(); if (v.duration) v.currentTime = v.duration; } catch (e) { /* the frame in view is docked as it is */ } } else $('.pl-logo').hidden = true;
   done();
+  mark('skipped'); // after done(): jumping to the last frame must not read as 'played'
 }
-function done() { if (animDone) return; animDone = true; check(); }
+function done() {
+  if (animDone) return;
+  animDone = true;
+  const v = el && $('.pl-vid');
+  if (started && v && (v.ended || v.currentTime > v.duration * 0.9)) mark('played');
+  check();
+}
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 // The opening plays the approved animated logo itself (the spotlight reveal: the camera figure lights P-I-X-E-L, ending on the lit logo), once, muted.
 // Its last frame is the docked logo. `started` flips when the first frame is really playing; until then nothing of the logo is visible.
-const START_CAP = 6000, TAIL = 1500; // no playback within START_CAP ms (slow network, autoplay blocked, decode error) means the opening is skipped
-let started = false;
+// If the clip cannot play (autoplay refused, e.g. iOS Low Power Mode; error; too slow) the still logo takes its place and docks the same way.
+// sessionStorage 'hpm-seen' says why the opening will not run again: 'played', 'skipped' or 'blocked'. A slow or broken load writes nothing.
+const START_CAP = 6000, START_GRACE = 3000, TAIL = 1500; // one grace period if the clip has begun to arrive
+let started = false, fell = false;
+const mark = (why) => { try { sessionStorage.setItem('hpm-seen', why); } catch (e) { /* storage blocked: the opening simply plays each load */ } };
 // the visible artwork inside the intro clip's frame, as fractions of that frame (measured on its last, lit frame)
 const ART = { x: 0.1479, y: 0.1867, w: 0.7042, h: 0.6266 };
 
+// the official still logo, placed so its artwork sits exactly where the clip's artwork would (CSS .pl-still in index.html)
+function still() {
+  if (fell || animDone || !el) return;
+  fell = true;
+  const v = $('.pl-vid'), logo = $('.pl-logo'), img = new Image();
+  v.removeAttribute('src'); v.load(); v.hidden = true; // stop the download; a video that will not play must not stay on screen
+  img.className = 'pl-still'; img.alt = '';
+  img.onload = done;
+  img.onerror = () => { logo.hidden = true; done(); };
+  later(done, 800); // never hold the page for the picture
+  img.src = POSTER; // the same file the header logo uses
+  logo.appendChild(img);
+}
+
 function play() {
-  const v = $('.pl-vid'), logo = $('.pl-logo');
-  const fail = () => { logo.hidden = true; done(); }; // a missing or blocked clip must never leave a blank logo or a held page
-  if (!INTRO_SRC) return fail();
-  v.addEventListener('playing', () => { started = true; v.classList.add('on'); const ms = (v.duration || 4) * 1000; later(done, ms + TAIL); clearTimeout(failOpen); failOpen = later(() => reveal(true), ms + MAX_MS - 3000); }, { once: true }); // the clock also covers a hidden tab
+  const v = $('.pl-vid');
+  if (!INTRO_SRC) return still();
+  let extended = false;
+  const attempt = () => v.play()?.catch((e) => {
+    if (started || animDone || fell) return;
+    if (e?.name === 'AbortError') return; // interrupted (hidden tab, power saving): tried again on return, and the start cap still applies
+    if (e?.name === 'NotAllowedError') mark('blocked');
+    still();
+  });
+  const cap = () => {
+    if (started || animDone || fell) return;
+    if (!extended && v.readyState >= 1) { extended = true; later(cap, START_GRACE); } else still();
+  };
+  v.addEventListener('playing', () => { if (fell) return; started = true; v.classList.add('on'); const ms = (v.duration || 4) * 1000; later(done, ms + TAIL); clearTimeout(failOpen); failOpen = later(() => reveal(true), ms + MAX_MS - 3000); }, { once: true }); // the clock also covers a hidden tab
   v.addEventListener('ended', done, { once: true });
-  v.addEventListener('error', () => { if (!animDone) fail(); });
-  later(() => { if (!started) fail(); }, START_CAP);
-  v.muted = true; v.src = INTRO_SRC;
-  v.play().catch(() => { if (!started) fail(); });
+  v.addEventListener('error', () => { if (!animDone) still(); });
+  later(cap, START_CAP);
+  // set as properties and attributes before the source: WebKit decides about inline, muted playback from them
+  v.muted = v.defaultMuted = true; v.playsInline = true; v.controls = false; v.disableRemotePlayback = true;
+  v.setAttribute('webkit-playsinline', '');
+  v.src = INTRO_SRC;
+  attempt();
+  // back from another tab or app, or restored from the back-forward cache
+  const resume = () => { if (!document.hidden && !animDone && !fell && v.isConnected && v.paused && !v.ended) attempt(); };
+  document.addEventListener('visibilitychange', resume); addEventListener('pageshow', resume);
+  whenRevealed(() => { document.removeEventListener('visibilitychange', resume); removeEventListener('pageshow', resume); });
+}
+
+// a tab opened in the background: nothing is played or timed until someone can see it
+function begin() {
+  if (!document.hidden) return play();
+  clearTimeout(failOpen);
+  const shown = () => {
+    if (document.hidden) return;
+    document.removeEventListener('visibilitychange', shown);
+    clearTimeout(failOpen); failOpen = later(() => reveal(true), MAX_MS);
+    play();
+  };
+  document.addEventListener('visibilitychange', shown);
 }
 
 function markFonts() {
@@ -125,15 +179,18 @@ function markFonts() {
 export function startPreloader() {
   el = document.getElementById('preloader');
   // once per browser session, and never on data saver or a 2g/3g connection (index.html decides that before any script loads and sets pl-skip)
-  let skipped = html.classList.contains('pl-skip');
-  try { skipped ||= !!sessionStorage.getItem('hpm-seen'); sessionStorage.setItem('hpm-seen', '1'); } catch (e) { /* storage blocked: the opening simply plays each load */ }
+  let skipped = html.classList.contains('pl-skip'), seen = null;
+  try { seen = sessionStorage.getItem('hpm-seen'); } catch (e) { /* storage blocked */ }
+  if (skipped && !seen) mark('skipped'); // data saver or a slow connection
+  skipped ||= !!seen || !el; // no overlay (removed by index.html's last-resort timer before this ran): reveal at once
   if (skipped) { html.classList.remove('pl-skip'); el?.remove(); el = null; revealed = true; waiters.length = 0; markFonts(); return; }
   html.classList.add('preloading');
+  window.__hpmOpening = true; // this script now owns the overlay: index.html's "script never ran" timer must not cut the opening off
   failOpen = later(() => reveal(true), MAX_MS);
   markFonts();
   if (!el) return;
   const r = rootEl(); if (r) r.inert = true; // nothing behind the overlay is reachable by keyboard or screen reader
   $('.pl-skip').addEventListener('click', skip);
-  if (reduced()) { $('.pl-logo').hidden = true; done(); return; } // reduced motion: no animation, the page simply fades in
-  play();
+  if (reduced()) { mark('skipped'); $('.pl-logo').hidden = true; done(); return; } // reduced motion: no animation, the page simply fades in
+  begin();
 }

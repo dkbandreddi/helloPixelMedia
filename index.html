@@ -26,7 +26,7 @@
 <link rel="preload" href="/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/instrument-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/cinzel-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<script>try{var d=document.documentElement;var c=navigator.connection;if(sessionStorage.getItem("hpm-seen")||c&&(c.saveData||/2g|3g/.test(c.effectiveType)))d.className="pl-skip";setTimeout(function(){var p=document.getElementById("preloader");if(p)p.remove();d.classList.remove("preloading")},15000)}catch(e){}</script>
+<script>try{var d=document.documentElement;var c=navigator.connection;if(sessionStorage.getItem("hpm-seen")||c&&(c.saveData||/2g|3g/.test(c.effectiveType)))d.className="pl-skip";setTimeout(function(){if(window.__hpmOpening)return;var p=document.getElementById("preloader");if(p)p.remove();d.classList.remove("preloading")},15000)}catch(e){}</script>
 <style>
 /* branded opening: pure HTML + CSS shell (visible before any script, never depends on WebGL); preloader.js animates the logo layers with WAAPI */
 #preloader{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#E9E3F7;font:500 12px/1 "Instrument Sans",system-ui,sans-serif}
@@ -35,6 +35,10 @@
 @media (max-width:700px){#preloader .pl-logo{width:min(96vw,calc(60vh*2.06))}}
 #preloader .pl-vid{display:block;width:100%;height:100%;opacity:0;pointer-events:none}
 #preloader .pl-vid.on{opacity:1}
+#preloader .pl-vid::-webkit-media-controls{display:none!important}
+#preloader .pl-vid::-webkit-media-controls-start-playback-button{display:none!important;-webkit-appearance:none}
+/* still logo when the clip cannot play: its artwork box mapped onto the clip's (ART in preloader.js) */
+#preloader .pl-still{position:absolute;left:2.85%;top:1.52%;width:83.05%;height:88.92%}
 #preloader .pl-wait{position:relative;margin-top:clamp(20px,4vh,40px);display:flex;flex-direction:column;align-items:center;gap:12px;transition:opacity .25s}
 #preloader .pl-wait[hidden]{display:none}
 #preloader .pl-bar{position:relative;overflow:hidden;width:180px;height:2px;border-radius:2px;background:#2A1F47}
